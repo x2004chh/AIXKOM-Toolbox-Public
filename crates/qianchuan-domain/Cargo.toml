@@ -1,0 +1,30 @@
+[package]
+name = "qianchuan-domain"
+version = "0.1.0"
+edition.workspace = true
+rust-version.workspace = true
+
+[dependencies]
+qc-archive = { path = "archive" }
+qc-claims = { path = "claims" }
+qc-eligibility = { path = "eligibility" }
+qc-excel = { path = "excel" }
+qc-groups = { path = "groups" }
+qc-identifier = { path = "identifier" }
+qc-lookup = { path = "lookup" }
+qc-member = { path = "member" }
+qc-names = { path = "names" }
+qc-offline = { path = "offline" }
+qc-products = { path = "products" }
+qc-progress = { path = "progress" }
+qc-reconcile = { path = "reconcile" }
+qc-registry = { path = "registry" }
+qc-relations = { path = "relations" }
+qc-repair = { path = "repair" }
+qc-roster = { path = "roster" }
+qc-text = { path = "text" }
+qc-types = { path = "types" }
+serde_json.workspace = true
+
+[lints]
+workspace = true

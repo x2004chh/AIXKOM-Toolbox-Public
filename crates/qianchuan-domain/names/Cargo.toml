@@ -1,0 +1,15 @@
+[package]
+name = "qc-names"
+version = "0.1.0"
+edition.workspace = true
+rust-version.workspace = true
+
+[dependencies]
+chrono = { version = "0.4", default-features = false, features = ["std"] }
+qc-text = { path = "../text" }
+qc-types = { path = "../types" }
+regex = "1"
+serde_json = { workspace = true, features = ["preserve_order"] }
+
+[lints]
+workspace = true

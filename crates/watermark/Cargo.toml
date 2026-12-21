@@ -1,0 +1,26 @@
+[package]
+name = "aixkom-watermark"
+version = "0.1.0"
+edition.workspace = true
+rust-version.workspace = true
+publish = false
+
+[lints]
+workspace = true
+
+[dependencies]
+aixkom-watermark-core = { path = "../watermark-core" }
+freetype-sys-nopng = { version = "=0.24.0", features = ["bundled"] }
+image = { version = "0.25.9", default-features = false, features = ["bmp", "gif", "jpeg", "png", "webp"] }
+kamadak-exif = "0.6"
+png = "0.18"
+tempfile = "3"
+turbojpeg-sys = { version = "=1.2.0", default-features = false, features = ["cmake"] }
+webp = { version = "0.3", default-features = false }
+
+[dev-dependencies]
+serde.workspace = true
+serde_json.workspace = true
+
+[target.'cfg(windows)'.dev-dependencies]
+windows-sys = { version = "0.61", features = ["Win32_Foundation", "Win32_System_ProcessStatus", "Win32_System_Threading"] }

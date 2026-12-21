@@ -1,0 +1,13 @@
+{
+  "items": [],
+  "output": "",
+  "session": {
+    "tool": "watermark",
+    "watermark": {
+      "text": "模板\n测试🌙",
+      "opacity": 65,
+      "width_percent": 32.5
+    },
+    "schema_version": 2
+  }
+}

@@ -1,0 +1,22 @@
+OpenCvSharp4.runtime.osx.arm64 and OpenCvSharp4.runtime.osx.x64
+NuGet version 4.13.0.20260627
+
+The NuGet runtime includes OpenCV and statically linked third-party libraries.
+Each platform's NuGet manifest and README are included alongside this directory.
+The exact upstream source and build configuration are available here:
+https://github.com/shimat/opencvsharp/tree/b161e7e012f5101f6d5dc68a835c59db6cc88b18
+https://github.com/shimat/opencvsharp/blob/b161e7e012f5101f6d5dc68a835c59db6cc88b18/.github/workflows/macos.yml
+https://github.com/shimat/opencvsharp/blob/b161e7e012f5101f6d5dc68a835c59db6cc88b18/vcpkg.json
+
+FFmpeg 8.0.1 is included in the native OpenCvSharpExtern library. It identifies
+its license as GNU Lesser General Public License version 2.1 or later. The
+source release and build workflow are linked here. The LGPL text is included.
+https://ffmpeg.org/releases/ffmpeg-8.0.1.tar.xz
+https://github.com/FFmpeg/FFmpeg/tree/n8.0.1
+
+Tesseract OCR (Apache-2.0)
+https://github.com/tesseract-ocr/tesseract
+Leptonica (BSD-2-Clause)
+https://github.com/DanBloomberg/leptonica
+FreeType (FreeType Project License or GPL-2.0)
+https://freetype.org/

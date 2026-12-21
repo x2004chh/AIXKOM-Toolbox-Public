@@ -1,0 +1,187 @@
+[
+  {
+    "name": "nested",
+    "transcript": {
+      "durationSec": 30,
+      "segments": [
+        {
+          "id": 0,
+          "startSec": 0,
+          "endSec": 30,
+          "text": "西装裤面料好",
+          "words": []
+        }
+      ]
+    },
+    "original": [
+      {
+        "id": 1,
+        "startSec": 0,
+        "endSec": 30,
+        "text": "西装裤面料好",
+        "product": "西裤",
+        "ruleScore": 2.3,
+        "keep": true,
+        "reason": "命中保留关键词",
+        "keepHits": [
+          "面料",
+          "西装",
+          "西装裤"
+        ],
+        "dropHits": [],
+        "hardHits": []
+      }
+    ]
+  },
+  {
+    "name": "mixed",
+    "transcript": {
+      "durationSec": 30,
+      "segments": [
+        {
+          "id": 0,
+          "startSec": 0,
+          "endSec": 30,
+          "text": "这条西裤搭配西装，上身版型好。",
+          "words": []
+        }
+      ]
+    },
+    "original": [
+      {
+        "id": 1,
+        "startSec": 0,
+        "endSec": 30,
+        "text": "这条西裤搭配西装，上身版型好。",
+        "product": "未分类",
+        "ruleScore": 3.3,
+        "keep": true,
+        "reason": "命中保留关键词",
+        "keepHits": [
+          "版型",
+          "上身",
+          "搭配",
+          "西装",
+          "西裤"
+        ],
+        "dropHits": [],
+        "hardHits": []
+      }
+    ]
+  },
+  {
+    "name": "clear",
+    "transcript": {
+      "durationSec": 30,
+      "segments": [
+        {
+          "id": 0,
+          "startSec": 0,
+          "endSec": 30,
+          "text": "西裤面料垂感好，上身版型宽松。",
+          "words": []
+        }
+      ]
+    },
+    "original": [
+      {
+        "id": 1,
+        "startSec": 0,
+        "endSec": 30,
+        "text": "西裤面料垂感好，上身版型宽松。",
+        "product": "西裤",
+        "ruleScore": 3.55,
+        "keep": true,
+        "reason": "命中保留关键词",
+        "keepHits": [
+          "面料",
+          "版型",
+          "上身",
+          "垂感",
+          "西裤"
+        ],
+        "dropHits": [],
+        "hardHits": []
+      }
+    ]
+  },
+  {
+    "name": "short",
+    "transcript": {
+      "durationSec": 4,
+      "segments": [
+        {
+          "id": 0,
+          "startSec": 0,
+          "endSec": 4,
+          "text": "西裤面料垂感好，上身版型宽松。",
+          "words": []
+        }
+      ]
+    },
+    "original": []
+  },
+  {
+    "name": "boundary",
+    "transcript": {
+      "durationSec": 45,
+      "segments": [
+        {
+          "id": 0,
+          "startSec": 0,
+          "endSec": 11,
+          "text": "西裤",
+          "words": []
+        },
+        {
+          "id": 1,
+          "startSec": 14,
+          "endSec": 26,
+          "text": "面料很好。",
+          "words": []
+        },
+        {
+          "id": 2,
+          "startSec": 30,
+          "endSec": 45,
+          "text": "西裤尺码",
+          "words": []
+        }
+      ]
+    },
+    "original": [
+      {
+        "id": 1,
+        "startSec": 0,
+        "endSec": 26,
+        "text": "西裤面料很好。",
+        "product": "西裤",
+        "ruleScore": 2.05,
+        "keep": true,
+        "reason": "语义组合：短句拼接成完整商品讲解",
+        "keepHits": [
+          "面料",
+          "西裤"
+        ],
+        "dropHits": [],
+        "hardHits": []
+      },
+      {
+        "id": 2,
+        "startSec": 30,
+        "endSec": 45,
+        "text": "西裤尺码",
+        "product": "西裤",
+        "ruleScore": 1.75,
+        "keep": true,
+        "reason": "命中保留关键词",
+        "keepHits": [
+          "尺码",
+          "西裤"
+        ],
+        "dropHits": [],
+        "hardHits": []
+      }
+    ]
+  }
+]

@@ -1,0 +1,37 @@
+{
+  "ast_methods": [
+    "_row",
+    "confirmed_product_outcome",
+    "_scope_result",
+    "_selection",
+    "_run",
+    "_cached",
+    "_remember"
+  ],
+  "row_cases": 32,
+  "terminal_cached_count": 2,
+  "lease_order": [
+    "enter",
+    "drop",
+    "notify"
+  ],
+  "notices": [
+    {
+      "title": "整批可选抖音号读取完成",
+      "message": "千川选品结果已确认，本次跳过 2 款。"
+    }
+  ],
+  "remember": [
+    {
+      "resolved": true,
+      "stopped": false,
+      "expires_at": 87400.0
+    },
+    {
+      "resolved": true,
+      "stopped": false,
+      "expires_at": 87400.0
+    }
+  ],
+  "state": "complete"
+}

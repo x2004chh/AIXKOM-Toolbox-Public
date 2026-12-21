@@ -1,0 +1,70 @@
+[
+  {
+    "name": "english",
+    "input": "UNIQUE constraint failed: qc_workbench_preflight.tracking"
+  },
+  {
+    "name": "empty",
+    "input": ""
+  },
+  {
+    "name": "whitespace",
+    "input": " \t\n\r "
+  },
+  {
+    "name": "labels",
+    "input": "[敏感信息已隐藏] [链接已隐藏]"
+  },
+  {
+    "name": "literal-default",
+    "input": "当前步骤未取得可核实的结果。"
+  },
+  {
+    "name": "encoded-default",
+    "input": "&#24403;&#21069;&#27493;&#39588;&#26410;&#21462;&#24471;&#21487;&#26680;&#23454;&#30340;&#32467;&#26524;&#12290;"
+  },
+  {
+    "name": "mixed",
+    "input": "核对失败 token=synthetic https://example.test/a \"C:\\Private Name\\x\""
+  },
+  {
+    "name": "long-chinese",
+    "input": "失败失败失败失败失败失败失败失败失败失败失败失败失败失败失败失败失败失败失败失败失败失败失败失败失败失败失败失败失败失败失败失败失败失败失败失败失败失败失败失败失败失败失败失败失败失败失败失败失败失败失败失败失败失败失败失败失败失败失败失败失败失败失败失败失败失败失败失败失败失败失败失败失败失败失败失败失败失败失败失败失败失败失败失败失败失败失败失败失败失败失败失败失败失败失败失败失败失败失败失败失败失败失败失败失败失败失败失败失败失败失败失败失败失败失败失败失败失败失败失败失败失败失败失败失败失败失败失败失败失败失败失败失败失败失败失败失败失败失败失败失败失败失败失败失败失败失败失败失败失败失败失败失败失败失败失败失败失败失败失败失败失败失败失败失败失败失败失败失败失败失败失败失败失败失败失败失败失败失败失败失败失败失败失败失败失败失败失败失败失败失败失败失败失败失败失败失败失败失败失败"
+  },
+  {
+    "name": "redacted-only",
+    "input": "Bearer confidential"
+  },
+  {
+    "name": "legacy-error-test",
+    "input": "该方法尚未迁移。"
+  },
+  {
+    "name": "legacy-masks-test",
+    "input": "核对失败 token=&quot;plain-secret&quot; Bearer second-secret, https://example.test/a \"C:\\Private Name\\x\" \\\\Server\\share eyJaa.bbb.CCC abcdef0123456789abcdef0123456789 RandomToken_aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa Traceback ignored"
+  },
+  {
+    "name": "legacy-diagnostic-message",
+    "input": "核对失败"
+  },
+  {
+    "name": "legacy-diagnostic-detail",
+    "input": "网络异常 token=synthetic"
+  },
+  {
+    "name": "long-token-baseline",
+    "input": "核对失败 ZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZ"
+  },
+  {
+    "name": "hex-neighbours-baseline",
+    "input": "核对失败 prefixaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaasuffix"
+  },
+  {
+    "name": "label-and-default",
+    "input": "[链接已隐藏] 当前步骤未取得可核实的结果。"
+  },
+  {
+    "name": "default-with-traceback",
+    "input": "当前步骤未取得可核实的结果。 Traceback ignored"
+  }
+]

@@ -1,0 +1,6374 @@
+{
+  "ok": true,
+  "total": 68,
+  "passed": 68,
+  "cases": [
+    {
+      "name": "empty-status",
+      "ok": true,
+      "expected": {
+        "result": {
+          "ok": true,
+          "data": {
+            "rows": []
+          }
+        },
+        "snapshot": {
+          "receipts": [],
+          "tables": {
+            "qc_workbench_batches": [],
+            "qc_workbench_batch_items": [],
+            "qc_workbench_plan_names": [],
+            "qc_workbench_item_groups": [],
+            "qc_workbench_item_progress": [],
+            "qc_batch_archive": [],
+            "qc_roster_observations": [],
+            "qc_roster_attempts": [],
+            "qc_roster_api_hold": [],
+            "qc_excluded_products": [],
+            "qc_product_styles": []
+          }
+        },
+        "calls": []
+      },
+      "actual": {
+        "result": {
+          "ok": true,
+          "data": {
+            "rows": []
+          }
+        },
+        "snapshot": {
+          "receipts": [],
+          "tables": {
+            "qc_workbench_batches": [],
+            "qc_workbench_batch_items": [],
+            "qc_workbench_plan_names": [],
+            "qc_workbench_item_groups": [],
+            "qc_workbench_item_progress": [],
+            "qc_batch_archive": [],
+            "qc_roster_observations": [],
+            "qc_roster_attempts": [],
+            "qc_roster_api_hold": [],
+            "qc_excluded_products": [],
+            "qc_product_styles": []
+          }
+        },
+        "calls": []
+      }
+    },
+    {
+      "name": "status-waiting",
+      "ok": true,
+      "expected": {
+        "result": {
+          "ok": true,
+          "data": {
+            "rows": [
+              {
+                "account_id": "100001",
+                "product_id": "100002",
+                "plan_name": "track",
+                "plan_id": "200001",
+                "status": "waiting",
+                "message": "",
+                "author_ids": [
+                  "sample_a"
+                ]
+              }
+            ]
+          }
+        },
+        "snapshot": {
+          "receipts": [
+            {
+              "account": "100001",
+              "product": "100002",
+              "name": "track",
+              "authors": "[\"sample_a\"]",
+              "created": 2000000000.0,
+              "plan": "200001",
+              "stage": "waiting",
+              "message": ""
+            }
+          ],
+          "tables": {
+            "qc_workbench_batches": [],
+            "qc_workbench_batch_items": [],
+            "qc_workbench_plan_names": [],
+            "qc_workbench_item_groups": [],
+            "qc_workbench_item_progress": [],
+            "qc_batch_archive": [],
+            "qc_roster_observations": [],
+            "qc_roster_attempts": [],
+            "qc_roster_api_hold": [],
+            "qc_excluded_products": [],
+            "qc_product_styles": []
+          }
+        },
+        "calls": []
+      },
+      "actual": {
+        "result": {
+          "ok": true,
+          "data": {
+            "rows": [
+              {
+                "account_id": "100001",
+                "product_id": "100002",
+                "plan_name": "track",
+                "plan_id": "200001",
+                "status": "waiting",
+                "message": "",
+                "author_ids": [
+                  "sample_a"
+                ]
+              }
+            ]
+          }
+        },
+        "snapshot": {
+          "receipts": [
+            {
+              "account": "100001",
+              "product": "100002",
+              "name": "track",
+              "authors": "[\"sample_a\"]",
+              "created": 2000000000.0,
+              "plan": "200001",
+              "stage": "waiting",
+              "message": ""
+            }
+          ],
+          "tables": {
+            "qc_workbench_batches": [],
+            "qc_workbench_batch_items": [],
+            "qc_workbench_plan_names": [],
+            "qc_workbench_item_groups": [],
+            "qc_workbench_item_progress": [],
+            "qc_batch_archive": [],
+            "qc_roster_observations": [],
+            "qc_roster_attempts": [],
+            "qc_roster_api_hold": [],
+            "qc_excluded_products": [],
+            "qc_product_styles": []
+          }
+        },
+        "calls": []
+      }
+    },
+    {
+      "name": "status-review",
+      "ok": true,
+      "expected": {
+        "result": {
+          "ok": true,
+          "data": {
+            "rows": [
+              {
+                "account_id": "100001",
+                "product_id": "100002",
+                "plan_name": "track",
+                "plan_id": "200001",
+                "status": "review",
+                "message": "",
+                "author_ids": [
+                  "sample_a"
+                ],
+                "diagnostic": {
+                  "code": "needs_review",
+                  "kind": "qianchuan",
+                  "stage": "核对暂停结果",
+                  "product_id": "100002",
+                  "plan_id": "200001",
+                  "reason": "当前步骤未取得可核实的结果。",
+                  "recovery": "查看当前官方状态，核对设置后继续。",
+                  "retryable": true,
+                  "next_action": "check_workbench",
+                  "write_state": "none",
+                  "reported_code": "",
+                  "evidence_level": "unknown"
+                }
+              }
+            ]
+          }
+        },
+        "snapshot": {
+          "receipts": [
+            {
+              "account": "100001",
+              "product": "100002",
+              "name": "track",
+              "authors": "[\"sample_a\"]",
+              "created": 2000000000.0,
+              "plan": "200001",
+              "stage": "review",
+              "message": ""
+            }
+          ],
+          "tables": {
+            "qc_workbench_batches": [],
+            "qc_workbench_batch_items": [],
+            "qc_workbench_plan_names": [],
+            "qc_workbench_item_groups": [],
+            "qc_workbench_item_progress": [],
+            "qc_batch_archive": [],
+            "qc_roster_observations": [],
+            "qc_roster_attempts": [],
+            "qc_roster_api_hold": [],
+            "qc_excluded_products": [],
+            "qc_product_styles": []
+          }
+        },
+        "calls": []
+      },
+      "actual": {
+        "result": {
+          "ok": true,
+          "data": {
+            "rows": [
+              {
+                "account_id": "100001",
+                "product_id": "100002",
+                "plan_name": "track",
+                "plan_id": "200001",
+                "status": "review",
+                "message": "",
+                "author_ids": [
+                  "sample_a"
+                ],
+                "diagnostic": {
+                  "code": "needs_review",
+                  "kind": "qianchuan",
+                  "stage": "核对暂停结果",
+                  "product_id": "100002",
+                  "plan_id": "200001",
+                  "reason": "当前步骤未取得可核实的结果。",
+                  "recovery": "查看当前官方状态，核对设置后继续。",
+                  "retryable": true,
+                  "next_action": "check_workbench",
+                  "write_state": "none",
+                  "reported_code": "",
+                  "evidence_level": "unknown"
+                }
+              }
+            ]
+          }
+        },
+        "snapshot": {
+          "receipts": [
+            {
+              "account": "100001",
+              "product": "100002",
+              "name": "track",
+              "authors": "[\"sample_a\"]",
+              "created": 2000000000.0,
+              "plan": "200001",
+              "stage": "review",
+              "message": ""
+            }
+          ],
+          "tables": {
+            "qc_workbench_batches": [],
+            "qc_workbench_batch_items": [],
+            "qc_workbench_plan_names": [],
+            "qc_workbench_item_groups": [],
+            "qc_workbench_item_progress": [],
+            "qc_batch_archive": [],
+            "qc_roster_observations": [],
+            "qc_roster_attempts": [],
+            "qc_roster_api_hold": [],
+            "qc_excluded_products": [],
+            "qc_product_styles": []
+          }
+        },
+        "calls": []
+      }
+    },
+    {
+      "name": "status-needs_confirmation",
+      "ok": true,
+      "expected": {
+        "result": {
+          "ok": true,
+          "data": {
+            "rows": [
+              {
+                "account_id": "100001",
+                "product_id": "100002",
+                "plan_name": "track",
+                "plan_id": "200001",
+                "status": "needs_confirmation",
+                "message": "",
+                "author_ids": [
+                  "sample_a"
+                ]
+              }
+            ]
+          }
+        },
+        "snapshot": {
+          "receipts": [
+            {
+              "account": "100001",
+              "product": "100002",
+              "name": "track",
+              "authors": "[\"sample_a\"]",
+              "created": 2000000000.0,
+              "plan": "200001",
+              "stage": "needs_confirmation",
+              "message": ""
+            }
+          ],
+          "tables": {
+            "qc_workbench_batches": [],
+            "qc_workbench_batch_items": [],
+            "qc_workbench_plan_names": [],
+            "qc_workbench_item_groups": [],
+            "qc_workbench_item_progress": [],
+            "qc_batch_archive": [],
+            "qc_roster_observations": [],
+            "qc_roster_attempts": [],
+            "qc_roster_api_hold": [],
+            "qc_excluded_products": [],
+            "qc_product_styles": []
+          }
+        },
+        "calls": []
+      },
+      "actual": {
+        "result": {
+          "ok": true,
+          "data": {
+            "rows": [
+              {
+                "account_id": "100001",
+                "product_id": "100002",
+                "plan_name": "track",
+                "plan_id": "200001",
+                "status": "needs_confirmation",
+                "message": "",
+                "author_ids": [
+                  "sample_a"
+                ]
+              }
+            ]
+          }
+        },
+        "snapshot": {
+          "receipts": [
+            {
+              "account": "100001",
+              "product": "100002",
+              "name": "track",
+              "authors": "[\"sample_a\"]",
+              "created": 2000000000.0,
+              "plan": "200001",
+              "stage": "needs_confirmation",
+              "message": ""
+            }
+          ],
+          "tables": {
+            "qc_workbench_batches": [],
+            "qc_workbench_batch_items": [],
+            "qc_workbench_plan_names": [],
+            "qc_workbench_item_groups": [],
+            "qc_workbench_item_progress": [],
+            "qc_batch_archive": [],
+            "qc_roster_observations": [],
+            "qc_roster_attempts": [],
+            "qc_roster_api_hold": [],
+            "qc_excluded_products": [],
+            "qc_product_styles": []
+          }
+        },
+        "calls": []
+      }
+    },
+    {
+      "name": "status-pause_requested",
+      "ok": true,
+      "expected": {
+        "result": {
+          "ok": true,
+          "data": {
+            "rows": [
+              {
+                "account_id": "100001",
+                "product_id": "100002",
+                "plan_name": "track",
+                "plan_id": "200001",
+                "status": "pause_requested",
+                "message": "",
+                "author_ids": [
+                  "sample_a"
+                ],
+                "diagnostic": {
+                  "code": "pause_unconfirmed",
+                  "kind": "qianchuan",
+                  "stage": "核对暂停结果",
+                  "product_id": "100002",
+                  "plan_id": "200001",
+                  "reason": "当前步骤未取得可核实的结果。",
+                  "recovery": "在工具箱刷新暂停回执，核对这条计划的实际投放状态。",
+                  "retryable": false,
+                  "next_action": "reconcile",
+                  "write_state": "unknown",
+                  "reported_code": "",
+                  "evidence_level": "unknown"
+                }
+              }
+            ]
+          }
+        },
+        "snapshot": {
+          "receipts": [
+            {
+              "account": "100001",
+              "product": "100002",
+              "name": "track",
+              "authors": "[\"sample_a\"]",
+              "created": 2000000000.0,
+              "plan": "200001",
+              "stage": "pause_requested",
+              "message": ""
+            }
+          ],
+          "tables": {
+            "qc_workbench_batches": [],
+            "qc_workbench_batch_items": [],
+            "qc_workbench_plan_names": [],
+            "qc_workbench_item_groups": [],
+            "qc_workbench_item_progress": [],
+            "qc_batch_archive": [],
+            "qc_roster_observations": [],
+            "qc_roster_attempts": [],
+            "qc_roster_api_hold": [],
+            "qc_excluded_products": [],
+            "qc_product_styles": []
+          }
+        },
+        "calls": []
+      },
+      "actual": {
+        "result": {
+          "ok": true,
+          "data": {
+            "rows": [
+              {
+                "account_id": "100001",
+                "product_id": "100002",
+                "plan_name": "track",
+                "plan_id": "200001",
+                "status": "pause_requested",
+                "message": "",
+                "author_ids": [
+                  "sample_a"
+                ],
+                "diagnostic": {
+                  "code": "pause_unconfirmed",
+                  "kind": "qianchuan",
+                  "stage": "核对暂停结果",
+                  "product_id": "100002",
+                  "plan_id": "200001",
+                  "reason": "当前步骤未取得可核实的结果。",
+                  "recovery": "在工具箱刷新暂停回执，核对这条计划的实际投放状态。",
+                  "retryable": false,
+                  "next_action": "reconcile",
+                  "write_state": "unknown",
+                  "reported_code": "",
+                  "evidence_level": "unknown"
+                }
+              }
+            ]
+          }
+        },
+        "snapshot": {
+          "receipts": [
+            {
+              "account": "100001",
+              "product": "100002",
+              "name": "track",
+              "authors": "[\"sample_a\"]",
+              "created": 2000000000.0,
+              "plan": "200001",
+              "stage": "pause_requested",
+              "message": ""
+            }
+          ],
+          "tables": {
+            "qc_workbench_batches": [],
+            "qc_workbench_batch_items": [],
+            "qc_workbench_plan_names": [],
+            "qc_workbench_item_groups": [],
+            "qc_workbench_item_progress": [],
+            "qc_batch_archive": [],
+            "qc_roster_observations": [],
+            "qc_roster_attempts": [],
+            "qc_roster_api_hold": [],
+            "qc_excluded_products": [],
+            "qc_product_styles": []
+          }
+        },
+        "calls": []
+      }
+    },
+    {
+      "name": "status-paused",
+      "ok": true,
+      "expected": {
+        "result": {
+          "ok": true,
+          "data": {
+            "rows": [
+              {
+                "account_id": "100001",
+                "product_id": "100002",
+                "plan_name": "track",
+                "plan_id": "200001",
+                "status": "paused",
+                "message": "",
+                "author_ids": [
+                  "sample_a"
+                ]
+              }
+            ]
+          }
+        },
+        "snapshot": {
+          "receipts": [
+            {
+              "account": "100001",
+              "product": "100002",
+              "name": "track",
+              "authors": "[\"sample_a\"]",
+              "created": 2000000000.0,
+              "plan": "200001",
+              "stage": "paused",
+              "message": ""
+            }
+          ],
+          "tables": {
+            "qc_workbench_batches": [],
+            "qc_workbench_batch_items": [],
+            "qc_workbench_plan_names": [],
+            "qc_workbench_item_groups": [],
+            "qc_workbench_item_progress": [],
+            "qc_batch_archive": [],
+            "qc_roster_observations": [],
+            "qc_roster_attempts": [],
+            "qc_roster_api_hold": [],
+            "qc_excluded_products": [],
+            "qc_product_styles": []
+          }
+        },
+        "calls": []
+      },
+      "actual": {
+        "result": {
+          "ok": true,
+          "data": {
+            "rows": [
+              {
+                "account_id": "100001",
+                "product_id": "100002",
+                "plan_name": "track",
+                "plan_id": "200001",
+                "status": "paused",
+                "message": "",
+                "author_ids": [
+                  "sample_a"
+                ]
+              }
+            ]
+          }
+        },
+        "snapshot": {
+          "receipts": [
+            {
+              "account": "100001",
+              "product": "100002",
+              "name": "track",
+              "authors": "[\"sample_a\"]",
+              "created": 2000000000.0,
+              "plan": "200001",
+              "stage": "paused",
+              "message": ""
+            }
+          ],
+          "tables": {
+            "qc_workbench_batches": [],
+            "qc_workbench_batch_items": [],
+            "qc_workbench_plan_names": [],
+            "qc_workbench_item_groups": [],
+            "qc_workbench_item_progress": [],
+            "qc_batch_archive": [],
+            "qc_roster_observations": [],
+            "qc_roster_attempts": [],
+            "qc_roster_api_hold": [],
+            "qc_excluded_products": [],
+            "qc_product_styles": []
+          }
+        },
+        "calls": []
+      }
+    },
+    {
+      "name": "read-active",
+      "ok": true,
+      "expected": {
+        "result": {
+          "ok": true,
+          "data": {
+            "rows": [
+              {
+                "account_id": "100001",
+                "product_id": "100002",
+                "plan_name": "track",
+                "plan_id": "200001",
+                "status": "needs_confirmation",
+                "message": "请在官方计划核对所选抖音号及素材仍与无视频草稿一致，然后确认暂停。",
+                "author_ids": [
+                  "sample_a"
+                ]
+              }
+            ]
+          }
+        },
+        "snapshot": {
+          "receipts": [
+            {
+              "account": "100001",
+              "product": "100002",
+              "name": "track",
+              "authors": "[\"sample_a\"]",
+              "created": 2000000000.0,
+              "plan": "200001",
+              "stage": "needs_confirmation",
+              "message": "请在官方计划核对所选抖音号及素材仍与无视频草稿一致，然后确认暂停。"
+            }
+          ],
+          "tables": {
+            "qc_workbench_batches": [],
+            "qc_workbench_batch_items": [],
+            "qc_workbench_plan_names": [],
+            "qc_workbench_item_groups": [],
+            "qc_workbench_item_progress": [],
+            "qc_batch_archive": [],
+            "qc_roster_observations": [],
+            "qc_roster_attempts": [],
+            "qc_roster_api_hold": [],
+            "qc_excluded_products": [],
+            "qc_product_styles": []
+          }
+        },
+        "calls": [
+          [
+            "locate",
+            {
+              "account": "100001",
+              "product": "100002",
+              "name": "track",
+              "authors": "[\"sample_a\"]",
+              "created": 2000000000.0,
+              "plan": "200001",
+              "stage": "needs_confirmation",
+              "message": "",
+              "display": null,
+              "official_id": null,
+              "submitted": null,
+              "batch": null,
+              "batch_plan": null,
+              "proof": null,
+              "named": false,
+              "preflight_zero": null
+            }
+          ]
+        ]
+      },
+      "actual": {
+        "result": {
+          "ok": true,
+          "data": {
+            "rows": [
+              {
+                "account_id": "100001",
+                "product_id": "100002",
+                "plan_name": "track",
+                "plan_id": "200001",
+                "status": "needs_confirmation",
+                "message": "请在官方计划核对所选抖音号及素材仍与无视频草稿一致，然后确认暂停。",
+                "author_ids": [
+                  "sample_a"
+                ]
+              }
+            ]
+          }
+        },
+        "snapshot": {
+          "receipts": [
+            {
+              "account": "100001",
+              "product": "100002",
+              "name": "track",
+              "authors": "[\"sample_a\"]",
+              "created": 2000000000.0,
+              "plan": "200001",
+              "stage": "needs_confirmation",
+              "message": "请在官方计划核对所选抖音号及素材仍与无视频草稿一致，然后确认暂停。"
+            }
+          ],
+          "tables": {
+            "qc_workbench_batches": [],
+            "qc_workbench_batch_items": [],
+            "qc_workbench_plan_names": [],
+            "qc_workbench_item_groups": [],
+            "qc_workbench_item_progress": [],
+            "qc_batch_archive": [],
+            "qc_roster_observations": [],
+            "qc_roster_attempts": [],
+            "qc_roster_api_hold": [],
+            "qc_excluded_products": [],
+            "qc_product_styles": []
+          }
+        },
+        "calls": [
+          [
+            "locate",
+            {
+              "account": "100001",
+              "product": "100002",
+              "name": "track",
+              "authors": "[\"sample_a\"]",
+              "created": 2000000000.0,
+              "plan": "200001",
+              "stage": "needs_confirmation",
+              "message": "",
+              "display": null,
+              "official_id": null,
+              "submitted": null,
+              "batch": null,
+              "batch_plan": null,
+              "proof": null,
+              "named": false,
+              "preflight_zero": null
+            }
+          ]
+        ]
+      }
+    },
+    {
+      "name": "read-paused",
+      "ok": true,
+      "expected": {
+        "result": {
+          "ok": true,
+          "data": {
+            "rows": [
+              {
+                "account_id": "100001",
+                "product_id": "100002",
+                "plan_name": "track",
+                "plan_id": "200001",
+                "status": "paused",
+                "message": "已回读官方状态：已暂停",
+                "author_ids": [
+                  "sample_a"
+                ]
+              }
+            ]
+          }
+        },
+        "snapshot": {
+          "receipts": [
+            {
+              "account": "100001",
+              "product": "100002",
+              "name": "track",
+              "authors": "[\"sample_a\"]",
+              "created": 2000000000.0,
+              "plan": "200001",
+              "stage": "paused",
+              "message": "已回读官方状态：已暂停"
+            }
+          ],
+          "tables": {
+            "qc_workbench_batches": [],
+            "qc_workbench_batch_items": [],
+            "qc_workbench_plan_names": [],
+            "qc_workbench_item_groups": [],
+            "qc_workbench_item_progress": [],
+            "qc_batch_archive": [],
+            "qc_roster_observations": [],
+            "qc_roster_attempts": [],
+            "qc_roster_api_hold": [],
+            "qc_excluded_products": [],
+            "qc_product_styles": []
+          }
+        },
+        "calls": [
+          [
+            "locate",
+            {
+              "account": "100001",
+              "product": "100002",
+              "name": "track",
+              "authors": "[\"sample_a\"]",
+              "created": 2000000000.0,
+              "plan": "200001",
+              "stage": "needs_confirmation",
+              "message": "",
+              "display": null,
+              "official_id": null,
+              "submitted": null,
+              "batch": null,
+              "batch_plan": null,
+              "proof": null,
+              "named": false,
+              "preflight_zero": null
+            }
+          ]
+        ]
+      },
+      "actual": {
+        "result": {
+          "ok": true,
+          "data": {
+            "rows": [
+              {
+                "account_id": "100001",
+                "product_id": "100002",
+                "plan_name": "track",
+                "plan_id": "200001",
+                "status": "paused",
+                "message": "已回读官方状态：已暂停",
+                "author_ids": [
+                  "sample_a"
+                ]
+              }
+            ]
+          }
+        },
+        "snapshot": {
+          "receipts": [
+            {
+              "account": "100001",
+              "product": "100002",
+              "name": "track",
+              "authors": "[\"sample_a\"]",
+              "created": 2000000000.0,
+              "plan": "200001",
+              "stage": "paused",
+              "message": "已回读官方状态：已暂停"
+            }
+          ],
+          "tables": {
+            "qc_workbench_batches": [],
+            "qc_workbench_batch_items": [],
+            "qc_workbench_plan_names": [],
+            "qc_workbench_item_groups": [],
+            "qc_workbench_item_progress": [],
+            "qc_batch_archive": [],
+            "qc_roster_observations": [],
+            "qc_roster_attempts": [],
+            "qc_roster_api_hold": [],
+            "qc_excluded_products": [],
+            "qc_product_styles": []
+          }
+        },
+        "calls": [
+          [
+            "locate",
+            {
+              "account": "100001",
+              "product": "100002",
+              "name": "track",
+              "authors": "[\"sample_a\"]",
+              "created": 2000000000.0,
+              "plan": "200001",
+              "stage": "needs_confirmation",
+              "message": "",
+              "display": null,
+              "official_id": null,
+              "submitted": null,
+              "batch": null,
+              "batch_plan": null,
+              "proof": null,
+              "named": false,
+              "preflight_zero": null
+            }
+          ]
+        ]
+      }
+    },
+    {
+      "name": "read-unknown",
+      "ok": true,
+      "expected": {
+        "result": {
+          "ok": true,
+          "data": {
+            "rows": [
+              {
+                "account_id": "100001",
+                "product_id": "100002",
+                "plan_name": "track",
+                "plan_id": "200001",
+                "status": "review",
+                "message": "已取得本批计划 ID，当前状态未确认为可暂停",
+                "author_ids": [
+                  "sample_a"
+                ],
+                "diagnostic": {
+                  "code": "needs_review",
+                  "kind": "qianchuan",
+                  "stage": "核对暂停结果",
+                  "product_id": "100002",
+                  "plan_id": "200001",
+                  "reason": "已取得本批计划 ID，当前状态未确认为可暂停",
+                  "recovery": "查看当前官方状态，核对设置后继续。",
+                  "retryable": true,
+                  "next_action": "check_workbench",
+                  "write_state": "none",
+                  "reported_code": "",
+                  "evidence_level": "recorded"
+                }
+              }
+            ]
+          }
+        },
+        "snapshot": {
+          "receipts": [
+            {
+              "account": "100001",
+              "product": "100002",
+              "name": "track",
+              "authors": "[\"sample_a\"]",
+              "created": 2000000000.0,
+              "plan": "200001",
+              "stage": "review",
+              "message": "已取得本批计划 ID，当前状态未确认为可暂停"
+            }
+          ],
+          "tables": {
+            "qc_workbench_batches": [],
+            "qc_workbench_batch_items": [],
+            "qc_workbench_plan_names": [],
+            "qc_workbench_item_groups": [],
+            "qc_workbench_item_progress": [],
+            "qc_batch_archive": [],
+            "qc_roster_observations": [],
+            "qc_roster_attempts": [],
+            "qc_roster_api_hold": [],
+            "qc_excluded_products": [],
+            "qc_product_styles": []
+          }
+        },
+        "calls": [
+          [
+            "locate",
+            {
+              "account": "100001",
+              "product": "100002",
+              "name": "track",
+              "authors": "[\"sample_a\"]",
+              "created": 2000000000.0,
+              "plan": "200001",
+              "stage": "needs_confirmation",
+              "message": "",
+              "display": null,
+              "official_id": null,
+              "submitted": null,
+              "batch": null,
+              "batch_plan": null,
+              "proof": null,
+              "named": false,
+              "preflight_zero": null
+            }
+          ]
+        ]
+      },
+      "actual": {
+        "result": {
+          "ok": true,
+          "data": {
+            "rows": [
+              {
+                "account_id": "100001",
+                "product_id": "100002",
+                "plan_name": "track",
+                "plan_id": "200001",
+                "status": "review",
+                "message": "已取得本批计划 ID，当前状态未确认为可暂停",
+                "author_ids": [
+                  "sample_a"
+                ],
+                "diagnostic": {
+                  "code": "needs_review",
+                  "kind": "qianchuan",
+                  "stage": "核对暂停结果",
+                  "product_id": "100002",
+                  "plan_id": "200001",
+                  "reason": "已取得本批计划 ID，当前状态未确认为可暂停",
+                  "recovery": "查看当前官方状态，核对设置后继续。",
+                  "retryable": true,
+                  "next_action": "check_workbench",
+                  "write_state": "none",
+                  "reported_code": "",
+                  "evidence_level": "recorded"
+                }
+              }
+            ]
+          }
+        },
+        "snapshot": {
+          "receipts": [
+            {
+              "account": "100001",
+              "product": "100002",
+              "name": "track",
+              "authors": "[\"sample_a\"]",
+              "created": 2000000000.0,
+              "plan": "200001",
+              "stage": "review",
+              "message": "已取得本批计划 ID，当前状态未确认为可暂停"
+            }
+          ],
+          "tables": {
+            "qc_workbench_batches": [],
+            "qc_workbench_batch_items": [],
+            "qc_workbench_plan_names": [],
+            "qc_workbench_item_groups": [],
+            "qc_workbench_item_progress": [],
+            "qc_batch_archive": [],
+            "qc_roster_observations": [],
+            "qc_roster_attempts": [],
+            "qc_roster_api_hold": [],
+            "qc_excluded_products": [],
+            "qc_product_styles": []
+          }
+        },
+        "calls": [
+          [
+            "locate",
+            {
+              "account": "100001",
+              "product": "100002",
+              "name": "track",
+              "authors": "[\"sample_a\"]",
+              "created": 2000000000.0,
+              "plan": "200001",
+              "stage": "needs_confirmation",
+              "message": "",
+              "display": null,
+              "official_id": null,
+              "submitted": null,
+              "batch": null,
+              "batch_plan": null,
+              "proof": null,
+              "named": false,
+              "preflight_zero": null
+            }
+          ]
+        ]
+      }
+    },
+    {
+      "name": "read-missing",
+      "ok": true,
+      "expected": {
+        "result": {
+          "ok": true,
+          "data": {
+            "rows": [
+              {
+                "account_id": "100001",
+                "product_id": "100002",
+                "plan_name": "track",
+                "plan_id": "200001",
+                "status": "needs_confirmation",
+                "message": "",
+                "author_ids": [
+                  "sample_a"
+                ]
+              }
+            ]
+          }
+        },
+        "snapshot": {
+          "receipts": [
+            {
+              "account": "100001",
+              "product": "100002",
+              "name": "track",
+              "authors": "[\"sample_a\"]",
+              "created": 2000000000.0,
+              "plan": "200001",
+              "stage": "needs_confirmation",
+              "message": ""
+            }
+          ],
+          "tables": {
+            "qc_workbench_batches": [],
+            "qc_workbench_batch_items": [],
+            "qc_workbench_plan_names": [],
+            "qc_workbench_item_groups": [],
+            "qc_workbench_item_progress": [],
+            "qc_batch_archive": [],
+            "qc_roster_observations": [],
+            "qc_roster_attempts": [],
+            "qc_roster_api_hold": [],
+            "qc_excluded_products": [],
+            "qc_product_styles": []
+          }
+        },
+        "calls": [
+          [
+            "locate",
+            {
+              "account": "100001",
+              "product": "100002",
+              "name": "track",
+              "authors": "[\"sample_a\"]",
+              "created": 2000000000.0,
+              "plan": "200001",
+              "stage": "needs_confirmation",
+              "message": "",
+              "display": null,
+              "official_id": null,
+              "submitted": null,
+              "batch": null,
+              "batch_plan": null,
+              "proof": null,
+              "named": false,
+              "preflight_zero": null
+            }
+          ]
+        ]
+      },
+      "actual": {
+        "result": {
+          "ok": true,
+          "data": {
+            "rows": [
+              {
+                "account_id": "100001",
+                "product_id": "100002",
+                "plan_name": "track",
+                "plan_id": "200001",
+                "status": "needs_confirmation",
+                "message": "",
+                "author_ids": [
+                  "sample_a"
+                ]
+              }
+            ]
+          }
+        },
+        "snapshot": {
+          "receipts": [
+            {
+              "account": "100001",
+              "product": "100002",
+              "name": "track",
+              "authors": "[\"sample_a\"]",
+              "created": 2000000000.0,
+              "plan": "200001",
+              "stage": "needs_confirmation",
+              "message": ""
+            }
+          ],
+          "tables": {
+            "qc_workbench_batches": [],
+            "qc_workbench_batch_items": [],
+            "qc_workbench_plan_names": [],
+            "qc_workbench_item_groups": [],
+            "qc_workbench_item_progress": [],
+            "qc_batch_archive": [],
+            "qc_roster_observations": [],
+            "qc_roster_attempts": [],
+            "qc_roster_api_hold": [],
+            "qc_excluded_products": [],
+            "qc_product_styles": []
+          }
+        },
+        "calls": [
+          [
+            "locate",
+            {
+              "account": "100001",
+              "product": "100002",
+              "name": "track",
+              "authors": "[\"sample_a\"]",
+              "created": 2000000000.0,
+              "plan": "200001",
+              "stage": "needs_confirmation",
+              "message": "",
+              "display": null,
+              "official_id": null,
+              "submitted": null,
+              "batch": null,
+              "batch_plan": null,
+              "proof": null,
+              "named": false,
+              "preflight_zero": null
+            }
+          ]
+        ]
+      }
+    },
+    {
+      "name": "read-wrong-id",
+      "ok": true,
+      "expected": {
+        "result": {
+          "ok": true,
+          "data": {
+            "rows": [
+              {
+                "account_id": "100001",
+                "product_id": "100002",
+                "plan_name": "track",
+                "plan_id": "200001",
+                "status": "needs_confirmation",
+                "message": "新计划 ID 与已记录回执不一致，请手动核对",
+                "author_ids": [
+                  "sample_a"
+                ]
+              }
+            ]
+          }
+        },
+        "snapshot": {
+          "receipts": [
+            {
+              "account": "100001",
+              "product": "100002",
+              "name": "track",
+              "authors": "[\"sample_a\"]",
+              "created": 2000000000.0,
+              "plan": "200001",
+              "stage": "needs_confirmation",
+              "message": "新计划 ID 与已记录回执不一致，请手动核对"
+            }
+          ],
+          "tables": {
+            "qc_workbench_batches": [],
+            "qc_workbench_batch_items": [],
+            "qc_workbench_plan_names": [],
+            "qc_workbench_item_groups": [],
+            "qc_workbench_item_progress": [],
+            "qc_batch_archive": [],
+            "qc_roster_observations": [],
+            "qc_roster_attempts": [],
+            "qc_roster_api_hold": [],
+            "qc_excluded_products": [],
+            "qc_product_styles": []
+          }
+        },
+        "calls": [
+          [
+            "locate",
+            {
+              "account": "100001",
+              "product": "100002",
+              "name": "track",
+              "authors": "[\"sample_a\"]",
+              "created": 2000000000.0,
+              "plan": "200001",
+              "stage": "needs_confirmation",
+              "message": "",
+              "display": null,
+              "official_id": null,
+              "submitted": null,
+              "batch": null,
+              "batch_plan": null,
+              "proof": null,
+              "named": false,
+              "preflight_zero": null
+            }
+          ]
+        ]
+      },
+      "actual": {
+        "result": {
+          "ok": true,
+          "data": {
+            "rows": [
+              {
+                "account_id": "100001",
+                "product_id": "100002",
+                "plan_name": "track",
+                "plan_id": "200001",
+                "status": "needs_confirmation",
+                "message": "新计划 ID 与已记录回执不一致，请手动核对",
+                "author_ids": [
+                  "sample_a"
+                ]
+              }
+            ]
+          }
+        },
+        "snapshot": {
+          "receipts": [
+            {
+              "account": "100001",
+              "product": "100002",
+              "name": "track",
+              "authors": "[\"sample_a\"]",
+              "created": 2000000000.0,
+              "plan": "200001",
+              "stage": "needs_confirmation",
+              "message": "新计划 ID 与已记录回执不一致，请手动核对"
+            }
+          ],
+          "tables": {
+            "qc_workbench_batches": [],
+            "qc_workbench_batch_items": [],
+            "qc_workbench_plan_names": [],
+            "qc_workbench_item_groups": [],
+            "qc_workbench_item_progress": [],
+            "qc_batch_archive": [],
+            "qc_roster_observations": [],
+            "qc_roster_attempts": [],
+            "qc_roster_api_hold": [],
+            "qc_excluded_products": [],
+            "qc_product_styles": []
+          }
+        },
+        "calls": [
+          [
+            "locate",
+            {
+              "account": "100001",
+              "product": "100002",
+              "name": "track",
+              "authors": "[\"sample_a\"]",
+              "created": 2000000000.0,
+              "plan": "200001",
+              "stage": "needs_confirmation",
+              "message": "",
+              "display": null,
+              "official_id": null,
+              "submitted": null,
+              "batch": null,
+              "batch_plan": null,
+              "proof": null,
+              "named": false,
+              "preflight_zero": null
+            }
+          ]
+        ]
+      }
+    },
+    {
+      "name": "read-invalid-id",
+      "ok": true,
+      "expected": {
+        "result": {
+          "ok": true,
+          "data": {
+            "rows": [
+              {
+                "account_id": "100001",
+                "product_id": "100002",
+                "plan_name": "track",
+                "plan_id": "200001",
+                "status": "needs_confirmation",
+                "message": "新计划 ID 与已记录回执不一致，请手动核对",
+                "author_ids": [
+                  "sample_a"
+                ]
+              }
+            ]
+          }
+        },
+        "snapshot": {
+          "receipts": [
+            {
+              "account": "100001",
+              "product": "100002",
+              "name": "track",
+              "authors": "[\"sample_a\"]",
+              "created": 2000000000.0,
+              "plan": "200001",
+              "stage": "needs_confirmation",
+              "message": "新计划 ID 与已记录回执不一致，请手动核对"
+            }
+          ],
+          "tables": {
+            "qc_workbench_batches": [],
+            "qc_workbench_batch_items": [],
+            "qc_workbench_plan_names": [],
+            "qc_workbench_item_groups": [],
+            "qc_workbench_item_progress": [],
+            "qc_batch_archive": [],
+            "qc_roster_observations": [],
+            "qc_roster_attempts": [],
+            "qc_roster_api_hold": [],
+            "qc_excluded_products": [],
+            "qc_product_styles": []
+          }
+        },
+        "calls": [
+          [
+            "locate",
+            {
+              "account": "100001",
+              "product": "100002",
+              "name": "track",
+              "authors": "[\"sample_a\"]",
+              "created": 2000000000.0,
+              "plan": "200001",
+              "stage": "needs_confirmation",
+              "message": "",
+              "display": null,
+              "official_id": null,
+              "submitted": null,
+              "batch": null,
+              "batch_plan": null,
+              "proof": null,
+              "named": false,
+              "preflight_zero": null
+            }
+          ]
+        ]
+      },
+      "actual": {
+        "result": {
+          "ok": true,
+          "data": {
+            "rows": [
+              {
+                "account_id": "100001",
+                "product_id": "100002",
+                "plan_name": "track",
+                "plan_id": "200001",
+                "status": "needs_confirmation",
+                "message": "新计划 ID 与已记录回执不一致，请手动核对",
+                "author_ids": [
+                  "sample_a"
+                ]
+              }
+            ]
+          }
+        },
+        "snapshot": {
+          "receipts": [
+            {
+              "account": "100001",
+              "product": "100002",
+              "name": "track",
+              "authors": "[\"sample_a\"]",
+              "created": 2000000000.0,
+              "plan": "200001",
+              "stage": "needs_confirmation",
+              "message": "新计划 ID 与已记录回执不一致，请手动核对"
+            }
+          ],
+          "tables": {
+            "qc_workbench_batches": [],
+            "qc_workbench_batch_items": [],
+            "qc_workbench_plan_names": [],
+            "qc_workbench_item_groups": [],
+            "qc_workbench_item_progress": [],
+            "qc_batch_archive": [],
+            "qc_roster_observations": [],
+            "qc_roster_attempts": [],
+            "qc_roster_api_hold": [],
+            "qc_excluded_products": [],
+            "qc_product_styles": []
+          }
+        },
+        "calls": [
+          [
+            "locate",
+            {
+              "account": "100001",
+              "product": "100002",
+              "name": "track",
+              "authors": "[\"sample_a\"]",
+              "created": 2000000000.0,
+              "plan": "200001",
+              "stage": "needs_confirmation",
+              "message": "",
+              "display": null,
+              "official_id": null,
+              "submitted": null,
+              "batch": null,
+              "batch_plan": null,
+              "proof": null,
+              "named": false,
+              "preflight_zero": null
+            }
+          ]
+        ]
+      }
+    },
+    {
+      "name": "read-error",
+      "ok": true,
+      "expected": {
+        "result": {
+          "ok": true,
+          "data": {
+            "rows": [
+              {
+                "account_id": "100001",
+                "product_id": "100002",
+                "plan_name": "track",
+                "plan_id": "200001",
+                "status": "needs_confirmation",
+                "message": "当前步骤未取得可核实的结果。",
+                "author_ids": [
+                  "sample_a"
+                ]
+              }
+            ]
+          }
+        },
+        "snapshot": {
+          "receipts": [
+            {
+              "account": "100001",
+              "product": "100002",
+              "name": "track",
+              "authors": "[\"sample_a\"]",
+              "created": 2000000000.0,
+              "plan": "200001",
+              "stage": "needs_confirmation",
+              "message": "当前步骤未取得可核实的结果。"
+            }
+          ],
+          "tables": {
+            "qc_workbench_batches": [],
+            "qc_workbench_batch_items": [],
+            "qc_workbench_plan_names": [],
+            "qc_workbench_item_groups": [],
+            "qc_workbench_item_progress": [],
+            "qc_batch_archive": [],
+            "qc_roster_observations": [],
+            "qc_roster_attempts": [],
+            "qc_roster_api_hold": [],
+            "qc_excluded_products": [],
+            "qc_product_styles": []
+          }
+        },
+        "calls": [
+          [
+            "locate",
+            {
+              "account": "100001",
+              "product": "100002",
+              "name": "track",
+              "authors": "[\"sample_a\"]",
+              "created": 2000000000.0,
+              "plan": "200001",
+              "stage": "needs_confirmation",
+              "message": "",
+              "display": null,
+              "official_id": null,
+              "submitted": null,
+              "batch": null,
+              "batch_plan": null,
+              "proof": null,
+              "named": false,
+              "preflight_zero": null
+            }
+          ]
+        ]
+      },
+      "actual": {
+        "result": {
+          "ok": true,
+          "data": {
+            "rows": [
+              {
+                "account_id": "100001",
+                "product_id": "100002",
+                "plan_name": "track",
+                "plan_id": "200001",
+                "status": "needs_confirmation",
+                "message": "当前步骤未取得可核实的结果。",
+                "author_ids": [
+                  "sample_a"
+                ]
+              }
+            ]
+          }
+        },
+        "snapshot": {
+          "receipts": [
+            {
+              "account": "100001",
+              "product": "100002",
+              "name": "track",
+              "authors": "[\"sample_a\"]",
+              "created": 2000000000.0,
+              "plan": "200001",
+              "stage": "needs_confirmation",
+              "message": "当前步骤未取得可核实的结果。"
+            }
+          ],
+          "tables": {
+            "qc_workbench_batches": [],
+            "qc_workbench_batch_items": [],
+            "qc_workbench_plan_names": [],
+            "qc_workbench_item_groups": [],
+            "qc_workbench_item_progress": [],
+            "qc_batch_archive": [],
+            "qc_roster_observations": [],
+            "qc_roster_attempts": [],
+            "qc_roster_api_hold": [],
+            "qc_excluded_products": [],
+            "qc_product_styles": []
+          }
+        },
+        "calls": [
+          [
+            "locate",
+            {
+              "account": "100001",
+              "product": "100002",
+              "name": "track",
+              "authors": "[\"sample_a\"]",
+              "created": 2000000000.0,
+              "plan": "200001",
+              "stage": "needs_confirmation",
+              "message": "",
+              "display": null,
+              "official_id": null,
+              "submitted": null,
+              "batch": null,
+              "batch_plan": null,
+              "proof": null,
+              "named": false,
+              "preflight_zero": null
+            }
+          ]
+        ]
+      }
+    },
+    {
+      "name": "confirm-normal",
+      "ok": true,
+      "expected": {
+        "result": {
+          "ok": true,
+          "data": {
+            "rows": [
+              {
+                "account_id": "100001",
+                "product_id": "100002",
+                "plan_name": "track",
+                "plan_id": "200001",
+                "status": "paused",
+                "message": "已回读官方状态：已暂停",
+                "author_ids": [
+                  "sample_a"
+                ]
+              }
+            ]
+          }
+        },
+        "snapshot": {
+          "receipts": [
+            {
+              "account": "100001",
+              "product": "100002",
+              "name": "track",
+              "authors": "[\"sample_a\"]",
+              "created": 2000000000.0,
+              "plan": "200001",
+              "stage": "paused",
+              "message": "已回读官方状态：已暂停"
+            }
+          ],
+          "tables": {
+            "qc_workbench_batches": [],
+            "qc_workbench_batch_items": [],
+            "qc_workbench_plan_names": [],
+            "qc_workbench_item_groups": [],
+            "qc_workbench_item_progress": [],
+            "qc_batch_archive": [],
+            "qc_roster_observations": [],
+            "qc_roster_attempts": [],
+            "qc_roster_api_hold": [],
+            "qc_excluded_products": [],
+            "qc_product_styles": []
+          }
+        },
+        "calls": [
+          [
+            "locate",
+            {
+              "account": "100001",
+              "product": "100002",
+              "name": "track",
+              "authors": "[\"sample_a\"]",
+              "created": 2000000000.0,
+              "plan": "200001",
+              "stage": "needs_confirmation",
+              "message": "",
+              "display": null,
+              "official_id": null,
+              "submitted": null,
+              "batch": null,
+              "batch_plan": null,
+              "proof": null,
+              "named": false,
+              "preflight_zero": null
+            }
+          ],
+          [
+            "pause",
+            {
+              "account": "100001",
+              "product": "100002",
+              "name": "track",
+              "authors": "[\"sample_a\"]",
+              "created": 2000000000.0,
+              "plan": "200001",
+              "stage": "needs_confirmation",
+              "message": "",
+              "display": null,
+              "official_id": null,
+              "submitted": null,
+              "batch": null,
+              "batch_plan": null,
+              "proof": null,
+              "named": false,
+              "preflight_zero": null
+            },
+            "200001",
+            true
+          ],
+          [
+            "locate",
+            {
+              "account": "100001",
+              "product": "100002",
+              "name": "track",
+              "authors": "[\"sample_a\"]",
+              "created": 2000000000.0,
+              "plan": "200001",
+              "stage": "needs_confirmation",
+              "message": "",
+              "display": null,
+              "official_id": null,
+              "submitted": null,
+              "batch": null,
+              "batch_plan": null,
+              "proof": null,
+              "named": false,
+              "preflight_zero": null
+            }
+          ]
+        ]
+      },
+      "actual": {
+        "result": {
+          "ok": true,
+          "data": {
+            "rows": [
+              {
+                "account_id": "100001",
+                "product_id": "100002",
+                "plan_name": "track",
+                "plan_id": "200001",
+                "status": "paused",
+                "message": "已回读官方状态：已暂停",
+                "author_ids": [
+                  "sample_a"
+                ]
+              }
+            ]
+          }
+        },
+        "snapshot": {
+          "receipts": [
+            {
+              "account": "100001",
+              "product": "100002",
+              "name": "track",
+              "authors": "[\"sample_a\"]",
+              "created": 2000000000.0,
+              "plan": "200001",
+              "stage": "paused",
+              "message": "已回读官方状态：已暂停"
+            }
+          ],
+          "tables": {
+            "qc_workbench_batches": [],
+            "qc_workbench_batch_items": [],
+            "qc_workbench_plan_names": [],
+            "qc_workbench_item_groups": [],
+            "qc_workbench_item_progress": [],
+            "qc_batch_archive": [],
+            "qc_roster_observations": [],
+            "qc_roster_attempts": [],
+            "qc_roster_api_hold": [],
+            "qc_excluded_products": [],
+            "qc_product_styles": []
+          }
+        },
+        "calls": [
+          [
+            "locate",
+            {
+              "account": "100001",
+              "product": "100002",
+              "name": "track",
+              "authors": "[\"sample_a\"]",
+              "created": 2000000000.0,
+              "plan": "200001",
+              "stage": "needs_confirmation",
+              "message": "",
+              "display": null,
+              "official_id": null,
+              "submitted": null,
+              "batch": null,
+              "batch_plan": null,
+              "proof": null,
+              "named": false,
+              "preflight_zero": null
+            }
+          ],
+          [
+            "pause",
+            {
+              "account": "100001",
+              "product": "100002",
+              "name": "track",
+              "authors": "[\"sample_a\"]",
+              "created": 2000000000.0,
+              "plan": "200001",
+              "stage": "needs_confirmation",
+              "message": "",
+              "display": null,
+              "official_id": null,
+              "submitted": null,
+              "batch": null,
+              "batch_plan": null,
+              "proof": null,
+              "named": false,
+              "preflight_zero": null
+            },
+            "200001",
+            true
+          ],
+          [
+            "locate",
+            {
+              "account": "100001",
+              "product": "100002",
+              "name": "track",
+              "authors": "[\"sample_a\"]",
+              "created": 2000000000.0,
+              "plan": "200001",
+              "stage": "needs_confirmation",
+              "message": "",
+              "display": null,
+              "official_id": null,
+              "submitted": null,
+              "batch": null,
+              "batch_plan": null,
+              "proof": null,
+              "named": false,
+              "preflight_zero": null
+            }
+          ]
+        ]
+      }
+    },
+    {
+      "name": "confirm-no-control",
+      "ok": true,
+      "expected": {
+        "result": {
+          "ok": true,
+          "data": {
+            "rows": [
+              {
+                "account_id": "100001",
+                "product_id": "100002",
+                "plan_name": "track",
+                "plan_id": "200001",
+                "status": "review",
+                "message": "已定位新计划，未能识别唯一暂停控件，可在官方页暂停后重新核对。",
+                "author_ids": [
+                  "sample_a"
+                ],
+                "diagnostic": {
+                  "code": "official_control",
+                  "kind": "qianchuan",
+                  "stage": "核对暂停结果",
+                  "product_id": "100002",
+                  "plan_id": "200001",
+                  "reason": "已定位新计划，未能识别唯一暂停控件，可在官方页暂停后重新核对。",
+                  "recovery": "在工具箱重新核对这条计划的当前状态和专用登录。",
+                  "retryable": true,
+                  "next_action": "check_workbench",
+                  "write_state": "none",
+                  "reported_code": "",
+                  "evidence_level": "recorded"
+                }
+              }
+            ]
+          }
+        },
+        "snapshot": {
+          "receipts": [
+            {
+              "account": "100001",
+              "product": "100002",
+              "name": "track",
+              "authors": "[\"sample_a\"]",
+              "created": 2000000000.0,
+              "plan": "200001",
+              "stage": "review",
+              "message": "已定位新计划，未能识别唯一暂停控件，可在官方页暂停后重新核对。"
+            }
+          ],
+          "tables": {
+            "qc_workbench_batches": [],
+            "qc_workbench_batch_items": [],
+            "qc_workbench_plan_names": [],
+            "qc_workbench_item_groups": [],
+            "qc_workbench_item_progress": [],
+            "qc_batch_archive": [],
+            "qc_roster_observations": [],
+            "qc_roster_attempts": [],
+            "qc_roster_api_hold": [],
+            "qc_excluded_products": [],
+            "qc_product_styles": []
+          }
+        },
+        "calls": [
+          [
+            "locate",
+            {
+              "account": "100001",
+              "product": "100002",
+              "name": "track",
+              "authors": "[\"sample_a\"]",
+              "created": 2000000000.0,
+              "plan": "200001",
+              "stage": "needs_confirmation",
+              "message": "",
+              "display": null,
+              "official_id": null,
+              "submitted": null,
+              "batch": null,
+              "batch_plan": null,
+              "proof": null,
+              "named": false,
+              "preflight_zero": null
+            }
+          ]
+        ]
+      },
+      "actual": {
+        "result": {
+          "ok": true,
+          "data": {
+            "rows": [
+              {
+                "account_id": "100001",
+                "product_id": "100002",
+                "plan_name": "track",
+                "plan_id": "200001",
+                "status": "review",
+                "message": "已定位新计划，未能识别唯一暂停控件，可在官方页暂停后重新核对。",
+                "author_ids": [
+                  "sample_a"
+                ],
+                "diagnostic": {
+                  "code": "official_control",
+                  "kind": "qianchuan",
+                  "stage": "核对暂停结果",
+                  "product_id": "100002",
+                  "plan_id": "200001",
+                  "reason": "已定位新计划，未能识别唯一暂停控件，可在官方页暂停后重新核对。",
+                  "recovery": "在工具箱重新核对这条计划的当前状态和专用登录。",
+                  "retryable": true,
+                  "next_action": "check_workbench",
+                  "write_state": "none",
+                  "reported_code": "",
+                  "evidence_level": "recorded"
+                }
+              }
+            ]
+          }
+        },
+        "snapshot": {
+          "receipts": [
+            {
+              "account": "100001",
+              "product": "100002",
+              "name": "track",
+              "authors": "[\"sample_a\"]",
+              "created": 2000000000.0,
+              "plan": "200001",
+              "stage": "review",
+              "message": "已定位新计划，未能识别唯一暂停控件，可在官方页暂停后重新核对。"
+            }
+          ],
+          "tables": {
+            "qc_workbench_batches": [],
+            "qc_workbench_batch_items": [],
+            "qc_workbench_plan_names": [],
+            "qc_workbench_item_groups": [],
+            "qc_workbench_item_progress": [],
+            "qc_batch_archive": [],
+            "qc_roster_observations": [],
+            "qc_roster_attempts": [],
+            "qc_roster_api_hold": [],
+            "qc_excluded_products": [],
+            "qc_product_styles": []
+          }
+        },
+        "calls": [
+          [
+            "locate",
+            {
+              "account": "100001",
+              "product": "100002",
+              "name": "track",
+              "authors": "[\"sample_a\"]",
+              "created": 2000000000.0,
+              "plan": "200001",
+              "stage": "needs_confirmation",
+              "message": "",
+              "display": null,
+              "official_id": null,
+              "submitted": null,
+              "batch": null,
+              "batch_plan": null,
+              "proof": null,
+              "named": false,
+              "preflight_zero": null
+            }
+          ]
+        ]
+      }
+    },
+    {
+      "name": "confirm-wrong-roster",
+      "ok": true,
+      "expected": {
+        "result": {
+          "ok": true,
+          "data": {
+            "rows": [
+              {
+                "account_id": "100001",
+                "product_id": "100002",
+                "plan_name": "track",
+                "plan_id": "200001",
+                "status": "review",
+                "message": "已定位新计划，未能识别唯一暂停控件，可在官方页暂停后重新核对。",
+                "author_ids": [
+                  "sample_a"
+                ],
+                "diagnostic": {
+                  "code": "official_control",
+                  "kind": "qianchuan",
+                  "stage": "核对暂停结果",
+                  "product_id": "100002",
+                  "plan_id": "200001",
+                  "reason": "已定位新计划，未能识别唯一暂停控件，可在官方页暂停后重新核对。",
+                  "recovery": "在工具箱重新核对这条计划的当前状态和专用登录。",
+                  "retryable": true,
+                  "next_action": "check_workbench",
+                  "write_state": "none",
+                  "reported_code": "",
+                  "evidence_level": "recorded"
+                }
+              }
+            ]
+          }
+        },
+        "snapshot": {
+          "receipts": [
+            {
+              "account": "100001",
+              "product": "100002",
+              "name": "track",
+              "authors": "[\"sample_a\"]",
+              "created": 2000000000.0,
+              "plan": "200001",
+              "stage": "review",
+              "message": "已定位新计划，未能识别唯一暂停控件，可在官方页暂停后重新核对。"
+            }
+          ],
+          "tables": {
+            "qc_workbench_batches": [],
+            "qc_workbench_batch_items": [],
+            "qc_workbench_plan_names": [],
+            "qc_workbench_item_groups": [],
+            "qc_workbench_item_progress": [],
+            "qc_batch_archive": [],
+            "qc_roster_observations": [],
+            "qc_roster_attempts": [],
+            "qc_roster_api_hold": [],
+            "qc_excluded_products": [],
+            "qc_product_styles": []
+          }
+        },
+        "calls": [
+          [
+            "locate",
+            {
+              "account": "100001",
+              "product": "100002",
+              "name": "track",
+              "authors": "[\"sample_a\"]",
+              "created": 2000000000.0,
+              "plan": "200001",
+              "stage": "needs_confirmation",
+              "message": "",
+              "display": null,
+              "official_id": null,
+              "submitted": null,
+              "batch": null,
+              "batch_plan": null,
+              "proof": null,
+              "named": false,
+              "preflight_zero": null
+            }
+          ]
+        ]
+      },
+      "actual": {
+        "result": {
+          "ok": true,
+          "data": {
+            "rows": [
+              {
+                "account_id": "100001",
+                "product_id": "100002",
+                "plan_name": "track",
+                "plan_id": "200001",
+                "status": "review",
+                "message": "已定位新计划，未能识别唯一暂停控件，可在官方页暂停后重新核对。",
+                "author_ids": [
+                  "sample_a"
+                ],
+                "diagnostic": {
+                  "code": "official_control",
+                  "kind": "qianchuan",
+                  "stage": "核对暂停结果",
+                  "product_id": "100002",
+                  "plan_id": "200001",
+                  "reason": "已定位新计划，未能识别唯一暂停控件，可在官方页暂停后重新核对。",
+                  "recovery": "在工具箱重新核对这条计划的当前状态和专用登录。",
+                  "retryable": true,
+                  "next_action": "check_workbench",
+                  "write_state": "none",
+                  "reported_code": "",
+                  "evidence_level": "recorded"
+                }
+              }
+            ]
+          }
+        },
+        "snapshot": {
+          "receipts": [
+            {
+              "account": "100001",
+              "product": "100002",
+              "name": "track",
+              "authors": "[\"sample_a\"]",
+              "created": 2000000000.0,
+              "plan": "200001",
+              "stage": "review",
+              "message": "已定位新计划，未能识别唯一暂停控件，可在官方页暂停后重新核对。"
+            }
+          ],
+          "tables": {
+            "qc_workbench_batches": [],
+            "qc_workbench_batch_items": [],
+            "qc_workbench_plan_names": [],
+            "qc_workbench_item_groups": [],
+            "qc_workbench_item_progress": [],
+            "qc_batch_archive": [],
+            "qc_roster_observations": [],
+            "qc_roster_attempts": [],
+            "qc_roster_api_hold": [],
+            "qc_excluded_products": [],
+            "qc_product_styles": []
+          }
+        },
+        "calls": [
+          [
+            "locate",
+            {
+              "account": "100001",
+              "product": "100002",
+              "name": "track",
+              "authors": "[\"sample_a\"]",
+              "created": 2000000000.0,
+              "plan": "200001",
+              "stage": "needs_confirmation",
+              "message": "",
+              "display": null,
+              "official_id": null,
+              "submitted": null,
+              "batch": null,
+              "batch_plan": null,
+              "proof": null,
+              "named": false,
+              "preflight_zero": null
+            }
+          ]
+        ]
+      }
+    },
+    {
+      "name": "confirm-nonzero",
+      "ok": true,
+      "expected": {
+        "result": {
+          "ok": true,
+          "data": {
+            "rows": [
+              {
+                "account_id": "100001",
+                "product_id": "100002",
+                "plan_name": "track",
+                "plan_id": "200001",
+                "status": "review",
+                "message": "已定位新计划，未能识别唯一暂停控件，可在官方页暂停后重新核对。",
+                "author_ids": [
+                  "sample_a"
+                ],
+                "diagnostic": {
+                  "code": "official_control",
+                  "kind": "qianchuan",
+                  "stage": "核对暂停结果",
+                  "product_id": "100002",
+                  "plan_id": "200001",
+                  "reason": "已定位新计划，未能识别唯一暂停控件，可在官方页暂停后重新核对。",
+                  "recovery": "在工具箱重新核对这条计划的当前状态和专用登录。",
+                  "retryable": true,
+                  "next_action": "check_workbench",
+                  "write_state": "none",
+                  "reported_code": "",
+                  "evidence_level": "recorded"
+                }
+              }
+            ]
+          }
+        },
+        "snapshot": {
+          "receipts": [
+            {
+              "account": "100001",
+              "product": "100002",
+              "name": "track",
+              "authors": "[\"sample_a\"]",
+              "created": 2000000000.0,
+              "plan": "200001",
+              "stage": "review",
+              "message": "已定位新计划，未能识别唯一暂停控件，可在官方页暂停后重新核对。"
+            }
+          ],
+          "tables": {
+            "qc_workbench_batches": [],
+            "qc_workbench_batch_items": [],
+            "qc_workbench_plan_names": [],
+            "qc_workbench_item_groups": [],
+            "qc_workbench_item_progress": [],
+            "qc_batch_archive": [],
+            "qc_roster_observations": [],
+            "qc_roster_attempts": [],
+            "qc_roster_api_hold": [],
+            "qc_excluded_products": [],
+            "qc_product_styles": []
+          }
+        },
+        "calls": [
+          [
+            "locate",
+            {
+              "account": "100001",
+              "product": "100002",
+              "name": "track",
+              "authors": "[\"sample_a\"]",
+              "created": 2000000000.0,
+              "plan": "200001",
+              "stage": "needs_confirmation",
+              "message": "",
+              "display": null,
+              "official_id": null,
+              "submitted": null,
+              "batch": null,
+              "batch_plan": null,
+              "proof": null,
+              "named": false,
+              "preflight_zero": null
+            }
+          ]
+        ]
+      },
+      "actual": {
+        "result": {
+          "ok": true,
+          "data": {
+            "rows": [
+              {
+                "account_id": "100001",
+                "product_id": "100002",
+                "plan_name": "track",
+                "plan_id": "200001",
+                "status": "review",
+                "message": "已定位新计划，未能识别唯一暂停控件，可在官方页暂停后重新核对。",
+                "author_ids": [
+                  "sample_a"
+                ],
+                "diagnostic": {
+                  "code": "official_control",
+                  "kind": "qianchuan",
+                  "stage": "核对暂停结果",
+                  "product_id": "100002",
+                  "plan_id": "200001",
+                  "reason": "已定位新计划，未能识别唯一暂停控件，可在官方页暂停后重新核对。",
+                  "recovery": "在工具箱重新核对这条计划的当前状态和专用登录。",
+                  "retryable": true,
+                  "next_action": "check_workbench",
+                  "write_state": "none",
+                  "reported_code": "",
+                  "evidence_level": "recorded"
+                }
+              }
+            ]
+          }
+        },
+        "snapshot": {
+          "receipts": [
+            {
+              "account": "100001",
+              "product": "100002",
+              "name": "track",
+              "authors": "[\"sample_a\"]",
+              "created": 2000000000.0,
+              "plan": "200001",
+              "stage": "review",
+              "message": "已定位新计划，未能识别唯一暂停控件，可在官方页暂停后重新核对。"
+            }
+          ],
+          "tables": {
+            "qc_workbench_batches": [],
+            "qc_workbench_batch_items": [],
+            "qc_workbench_plan_names": [],
+            "qc_workbench_item_groups": [],
+            "qc_workbench_item_progress": [],
+            "qc_batch_archive": [],
+            "qc_roster_observations": [],
+            "qc_roster_attempts": [],
+            "qc_roster_api_hold": [],
+            "qc_excluded_products": [],
+            "qc_product_styles": []
+          }
+        },
+        "calls": [
+          [
+            "locate",
+            {
+              "account": "100001",
+              "product": "100002",
+              "name": "track",
+              "authors": "[\"sample_a\"]",
+              "created": 2000000000.0,
+              "plan": "200001",
+              "stage": "needs_confirmation",
+              "message": "",
+              "display": null,
+              "official_id": null,
+              "submitted": null,
+              "batch": null,
+              "batch_plan": null,
+              "proof": null,
+              "named": false,
+              "preflight_zero": null
+            }
+          ]
+        ]
+      }
+    },
+    {
+      "name": "confirm-no-count",
+      "ok": true,
+      "expected": {
+        "result": {
+          "ok": true,
+          "data": {
+            "rows": [
+              {
+                "account_id": "100001",
+                "product_id": "100002",
+                "plan_name": "track",
+                "plan_id": "200001",
+                "status": "paused",
+                "message": "已回读官方状态：已暂停",
+                "author_ids": [
+                  "sample_a"
+                ]
+              }
+            ]
+          }
+        },
+        "snapshot": {
+          "receipts": [
+            {
+              "account": "100001",
+              "product": "100002",
+              "name": "track",
+              "authors": "[\"sample_a\"]",
+              "created": 2000000000.0,
+              "plan": "200001",
+              "stage": "paused",
+              "message": "已回读官方状态：已暂停"
+            }
+          ],
+          "tables": {
+            "qc_workbench_batches": [],
+            "qc_workbench_batch_items": [],
+            "qc_workbench_plan_names": [],
+            "qc_workbench_item_groups": [],
+            "qc_workbench_item_progress": [],
+            "qc_batch_archive": [],
+            "qc_roster_observations": [],
+            "qc_roster_attempts": [],
+            "qc_roster_api_hold": [],
+            "qc_excluded_products": [],
+            "qc_product_styles": []
+          }
+        },
+        "calls": [
+          [
+            "locate",
+            {
+              "account": "100001",
+              "product": "100002",
+              "name": "track",
+              "authors": "[\"sample_a\"]",
+              "created": 2000000000.0,
+              "plan": "200001",
+              "stage": "needs_confirmation",
+              "message": "",
+              "display": null,
+              "official_id": null,
+              "submitted": null,
+              "batch": null,
+              "batch_plan": null,
+              "proof": null,
+              "named": false,
+              "preflight_zero": null
+            }
+          ],
+          [
+            "pause",
+            {
+              "account": "100001",
+              "product": "100002",
+              "name": "track",
+              "authors": "[\"sample_a\"]",
+              "created": 2000000000.0,
+              "plan": "200001",
+              "stage": "needs_confirmation",
+              "message": "",
+              "display": null,
+              "official_id": null,
+              "submitted": null,
+              "batch": null,
+              "batch_plan": null,
+              "proof": null,
+              "named": false,
+              "preflight_zero": null
+            },
+            "200001",
+            true
+          ],
+          [
+            "locate",
+            {
+              "account": "100001",
+              "product": "100002",
+              "name": "track",
+              "authors": "[\"sample_a\"]",
+              "created": 2000000000.0,
+              "plan": "200001",
+              "stage": "needs_confirmation",
+              "message": "",
+              "display": null,
+              "official_id": null,
+              "submitted": null,
+              "batch": null,
+              "batch_plan": null,
+              "proof": null,
+              "named": false,
+              "preflight_zero": null
+            }
+          ]
+        ]
+      },
+      "actual": {
+        "result": {
+          "ok": true,
+          "data": {
+            "rows": [
+              {
+                "account_id": "100001",
+                "product_id": "100002",
+                "plan_name": "track",
+                "plan_id": "200001",
+                "status": "paused",
+                "message": "已回读官方状态：已暂停",
+                "author_ids": [
+                  "sample_a"
+                ]
+              }
+            ]
+          }
+        },
+        "snapshot": {
+          "receipts": [
+            {
+              "account": "100001",
+              "product": "100002",
+              "name": "track",
+              "authors": "[\"sample_a\"]",
+              "created": 2000000000.0,
+              "plan": "200001",
+              "stage": "paused",
+              "message": "已回读官方状态：已暂停"
+            }
+          ],
+          "tables": {
+            "qc_workbench_batches": [],
+            "qc_workbench_batch_items": [],
+            "qc_workbench_plan_names": [],
+            "qc_workbench_item_groups": [],
+            "qc_workbench_item_progress": [],
+            "qc_batch_archive": [],
+            "qc_roster_observations": [],
+            "qc_roster_attempts": [],
+            "qc_roster_api_hold": [],
+            "qc_excluded_products": [],
+            "qc_product_styles": []
+          }
+        },
+        "calls": [
+          [
+            "locate",
+            {
+              "account": "100001",
+              "product": "100002",
+              "name": "track",
+              "authors": "[\"sample_a\"]",
+              "created": 2000000000.0,
+              "plan": "200001",
+              "stage": "needs_confirmation",
+              "message": "",
+              "display": null,
+              "official_id": null,
+              "submitted": null,
+              "batch": null,
+              "batch_plan": null,
+              "proof": null,
+              "named": false,
+              "preflight_zero": null
+            }
+          ],
+          [
+            "pause",
+            {
+              "account": "100001",
+              "product": "100002",
+              "name": "track",
+              "authors": "[\"sample_a\"]",
+              "created": 2000000000.0,
+              "plan": "200001",
+              "stage": "needs_confirmation",
+              "message": "",
+              "display": null,
+              "official_id": null,
+              "submitted": null,
+              "batch": null,
+              "batch_plan": null,
+              "proof": null,
+              "named": false,
+              "preflight_zero": null
+            },
+            "200001",
+            true
+          ],
+          [
+            "locate",
+            {
+              "account": "100001",
+              "product": "100002",
+              "name": "track",
+              "authors": "[\"sample_a\"]",
+              "created": 2000000000.0,
+              "plan": "200001",
+              "stage": "needs_confirmation",
+              "message": "",
+              "display": null,
+              "official_id": null,
+              "submitted": null,
+              "batch": null,
+              "batch_plan": null,
+              "proof": null,
+              "named": false,
+              "preflight_zero": null
+            }
+          ]
+        ]
+      }
+    },
+    {
+      "name": "pause-error-18",
+      "ok": true,
+      "expected": {
+        "result": {
+          "ok": true,
+          "data": {
+            "rows": [
+              {
+                "account_id": "100001",
+                "product_id": "100002",
+                "plan_name": "track",
+                "plan_id": "200001",
+                "status": "pause_requested",
+                "message": "当前步骤未取得可核实的结果。",
+                "author_ids": [
+                  "sample_a"
+                ],
+                "diagnostic": {
+                  "code": "pause_unconfirmed",
+                  "kind": "qianchuan",
+                  "stage": "核对暂停结果",
+                  "product_id": "100002",
+                  "plan_id": "200001",
+                  "reason": "当前步骤未取得可核实的结果。",
+                  "recovery": "在工具箱刷新暂停回执，核对这条计划的实际投放状态。",
+                  "retryable": false,
+                  "next_action": "reconcile",
+                  "write_state": "unknown",
+                  "reported_code": "",
+                  "evidence_level": "unknown"
+                }
+              }
+            ]
+          }
+        },
+        "snapshot": {
+          "receipts": [
+            {
+              "account": "100001",
+              "product": "100002",
+              "name": "track",
+              "authors": "[\"sample_a\"]",
+              "created": 2000000000.0,
+              "plan": "200001",
+              "stage": "pause_requested",
+              "message": "当前步骤未取得可核实的结果。"
+            }
+          ],
+          "tables": {
+            "qc_workbench_batches": [],
+            "qc_workbench_batch_items": [],
+            "qc_workbench_plan_names": [],
+            "qc_workbench_item_groups": [],
+            "qc_workbench_item_progress": [],
+            "qc_batch_archive": [],
+            "qc_roster_observations": [],
+            "qc_roster_attempts": [],
+            "qc_roster_api_hold": [],
+            "qc_excluded_products": [],
+            "qc_product_styles": []
+          }
+        },
+        "calls": [
+          [
+            "locate",
+            {
+              "account": "100001",
+              "product": "100002",
+              "name": "track",
+              "authors": "[\"sample_a\"]",
+              "created": 2000000000.0,
+              "plan": "200001",
+              "stage": "needs_confirmation",
+              "message": "",
+              "display": null,
+              "official_id": null,
+              "submitted": null,
+              "batch": null,
+              "batch_plan": null,
+              "proof": null,
+              "named": false,
+              "preflight_zero": null
+            }
+          ],
+          [
+            "pause",
+            {
+              "account": "100001",
+              "product": "100002",
+              "name": "track",
+              "authors": "[\"sample_a\"]",
+              "created": 2000000000.0,
+              "plan": "200001",
+              "stage": "needs_confirmation",
+              "message": "",
+              "display": null,
+              "official_id": null,
+              "submitted": null,
+              "batch": null,
+              "batch_plan": null,
+              "proof": null,
+              "named": false,
+              "preflight_zero": null
+            },
+            "200001",
+            true
+          ]
+        ]
+      },
+      "actual": {
+        "result": {
+          "ok": true,
+          "data": {
+            "rows": [
+              {
+                "account_id": "100001",
+                "product_id": "100002",
+                "plan_name": "track",
+                "plan_id": "200001",
+                "status": "pause_requested",
+                "message": "当前步骤未取得可核实的结果。",
+                "author_ids": [
+                  "sample_a"
+                ],
+                "diagnostic": {
+                  "code": "pause_unconfirmed",
+                  "kind": "qianchuan",
+                  "stage": "核对暂停结果",
+                  "product_id": "100002",
+                  "plan_id": "200001",
+                  "reason": "当前步骤未取得可核实的结果。",
+                  "recovery": "在工具箱刷新暂停回执，核对这条计划的实际投放状态。",
+                  "retryable": false,
+                  "next_action": "reconcile",
+                  "write_state": "unknown",
+                  "reported_code": "",
+                  "evidence_level": "unknown"
+                }
+              }
+            ]
+          }
+        },
+        "snapshot": {
+          "receipts": [
+            {
+              "account": "100001",
+              "product": "100002",
+              "name": "track",
+              "authors": "[\"sample_a\"]",
+              "created": 2000000000.0,
+              "plan": "200001",
+              "stage": "pause_requested",
+              "message": "当前步骤未取得可核实的结果。"
+            }
+          ],
+          "tables": {
+            "qc_workbench_batches": [],
+            "qc_workbench_batch_items": [],
+            "qc_workbench_plan_names": [],
+            "qc_workbench_item_groups": [],
+            "qc_workbench_item_progress": [],
+            "qc_batch_archive": [],
+            "qc_roster_observations": [],
+            "qc_roster_attempts": [],
+            "qc_roster_api_hold": [],
+            "qc_excluded_products": [],
+            "qc_product_styles": []
+          }
+        },
+        "calls": [
+          [
+            "locate",
+            {
+              "account": "100001",
+              "product": "100002",
+              "name": "track",
+              "authors": "[\"sample_a\"]",
+              "created": 2000000000.0,
+              "plan": "200001",
+              "stage": "needs_confirmation",
+              "message": "",
+              "display": null,
+              "official_id": null,
+              "submitted": null,
+              "batch": null,
+              "batch_plan": null,
+              "proof": null,
+              "named": false,
+              "preflight_zero": null
+            }
+          ],
+          [
+            "pause",
+            {
+              "account": "100001",
+              "product": "100002",
+              "name": "track",
+              "authors": "[\"sample_a\"]",
+              "created": 2000000000.0,
+              "plan": "200001",
+              "stage": "needs_confirmation",
+              "message": "",
+              "display": null,
+              "official_id": null,
+              "submitted": null,
+              "batch": null,
+              "batch_plan": null,
+              "proof": null,
+              "named": false,
+              "preflight_zero": null
+            },
+            "200001",
+            true
+          ]
+        ]
+      }
+    },
+    {
+      "name": "pause-error-19",
+      "ok": true,
+      "expected": {
+        "result": {
+          "ok": true,
+          "data": {
+            "rows": [
+              {
+                "account_id": "100001",
+                "product_id": "100002",
+                "plan_name": "track",
+                "plan_id": "200001",
+                "status": "pause_requested",
+                "message": "当前步骤未取得可核实的结果。",
+                "author_ids": [
+                  "sample_a"
+                ],
+                "diagnostic": {
+                  "code": "pause_unconfirmed",
+                  "kind": "qianchuan",
+                  "stage": "核对暂停结果",
+                  "product_id": "100002",
+                  "plan_id": "200001",
+                  "reason": "当前步骤未取得可核实的结果。",
+                  "recovery": "在工具箱刷新暂停回执，核对这条计划的实际投放状态。",
+                  "retryable": false,
+                  "next_action": "reconcile",
+                  "write_state": "unknown",
+                  "reported_code": "",
+                  "evidence_level": "unknown"
+                }
+              }
+            ]
+          }
+        },
+        "snapshot": {
+          "receipts": [
+            {
+              "account": "100001",
+              "product": "100002",
+              "name": "track",
+              "authors": "[\"sample_a\"]",
+              "created": 2000000000.0,
+              "plan": "200001",
+              "stage": "pause_requested",
+              "message": "当前步骤未取得可核实的结果。"
+            }
+          ],
+          "tables": {
+            "qc_workbench_batches": [],
+            "qc_workbench_batch_items": [],
+            "qc_workbench_plan_names": [],
+            "qc_workbench_item_groups": [],
+            "qc_workbench_item_progress": [],
+            "qc_batch_archive": [],
+            "qc_roster_observations": [],
+            "qc_roster_attempts": [],
+            "qc_roster_api_hold": [],
+            "qc_excluded_products": [],
+            "qc_product_styles": []
+          }
+        },
+        "calls": [
+          [
+            "locate",
+            {
+              "account": "100001",
+              "product": "100002",
+              "name": "track",
+              "authors": "[\"sample_a\"]",
+              "created": 2000000000.0,
+              "plan": "200001",
+              "stage": "needs_confirmation",
+              "message": "",
+              "display": null,
+              "official_id": null,
+              "submitted": null,
+              "batch": null,
+              "batch_plan": null,
+              "proof": null,
+              "named": false,
+              "preflight_zero": null
+            }
+          ],
+          [
+            "pause",
+            {
+              "account": "100001",
+              "product": "100002",
+              "name": "track",
+              "authors": "[\"sample_a\"]",
+              "created": 2000000000.0,
+              "plan": "200001",
+              "stage": "needs_confirmation",
+              "message": "",
+              "display": null,
+              "official_id": null,
+              "submitted": null,
+              "batch": null,
+              "batch_plan": null,
+              "proof": null,
+              "named": false,
+              "preflight_zero": null
+            },
+            "200001",
+            true
+          ]
+        ]
+      },
+      "actual": {
+        "result": {
+          "ok": true,
+          "data": {
+            "rows": [
+              {
+                "account_id": "100001",
+                "product_id": "100002",
+                "plan_name": "track",
+                "plan_id": "200001",
+                "status": "pause_requested",
+                "message": "当前步骤未取得可核实的结果。",
+                "author_ids": [
+                  "sample_a"
+                ],
+                "diagnostic": {
+                  "code": "pause_unconfirmed",
+                  "kind": "qianchuan",
+                  "stage": "核对暂停结果",
+                  "product_id": "100002",
+                  "plan_id": "200001",
+                  "reason": "当前步骤未取得可核实的结果。",
+                  "recovery": "在工具箱刷新暂停回执，核对这条计划的实际投放状态。",
+                  "retryable": false,
+                  "next_action": "reconcile",
+                  "write_state": "unknown",
+                  "reported_code": "",
+                  "evidence_level": "unknown"
+                }
+              }
+            ]
+          }
+        },
+        "snapshot": {
+          "receipts": [
+            {
+              "account": "100001",
+              "product": "100002",
+              "name": "track",
+              "authors": "[\"sample_a\"]",
+              "created": 2000000000.0,
+              "plan": "200001",
+              "stage": "pause_requested",
+              "message": "当前步骤未取得可核实的结果。"
+            }
+          ],
+          "tables": {
+            "qc_workbench_batches": [],
+            "qc_workbench_batch_items": [],
+            "qc_workbench_plan_names": [],
+            "qc_workbench_item_groups": [],
+            "qc_workbench_item_progress": [],
+            "qc_batch_archive": [],
+            "qc_roster_observations": [],
+            "qc_roster_attempts": [],
+            "qc_roster_api_hold": [],
+            "qc_excluded_products": [],
+            "qc_product_styles": []
+          }
+        },
+        "calls": [
+          [
+            "locate",
+            {
+              "account": "100001",
+              "product": "100002",
+              "name": "track",
+              "authors": "[\"sample_a\"]",
+              "created": 2000000000.0,
+              "plan": "200001",
+              "stage": "needs_confirmation",
+              "message": "",
+              "display": null,
+              "official_id": null,
+              "submitted": null,
+              "batch": null,
+              "batch_plan": null,
+              "proof": null,
+              "named": false,
+              "preflight_zero": null
+            }
+          ],
+          [
+            "pause",
+            {
+              "account": "100001",
+              "product": "100002",
+              "name": "track",
+              "authors": "[\"sample_a\"]",
+              "created": 2000000000.0,
+              "plan": "200001",
+              "stage": "needs_confirmation",
+              "message": "",
+              "display": null,
+              "official_id": null,
+              "submitted": null,
+              "batch": null,
+              "batch_plan": null,
+              "proof": null,
+              "named": false,
+              "preflight_zero": null
+            },
+            "200001",
+            true
+          ]
+        ]
+      }
+    },
+    {
+      "name": "restart-pause_requested",
+      "ok": true,
+      "expected": {
+        "result": {
+          "ok": true,
+          "data": {
+            "rows": [
+              {
+                "account_id": "100001",
+                "product_id": "100002",
+                "plan_name": "track",
+                "plan_id": "200001",
+                "status": "pause_requested",
+                "message": "已请求暂停，等待官方状态或确认弹窗。请在千川核对",
+                "author_ids": [
+                  "sample_a"
+                ],
+                "diagnostic": {
+                  "code": "pause_unconfirmed",
+                  "kind": "qianchuan",
+                  "stage": "核对暂停结果",
+                  "product_id": "100002",
+                  "plan_id": "200001",
+                  "reason": "已请求暂停，等待官方状态或确认弹窗。请在千川核对",
+                  "recovery": "在工具箱刷新暂停回执，核对这条计划的实际投放状态。",
+                  "retryable": false,
+                  "next_action": "reconcile",
+                  "write_state": "unknown",
+                  "reported_code": "",
+                  "evidence_level": "recorded"
+                }
+              }
+            ]
+          }
+        },
+        "snapshot": {
+          "receipts": [
+            {
+              "account": "100001",
+              "product": "100002",
+              "name": "track",
+              "authors": "[\"sample_a\"]",
+              "created": 2000000000.0,
+              "plan": "200001",
+              "stage": "pause_requested",
+              "message": "已请求暂停，等待官方状态或确认弹窗。请在千川核对"
+            }
+          ],
+          "tables": {
+            "qc_workbench_batches": [],
+            "qc_workbench_batch_items": [],
+            "qc_workbench_plan_names": [],
+            "qc_workbench_item_groups": [],
+            "qc_workbench_item_progress": [],
+            "qc_batch_archive": [],
+            "qc_roster_observations": [],
+            "qc_roster_attempts": [],
+            "qc_roster_api_hold": [],
+            "qc_excluded_products": [],
+            "qc_product_styles": []
+          }
+        },
+        "calls": [
+          [
+            "locate",
+            {
+              "account": "100001",
+              "product": "100002",
+              "name": "track",
+              "authors": "[\"sample_a\"]",
+              "created": 2000000000.0,
+              "plan": "200001",
+              "stage": "pause_requested",
+              "message": "",
+              "display": null,
+              "official_id": null,
+              "submitted": null,
+              "batch": null,
+              "batch_plan": null,
+              "proof": null,
+              "named": false,
+              "preflight_zero": null
+            }
+          ]
+        ]
+      },
+      "actual": {
+        "result": {
+          "ok": true,
+          "data": {
+            "rows": [
+              {
+                "account_id": "100001",
+                "product_id": "100002",
+                "plan_name": "track",
+                "plan_id": "200001",
+                "status": "pause_requested",
+                "message": "已请求暂停，等待官方状态或确认弹窗。请在千川核对",
+                "author_ids": [
+                  "sample_a"
+                ],
+                "diagnostic": {
+                  "code": "pause_unconfirmed",
+                  "kind": "qianchuan",
+                  "stage": "核对暂停结果",
+                  "product_id": "100002",
+                  "plan_id": "200001",
+                  "reason": "已请求暂停，等待官方状态或确认弹窗。请在千川核对",
+                  "recovery": "在工具箱刷新暂停回执，核对这条计划的实际投放状态。",
+                  "retryable": false,
+                  "next_action": "reconcile",
+                  "write_state": "unknown",
+                  "reported_code": "",
+                  "evidence_level": "recorded"
+                }
+              }
+            ]
+          }
+        },
+        "snapshot": {
+          "receipts": [
+            {
+              "account": "100001",
+              "product": "100002",
+              "name": "track",
+              "authors": "[\"sample_a\"]",
+              "created": 2000000000.0,
+              "plan": "200001",
+              "stage": "pause_requested",
+              "message": "已请求暂停，等待官方状态或确认弹窗。请在千川核对"
+            }
+          ],
+          "tables": {
+            "qc_workbench_batches": [],
+            "qc_workbench_batch_items": [],
+            "qc_workbench_plan_names": [],
+            "qc_workbench_item_groups": [],
+            "qc_workbench_item_progress": [],
+            "qc_batch_archive": [],
+            "qc_roster_observations": [],
+            "qc_roster_attempts": [],
+            "qc_roster_api_hold": [],
+            "qc_excluded_products": [],
+            "qc_product_styles": []
+          }
+        },
+        "calls": [
+          [
+            "locate",
+            {
+              "account": "100001",
+              "product": "100002",
+              "name": "track",
+              "authors": "[\"sample_a\"]",
+              "created": 2000000000.0,
+              "plan": "200001",
+              "stage": "pause_requested",
+              "message": "",
+              "display": null,
+              "official_id": null,
+              "submitted": null,
+              "batch": null,
+              "batch_plan": null,
+              "proof": null,
+              "named": false,
+              "preflight_zero": null
+            }
+          ]
+        ]
+      }
+    },
+    {
+      "name": "restart-paused",
+      "ok": true,
+      "expected": {
+        "result": {
+          "ok": true,
+          "data": {
+            "rows": [
+              {
+                "account_id": "100001",
+                "product_id": "100002",
+                "plan_name": "track",
+                "plan_id": "200001",
+                "status": "paused",
+                "message": "",
+                "author_ids": [
+                  "sample_a"
+                ]
+              }
+            ]
+          }
+        },
+        "snapshot": {
+          "receipts": [
+            {
+              "account": "100001",
+              "product": "100002",
+              "name": "track",
+              "authors": "[\"sample_a\"]",
+              "created": 2000000000.0,
+              "plan": "200001",
+              "stage": "paused",
+              "message": ""
+            }
+          ],
+          "tables": {
+            "qc_workbench_batches": [],
+            "qc_workbench_batch_items": [],
+            "qc_workbench_plan_names": [],
+            "qc_workbench_item_groups": [],
+            "qc_workbench_item_progress": [],
+            "qc_batch_archive": [],
+            "qc_roster_observations": [],
+            "qc_roster_attempts": [],
+            "qc_roster_api_hold": [],
+            "qc_excluded_products": [],
+            "qc_product_styles": []
+          }
+        },
+        "calls": []
+      },
+      "actual": {
+        "result": {
+          "ok": true,
+          "data": {
+            "rows": [
+              {
+                "account_id": "100001",
+                "product_id": "100002",
+                "plan_name": "track",
+                "plan_id": "200001",
+                "status": "paused",
+                "message": "",
+                "author_ids": [
+                  "sample_a"
+                ]
+              }
+            ]
+          }
+        },
+        "snapshot": {
+          "receipts": [
+            {
+              "account": "100001",
+              "product": "100002",
+              "name": "track",
+              "authors": "[\"sample_a\"]",
+              "created": 2000000000.0,
+              "plan": "200001",
+              "stage": "paused",
+              "message": ""
+            }
+          ],
+          "tables": {
+            "qc_workbench_batches": [],
+            "qc_workbench_batch_items": [],
+            "qc_workbench_plan_names": [],
+            "qc_workbench_item_groups": [],
+            "qc_workbench_item_progress": [],
+            "qc_batch_archive": [],
+            "qc_roster_observations": [],
+            "qc_roster_attempts": [],
+            "qc_roster_api_hold": [],
+            "qc_excluded_products": [],
+            "qc_product_styles": []
+          }
+        },
+        "calls": []
+      }
+    },
+    {
+      "name": "confirmed-wrong-id",
+      "ok": true,
+      "expected": {
+        "result": {
+          "ok": false,
+          "error": "该回执与当前账户、计划 ID 或待确认状态不一致。请重新核对。"
+        },
+        "snapshot": {
+          "receipts": [
+            {
+              "account": "100001",
+              "product": "100002",
+              "name": "track",
+              "authors": "[\"sample_a\"]",
+              "created": 2000000000.0,
+              "plan": "200001",
+              "stage": "needs_confirmation",
+              "message": ""
+            }
+          ],
+          "tables": {
+            "qc_workbench_batches": [],
+            "qc_workbench_batch_items": [],
+            "qc_workbench_plan_names": [],
+            "qc_workbench_item_groups": [],
+            "qc_workbench_item_progress": [],
+            "qc_batch_archive": [],
+            "qc_roster_observations": [],
+            "qc_roster_attempts": [],
+            "qc_roster_api_hold": [],
+            "qc_excluded_products": [],
+            "qc_product_styles": []
+          }
+        },
+        "calls": []
+      },
+      "actual": {
+        "result": {
+          "ok": false,
+          "error": "该回执与当前账户、计划 ID 或待确认状态不一致。请重新核对。"
+        },
+        "snapshot": {
+          "receipts": [
+            {
+              "account": "100001",
+              "product": "100002",
+              "name": "track",
+              "authors": "[\"sample_a\"]",
+              "created": 2000000000.0,
+              "plan": "200001",
+              "stage": "needs_confirmation",
+              "message": ""
+            }
+          ],
+          "tables": {
+            "qc_workbench_batches": [],
+            "qc_workbench_batch_items": [],
+            "qc_workbench_plan_names": [],
+            "qc_workbench_item_groups": [],
+            "qc_workbench_item_progress": [],
+            "qc_batch_archive": [],
+            "qc_roster_observations": [],
+            "qc_roster_attempts": [],
+            "qc_roster_api_hold": [],
+            "qc_excluded_products": [],
+            "qc_product_styles": []
+          }
+        },
+        "calls": []
+      }
+    },
+    {
+      "name": "only-name-miss",
+      "ok": true,
+      "expected": {
+        "result": {
+          "ok": true,
+          "data": {
+            "rows": [
+              {
+                "account_id": "100001",
+                "product_id": "100002",
+                "plan_name": "track",
+                "plan_id": "200001",
+                "status": "needs_confirmation",
+                "message": "",
+                "author_ids": [
+                  "sample_a"
+                ]
+              }
+            ]
+          }
+        },
+        "snapshot": {
+          "receipts": [
+            {
+              "account": "100001",
+              "product": "100002",
+              "name": "track",
+              "authors": "[\"sample_a\"]",
+              "created": 2000000000.0,
+              "plan": "200001",
+              "stage": "needs_confirmation",
+              "message": ""
+            }
+          ],
+          "tables": {
+            "qc_workbench_batches": [],
+            "qc_workbench_batch_items": [],
+            "qc_workbench_plan_names": [],
+            "qc_workbench_item_groups": [],
+            "qc_workbench_item_progress": [],
+            "qc_batch_archive": [],
+            "qc_roster_observations": [],
+            "qc_roster_attempts": [],
+            "qc_roster_api_hold": [],
+            "qc_excluded_products": [],
+            "qc_product_styles": []
+          }
+        },
+        "calls": []
+      },
+      "actual": {
+        "result": {
+          "ok": true,
+          "data": {
+            "rows": [
+              {
+                "account_id": "100001",
+                "product_id": "100002",
+                "plan_name": "track",
+                "plan_id": "200001",
+                "status": "needs_confirmation",
+                "message": "",
+                "author_ids": [
+                  "sample_a"
+                ]
+              }
+            ]
+          }
+        },
+        "snapshot": {
+          "receipts": [
+            {
+              "account": "100001",
+              "product": "100002",
+              "name": "track",
+              "authors": "[\"sample_a\"]",
+              "created": 2000000000.0,
+              "plan": "200001",
+              "stage": "needs_confirmation",
+              "message": ""
+            }
+          ],
+          "tables": {
+            "qc_workbench_batches": [],
+            "qc_workbench_batch_items": [],
+            "qc_workbench_plan_names": [],
+            "qc_workbench_item_groups": [],
+            "qc_workbench_item_progress": [],
+            "qc_batch_archive": [],
+            "qc_roster_observations": [],
+            "qc_roster_attempts": [],
+            "qc_roster_api_hold": [],
+            "qc_excluded_products": [],
+            "qc_product_styles": []
+          }
+        },
+        "calls": []
+      }
+    },
+    {
+      "name": "plan-already-used",
+      "ok": true,
+      "expected": {
+        "result": {
+          "ok": true,
+          "data": {
+            "rows": [
+              {
+                "account_id": "100001",
+                "product_id": "100002",
+                "plan_name": "track",
+                "plan_id": "",
+                "status": "waiting",
+                "message": "此计划 ID 已属于另一条本机回执，请核对本次新计划。",
+                "author_ids": [
+                  "sample_a"
+                ]
+              },
+              {
+                "account_id": "100001",
+                "product_id": "100002",
+                "plan_name": "other",
+                "plan_id": "200001",
+                "status": "needs_confirmation",
+                "message": "请在官方计划核对所选抖音号及素材仍与无视频草稿一致，然后确认暂停。",
+                "author_ids": [
+                  "sample_a"
+                ]
+              }
+            ]
+          }
+        },
+        "snapshot": {
+          "receipts": [
+            {
+              "account": "100001",
+              "product": "100002",
+              "name": "other",
+              "authors": "[\"sample_a\"]",
+              "created": 2000000000.0,
+              "plan": "200001",
+              "stage": "needs_confirmation",
+              "message": "请在官方计划核对所选抖音号及素材仍与无视频草稿一致，然后确认暂停。"
+            },
+            {
+              "account": "100001",
+              "product": "100002",
+              "name": "track",
+              "authors": "[\"sample_a\"]",
+              "created": 2000000000.0,
+              "plan": null,
+              "stage": "waiting",
+              "message": "此计划 ID 已属于另一条本机回执，请核对本次新计划。"
+            }
+          ],
+          "tables": {
+            "qc_workbench_batches": [],
+            "qc_workbench_batch_items": [],
+            "qc_workbench_plan_names": [],
+            "qc_workbench_item_groups": [],
+            "qc_workbench_item_progress": [],
+            "qc_batch_archive": [],
+            "qc_roster_observations": [],
+            "qc_roster_attempts": [],
+            "qc_roster_api_hold": [],
+            "qc_excluded_products": [],
+            "qc_product_styles": []
+          }
+        },
+        "calls": [
+          [
+            "locate",
+            {
+              "account": "100001",
+              "product": "100002",
+              "name": "track",
+              "authors": "[\"sample_a\"]",
+              "created": 2000000000.0,
+              "plan": null,
+              "stage": "waiting",
+              "message": "",
+              "display": null,
+              "official_id": null,
+              "submitted": null,
+              "batch": null,
+              "batch_plan": null,
+              "proof": null,
+              "named": false,
+              "preflight_zero": null
+            }
+          ],
+          [
+            "locate",
+            {
+              "account": "100001",
+              "product": "100002",
+              "name": "other",
+              "authors": "[\"sample_a\"]",
+              "created": 2000000000.0,
+              "plan": "200001",
+              "stage": "needs_confirmation",
+              "message": "",
+              "display": null,
+              "official_id": null,
+              "submitted": null,
+              "batch": null,
+              "batch_plan": null,
+              "proof": null,
+              "named": false,
+              "preflight_zero": null
+            }
+          ]
+        ]
+      },
+      "actual": {
+        "result": {
+          "ok": true,
+          "data": {
+            "rows": [
+              {
+                "account_id": "100001",
+                "product_id": "100002",
+                "plan_name": "track",
+                "plan_id": "",
+                "status": "waiting",
+                "message": "此计划 ID 已属于另一条本机回执，请核对本次新计划。",
+                "author_ids": [
+                  "sample_a"
+                ]
+              },
+              {
+                "account_id": "100001",
+                "product_id": "100002",
+                "plan_name": "other",
+                "plan_id": "200001",
+                "status": "needs_confirmation",
+                "message": "请在官方计划核对所选抖音号及素材仍与无视频草稿一致，然后确认暂停。",
+                "author_ids": [
+                  "sample_a"
+                ]
+              }
+            ]
+          }
+        },
+        "snapshot": {
+          "receipts": [
+            {
+              "account": "100001",
+              "product": "100002",
+              "name": "other",
+              "authors": "[\"sample_a\"]",
+              "created": 2000000000.0,
+              "plan": "200001",
+              "stage": "needs_confirmation",
+              "message": "请在官方计划核对所选抖音号及素材仍与无视频草稿一致，然后确认暂停。"
+            },
+            {
+              "account": "100001",
+              "product": "100002",
+              "name": "track",
+              "authors": "[\"sample_a\"]",
+              "created": 2000000000.0,
+              "plan": null,
+              "stage": "waiting",
+              "message": "此计划 ID 已属于另一条本机回执，请核对本次新计划。"
+            }
+          ],
+          "tables": {
+            "qc_workbench_batches": [],
+            "qc_workbench_batch_items": [],
+            "qc_workbench_plan_names": [],
+            "qc_workbench_item_groups": [],
+            "qc_workbench_item_progress": [],
+            "qc_batch_archive": [],
+            "qc_roster_observations": [],
+            "qc_roster_attempts": [],
+            "qc_roster_api_hold": [],
+            "qc_excluded_products": [],
+            "qc_product_styles": []
+          }
+        },
+        "calls": [
+          [
+            "locate",
+            {
+              "account": "100001",
+              "product": "100002",
+              "name": "track",
+              "authors": "[\"sample_a\"]",
+              "created": 2000000000.0,
+              "plan": null,
+              "stage": "waiting",
+              "message": "",
+              "display": null,
+              "official_id": null,
+              "submitted": null,
+              "batch": null,
+              "batch_plan": null,
+              "proof": null,
+              "named": false,
+              "preflight_zero": null
+            }
+          ],
+          [
+            "locate",
+            {
+              "account": "100001",
+              "product": "100002",
+              "name": "other",
+              "authors": "[\"sample_a\"]",
+              "created": 2000000000.0,
+              "plan": "200001",
+              "stage": "needs_confirmation",
+              "message": "",
+              "display": null,
+              "official_id": null,
+              "submitted": null,
+              "batch": null,
+              "batch_plan": null,
+              "proof": null,
+              "named": false,
+              "preflight_zero": null
+            }
+          ]
+        ]
+      }
+    },
+    {
+      "name": "three-plan-conflict",
+      "ok": true,
+      "expected": {
+        "result": {
+          "ok": true,
+          "data": {
+            "rows": [
+              {
+                "account_id": "100001",
+                "product_id": "100002",
+                "plan_name": "named",
+                "plan_id": "200001",
+                "status": "needs_confirmation",
+                "message": "本地回执与批次绑定的计划 ID 不一致，请核对正式计划。",
+                "author_ids": [
+                  "sample_a"
+                ]
+              }
+            ]
+          }
+        },
+        "snapshot": {
+          "receipts": [
+            {
+              "account": "100001",
+              "product": "100002",
+              "name": "track",
+              "authors": "[\"sample_a\"]",
+              "created": 2000000000.0,
+              "plan": "200001",
+              "stage": "needs_confirmation",
+              "message": "本地回执与批次绑定的计划 ID 不一致，请核对正式计划。"
+            }
+          ],
+          "tables": {
+            "qc_workbench_batches": [],
+            "qc_workbench_batch_items": [],
+            "qc_workbench_plan_names": [
+              {
+                "tracking": "track",
+                "display": "named",
+                "submitted": 2000000000.0,
+                "official_id": "200002"
+              }
+            ],
+            "qc_workbench_item_groups": [],
+            "qc_workbench_item_progress": [],
+            "qc_batch_archive": [],
+            "qc_roster_observations": [],
+            "qc_roster_attempts": [],
+            "qc_roster_api_hold": [],
+            "qc_excluded_products": [],
+            "qc_product_styles": []
+          }
+        },
+        "calls": []
+      },
+      "actual": {
+        "result": {
+          "ok": true,
+          "data": {
+            "rows": [
+              {
+                "account_id": "100001",
+                "product_id": "100002",
+                "plan_name": "named",
+                "plan_id": "200001",
+                "status": "needs_confirmation",
+                "message": "本地回执与批次绑定的计划 ID 不一致，请核对正式计划。",
+                "author_ids": [
+                  "sample_a"
+                ]
+              }
+            ]
+          }
+        },
+        "snapshot": {
+          "receipts": [
+            {
+              "account": "100001",
+              "product": "100002",
+              "name": "track",
+              "authors": "[\"sample_a\"]",
+              "created": 2000000000.0,
+              "plan": "200001",
+              "stage": "needs_confirmation",
+              "message": "本地回执与批次绑定的计划 ID 不一致，请核对正式计划。"
+            }
+          ],
+          "tables": {
+            "qc_workbench_batches": [],
+            "qc_workbench_batch_items": [],
+            "qc_workbench_plan_names": [
+              {
+                "tracking": "track",
+                "display": "named",
+                "submitted": 2000000000.0,
+                "official_id": "200002"
+              }
+            ],
+            "qc_workbench_item_groups": [],
+            "qc_workbench_item_progress": [],
+            "qc_batch_archive": [],
+            "qc_roster_observations": [],
+            "qc_roster_attempts": [],
+            "qc_roster_api_hold": [],
+            "qc_excluded_products": [],
+            "qc_product_styles": []
+          }
+        },
+        "calls": []
+      }
+    },
+    {
+      "name": "record-valid",
+      "ok": true,
+      "expected": {
+        "result": {
+          "ok": true,
+          "data": true
+        },
+        "snapshot": {
+          "receipts": [
+            {
+              "account": "100001",
+              "product": "100002",
+              "name": "fresh",
+              "authors": "[\"sample_a\"]",
+              "created": 2000000000.0,
+              "plan": null,
+              "stage": "waiting",
+              "message": "已记录无视频草稿，等待官方发布后的新计划 ID"
+            }
+          ],
+          "tables": {
+            "qc_workbench_batches": [],
+            "qc_workbench_batch_items": [],
+            "qc_workbench_plan_names": [
+              {
+                "tracking": "fresh",
+                "display": "named",
+                "submitted": null,
+                "official_id": null
+              }
+            ],
+            "qc_workbench_item_groups": [],
+            "qc_workbench_item_progress": [],
+            "qc_batch_archive": [],
+            "qc_roster_observations": [],
+            "qc_roster_attempts": [],
+            "qc_roster_api_hold": [],
+            "qc_excluded_products": [],
+            "qc_product_styles": []
+          }
+        },
+        "calls": []
+      },
+      "actual": {
+        "result": {
+          "ok": true,
+          "data": true
+        },
+        "snapshot": {
+          "receipts": [
+            {
+              "account": "100001",
+              "product": "100002",
+              "name": "fresh",
+              "authors": "[\"sample_a\"]",
+              "created": 2000000000.0,
+              "plan": null,
+              "stage": "waiting",
+              "message": "已记录无视频草稿，等待官方发布后的新计划 ID"
+            }
+          ],
+          "tables": {
+            "qc_workbench_batches": [],
+            "qc_workbench_batch_items": [],
+            "qc_workbench_plan_names": [
+              {
+                "tracking": "fresh",
+                "display": "named",
+                "submitted": null,
+                "official_id": null
+              }
+            ],
+            "qc_workbench_item_groups": [],
+            "qc_workbench_item_progress": [],
+            "qc_batch_archive": [],
+            "qc_roster_observations": [],
+            "qc_roster_attempts": [],
+            "qc_roster_api_hold": [],
+            "qc_excluded_products": [],
+            "qc_product_styles": []
+          }
+        },
+        "calls": []
+      }
+    },
+    {
+      "name": "record-not-staged",
+      "ok": true,
+      "expected": {
+        "result": {
+          "ok": true,
+          "data": false
+        },
+        "snapshot": {
+          "receipts": [],
+          "tables": {
+            "qc_workbench_batches": [],
+            "qc_workbench_batch_items": [],
+            "qc_workbench_plan_names": [],
+            "qc_workbench_item_groups": [],
+            "qc_workbench_item_progress": [],
+            "qc_batch_archive": [],
+            "qc_roster_observations": [],
+            "qc_roster_attempts": [],
+            "qc_roster_api_hold": [],
+            "qc_excluded_products": [],
+            "qc_product_styles": []
+          }
+        },
+        "calls": []
+      },
+      "actual": {
+        "result": {
+          "ok": true,
+          "data": false
+        },
+        "snapshot": {
+          "receipts": [],
+          "tables": {
+            "qc_workbench_batches": [],
+            "qc_workbench_batch_items": [],
+            "qc_workbench_plan_names": [],
+            "qc_workbench_item_groups": [],
+            "qc_workbench_item_progress": [],
+            "qc_batch_archive": [],
+            "qc_roster_observations": [],
+            "qc_roster_attempts": [],
+            "qc_roster_api_hold": [],
+            "qc_excluded_products": [],
+            "qc_product_styles": []
+          }
+        },
+        "calls": []
+      }
+    },
+    {
+      "name": "record-unverified",
+      "ok": true,
+      "expected": {
+        "result": {
+          "ok": true,
+          "data": false
+        },
+        "snapshot": {
+          "receipts": [],
+          "tables": {
+            "qc_workbench_batches": [],
+            "qc_workbench_batch_items": [],
+            "qc_workbench_plan_names": [],
+            "qc_workbench_item_groups": [],
+            "qc_workbench_item_progress": [],
+            "qc_batch_archive": [],
+            "qc_roster_observations": [],
+            "qc_roster_attempts": [],
+            "qc_roster_api_hold": [],
+            "qc_excluded_products": [],
+            "qc_product_styles": []
+          }
+        },
+        "calls": []
+      },
+      "actual": {
+        "result": {
+          "ok": true,
+          "data": false
+        },
+        "snapshot": {
+          "receipts": [],
+          "tables": {
+            "qc_workbench_batches": [],
+            "qc_workbench_batch_items": [],
+            "qc_workbench_plan_names": [],
+            "qc_workbench_item_groups": [],
+            "qc_workbench_item_progress": [],
+            "qc_batch_archive": [],
+            "qc_roster_observations": [],
+            "qc_roster_attempts": [],
+            "qc_roster_api_hold": [],
+            "qc_excluded_products": [],
+            "qc_product_styles": []
+          }
+        },
+        "calls": []
+      }
+    },
+    {
+      "name": "record-wrong-product",
+      "ok": true,
+      "expected": {
+        "result": {
+          "ok": true,
+          "data": false
+        },
+        "snapshot": {
+          "receipts": [],
+          "tables": {
+            "qc_workbench_batches": [],
+            "qc_workbench_batch_items": [],
+            "qc_workbench_plan_names": [],
+            "qc_workbench_item_groups": [],
+            "qc_workbench_item_progress": [],
+            "qc_batch_archive": [],
+            "qc_roster_observations": [],
+            "qc_roster_attempts": [],
+            "qc_roster_api_hold": [],
+            "qc_excluded_products": [],
+            "qc_product_styles": []
+          }
+        },
+        "calls": []
+      },
+      "actual": {
+        "result": {
+          "ok": true,
+          "data": false
+        },
+        "snapshot": {
+          "receipts": [],
+          "tables": {
+            "qc_workbench_batches": [],
+            "qc_workbench_batch_items": [],
+            "qc_workbench_plan_names": [],
+            "qc_workbench_item_groups": [],
+            "qc_workbench_item_progress": [],
+            "qc_batch_archive": [],
+            "qc_roster_observations": [],
+            "qc_roster_attempts": [],
+            "qc_roster_api_hold": [],
+            "qc_excluded_products": [],
+            "qc_product_styles": []
+          }
+        },
+        "calls": []
+      }
+    },
+    {
+      "name": "record-wrong-name",
+      "ok": true,
+      "expected": {
+        "result": {
+          "ok": true,
+          "data": false
+        },
+        "snapshot": {
+          "receipts": [],
+          "tables": {
+            "qc_workbench_batches": [],
+            "qc_workbench_batch_items": [],
+            "qc_workbench_plan_names": [],
+            "qc_workbench_item_groups": [],
+            "qc_workbench_item_progress": [],
+            "qc_batch_archive": [],
+            "qc_roster_observations": [],
+            "qc_roster_attempts": [],
+            "qc_roster_api_hold": [],
+            "qc_excluded_products": [],
+            "qc_product_styles": []
+          }
+        },
+        "calls": []
+      },
+      "actual": {
+        "result": {
+          "ok": true,
+          "data": false
+        },
+        "snapshot": {
+          "receipts": [],
+          "tables": {
+            "qc_workbench_batches": [],
+            "qc_workbench_batch_items": [],
+            "qc_workbench_plan_names": [],
+            "qc_workbench_item_groups": [],
+            "qc_workbench_item_progress": [],
+            "qc_batch_archive": [],
+            "qc_roster_observations": [],
+            "qc_roster_attempts": [],
+            "qc_roster_api_hold": [],
+            "qc_excluded_products": [],
+            "qc_product_styles": []
+          }
+        },
+        "calls": []
+      }
+    },
+    {
+      "name": "record-bad-account",
+      "ok": true,
+      "expected": {
+        "result": {
+          "ok": true,
+          "data": false
+        },
+        "snapshot": {
+          "receipts": [],
+          "tables": {
+            "qc_workbench_batches": [],
+            "qc_workbench_batch_items": [],
+            "qc_workbench_plan_names": [],
+            "qc_workbench_item_groups": [],
+            "qc_workbench_item_progress": [],
+            "qc_batch_archive": [],
+            "qc_roster_observations": [],
+            "qc_roster_attempts": [],
+            "qc_roster_api_hold": [],
+            "qc_excluded_products": [],
+            "qc_product_styles": []
+          }
+        },
+        "calls": []
+      },
+      "actual": {
+        "result": {
+          "ok": true,
+          "data": false
+        },
+        "snapshot": {
+          "receipts": [],
+          "tables": {
+            "qc_workbench_batches": [],
+            "qc_workbench_batch_items": [],
+            "qc_workbench_plan_names": [],
+            "qc_workbench_item_groups": [],
+            "qc_workbench_item_progress": [],
+            "qc_batch_archive": [],
+            "qc_roster_observations": [],
+            "qc_roster_attempts": [],
+            "qc_roster_api_hold": [],
+            "qc_excluded_products": [],
+            "qc_product_styles": []
+          }
+        },
+        "calls": []
+      }
+    },
+    {
+      "name": "record-video-count-32",
+      "ok": true,
+      "expected": {
+        "result": {
+          "ok": true,
+          "data": false
+        },
+        "snapshot": {
+          "receipts": [],
+          "tables": {
+            "qc_workbench_batches": [],
+            "qc_workbench_batch_items": [],
+            "qc_workbench_plan_names": [],
+            "qc_workbench_item_groups": [],
+            "qc_workbench_item_progress": [],
+            "qc_batch_archive": [],
+            "qc_roster_observations": [],
+            "qc_roster_attempts": [],
+            "qc_roster_api_hold": [],
+            "qc_excluded_products": [],
+            "qc_product_styles": []
+          }
+        },
+        "calls": []
+      },
+      "actual": {
+        "result": {
+          "ok": true,
+          "data": false
+        },
+        "snapshot": {
+          "receipts": [],
+          "tables": {
+            "qc_workbench_batches": [],
+            "qc_workbench_batch_items": [],
+            "qc_workbench_plan_names": [],
+            "qc_workbench_item_groups": [],
+            "qc_workbench_item_progress": [],
+            "qc_batch_archive": [],
+            "qc_roster_observations": [],
+            "qc_roster_attempts": [],
+            "qc_roster_api_hold": [],
+            "qc_excluded_products": [],
+            "qc_product_styles": []
+          }
+        },
+        "calls": []
+      }
+    },
+    {
+      "name": "record-video-count-33",
+      "ok": true,
+      "expected": {
+        "result": {
+          "ok": true,
+          "data": false
+        },
+        "snapshot": {
+          "receipts": [],
+          "tables": {
+            "qc_workbench_batches": [],
+            "qc_workbench_batch_items": [],
+            "qc_workbench_plan_names": [],
+            "qc_workbench_item_groups": [],
+            "qc_workbench_item_progress": [],
+            "qc_batch_archive": [],
+            "qc_roster_observations": [],
+            "qc_roster_attempts": [],
+            "qc_roster_api_hold": [],
+            "qc_excluded_products": [],
+            "qc_product_styles": []
+          }
+        },
+        "calls": []
+      },
+      "actual": {
+        "result": {
+          "ok": true,
+          "data": false
+        },
+        "snapshot": {
+          "receipts": [],
+          "tables": {
+            "qc_workbench_batches": [],
+            "qc_workbench_batch_items": [],
+            "qc_workbench_plan_names": [],
+            "qc_workbench_item_groups": [],
+            "qc_workbench_item_progress": [],
+            "qc_batch_archive": [],
+            "qc_roster_observations": [],
+            "qc_roster_attempts": [],
+            "qc_roster_api_hold": [],
+            "qc_excluded_products": [],
+            "qc_product_styles": []
+          }
+        },
+        "calls": []
+      }
+    },
+    {
+      "name": "record-video-count-34",
+      "ok": true,
+      "expected": {
+        "result": {
+          "ok": true,
+          "data": false
+        },
+        "snapshot": {
+          "receipts": [],
+          "tables": {
+            "qc_workbench_batches": [],
+            "qc_workbench_batch_items": [],
+            "qc_workbench_plan_names": [],
+            "qc_workbench_item_groups": [],
+            "qc_workbench_item_progress": [],
+            "qc_batch_archive": [],
+            "qc_roster_observations": [],
+            "qc_roster_attempts": [],
+            "qc_roster_api_hold": [],
+            "qc_excluded_products": [],
+            "qc_product_styles": []
+          }
+        },
+        "calls": []
+      },
+      "actual": {
+        "result": {
+          "ok": true,
+          "data": false
+        },
+        "snapshot": {
+          "receipts": [],
+          "tables": {
+            "qc_workbench_batches": [],
+            "qc_workbench_batch_items": [],
+            "qc_workbench_plan_names": [],
+            "qc_workbench_item_groups": [],
+            "qc_workbench_item_progress": [],
+            "qc_batch_archive": [],
+            "qc_roster_observations": [],
+            "qc_roster_attempts": [],
+            "qc_roster_api_hold": [],
+            "qc_excluded_products": [],
+            "qc_product_styles": []
+          }
+        },
+        "calls": []
+      }
+    },
+    {
+      "name": "record-video-added-35",
+      "ok": true,
+      "expected": {
+        "result": {
+          "ok": true,
+          "data": false
+        },
+        "snapshot": {
+          "receipts": [],
+          "tables": {
+            "qc_workbench_batches": [],
+            "qc_workbench_batch_items": [],
+            "qc_workbench_plan_names": [],
+            "qc_workbench_item_groups": [],
+            "qc_workbench_item_progress": [],
+            "qc_batch_archive": [],
+            "qc_roster_observations": [],
+            "qc_roster_attempts": [],
+            "qc_roster_api_hold": [],
+            "qc_excluded_products": [],
+            "qc_product_styles": []
+          }
+        },
+        "calls": []
+      },
+      "actual": {
+        "result": {
+          "ok": true,
+          "data": false
+        },
+        "snapshot": {
+          "receipts": [],
+          "tables": {
+            "qc_workbench_batches": [],
+            "qc_workbench_batch_items": [],
+            "qc_workbench_plan_names": [],
+            "qc_workbench_item_groups": [],
+            "qc_workbench_item_progress": [],
+            "qc_batch_archive": [],
+            "qc_roster_observations": [],
+            "qc_roster_attempts": [],
+            "qc_roster_api_hold": [],
+            "qc_excluded_products": [],
+            "qc_product_styles": []
+          }
+        },
+        "calls": []
+      }
+    },
+    {
+      "name": "record-video-selected_ids-36",
+      "ok": true,
+      "expected": {
+        "result": {
+          "ok": true,
+          "data": false
+        },
+        "snapshot": {
+          "receipts": [],
+          "tables": {
+            "qc_workbench_batches": [],
+            "qc_workbench_batch_items": [],
+            "qc_workbench_plan_names": [],
+            "qc_workbench_item_groups": [],
+            "qc_workbench_item_progress": [],
+            "qc_batch_archive": [],
+            "qc_roster_observations": [],
+            "qc_roster_attempts": [],
+            "qc_roster_api_hold": [],
+            "qc_excluded_products": [],
+            "qc_product_styles": []
+          }
+        },
+        "calls": []
+      },
+      "actual": {
+        "result": {
+          "ok": true,
+          "data": false
+        },
+        "snapshot": {
+          "receipts": [],
+          "tables": {
+            "qc_workbench_batches": [],
+            "qc_workbench_batch_items": [],
+            "qc_workbench_plan_names": [],
+            "qc_workbench_item_groups": [],
+            "qc_workbench_item_progress": [],
+            "qc_batch_archive": [],
+            "qc_roster_observations": [],
+            "qc_roster_attempts": [],
+            "qc_roster_api_hold": [],
+            "qc_excluded_products": [],
+            "qc_product_styles": []
+          }
+        },
+        "calls": []
+      }
+    },
+    {
+      "name": "record-video-video_ids-37",
+      "ok": true,
+      "expected": {
+        "result": {
+          "ok": true,
+          "data": false
+        },
+        "snapshot": {
+          "receipts": [],
+          "tables": {
+            "qc_workbench_batches": [],
+            "qc_workbench_batch_items": [],
+            "qc_workbench_plan_names": [],
+            "qc_workbench_item_groups": [],
+            "qc_workbench_item_progress": [],
+            "qc_batch_archive": [],
+            "qc_roster_observations": [],
+            "qc_roster_attempts": [],
+            "qc_roster_api_hold": [],
+            "qc_excluded_products": [],
+            "qc_product_styles": []
+          }
+        },
+        "calls": []
+      },
+      "actual": {
+        "result": {
+          "ok": true,
+          "data": false
+        },
+        "snapshot": {
+          "receipts": [],
+          "tables": {
+            "qc_workbench_batches": [],
+            "qc_workbench_batch_items": [],
+            "qc_workbench_plan_names": [],
+            "qc_workbench_item_groups": [],
+            "qc_workbench_item_progress": [],
+            "qc_batch_archive": [],
+            "qc_roster_observations": [],
+            "qc_roster_attempts": [],
+            "qc_roster_api_hold": [],
+            "qc_excluded_products": [],
+            "qc_product_styles": []
+          }
+        },
+        "calls": []
+      }
+    },
+    {
+      "name": "record-video-account_id-38",
+      "ok": true,
+      "expected": {
+        "result": {
+          "ok": true,
+          "data": false
+        },
+        "snapshot": {
+          "receipts": [],
+          "tables": {
+            "qc_workbench_batches": [],
+            "qc_workbench_batch_items": [],
+            "qc_workbench_plan_names": [],
+            "qc_workbench_item_groups": [],
+            "qc_workbench_item_progress": [],
+            "qc_batch_archive": [],
+            "qc_roster_observations": [],
+            "qc_roster_attempts": [],
+            "qc_roster_api_hold": [],
+            "qc_excluded_products": [],
+            "qc_product_styles": []
+          }
+        },
+        "calls": []
+      },
+      "actual": {
+        "result": {
+          "ok": true,
+          "data": false
+        },
+        "snapshot": {
+          "receipts": [],
+          "tables": {
+            "qc_workbench_batches": [],
+            "qc_workbench_batch_items": [],
+            "qc_workbench_plan_names": [],
+            "qc_workbench_item_groups": [],
+            "qc_workbench_item_progress": [],
+            "qc_batch_archive": [],
+            "qc_roster_observations": [],
+            "qc_roster_attempts": [],
+            "qc_roster_api_hold": [],
+            "qc_excluded_products": [],
+            "qc_product_styles": []
+          }
+        },
+        "calls": []
+      }
+    },
+    {
+      "name": "record-disabled",
+      "ok": true,
+      "expected": {
+        "result": {
+          "ok": true,
+          "data": false
+        },
+        "snapshot": {
+          "receipts": [],
+          "tables": {
+            "qc_workbench_batches": [],
+            "qc_workbench_batch_items": [],
+            "qc_workbench_plan_names": [],
+            "qc_workbench_item_groups": [],
+            "qc_workbench_item_progress": [],
+            "qc_batch_archive": [],
+            "qc_roster_observations": [],
+            "qc_roster_attempts": [],
+            "qc_roster_api_hold": [],
+            "qc_excluded_products": [],
+            "qc_product_styles": []
+          }
+        },
+        "calls": []
+      },
+      "actual": {
+        "result": {
+          "ok": true,
+          "data": false
+        },
+        "snapshot": {
+          "receipts": [],
+          "tables": {
+            "qc_workbench_batches": [],
+            "qc_workbench_batch_items": [],
+            "qc_workbench_plan_names": [],
+            "qc_workbench_item_groups": [],
+            "qc_workbench_item_progress": [],
+            "qc_batch_archive": [],
+            "qc_roster_observations": [],
+            "qc_roster_attempts": [],
+            "qc_roster_api_hold": [],
+            "qc_excluded_products": [],
+            "qc_product_styles": []
+          }
+        },
+        "calls": []
+      }
+    },
+    {
+      "name": "record-duplicate",
+      "ok": true,
+      "expected": {
+        "result": {
+          "ok": true,
+          "data": false
+        },
+        "snapshot": {
+          "receipts": [],
+          "tables": {
+            "qc_workbench_batches": [],
+            "qc_workbench_batch_items": [],
+            "qc_workbench_plan_names": [],
+            "qc_workbench_item_groups": [],
+            "qc_workbench_item_progress": [],
+            "qc_batch_archive": [],
+            "qc_roster_observations": [],
+            "qc_roster_attempts": [],
+            "qc_roster_api_hold": [],
+            "qc_excluded_products": [],
+            "qc_product_styles": []
+          }
+        },
+        "calls": []
+      },
+      "actual": {
+        "result": {
+          "ok": true,
+          "data": false
+        },
+        "snapshot": {
+          "receipts": [],
+          "tables": {
+            "qc_workbench_batches": [],
+            "qc_workbench_batch_items": [],
+            "qc_workbench_plan_names": [],
+            "qc_workbench_item_groups": [],
+            "qc_workbench_item_progress": [],
+            "qc_batch_archive": [],
+            "qc_roster_observations": [],
+            "qc_roster_attempts": [],
+            "qc_roster_api_hold": [],
+            "qc_excluded_products": [],
+            "qc_product_styles": []
+          }
+        },
+        "calls": []
+      }
+    },
+    {
+      "name": "loose-False",
+      "ok": true,
+      "expected": {
+        "result": {
+          "ok": true,
+          "data": true
+        },
+        "snapshot": {
+          "receipts": [
+            {
+              "account": "100001",
+              "product": "100002",
+              "name": "loose",
+              "authors": "[\"sample_a\"]",
+              "created": 2000000000.0,
+              "plan": null,
+              "stage": "waiting",
+              "message": ""
+            }
+          ],
+          "tables": {
+            "qc_workbench_batches": [],
+            "qc_workbench_batch_items": [],
+            "qc_workbench_plan_names": [
+              {
+                "tracking": "loose",
+                "display": "named",
+                "submitted": null,
+                "official_id": null
+              }
+            ],
+            "qc_workbench_item_groups": [],
+            "qc_workbench_item_progress": [],
+            "qc_batch_archive": [],
+            "qc_roster_observations": [],
+            "qc_roster_attempts": [],
+            "qc_roster_api_hold": [],
+            "qc_excluded_products": [],
+            "qc_product_styles": []
+          }
+        },
+        "calls": []
+      },
+      "actual": {
+        "result": {
+          "ok": true,
+          "data": true
+        },
+        "snapshot": {
+          "receipts": [
+            {
+              "account": "100001",
+              "product": "100002",
+              "name": "loose",
+              "authors": "[\"sample_a\"]",
+              "created": 2000000000.0,
+              "plan": null,
+              "stage": "waiting",
+              "message": ""
+            }
+          ],
+          "tables": {
+            "qc_workbench_batches": [],
+            "qc_workbench_batch_items": [],
+            "qc_workbench_plan_names": [
+              {
+                "tracking": "loose",
+                "display": "named",
+                "submitted": null,
+                "official_id": null
+              }
+            ],
+            "qc_workbench_item_groups": [],
+            "qc_workbench_item_progress": [],
+            "qc_batch_archive": [],
+            "qc_roster_observations": [],
+            "qc_roster_attempts": [],
+            "qc_roster_api_hold": [],
+            "qc_excluded_products": [],
+            "qc_product_styles": []
+          }
+        },
+        "calls": []
+      }
+    },
+    {
+      "name": "loose-True",
+      "ok": true,
+      "expected": {
+        "result": {
+          "ok": true,
+          "data": true
+        },
+        "snapshot": {
+          "receipts": [
+            {
+              "account": "100001",
+              "product": "100002",
+              "name": "fresh",
+              "authors": "[\"sample_a\"]",
+              "created": 2000000000.0,
+              "plan": null,
+              "stage": "waiting",
+              "message": "已记录无视频草稿，等待官方发布后的新计划 ID"
+            },
+            {
+              "account": "100001",
+              "product": "100002",
+              "name": "loose",
+              "authors": "[\"sample_a\"]",
+              "created": 2000000000.0,
+              "plan": null,
+              "stage": "waiting",
+              "message": ""
+            }
+          ],
+          "tables": {
+            "qc_workbench_batches": [],
+            "qc_workbench_batch_items": [],
+            "qc_workbench_plan_names": [
+              {
+                "tracking": "fresh",
+                "display": "named",
+                "submitted": null,
+                "official_id": null
+              },
+              {
+                "tracking": "loose",
+                "display": "named",
+                "submitted": null,
+                "official_id": null
+              }
+            ],
+            "qc_workbench_item_groups": [],
+            "qc_workbench_item_progress": [],
+            "qc_batch_archive": [],
+            "qc_roster_observations": [],
+            "qc_roster_attempts": [],
+            "qc_roster_api_hold": [],
+            "qc_excluded_products": [],
+            "qc_product_styles": []
+          }
+        },
+        "calls": []
+      },
+      "actual": {
+        "result": {
+          "ok": true,
+          "data": true
+        },
+        "snapshot": {
+          "receipts": [
+            {
+              "account": "100001",
+              "product": "100002",
+              "name": "fresh",
+              "authors": "[\"sample_a\"]",
+              "created": 2000000000.0,
+              "plan": null,
+              "stage": "waiting",
+              "message": "已记录无视频草稿，等待官方发布后的新计划 ID"
+            },
+            {
+              "account": "100001",
+              "product": "100002",
+              "name": "loose",
+              "authors": "[\"sample_a\"]",
+              "created": 2000000000.0,
+              "plan": null,
+              "stage": "waiting",
+              "message": ""
+            }
+          ],
+          "tables": {
+            "qc_workbench_batches": [],
+            "qc_workbench_batch_items": [],
+            "qc_workbench_plan_names": [
+              {
+                "tracking": "fresh",
+                "display": "named",
+                "submitted": null,
+                "official_id": null
+              },
+              {
+                "tracking": "loose",
+                "display": "named",
+                "submitted": null,
+                "official_id": null
+              }
+            ],
+            "qc_workbench_item_groups": [],
+            "qc_workbench_item_progress": [],
+            "qc_batch_archive": [],
+            "qc_roster_observations": [],
+            "qc_roster_attempts": [],
+            "qc_roster_api_hold": [],
+            "qc_excluded_products": [],
+            "qc_product_styles": []
+          }
+        },
+        "calls": []
+      }
+    },
+    {
+      "name": "preflight-time-1999999999.999",
+      "ok": true,
+      "expected": {
+        "result": {
+          "ok": true,
+          "data": false
+        },
+        "snapshot": {
+          "receipts": [],
+          "tables": {
+            "qc_workbench_batches": [],
+            "qc_workbench_batch_items": [],
+            "qc_workbench_plan_names": [],
+            "qc_workbench_item_groups": [],
+            "qc_workbench_item_progress": [],
+            "qc_batch_archive": [],
+            "qc_roster_observations": [],
+            "qc_roster_attempts": [],
+            "qc_roster_api_hold": [],
+            "qc_excluded_products": [],
+            "qc_product_styles": []
+          }
+        },
+        "calls": []
+      },
+      "actual": {
+        "result": {
+          "ok": true,
+          "data": false
+        },
+        "snapshot": {
+          "receipts": [],
+          "tables": {
+            "qc_workbench_batches": [],
+            "qc_workbench_batch_items": [],
+            "qc_workbench_plan_names": [],
+            "qc_workbench_item_groups": [],
+            "qc_workbench_item_progress": [],
+            "qc_batch_archive": [],
+            "qc_roster_observations": [],
+            "qc_roster_attempts": [],
+            "qc_roster_api_hold": [],
+            "qc_excluded_products": [],
+            "qc_product_styles": []
+          }
+        },
+        "calls": []
+      }
+    },
+    {
+      "name": "preflight-time-2000000000.0",
+      "ok": true,
+      "expected": {
+        "result": {
+          "ok": true,
+          "data": true
+        },
+        "snapshot": {
+          "receipts": [],
+          "tables": {
+            "qc_workbench_batches": [],
+            "qc_workbench_batch_items": [],
+            "qc_workbench_plan_names": [],
+            "qc_workbench_item_groups": [],
+            "qc_workbench_item_progress": [],
+            "qc_batch_archive": [],
+            "qc_roster_observations": [],
+            "qc_roster_attempts": [],
+            "qc_roster_api_hold": [],
+            "qc_excluded_products": [],
+            "qc_product_styles": []
+          }
+        },
+        "calls": []
+      },
+      "actual": {
+        "result": {
+          "ok": true,
+          "data": true
+        },
+        "snapshot": {
+          "receipts": [],
+          "tables": {
+            "qc_workbench_batches": [],
+            "qc_workbench_batch_items": [],
+            "qc_workbench_plan_names": [],
+            "qc_workbench_item_groups": [],
+            "qc_workbench_item_progress": [],
+            "qc_batch_archive": [],
+            "qc_roster_observations": [],
+            "qc_roster_attempts": [],
+            "qc_roster_api_hold": [],
+            "qc_excluded_products": [],
+            "qc_product_styles": []
+          }
+        },
+        "calls": []
+      }
+    },
+    {
+      "name": "preflight-time-2000000300.0",
+      "ok": true,
+      "expected": {
+        "result": {
+          "ok": true,
+          "data": true
+        },
+        "snapshot": {
+          "receipts": [],
+          "tables": {
+            "qc_workbench_batches": [],
+            "qc_workbench_batch_items": [],
+            "qc_workbench_plan_names": [],
+            "qc_workbench_item_groups": [],
+            "qc_workbench_item_progress": [],
+            "qc_batch_archive": [],
+            "qc_roster_observations": [],
+            "qc_roster_attempts": [],
+            "qc_roster_api_hold": [],
+            "qc_excluded_products": [],
+            "qc_product_styles": []
+          }
+        },
+        "calls": []
+      },
+      "actual": {
+        "result": {
+          "ok": true,
+          "data": true
+        },
+        "snapshot": {
+          "receipts": [],
+          "tables": {
+            "qc_workbench_batches": [],
+            "qc_workbench_batch_items": [],
+            "qc_workbench_plan_names": [],
+            "qc_workbench_item_groups": [],
+            "qc_workbench_item_progress": [],
+            "qc_batch_archive": [],
+            "qc_roster_observations": [],
+            "qc_roster_attempts": [],
+            "qc_roster_api_hold": [],
+            "qc_excluded_products": [],
+            "qc_product_styles": []
+          }
+        },
+        "calls": []
+      }
+    },
+    {
+      "name": "preflight-time-2000000300.001",
+      "ok": true,
+      "expected": {
+        "result": {
+          "ok": true,
+          "data": false
+        },
+        "snapshot": {
+          "receipts": [],
+          "tables": {
+            "qc_workbench_batches": [],
+            "qc_workbench_batch_items": [],
+            "qc_workbench_plan_names": [],
+            "qc_workbench_item_groups": [],
+            "qc_workbench_item_progress": [],
+            "qc_batch_archive": [],
+            "qc_roster_observations": [],
+            "qc_roster_attempts": [],
+            "qc_roster_api_hold": [],
+            "qc_excluded_products": [],
+            "qc_product_styles": []
+          }
+        },
+        "calls": []
+      },
+      "actual": {
+        "result": {
+          "ok": true,
+          "data": false
+        },
+        "snapshot": {
+          "receipts": [],
+          "tables": {
+            "qc_workbench_batches": [],
+            "qc_workbench_batch_items": [],
+            "qc_workbench_plan_names": [],
+            "qc_workbench_item_groups": [],
+            "qc_workbench_item_progress": [],
+            "qc_batch_archive": [],
+            "qc_roster_observations": [],
+            "qc_roster_attempts": [],
+            "qc_roster_api_hold": [],
+            "qc_excluded_products": [],
+            "qc_product_styles": []
+          }
+        },
+        "calls": []
+      }
+    },
+    {
+      "name": "preflight-check-2000000000.001",
+      "ok": true,
+      "expected": {
+        "result": {
+          "ok": true,
+          "data": false
+        },
+        "snapshot": {
+          "receipts": [],
+          "tables": {
+            "qc_workbench_batches": [],
+            "qc_workbench_batch_items": [],
+            "qc_workbench_plan_names": [],
+            "qc_workbench_item_groups": [],
+            "qc_workbench_item_progress": [],
+            "qc_batch_archive": [],
+            "qc_roster_observations": [],
+            "qc_roster_attempts": [],
+            "qc_roster_api_hold": [],
+            "qc_excluded_products": [],
+            "qc_product_styles": []
+          }
+        },
+        "calls": []
+      },
+      "actual": {
+        "result": {
+          "ok": true,
+          "data": false
+        },
+        "snapshot": {
+          "receipts": [],
+          "tables": {
+            "qc_workbench_batches": [],
+            "qc_workbench_batch_items": [],
+            "qc_workbench_plan_names": [],
+            "qc_workbench_item_groups": [],
+            "qc_workbench_item_progress": [],
+            "qc_batch_archive": [],
+            "qc_roster_observations": [],
+            "qc_roster_attempts": [],
+            "qc_roster_api_hold": [],
+            "qc_excluded_products": [],
+            "qc_product_styles": []
+          }
+        },
+        "calls": []
+      }
+    },
+    {
+      "name": "preflight-check-1999999939.999",
+      "ok": true,
+      "expected": {
+        "result": {
+          "ok": true,
+          "data": false
+        },
+        "snapshot": {
+          "receipts": [],
+          "tables": {
+            "qc_workbench_batches": [],
+            "qc_workbench_batch_items": [],
+            "qc_workbench_plan_names": [],
+            "qc_workbench_item_groups": [],
+            "qc_workbench_item_progress": [],
+            "qc_batch_archive": [],
+            "qc_roster_observations": [],
+            "qc_roster_attempts": [],
+            "qc_roster_api_hold": [],
+            "qc_excluded_products": [],
+            "qc_product_styles": []
+          }
+        },
+        "calls": []
+      },
+      "actual": {
+        "result": {
+          "ok": true,
+          "data": false
+        },
+        "snapshot": {
+          "receipts": [],
+          "tables": {
+            "qc_workbench_batches": [],
+            "qc_workbench_batch_items": [],
+            "qc_workbench_plan_names": [],
+            "qc_workbench_item_groups": [],
+            "qc_workbench_item_progress": [],
+            "qc_batch_archive": [],
+            "qc_roster_observations": [],
+            "qc_roster_attempts": [],
+            "qc_roster_api_hold": [],
+            "qc_excluded_products": [],
+            "qc_product_styles": []
+          }
+        },
+        "calls": []
+      }
+    },
+    {
+      "name": "preflight-check-2000000000.0",
+      "ok": true,
+      "expected": {
+        "result": {
+          "ok": true,
+          "data": true
+        },
+        "snapshot": {
+          "receipts": [],
+          "tables": {
+            "qc_workbench_batches": [],
+            "qc_workbench_batch_items": [],
+            "qc_workbench_plan_names": [],
+            "qc_workbench_item_groups": [],
+            "qc_workbench_item_progress": [],
+            "qc_batch_archive": [],
+            "qc_roster_observations": [],
+            "qc_roster_attempts": [],
+            "qc_roster_api_hold": [],
+            "qc_excluded_products": [],
+            "qc_product_styles": []
+          }
+        },
+        "calls": []
+      },
+      "actual": {
+        "result": {
+          "ok": true,
+          "data": true
+        },
+        "snapshot": {
+          "receipts": [],
+          "tables": {
+            "qc_workbench_batches": [],
+            "qc_workbench_batch_items": [],
+            "qc_workbench_plan_names": [],
+            "qc_workbench_item_groups": [],
+            "qc_workbench_item_progress": [],
+            "qc_batch_archive": [],
+            "qc_roster_observations": [],
+            "qc_roster_attempts": [],
+            "qc_roster_api_hold": [],
+            "qc_excluded_products": [],
+            "qc_product_styles": []
+          }
+        },
+        "calls": []
+      }
+    },
+    {
+      "name": "preflight-check-1999999940.0",
+      "ok": true,
+      "expected": {
+        "result": {
+          "ok": true,
+          "data": true
+        },
+        "snapshot": {
+          "receipts": [],
+          "tables": {
+            "qc_workbench_batches": [],
+            "qc_workbench_batch_items": [],
+            "qc_workbench_plan_names": [],
+            "qc_workbench_item_groups": [],
+            "qc_workbench_item_progress": [],
+            "qc_batch_archive": [],
+            "qc_roster_observations": [],
+            "qc_roster_attempts": [],
+            "qc_roster_api_hold": [],
+            "qc_excluded_products": [],
+            "qc_product_styles": []
+          }
+        },
+        "calls": []
+      },
+      "actual": {
+        "result": {
+          "ok": true,
+          "data": true
+        },
+        "snapshot": {
+          "receipts": [],
+          "tables": {
+            "qc_workbench_batches": [],
+            "qc_workbench_batch_items": [],
+            "qc_workbench_plan_names": [],
+            "qc_workbench_item_groups": [],
+            "qc_workbench_item_progress": [],
+            "qc_batch_archive": [],
+            "qc_roster_observations": [],
+            "qc_roster_attempts": [],
+            "qc_roster_api_hold": [],
+            "qc_excluded_products": [],
+            "qc_product_styles": []
+          }
+        },
+        "calls": []
+      }
+    },
+    {
+      "name": "preflight-prior-51",
+      "ok": true,
+      "expected": {
+        "result": {
+          "ok": true,
+          "data": true
+        },
+        "snapshot": {
+          "receipts": [],
+          "tables": {
+            "qc_workbench_batches": [],
+            "qc_workbench_batch_items": [],
+            "qc_workbench_plan_names": [],
+            "qc_workbench_item_groups": [],
+            "qc_workbench_item_progress": [],
+            "qc_batch_archive": [],
+            "qc_roster_observations": [],
+            "qc_roster_attempts": [],
+            "qc_roster_api_hold": [],
+            "qc_excluded_products": [],
+            "qc_product_styles": []
+          }
+        },
+        "calls": []
+      },
+      "actual": {
+        "result": {
+          "ok": true,
+          "data": true
+        },
+        "snapshot": {
+          "receipts": [],
+          "tables": {
+            "qc_workbench_batches": [],
+            "qc_workbench_batch_items": [],
+            "qc_workbench_plan_names": [],
+            "qc_workbench_item_groups": [],
+            "qc_workbench_item_progress": [],
+            "qc_batch_archive": [],
+            "qc_roster_observations": [],
+            "qc_roster_attempts": [],
+            "qc_roster_api_hold": [],
+            "qc_excluded_products": [],
+            "qc_product_styles": []
+          }
+        },
+        "calls": []
+      }
+    },
+    {
+      "name": "preflight-prior-52",
+      "ok": true,
+      "expected": {
+        "result": {
+          "ok": true,
+          "data": false
+        },
+        "snapshot": {
+          "receipts": [],
+          "tables": {
+            "qc_workbench_batches": [],
+            "qc_workbench_batch_items": [],
+            "qc_workbench_plan_names": [],
+            "qc_workbench_item_groups": [],
+            "qc_workbench_item_progress": [],
+            "qc_batch_archive": [],
+            "qc_roster_observations": [],
+            "qc_roster_attempts": [],
+            "qc_roster_api_hold": [],
+            "qc_excluded_products": [],
+            "qc_product_styles": []
+          }
+        },
+        "calls": []
+      },
+      "actual": {
+        "result": {
+          "ok": true,
+          "data": false
+        },
+        "snapshot": {
+          "receipts": [],
+          "tables": {
+            "qc_workbench_batches": [],
+            "qc_workbench_batch_items": [],
+            "qc_workbench_plan_names": [],
+            "qc_workbench_item_groups": [],
+            "qc_workbench_item_progress": [],
+            "qc_batch_archive": [],
+            "qc_roster_observations": [],
+            "qc_roster_attempts": [],
+            "qc_roster_api_hold": [],
+            "qc_excluded_products": [],
+            "qc_product_styles": []
+          }
+        },
+        "calls": []
+      }
+    },
+    {
+      "name": "preflight-prior-53",
+      "ok": true,
+      "expected": {
+        "result": {
+          "ok": true,
+          "data": false
+        },
+        "snapshot": {
+          "receipts": [],
+          "tables": {
+            "qc_workbench_batches": [],
+            "qc_workbench_batch_items": [],
+            "qc_workbench_plan_names": [],
+            "qc_workbench_item_groups": [],
+            "qc_workbench_item_progress": [],
+            "qc_batch_archive": [],
+            "qc_roster_observations": [],
+            "qc_roster_attempts": [],
+            "qc_roster_api_hold": [],
+            "qc_excluded_products": [],
+            "qc_product_styles": []
+          }
+        },
+        "calls": []
+      },
+      "actual": {
+        "result": {
+          "ok": true,
+          "data": false
+        },
+        "snapshot": {
+          "receipts": [],
+          "tables": {
+            "qc_workbench_batches": [],
+            "qc_workbench_batch_items": [],
+            "qc_workbench_plan_names": [],
+            "qc_workbench_item_groups": [],
+            "qc_workbench_item_progress": [],
+            "qc_batch_archive": [],
+            "qc_roster_observations": [],
+            "qc_roster_attempts": [],
+            "qc_roster_api_hold": [],
+            "qc_excluded_products": [],
+            "qc_product_styles": []
+          }
+        },
+        "calls": []
+      }
+    },
+    {
+      "name": "preflight-prior-54",
+      "ok": true,
+      "expected": {
+        "result": {
+          "ok": true,
+          "data": false
+        },
+        "snapshot": {
+          "receipts": [],
+          "tables": {
+            "qc_workbench_batches": [],
+            "qc_workbench_batch_items": [],
+            "qc_workbench_plan_names": [],
+            "qc_workbench_item_groups": [],
+            "qc_workbench_item_progress": [],
+            "qc_batch_archive": [],
+            "qc_roster_observations": [],
+            "qc_roster_attempts": [],
+            "qc_roster_api_hold": [],
+            "qc_excluded_products": [],
+            "qc_product_styles": []
+          }
+        },
+        "calls": []
+      },
+      "actual": {
+        "result": {
+          "ok": true,
+          "data": false
+        },
+        "snapshot": {
+          "receipts": [],
+          "tables": {
+            "qc_workbench_batches": [],
+            "qc_workbench_batch_items": [],
+            "qc_workbench_plan_names": [],
+            "qc_workbench_item_groups": [],
+            "qc_workbench_item_progress": [],
+            "qc_batch_archive": [],
+            "qc_roster_observations": [],
+            "qc_roster_attempts": [],
+            "qc_roster_api_hold": [],
+            "qc_excluded_products": [],
+            "qc_product_styles": []
+          }
+        },
+        "calls": []
+      }
+    },
+    {
+      "name": "new-bound",
+      "ok": true,
+      "expected": {
+        "result": {
+          "ok": true,
+          "data": true
+        },
+        "snapshot": {
+          "receipts": [],
+          "tables": {
+            "qc_workbench_batches": [],
+            "qc_workbench_batch_items": [],
+            "qc_workbench_plan_names": [],
+            "qc_workbench_item_groups": [],
+            "qc_workbench_item_progress": [],
+            "qc_batch_archive": [],
+            "qc_roster_observations": [],
+            "qc_roster_attempts": [],
+            "qc_roster_api_hold": [],
+            "qc_excluded_products": [],
+            "qc_product_styles": []
+          }
+        },
+        "calls": []
+      },
+      "actual": {
+        "result": {
+          "ok": true,
+          "data": true
+        },
+        "snapshot": {
+          "receipts": [],
+          "tables": {
+            "qc_workbench_batches": [],
+            "qc_workbench_batch_items": [],
+            "qc_workbench_plan_names": [],
+            "qc_workbench_item_groups": [],
+            "qc_workbench_item_progress": [],
+            "qc_batch_archive": [],
+            "qc_roster_observations": [],
+            "qc_roster_attempts": [],
+            "qc_roster_api_hold": [],
+            "qc_excluded_products": [],
+            "qc_product_styles": []
+          }
+        },
+        "calls": []
+      }
+    },
+    {
+      "name": "new-bound-product-mismatch",
+      "ok": true,
+      "expected": {
+        "result": {
+          "ok": true,
+          "data": false
+        },
+        "snapshot": {
+          "receipts": [],
+          "tables": {
+            "qc_workbench_batches": [],
+            "qc_workbench_batch_items": [],
+            "qc_workbench_plan_names": [],
+            "qc_workbench_item_groups": [],
+            "qc_workbench_item_progress": [],
+            "qc_batch_archive": [],
+            "qc_roster_observations": [],
+            "qc_roster_attempts": [],
+            "qc_roster_api_hold": [],
+            "qc_excluded_products": [],
+            "qc_product_styles": []
+          }
+        },
+        "calls": []
+      },
+      "actual": {
+        "result": {
+          "ok": true,
+          "data": false
+        },
+        "snapshot": {
+          "receipts": [],
+          "tables": {
+            "qc_workbench_batches": [],
+            "qc_workbench_batch_items": [],
+            "qc_workbench_plan_names": [],
+            "qc_workbench_item_groups": [],
+            "qc_workbench_item_progress": [],
+            "qc_batch_archive": [],
+            "qc_roster_observations": [],
+            "qc_roster_attempts": [],
+            "qc_roster_api_hold": [],
+            "qc_excluded_products": [],
+            "qc_product_styles": []
+          }
+        },
+        "calls": []
+      }
+    },
+    {
+      "name": "new-unnamed",
+      "ok": true,
+      "expected": {
+        "result": {
+          "ok": true,
+          "data": true
+        },
+        "snapshot": {
+          "receipts": [],
+          "tables": {
+            "qc_workbench_batches": [],
+            "qc_workbench_batch_items": [],
+            "qc_workbench_plan_names": [],
+            "qc_workbench_item_groups": [],
+            "qc_workbench_item_progress": [],
+            "qc_batch_archive": [],
+            "qc_roster_observations": [],
+            "qc_roster_attempts": [],
+            "qc_roster_api_hold": [],
+            "qc_excluded_products": [],
+            "qc_product_styles": []
+          }
+        },
+        "calls": []
+      },
+      "actual": {
+        "result": {
+          "ok": true,
+          "data": true
+        },
+        "snapshot": {
+          "receipts": [],
+          "tables": {
+            "qc_workbench_batches": [],
+            "qc_workbench_batch_items": [],
+            "qc_workbench_plan_names": [],
+            "qc_workbench_item_groups": [],
+            "qc_workbench_item_progress": [],
+            "qc_batch_archive": [],
+            "qc_roster_observations": [],
+            "qc_roster_attempts": [],
+            "qc_roster_api_hold": [],
+            "qc_excluded_products": [],
+            "qc_product_styles": []
+          }
+        },
+        "calls": []
+      }
+    },
+    {
+      "name": "new-named-no-stamp",
+      "ok": true,
+      "expected": {
+        "result": {
+          "ok": true,
+          "data": false
+        },
+        "snapshot": {
+          "receipts": [],
+          "tables": {
+            "qc_workbench_batches": [],
+            "qc_workbench_batch_items": [],
+            "qc_workbench_plan_names": [],
+            "qc_workbench_item_groups": [],
+            "qc_workbench_item_progress": [],
+            "qc_batch_archive": [],
+            "qc_roster_observations": [],
+            "qc_roster_attempts": [],
+            "qc_roster_api_hold": [],
+            "qc_excluded_products": [],
+            "qc_product_styles": []
+          }
+        },
+        "calls": []
+      },
+      "actual": {
+        "result": {
+          "ok": true,
+          "data": false
+        },
+        "snapshot": {
+          "receipts": [],
+          "tables": {
+            "qc_workbench_batches": [],
+            "qc_workbench_batch_items": [],
+            "qc_workbench_plan_names": [],
+            "qc_workbench_item_groups": [],
+            "qc_workbench_item_progress": [],
+            "qc_batch_archive": [],
+            "qc_roster_observations": [],
+            "qc_roster_attempts": [],
+            "qc_roster_api_hold": [],
+            "qc_excluded_products": [],
+            "qc_product_styles": []
+          }
+        },
+        "calls": []
+      }
+    },
+    {
+      "name": "cross-web-waitingNone",
+      "ok": true,
+      "expected": {
+        "result": {
+          "ok": true,
+          "data": {
+            "api": [
+              "原提交记录的抖音号待核实"
+            ],
+            "web": []
+          }
+        },
+        "snapshot": {
+          "receipts": [
+            {
+              "account": "100001",
+              "product": "100002",
+              "name": "loose",
+              "authors": "[\"sample_a\"]",
+              "created": 2000000000.0,
+              "plan": null,
+              "stage": "waiting",
+              "message": ""
+            }
+          ],
+          "tables": {
+            "qc_workbench_batches": [],
+            "qc_workbench_batch_items": [],
+            "qc_workbench_plan_names": [
+              {
+                "tracking": "loose",
+                "display": "named",
+                "submitted": null,
+                "official_id": null
+              }
+            ],
+            "qc_workbench_item_groups": [],
+            "qc_workbench_item_progress": [],
+            "qc_batch_archive": [],
+            "qc_roster_observations": [],
+            "qc_roster_attempts": [],
+            "qc_roster_api_hold": [],
+            "qc_excluded_products": [],
+            "qc_product_styles": []
+          }
+        },
+        "calls": []
+      },
+      "actual": {
+        "result": {
+          "ok": true,
+          "data": {
+            "api": [
+              "原提交记录的抖音号待核实"
+            ],
+            "web": []
+          }
+        },
+        "snapshot": {
+          "receipts": [
+            {
+              "account": "100001",
+              "product": "100002",
+              "name": "loose",
+              "authors": "[\"sample_a\"]",
+              "created": 2000000000.0,
+              "plan": null,
+              "stage": "waiting",
+              "message": ""
+            }
+          ],
+          "tables": {
+            "qc_workbench_batches": [],
+            "qc_workbench_batch_items": [],
+            "qc_workbench_plan_names": [
+              {
+                "tracking": "loose",
+                "display": "named",
+                "submitted": null,
+                "official_id": null
+              }
+            ],
+            "qc_workbench_item_groups": [],
+            "qc_workbench_item_progress": [],
+            "qc_batch_archive": [],
+            "qc_roster_observations": [],
+            "qc_roster_attempts": [],
+            "qc_roster_api_hold": [],
+            "qc_excluded_products": [],
+            "qc_product_styles": []
+          }
+        },
+        "calls": []
+      }
+    },
+    {
+      "name": "cross-web-waiting2000000000.0",
+      "ok": true,
+      "expected": {
+        "result": {
+          "ok": true,
+          "data": {
+            "api": [
+              "原提交记录的抖音号待核实"
+            ],
+            "web": [
+              "sample_a"
+            ]
+          }
+        },
+        "snapshot": {
+          "receipts": [
+            {
+              "account": "100001",
+              "product": "100002",
+              "name": "loose",
+              "authors": "[\"sample_a\"]",
+              "created": 2000000000.0,
+              "plan": null,
+              "stage": "waiting",
+              "message": ""
+            }
+          ],
+          "tables": {
+            "qc_workbench_batches": [],
+            "qc_workbench_batch_items": [],
+            "qc_workbench_plan_names": [
+              {
+                "tracking": "loose",
+                "display": "named",
+                "submitted": 2000000000.0,
+                "official_id": null
+              }
+            ],
+            "qc_workbench_item_groups": [],
+            "qc_workbench_item_progress": [],
+            "qc_batch_archive": [],
+            "qc_roster_observations": [],
+            "qc_roster_attempts": [],
+            "qc_roster_api_hold": [],
+            "qc_excluded_products": [],
+            "qc_product_styles": []
+          }
+        },
+        "calls": []
+      },
+      "actual": {
+        "result": {
+          "ok": true,
+          "data": {
+            "api": [
+              "原提交记录的抖音号待核实"
+            ],
+            "web": [
+              "sample_a"
+            ]
+          }
+        },
+        "snapshot": {
+          "receipts": [
+            {
+              "account": "100001",
+              "product": "100002",
+              "name": "loose",
+              "authors": "[\"sample_a\"]",
+              "created": 2000000000.0,
+              "plan": null,
+              "stage": "waiting",
+              "message": ""
+            }
+          ],
+          "tables": {
+            "qc_workbench_batches": [],
+            "qc_workbench_batch_items": [],
+            "qc_workbench_plan_names": [
+              {
+                "tracking": "loose",
+                "display": "named",
+                "submitted": 2000000000.0,
+                "official_id": null
+              }
+            ],
+            "qc_workbench_item_groups": [],
+            "qc_workbench_item_progress": [],
+            "qc_batch_archive": [],
+            "qc_roster_observations": [],
+            "qc_roster_attempts": [],
+            "qc_roster_api_hold": [],
+            "qc_excluded_products": [],
+            "qc_product_styles": []
+          }
+        },
+        "calls": []
+      }
+    },
+    {
+      "name": "cross-web-needs_confirmation2000000000.0",
+      "ok": true,
+      "expected": {
+        "result": {
+          "ok": true,
+          "data": {
+            "api": [
+              "原提交记录的抖音号待核实"
+            ],
+            "web": [
+              "sample_a"
+            ]
+          }
+        },
+        "snapshot": {
+          "receipts": [
+            {
+              "account": "100001",
+              "product": "100002",
+              "name": "loose",
+              "authors": "[\"sample_a\"]",
+              "created": 2000000000.0,
+              "plan": "200001",
+              "stage": "needs_confirmation",
+              "message": ""
+            }
+          ],
+          "tables": {
+            "qc_workbench_batches": [],
+            "qc_workbench_batch_items": [],
+            "qc_workbench_plan_names": [
+              {
+                "tracking": "loose",
+                "display": "named",
+                "submitted": 2000000000.0,
+                "official_id": null
+              }
+            ],
+            "qc_workbench_item_groups": [],
+            "qc_workbench_item_progress": [],
+            "qc_batch_archive": [],
+            "qc_roster_observations": [],
+            "qc_roster_attempts": [],
+            "qc_roster_api_hold": [],
+            "qc_excluded_products": [],
+            "qc_product_styles": []
+          }
+        },
+        "calls": []
+      },
+      "actual": {
+        "result": {
+          "ok": true,
+          "data": {
+            "api": [
+              "原提交记录的抖音号待核实"
+            ],
+            "web": [
+              "sample_a"
+            ]
+          }
+        },
+        "snapshot": {
+          "receipts": [
+            {
+              "account": "100001",
+              "product": "100002",
+              "name": "loose",
+              "authors": "[\"sample_a\"]",
+              "created": 2000000000.0,
+              "plan": "200001",
+              "stage": "needs_confirmation",
+              "message": ""
+            }
+          ],
+          "tables": {
+            "qc_workbench_batches": [],
+            "qc_workbench_batch_items": [],
+            "qc_workbench_plan_names": [
+              {
+                "tracking": "loose",
+                "display": "named",
+                "submitted": 2000000000.0,
+                "official_id": null
+              }
+            ],
+            "qc_workbench_item_groups": [],
+            "qc_workbench_item_progress": [],
+            "qc_batch_archive": [],
+            "qc_roster_observations": [],
+            "qc_roster_attempts": [],
+            "qc_roster_api_hold": [],
+            "qc_excluded_products": [],
+            "qc_product_styles": []
+          }
+        },
+        "calls": []
+      }
+    },
+    {
+      "name": "cross-web-pause_requested2000000000.0",
+      "ok": true,
+      "expected": {
+        "result": {
+          "ok": true,
+          "data": {
+            "api": [
+              "原提交记录的抖音号待核实"
+            ],
+            "web": [
+              "sample_a"
+            ]
+          }
+        },
+        "snapshot": {
+          "receipts": [
+            {
+              "account": "100001",
+              "product": "100002",
+              "name": "loose",
+              "authors": "[\"sample_a\"]",
+              "created": 2000000000.0,
+              "plan": "200001",
+              "stage": "pause_requested",
+              "message": ""
+            }
+          ],
+          "tables": {
+            "qc_workbench_batches": [],
+            "qc_workbench_batch_items": [],
+            "qc_workbench_plan_names": [
+              {
+                "tracking": "loose",
+                "display": "named",
+                "submitted": 2000000000.0,
+                "official_id": null
+              }
+            ],
+            "qc_workbench_item_groups": [],
+            "qc_workbench_item_progress": [],
+            "qc_batch_archive": [],
+            "qc_roster_observations": [],
+            "qc_roster_attempts": [],
+            "qc_roster_api_hold": [],
+            "qc_excluded_products": [],
+            "qc_product_styles": []
+          }
+        },
+        "calls": []
+      },
+      "actual": {
+        "result": {
+          "ok": true,
+          "data": {
+            "api": [
+              "原提交记录的抖音号待核实"
+            ],
+            "web": [
+              "sample_a"
+            ]
+          }
+        },
+        "snapshot": {
+          "receipts": [
+            {
+              "account": "100001",
+              "product": "100002",
+              "name": "loose",
+              "authors": "[\"sample_a\"]",
+              "created": 2000000000.0,
+              "plan": "200001",
+              "stage": "pause_requested",
+              "message": ""
+            }
+          ],
+          "tables": {
+            "qc_workbench_batches": [],
+            "qc_workbench_batch_items": [],
+            "qc_workbench_plan_names": [
+              {
+                "tracking": "loose",
+                "display": "named",
+                "submitted": 2000000000.0,
+                "official_id": null
+              }
+            ],
+            "qc_workbench_item_groups": [],
+            "qc_workbench_item_progress": [],
+            "qc_batch_archive": [],
+            "qc_roster_observations": [],
+            "qc_roster_attempts": [],
+            "qc_roster_api_hold": [],
+            "qc_excluded_products": [],
+            "qc_product_styles": []
+          }
+        },
+        "calls": []
+      }
+    },
+    {
+      "name": "cross-web-paused2000000000.0",
+      "ok": true,
+      "expected": {
+        "result": {
+          "ok": true,
+          "data": {
+            "api": [
+              "原提交记录的抖音号待核实"
+            ],
+            "web": [
+              "sample_a"
+            ]
+          }
+        },
+        "snapshot": {
+          "receipts": [
+            {
+              "account": "100001",
+              "product": "100002",
+              "name": "loose",
+              "authors": "[\"sample_a\"]",
+              "created": 2000000000.0,
+              "plan": "200001",
+              "stage": "paused",
+              "message": ""
+            }
+          ],
+          "tables": {
+            "qc_workbench_batches": [],
+            "qc_workbench_batch_items": [],
+            "qc_workbench_plan_names": [
+              {
+                "tracking": "loose",
+                "display": "named",
+                "submitted": 2000000000.0,
+                "official_id": null
+              }
+            ],
+            "qc_workbench_item_groups": [],
+            "qc_workbench_item_progress": [],
+            "qc_batch_archive": [],
+            "qc_roster_observations": [],
+            "qc_roster_attempts": [],
+            "qc_roster_api_hold": [],
+            "qc_excluded_products": [],
+            "qc_product_styles": []
+          }
+        },
+        "calls": []
+      },
+      "actual": {
+        "result": {
+          "ok": true,
+          "data": {
+            "api": [
+              "原提交记录的抖音号待核实"
+            ],
+            "web": [
+              "sample_a"
+            ]
+          }
+        },
+        "snapshot": {
+          "receipts": [
+            {
+              "account": "100001",
+              "product": "100002",
+              "name": "loose",
+              "authors": "[\"sample_a\"]",
+              "created": 2000000000.0,
+              "plan": "200001",
+              "stage": "paused",
+              "message": ""
+            }
+          ],
+          "tables": {
+            "qc_workbench_batches": [],
+            "qc_workbench_batch_items": [],
+            "qc_workbench_plan_names": [
+              {
+                "tracking": "loose",
+                "display": "named",
+                "submitted": 2000000000.0,
+                "official_id": null
+              }
+            ],
+            "qc_workbench_item_groups": [],
+            "qc_workbench_item_progress": [],
+            "qc_batch_archive": [],
+            "qc_roster_observations": [],
+            "qc_roster_attempts": [],
+            "qc_roster_api_hold": [],
+            "qc_excluded_products": [],
+            "qc_product_styles": []
+          }
+        },
+        "calls": []
+      }
+    },
+    {
+      "name": "cross-api-pending",
+      "ok": true,
+      "expected": {
+        "result": {
+          "ok": true,
+          "data": {
+            "api": [
+              "原提交记录的抖音号待核实"
+            ],
+            "web": []
+          }
+        },
+        "snapshot": {
+          "receipts": [],
+          "tables": {
+            "qc_workbench_batches": [],
+            "qc_workbench_batch_items": [],
+            "qc_workbench_plan_names": [],
+            "qc_workbench_item_groups": [],
+            "qc_workbench_item_progress": [],
+            "qc_batch_archive": [],
+            "qc_roster_observations": [],
+            "qc_roster_attempts": [],
+            "qc_roster_api_hold": [],
+            "qc_excluded_products": [],
+            "qc_product_styles": []
+          }
+        },
+        "calls": []
+      },
+      "actual": {
+        "result": {
+          "ok": true,
+          "data": {
+            "api": [
+              "原提交记录的抖音号待核实"
+            ],
+            "web": []
+          }
+        },
+        "snapshot": {
+          "receipts": [],
+          "tables": {
+            "qc_workbench_batches": [],
+            "qc_workbench_batch_items": [],
+            "qc_workbench_plan_names": [],
+            "qc_workbench_item_groups": [],
+            "qc_workbench_item_progress": [],
+            "qc_batch_archive": [],
+            "qc_roster_observations": [],
+            "qc_roster_attempts": [],
+            "qc_roster_api_hold": [],
+            "qc_excluded_products": [],
+            "qc_product_styles": []
+          }
+        },
+        "calls": []
+      }
+    },
+    {
+      "name": "cross-api-unknown",
+      "ok": true,
+      "expected": {
+        "result": {
+          "ok": true,
+          "data": {
+            "api": [
+              "原提交记录的抖音号待核实"
+            ],
+            "web": []
+          }
+        },
+        "snapshot": {
+          "receipts": [],
+          "tables": {
+            "qc_workbench_batches": [],
+            "qc_workbench_batch_items": [],
+            "qc_workbench_plan_names": [],
+            "qc_workbench_item_groups": [],
+            "qc_workbench_item_progress": [],
+            "qc_batch_archive": [],
+            "qc_roster_observations": [],
+            "qc_roster_attempts": [],
+            "qc_roster_api_hold": [],
+            "qc_excluded_products": [],
+            "qc_product_styles": []
+          }
+        },
+        "calls": []
+      },
+      "actual": {
+        "result": {
+          "ok": true,
+          "data": {
+            "api": [
+              "原提交记录的抖音号待核实"
+            ],
+            "web": []
+          }
+        },
+        "snapshot": {
+          "receipts": [],
+          "tables": {
+            "qc_workbench_batches": [],
+            "qc_workbench_batch_items": [],
+            "qc_workbench_plan_names": [],
+            "qc_workbench_item_groups": [],
+            "qc_workbench_item_progress": [],
+            "qc_batch_archive": [],
+            "qc_roster_observations": [],
+            "qc_roster_attempts": [],
+            "qc_roster_api_hold": [],
+            "qc_excluded_products": [],
+            "qc_product_styles": []
+          }
+        },
+        "calls": []
+      }
+    },
+    {
+      "name": "cross-api-created",
+      "ok": true,
+      "expected": {
+        "result": {
+          "ok": true,
+          "data": {
+            "api": [],
+            "web": []
+          }
+        },
+        "snapshot": {
+          "receipts": [],
+          "tables": {
+            "qc_workbench_batches": [],
+            "qc_workbench_batch_items": [],
+            "qc_workbench_plan_names": [],
+            "qc_workbench_item_groups": [],
+            "qc_workbench_item_progress": [],
+            "qc_batch_archive": [],
+            "qc_roster_observations": [],
+            "qc_roster_attempts": [],
+            "qc_roster_api_hold": [],
+            "qc_excluded_products": [],
+            "qc_product_styles": []
+          }
+        },
+        "calls": []
+      },
+      "actual": {
+        "result": {
+          "ok": true,
+          "data": {
+            "api": [],
+            "web": []
+          }
+        },
+        "snapshot": {
+          "receipts": [],
+          "tables": {
+            "qc_workbench_batches": [],
+            "qc_workbench_batch_items": [],
+            "qc_workbench_plan_names": [],
+            "qc_workbench_item_groups": [],
+            "qc_workbench_item_progress": [],
+            "qc_batch_archive": [],
+            "qc_roster_observations": [],
+            "qc_roster_attempts": [],
+            "qc_roster_api_hold": [],
+            "qc_excluded_products": [],
+            "qc_product_styles": []
+          }
+        },
+        "calls": []
+      }
+    },
+    {
+      "name": "cross-api-paused",
+      "ok": true,
+      "expected": {
+        "result": {
+          "ok": true,
+          "data": {
+            "api": [],
+            "web": []
+          }
+        },
+        "snapshot": {
+          "receipts": [],
+          "tables": {
+            "qc_workbench_batches": [],
+            "qc_workbench_batch_items": [],
+            "qc_workbench_plan_names": [],
+            "qc_workbench_item_groups": [],
+            "qc_workbench_item_progress": [],
+            "qc_batch_archive": [],
+            "qc_roster_observations": [],
+            "qc_roster_attempts": [],
+            "qc_roster_api_hold": [],
+            "qc_excluded_products": [],
+            "qc_product_styles": []
+          }
+        },
+        "calls": []
+      },
+      "actual": {
+        "result": {
+          "ok": true,
+          "data": {
+            "api": [],
+            "web": []
+          }
+        },
+        "snapshot": {
+          "receipts": [],
+          "tables": {
+            "qc_workbench_batches": [],
+            "qc_workbench_batch_items": [],
+            "qc_workbench_plan_names": [],
+            "qc_workbench_item_groups": [],
+            "qc_workbench_item_progress": [],
+            "qc_batch_archive": [],
+            "qc_roster_observations": [],
+            "qc_roster_attempts": [],
+            "qc_roster_api_hold": [],
+            "qc_excluded_products": [],
+            "qc_product_styles": []
+          }
+        },
+        "calls": []
+      }
+    }
+  ],
+  "notifications": []
+}

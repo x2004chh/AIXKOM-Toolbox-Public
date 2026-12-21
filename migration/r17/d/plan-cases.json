@@ -1,0 +1,1852 @@
+[
+  {
+    "name": "empty-False",
+    "snapshot": {
+      "source": "workbench_current_plans",
+      "advertiser_id": "100001",
+      "captured_at": 2000000000.0,
+      "complete": true,
+      "scope_verified": true,
+      "lookup": "product_filter",
+      "filter_product_ids": [
+        "100002"
+      ],
+      "plans": [],
+      "total": 0,
+      "read_count": 0,
+      "warnings": []
+    },
+    "owner": "100001",
+    "products": [
+      "100002"
+    ],
+    "handles": [
+      "sample_a"
+    ],
+    "separate": false,
+    "final": false,
+    "universe": [
+      {
+        "id": "sample_a",
+        "name": "sample_a"
+      },
+      {
+        "id": "sample_b",
+        "name": "sample_b"
+      }
+    ]
+  },
+  {
+    "name": "advertiser_id-1",
+    "snapshot": {
+      "source": "workbench_current_plans",
+      "advertiser_id": "100003",
+      "captured_at": 2000000000.0,
+      "complete": true,
+      "scope_verified": true,
+      "lookup": "product_filter",
+      "filter_product_ids": [
+        "100002"
+      ],
+      "plans": [],
+      "total": 0,
+      "read_count": 0,
+      "warnings": []
+    },
+    "owner": "100001",
+    "products": [
+      "100002"
+    ],
+    "handles": [
+      "sample_a"
+    ],
+    "separate": false,
+    "final": false,
+    "universe": [
+      {
+        "id": "sample_a",
+        "name": "sample_a"
+      },
+      {
+        "id": "sample_b",
+        "name": "sample_b"
+      }
+    ]
+  },
+  {
+    "name": "complete-2",
+    "snapshot": {
+      "source": "workbench_current_plans",
+      "advertiser_id": "100001",
+      "captured_at": 2000000000.0,
+      "complete": false,
+      "scope_verified": true,
+      "lookup": "product_filter",
+      "filter_product_ids": [
+        "100002"
+      ],
+      "plans": [],
+      "total": 0,
+      "read_count": 0,
+      "warnings": []
+    },
+    "owner": "100001",
+    "products": [
+      "100002"
+    ],
+    "handles": [
+      "sample_a"
+    ],
+    "separate": false,
+    "final": false,
+    "universe": [
+      {
+        "id": "sample_a",
+        "name": "sample_a"
+      },
+      {
+        "id": "sample_b",
+        "name": "sample_b"
+      }
+    ]
+  },
+  {
+    "name": "scope_verified-3",
+    "snapshot": {
+      "source": "workbench_current_plans",
+      "advertiser_id": "100001",
+      "captured_at": 2000000000.0,
+      "complete": true,
+      "scope_verified": false,
+      "lookup": "product_filter",
+      "filter_product_ids": [
+        "100002"
+      ],
+      "plans": [],
+      "total": 0,
+      "read_count": 0,
+      "warnings": []
+    },
+    "owner": "100001",
+    "products": [
+      "100002"
+    ],
+    "handles": [
+      "sample_a"
+    ],
+    "separate": false,
+    "final": false,
+    "universe": [
+      {
+        "id": "sample_a",
+        "name": "sample_a"
+      },
+      {
+        "id": "sample_b",
+        "name": "sample_b"
+      }
+    ]
+  },
+  {
+    "name": "captured_at-4",
+    "snapshot": {
+      "source": "workbench_current_plans",
+      "advertiser_id": "100001",
+      "captured_at": 1999999940.0,
+      "complete": true,
+      "scope_verified": true,
+      "lookup": "product_filter",
+      "filter_product_ids": [
+        "100002"
+      ],
+      "plans": [],
+      "total": 0,
+      "read_count": 0,
+      "warnings": []
+    },
+    "owner": "100001",
+    "products": [
+      "100002"
+    ],
+    "handles": [
+      "sample_a"
+    ],
+    "separate": false,
+    "final": false,
+    "universe": [
+      {
+        "id": "sample_a",
+        "name": "sample_a"
+      },
+      {
+        "id": "sample_b",
+        "name": "sample_b"
+      }
+    ]
+  },
+  {
+    "name": "captured_at-5",
+    "snapshot": {
+      "source": "workbench_current_plans",
+      "advertiser_id": "100001",
+      "captured_at": 1999999939.999,
+      "complete": true,
+      "scope_verified": true,
+      "lookup": "product_filter",
+      "filter_product_ids": [
+        "100002"
+      ],
+      "plans": [],
+      "total": 0,
+      "read_count": 0,
+      "warnings": []
+    },
+    "owner": "100001",
+    "products": [
+      "100002"
+    ],
+    "handles": [
+      "sample_a"
+    ],
+    "separate": false,
+    "final": false,
+    "universe": [
+      {
+        "id": "sample_a",
+        "name": "sample_a"
+      },
+      {
+        "id": "sample_b",
+        "name": "sample_b"
+      }
+    ]
+  },
+  {
+    "name": "captured_at-6",
+    "snapshot": {
+      "source": "workbench_current_plans",
+      "advertiser_id": "100001",
+      "captured_at": 2000000001.0,
+      "complete": true,
+      "scope_verified": true,
+      "lookup": "product_filter",
+      "filter_product_ids": [
+        "100002"
+      ],
+      "plans": [],
+      "total": 0,
+      "read_count": 0,
+      "warnings": []
+    },
+    "owner": "100001",
+    "products": [
+      "100002"
+    ],
+    "handles": [
+      "sample_a"
+    ],
+    "separate": false,
+    "final": false,
+    "universe": [
+      {
+        "id": "sample_a",
+        "name": "sample_a"
+      },
+      {
+        "id": "sample_b",
+        "name": "sample_b"
+      }
+    ]
+  },
+  {
+    "name": "lookup-7",
+    "snapshot": {
+      "source": "workbench_current_plans",
+      "advertiser_id": "100001",
+      "captured_at": 2000000000.0,
+      "complete": true,
+      "scope_verified": true,
+      "lookup": "plan_index",
+      "filter_product_ids": [
+        "100002"
+      ],
+      "plans": [],
+      "total": 0,
+      "read_count": 0,
+      "warnings": []
+    },
+    "owner": "100001",
+    "products": [
+      "100002"
+    ],
+    "handles": [
+      "sample_a"
+    ],
+    "separate": false,
+    "final": false,
+    "universe": [
+      {
+        "id": "sample_a",
+        "name": "sample_a"
+      },
+      {
+        "id": "sample_b",
+        "name": "sample_b"
+      }
+    ]
+  },
+  {
+    "name": "filter_product_ids-8",
+    "snapshot": {
+      "source": "workbench_current_plans",
+      "advertiser_id": "100001",
+      "captured_at": 2000000000.0,
+      "complete": true,
+      "scope_verified": true,
+      "lookup": "product_filter",
+      "filter_product_ids": [
+        "100003"
+      ],
+      "plans": [],
+      "total": 0,
+      "read_count": 0,
+      "warnings": []
+    },
+    "owner": "100001",
+    "products": [
+      "100002"
+    ],
+    "handles": [
+      "sample_a"
+    ],
+    "separate": false,
+    "final": false,
+    "universe": [
+      {
+        "id": "sample_a",
+        "name": "sample_a"
+      },
+      {
+        "id": "sample_b",
+        "name": "sample_b"
+      }
+    ]
+  },
+  {
+    "name": "total-9",
+    "snapshot": {
+      "source": "workbench_current_plans",
+      "advertiser_id": "100001",
+      "captured_at": 2000000000.0,
+      "complete": true,
+      "scope_verified": true,
+      "lookup": "product_filter",
+      "filter_product_ids": [
+        "100002"
+      ],
+      "plans": [],
+      "total": 1,
+      "read_count": 0,
+      "warnings": []
+    },
+    "owner": "100001",
+    "products": [
+      "100002"
+    ],
+    "handles": [
+      "sample_a"
+    ],
+    "separate": false,
+    "final": false,
+    "universe": [
+      {
+        "id": "sample_a",
+        "name": "sample_a"
+      },
+      {
+        "id": "sample_b",
+        "name": "sample_b"
+      }
+    ]
+  },
+  {
+    "name": "read_count-10",
+    "snapshot": {
+      "source": "workbench_current_plans",
+      "advertiser_id": "100001",
+      "captured_at": 2000000000.0,
+      "complete": true,
+      "scope_verified": true,
+      "lookup": "product_filter",
+      "filter_product_ids": [
+        "100002"
+      ],
+      "plans": [],
+      "total": 0,
+      "read_count": 1,
+      "warnings": []
+    },
+    "owner": "100001",
+    "products": [
+      "100002"
+    ],
+    "handles": [
+      "sample_a"
+    ],
+    "separate": false,
+    "final": false,
+    "universe": [
+      {
+        "id": "sample_a",
+        "name": "sample_a"
+      },
+      {
+        "id": "sample_b",
+        "name": "sample_b"
+      }
+    ]
+  },
+  {
+    "name": "exact_search_error-11",
+    "snapshot": {
+      "source": "workbench_current_plans",
+      "advertiser_id": "100001",
+      "captured_at": 2000000000.0,
+      "complete": true,
+      "scope_verified": true,
+      "lookup": "product_filter",
+      "filter_product_ids": [
+        "100002"
+      ],
+      "plans": [],
+      "total": 0,
+      "read_count": 0,
+      "warnings": [],
+      "exact_search_error": "合成结果不完整。"
+    },
+    "owner": "100001",
+    "products": [
+      "100002"
+    ],
+    "handles": [
+      "sample_a"
+    ],
+    "separate": false,
+    "final": false,
+    "universe": [
+      {
+        "id": "sample_a",
+        "name": "sample_a"
+      },
+      {
+        "id": "sample_b",
+        "name": "sample_b"
+      }
+    ]
+  },
+  {
+    "name": "existing-sample_a-False-False",
+    "snapshot": {
+      "source": "workbench_current_plans",
+      "advertiser_id": "100001",
+      "captured_at": 2000000000.0,
+      "plans": [
+        {
+          "plan_id": "200001",
+          "advertiser_id": "100001",
+          "status": "active",
+          "products": [
+            "100002"
+          ],
+          "accounts": [
+            {
+              "handle": "sample_a"
+            }
+          ],
+          "relations": [
+            {
+              "product_id": "100002",
+              "account": {
+                "handle": "sample_a"
+              }
+            }
+          ],
+          "products_complete": true,
+          "accounts_complete": true,
+          "relations_complete": true
+        }
+      ],
+      "complete": true,
+      "scope_verified": true,
+      "lookup": "product_filter",
+      "total": 1,
+      "read_count": 1,
+      "scope": "合成全部",
+      "warnings": [],
+      "filter_product_ids": [
+        "100002"
+      ]
+    },
+    "owner": "100001",
+    "products": [
+      "100002"
+    ],
+    "handles": [
+      "sample_a"
+    ],
+    "separate": false,
+    "final": false,
+    "universe": [
+      {
+        "id": "sample_a",
+        "name": "sample_a"
+      },
+      {
+        "id": "sample_b",
+        "name": "sample_b"
+      }
+    ]
+  },
+  {
+    "name": "existing-sample_a-True-False",
+    "snapshot": {
+      "source": "workbench_current_plans",
+      "advertiser_id": "100001",
+      "captured_at": 2000000000.0,
+      "plans": [
+        {
+          "plan_id": "200001",
+          "advertiser_id": "100001",
+          "status": "active",
+          "products": [
+            "100002"
+          ],
+          "accounts": [
+            {
+              "handle": "sample_a"
+            }
+          ],
+          "relations": [
+            {
+              "product_id": "100002",
+              "account": {
+                "handle": "sample_a"
+              }
+            }
+          ],
+          "products_complete": true,
+          "accounts_complete": true,
+          "relations_complete": true
+        }
+      ],
+      "complete": true,
+      "scope_verified": true,
+      "lookup": "product_filter",
+      "total": 1,
+      "read_count": 1,
+      "scope": "合成全部",
+      "warnings": [],
+      "filter_product_ids": [
+        "100002"
+      ]
+    },
+    "owner": "100001",
+    "products": [
+      "100002"
+    ],
+    "handles": [
+      "sample_a"
+    ],
+    "separate": true,
+    "final": false,
+    "universe": [
+      {
+        "id": "sample_a",
+        "name": "sample_a"
+      },
+      {
+        "id": "sample_b",
+        "name": "sample_b"
+      }
+    ]
+  },
+  {
+    "name": "existing-sample_b-False-False",
+    "snapshot": {
+      "source": "workbench_current_plans",
+      "advertiser_id": "100001",
+      "captured_at": 2000000000.0,
+      "plans": [
+        {
+          "plan_id": "200001",
+          "advertiser_id": "100001",
+          "status": "active",
+          "products": [
+            "100002"
+          ],
+          "accounts": [
+            {
+              "handle": "sample_b"
+            }
+          ],
+          "relations": [
+            {
+              "product_id": "100002",
+              "account": {
+                "handle": "sample_b"
+              }
+            }
+          ],
+          "products_complete": true,
+          "accounts_complete": true,
+          "relations_complete": true
+        }
+      ],
+      "complete": true,
+      "scope_verified": true,
+      "lookup": "product_filter",
+      "total": 1,
+      "read_count": 1,
+      "scope": "合成全部",
+      "warnings": [],
+      "filter_product_ids": [
+        "100002"
+      ]
+    },
+    "owner": "100001",
+    "products": [
+      "100002"
+    ],
+    "handles": [
+      "sample_a"
+    ],
+    "separate": false,
+    "final": false,
+    "universe": [
+      {
+        "id": "sample_a",
+        "name": "sample_a"
+      },
+      {
+        "id": "sample_b",
+        "name": "sample_b"
+      }
+    ]
+  },
+  {
+    "name": "existing-sample_b-True-False",
+    "snapshot": {
+      "source": "workbench_current_plans",
+      "advertiser_id": "100001",
+      "captured_at": 2000000000.0,
+      "plans": [
+        {
+          "plan_id": "200001",
+          "advertiser_id": "100001",
+          "status": "active",
+          "products": [
+            "100002"
+          ],
+          "accounts": [
+            {
+              "handle": "sample_b"
+            }
+          ],
+          "relations": [
+            {
+              "product_id": "100002",
+              "account": {
+                "handle": "sample_b"
+              }
+            }
+          ],
+          "products_complete": true,
+          "accounts_complete": true,
+          "relations_complete": true
+        }
+      ],
+      "complete": true,
+      "scope_verified": true,
+      "lookup": "product_filter",
+      "total": 1,
+      "read_count": 1,
+      "scope": "合成全部",
+      "warnings": [],
+      "filter_product_ids": [
+        "100002"
+      ]
+    },
+    "owner": "100001",
+    "products": [
+      "100002"
+    ],
+    "handles": [
+      "sample_a"
+    ],
+    "separate": true,
+    "final": false,
+    "universe": [
+      {
+        "id": "sample_a",
+        "name": "sample_a"
+      },
+      {
+        "id": "sample_b",
+        "name": "sample_b"
+      }
+    ]
+  },
+  {
+    "name": "error-ordinary-False",
+    "snapshot": {
+      "source": "workbench_current_plans",
+      "advertiser_id": "100001",
+      "captured_at": 2000000000.0,
+      "complete": true,
+      "scope_verified": true,
+      "lookup": "product_filter",
+      "filter_product_ids": [
+        "100002"
+      ],
+      "plans": [],
+      "total": 0,
+      "read_count": 0,
+      "warnings": []
+    },
+    "owner": "100001",
+    "products": [
+      "100002"
+    ],
+    "handles": [
+      "sample_a"
+    ],
+    "separate": false,
+    "final": false,
+    "error": "ordinary",
+    "universe": [
+      {
+        "id": "sample_a",
+        "name": "sample_a"
+      },
+      {
+        "id": "sample_b",
+        "name": "sample_b"
+      }
+    ]
+  },
+  {
+    "name": "error-unavailable-False",
+    "snapshot": {
+      "source": "workbench_current_plans",
+      "advertiser_id": "100001",
+      "captured_at": 2000000000.0,
+      "complete": true,
+      "scope_verified": true,
+      "lookup": "product_filter",
+      "filter_product_ids": [
+        "100002"
+      ],
+      "plans": [],
+      "total": 0,
+      "read_count": 0,
+      "warnings": []
+    },
+    "owner": "100001",
+    "products": [
+      "100002"
+    ],
+    "handles": [
+      "sample_a"
+    ],
+    "separate": false,
+    "final": false,
+    "error": "unavailable",
+    "universe": [
+      {
+        "id": "sample_a",
+        "name": "sample_a"
+      },
+      {
+        "id": "sample_b",
+        "name": "sample_b"
+      }
+    ]
+  },
+  {
+    "name": "error-unverified-False",
+    "snapshot": {
+      "source": "workbench_current_plans",
+      "advertiser_id": "100001",
+      "captured_at": 2000000000.0,
+      "complete": true,
+      "scope_verified": true,
+      "lookup": "product_filter",
+      "filter_product_ids": [
+        "100002"
+      ],
+      "plans": [],
+      "total": 0,
+      "read_count": 0,
+      "warnings": []
+    },
+    "owner": "100001",
+    "products": [
+      "100002"
+    ],
+    "handles": [
+      "sample_a"
+    ],
+    "separate": false,
+    "final": false,
+    "error": "unverified",
+    "universe": [
+      {
+        "id": "sample_a",
+        "name": "sample_a"
+      },
+      {
+        "id": "sample_b",
+        "name": "sample_b"
+      }
+    ]
+  },
+  {
+    "name": "error-incomplete-False",
+    "snapshot": {
+      "source": "workbench_current_plans",
+      "advertiser_id": "100001",
+      "captured_at": 2000000000.0,
+      "complete": true,
+      "scope_verified": true,
+      "lookup": "product_filter",
+      "filter_product_ids": [
+        "100002"
+      ],
+      "plans": [],
+      "total": 0,
+      "read_count": 0,
+      "warnings": []
+    },
+    "owner": "100001",
+    "products": [
+      "100002"
+    ],
+    "handles": [
+      "sample_a"
+    ],
+    "separate": false,
+    "final": false,
+    "error": "incomplete",
+    "universe": [
+      {
+        "id": "sample_a",
+        "name": "sample_a"
+      },
+      {
+        "id": "sample_b",
+        "name": "sample_b"
+      }
+    ]
+  },
+  {
+    "name": "error-incomplete-other-owner-False",
+    "snapshot": {
+      "source": "workbench_current_plans",
+      "advertiser_id": "100001",
+      "captured_at": 2000000000.0,
+      "complete": true,
+      "scope_verified": true,
+      "lookup": "product_filter",
+      "filter_product_ids": [
+        "100002"
+      ],
+      "plans": [],
+      "total": 0,
+      "read_count": 0,
+      "warnings": []
+    },
+    "owner": "100001",
+    "products": [
+      "100002"
+    ],
+    "handles": [
+      "sample_a"
+    ],
+    "separate": false,
+    "final": false,
+    "error": "incomplete-other-owner",
+    "universe": [
+      {
+        "id": "sample_a",
+        "name": "sample_a"
+      },
+      {
+        "id": "sample_b",
+        "name": "sample_b"
+      }
+    ]
+  },
+  {
+    "name": "error-session-False",
+    "snapshot": {
+      "source": "workbench_current_plans",
+      "advertiser_id": "100001",
+      "captured_at": 2000000000.0,
+      "complete": true,
+      "scope_verified": true,
+      "lookup": "product_filter",
+      "filter_product_ids": [
+        "100002"
+      ],
+      "plans": [],
+      "total": 0,
+      "read_count": 0,
+      "warnings": []
+    },
+    "owner": "100001",
+    "products": [
+      "100002"
+    ],
+    "handles": [
+      "sample_a"
+    ],
+    "separate": false,
+    "final": false,
+    "error": "session",
+    "universe": [
+      {
+        "id": "sample_a",
+        "name": "sample_a"
+      },
+      {
+        "id": "sample_b",
+        "name": "sample_b"
+      }
+    ]
+  },
+  {
+    "name": "empty-True",
+    "snapshot": {
+      "source": "workbench_current_plans",
+      "advertiser_id": "100001",
+      "captured_at": 2000000000.0,
+      "complete": true,
+      "scope_verified": true,
+      "lookup": "product_filter",
+      "filter_product_ids": [
+        "100002"
+      ],
+      "plans": [],
+      "total": 0,
+      "read_count": 0,
+      "warnings": []
+    },
+    "owner": "100001",
+    "products": [
+      "100002"
+    ],
+    "handles": [
+      "sample_a"
+    ],
+    "separate": false,
+    "final": true,
+    "universe": [
+      {
+        "id": "sample_a",
+        "name": "sample_a"
+      },
+      {
+        "id": "sample_b",
+        "name": "sample_b"
+      }
+    ]
+  },
+  {
+    "name": "advertiser_id-23",
+    "snapshot": {
+      "source": "workbench_current_plans",
+      "advertiser_id": "100003",
+      "captured_at": 2000000000.0,
+      "complete": true,
+      "scope_verified": true,
+      "lookup": "product_filter",
+      "filter_product_ids": [
+        "100002"
+      ],
+      "plans": [],
+      "total": 0,
+      "read_count": 0,
+      "warnings": []
+    },
+    "owner": "100001",
+    "products": [
+      "100002"
+    ],
+    "handles": [
+      "sample_a"
+    ],
+    "separate": false,
+    "final": true,
+    "universe": [
+      {
+        "id": "sample_a",
+        "name": "sample_a"
+      },
+      {
+        "id": "sample_b",
+        "name": "sample_b"
+      }
+    ]
+  },
+  {
+    "name": "complete-24",
+    "snapshot": {
+      "source": "workbench_current_plans",
+      "advertiser_id": "100001",
+      "captured_at": 2000000000.0,
+      "complete": false,
+      "scope_verified": true,
+      "lookup": "product_filter",
+      "filter_product_ids": [
+        "100002"
+      ],
+      "plans": [],
+      "total": 0,
+      "read_count": 0,
+      "warnings": []
+    },
+    "owner": "100001",
+    "products": [
+      "100002"
+    ],
+    "handles": [
+      "sample_a"
+    ],
+    "separate": false,
+    "final": true,
+    "universe": [
+      {
+        "id": "sample_a",
+        "name": "sample_a"
+      },
+      {
+        "id": "sample_b",
+        "name": "sample_b"
+      }
+    ]
+  },
+  {
+    "name": "scope_verified-25",
+    "snapshot": {
+      "source": "workbench_current_plans",
+      "advertiser_id": "100001",
+      "captured_at": 2000000000.0,
+      "complete": true,
+      "scope_verified": false,
+      "lookup": "product_filter",
+      "filter_product_ids": [
+        "100002"
+      ],
+      "plans": [],
+      "total": 0,
+      "read_count": 0,
+      "warnings": []
+    },
+    "owner": "100001",
+    "products": [
+      "100002"
+    ],
+    "handles": [
+      "sample_a"
+    ],
+    "separate": false,
+    "final": true,
+    "universe": [
+      {
+        "id": "sample_a",
+        "name": "sample_a"
+      },
+      {
+        "id": "sample_b",
+        "name": "sample_b"
+      }
+    ]
+  },
+  {
+    "name": "captured_at-26",
+    "snapshot": {
+      "source": "workbench_current_plans",
+      "advertiser_id": "100001",
+      "captured_at": 1999999940.0,
+      "complete": true,
+      "scope_verified": true,
+      "lookup": "product_filter",
+      "filter_product_ids": [
+        "100002"
+      ],
+      "plans": [],
+      "total": 0,
+      "read_count": 0,
+      "warnings": []
+    },
+    "owner": "100001",
+    "products": [
+      "100002"
+    ],
+    "handles": [
+      "sample_a"
+    ],
+    "separate": false,
+    "final": true,
+    "universe": [
+      {
+        "id": "sample_a",
+        "name": "sample_a"
+      },
+      {
+        "id": "sample_b",
+        "name": "sample_b"
+      }
+    ]
+  },
+  {
+    "name": "captured_at-27",
+    "snapshot": {
+      "source": "workbench_current_plans",
+      "advertiser_id": "100001",
+      "captured_at": 1999999939.999,
+      "complete": true,
+      "scope_verified": true,
+      "lookup": "product_filter",
+      "filter_product_ids": [
+        "100002"
+      ],
+      "plans": [],
+      "total": 0,
+      "read_count": 0,
+      "warnings": []
+    },
+    "owner": "100001",
+    "products": [
+      "100002"
+    ],
+    "handles": [
+      "sample_a"
+    ],
+    "separate": false,
+    "final": true,
+    "universe": [
+      {
+        "id": "sample_a",
+        "name": "sample_a"
+      },
+      {
+        "id": "sample_b",
+        "name": "sample_b"
+      }
+    ]
+  },
+  {
+    "name": "captured_at-28",
+    "snapshot": {
+      "source": "workbench_current_plans",
+      "advertiser_id": "100001",
+      "captured_at": 2000000001.0,
+      "complete": true,
+      "scope_verified": true,
+      "lookup": "product_filter",
+      "filter_product_ids": [
+        "100002"
+      ],
+      "plans": [],
+      "total": 0,
+      "read_count": 0,
+      "warnings": []
+    },
+    "owner": "100001",
+    "products": [
+      "100002"
+    ],
+    "handles": [
+      "sample_a"
+    ],
+    "separate": false,
+    "final": true,
+    "universe": [
+      {
+        "id": "sample_a",
+        "name": "sample_a"
+      },
+      {
+        "id": "sample_b",
+        "name": "sample_b"
+      }
+    ]
+  },
+  {
+    "name": "lookup-29",
+    "snapshot": {
+      "source": "workbench_current_plans",
+      "advertiser_id": "100001",
+      "captured_at": 2000000000.0,
+      "complete": true,
+      "scope_verified": true,
+      "lookup": "plan_index",
+      "filter_product_ids": [
+        "100002"
+      ],
+      "plans": [],
+      "total": 0,
+      "read_count": 0,
+      "warnings": []
+    },
+    "owner": "100001",
+    "products": [
+      "100002"
+    ],
+    "handles": [
+      "sample_a"
+    ],
+    "separate": false,
+    "final": true,
+    "universe": [
+      {
+        "id": "sample_a",
+        "name": "sample_a"
+      },
+      {
+        "id": "sample_b",
+        "name": "sample_b"
+      }
+    ]
+  },
+  {
+    "name": "filter_product_ids-30",
+    "snapshot": {
+      "source": "workbench_current_plans",
+      "advertiser_id": "100001",
+      "captured_at": 2000000000.0,
+      "complete": true,
+      "scope_verified": true,
+      "lookup": "product_filter",
+      "filter_product_ids": [
+        "100003"
+      ],
+      "plans": [],
+      "total": 0,
+      "read_count": 0,
+      "warnings": []
+    },
+    "owner": "100001",
+    "products": [
+      "100002"
+    ],
+    "handles": [
+      "sample_a"
+    ],
+    "separate": false,
+    "final": true,
+    "universe": [
+      {
+        "id": "sample_a",
+        "name": "sample_a"
+      },
+      {
+        "id": "sample_b",
+        "name": "sample_b"
+      }
+    ]
+  },
+  {
+    "name": "total-31",
+    "snapshot": {
+      "source": "workbench_current_plans",
+      "advertiser_id": "100001",
+      "captured_at": 2000000000.0,
+      "complete": true,
+      "scope_verified": true,
+      "lookup": "product_filter",
+      "filter_product_ids": [
+        "100002"
+      ],
+      "plans": [],
+      "total": 1,
+      "read_count": 0,
+      "warnings": []
+    },
+    "owner": "100001",
+    "products": [
+      "100002"
+    ],
+    "handles": [
+      "sample_a"
+    ],
+    "separate": false,
+    "final": true,
+    "universe": [
+      {
+        "id": "sample_a",
+        "name": "sample_a"
+      },
+      {
+        "id": "sample_b",
+        "name": "sample_b"
+      }
+    ]
+  },
+  {
+    "name": "read_count-32",
+    "snapshot": {
+      "source": "workbench_current_plans",
+      "advertiser_id": "100001",
+      "captured_at": 2000000000.0,
+      "complete": true,
+      "scope_verified": true,
+      "lookup": "product_filter",
+      "filter_product_ids": [
+        "100002"
+      ],
+      "plans": [],
+      "total": 0,
+      "read_count": 1,
+      "warnings": []
+    },
+    "owner": "100001",
+    "products": [
+      "100002"
+    ],
+    "handles": [
+      "sample_a"
+    ],
+    "separate": false,
+    "final": true,
+    "universe": [
+      {
+        "id": "sample_a",
+        "name": "sample_a"
+      },
+      {
+        "id": "sample_b",
+        "name": "sample_b"
+      }
+    ]
+  },
+  {
+    "name": "exact_search_error-33",
+    "snapshot": {
+      "source": "workbench_current_plans",
+      "advertiser_id": "100001",
+      "captured_at": 2000000000.0,
+      "complete": true,
+      "scope_verified": true,
+      "lookup": "product_filter",
+      "filter_product_ids": [
+        "100002"
+      ],
+      "plans": [],
+      "total": 0,
+      "read_count": 0,
+      "warnings": [],
+      "exact_search_error": "合成结果不完整。"
+    },
+    "owner": "100001",
+    "products": [
+      "100002"
+    ],
+    "handles": [
+      "sample_a"
+    ],
+    "separate": false,
+    "final": true,
+    "universe": [
+      {
+        "id": "sample_a",
+        "name": "sample_a"
+      },
+      {
+        "id": "sample_b",
+        "name": "sample_b"
+      }
+    ]
+  },
+  {
+    "name": "existing-sample_a-False-True",
+    "snapshot": {
+      "source": "workbench_current_plans",
+      "advertiser_id": "100001",
+      "captured_at": 2000000000.0,
+      "plans": [
+        {
+          "plan_id": "200001",
+          "advertiser_id": "100001",
+          "status": "active",
+          "products": [
+            "100002"
+          ],
+          "accounts": [
+            {
+              "handle": "sample_a"
+            }
+          ],
+          "relations": [
+            {
+              "product_id": "100002",
+              "account": {
+                "handle": "sample_a"
+              }
+            }
+          ],
+          "products_complete": true,
+          "accounts_complete": true,
+          "relations_complete": true
+        }
+      ],
+      "complete": true,
+      "scope_verified": true,
+      "lookup": "product_filter",
+      "total": 1,
+      "read_count": 1,
+      "scope": "合成全部",
+      "warnings": [],
+      "filter_product_ids": [
+        "100002"
+      ]
+    },
+    "owner": "100001",
+    "products": [
+      "100002"
+    ],
+    "handles": [
+      "sample_a"
+    ],
+    "separate": false,
+    "final": true,
+    "universe": [
+      {
+        "id": "sample_a",
+        "name": "sample_a"
+      },
+      {
+        "id": "sample_b",
+        "name": "sample_b"
+      }
+    ]
+  },
+  {
+    "name": "existing-sample_a-True-True",
+    "snapshot": {
+      "source": "workbench_current_plans",
+      "advertiser_id": "100001",
+      "captured_at": 2000000000.0,
+      "plans": [
+        {
+          "plan_id": "200001",
+          "advertiser_id": "100001",
+          "status": "active",
+          "products": [
+            "100002"
+          ],
+          "accounts": [
+            {
+              "handle": "sample_a"
+            }
+          ],
+          "relations": [
+            {
+              "product_id": "100002",
+              "account": {
+                "handle": "sample_a"
+              }
+            }
+          ],
+          "products_complete": true,
+          "accounts_complete": true,
+          "relations_complete": true
+        }
+      ],
+      "complete": true,
+      "scope_verified": true,
+      "lookup": "product_filter",
+      "total": 1,
+      "read_count": 1,
+      "scope": "合成全部",
+      "warnings": [],
+      "filter_product_ids": [
+        "100002"
+      ]
+    },
+    "owner": "100001",
+    "products": [
+      "100002"
+    ],
+    "handles": [
+      "sample_a"
+    ],
+    "separate": true,
+    "final": true,
+    "universe": [
+      {
+        "id": "sample_a",
+        "name": "sample_a"
+      },
+      {
+        "id": "sample_b",
+        "name": "sample_b"
+      }
+    ]
+  },
+  {
+    "name": "existing-sample_b-False-True",
+    "snapshot": {
+      "source": "workbench_current_plans",
+      "advertiser_id": "100001",
+      "captured_at": 2000000000.0,
+      "plans": [
+        {
+          "plan_id": "200001",
+          "advertiser_id": "100001",
+          "status": "active",
+          "products": [
+            "100002"
+          ],
+          "accounts": [
+            {
+              "handle": "sample_b"
+            }
+          ],
+          "relations": [
+            {
+              "product_id": "100002",
+              "account": {
+                "handle": "sample_b"
+              }
+            }
+          ],
+          "products_complete": true,
+          "accounts_complete": true,
+          "relations_complete": true
+        }
+      ],
+      "complete": true,
+      "scope_verified": true,
+      "lookup": "product_filter",
+      "total": 1,
+      "read_count": 1,
+      "scope": "合成全部",
+      "warnings": [],
+      "filter_product_ids": [
+        "100002"
+      ]
+    },
+    "owner": "100001",
+    "products": [
+      "100002"
+    ],
+    "handles": [
+      "sample_a"
+    ],
+    "separate": false,
+    "final": true,
+    "universe": [
+      {
+        "id": "sample_a",
+        "name": "sample_a"
+      },
+      {
+        "id": "sample_b",
+        "name": "sample_b"
+      }
+    ]
+  },
+  {
+    "name": "existing-sample_b-True-True",
+    "snapshot": {
+      "source": "workbench_current_plans",
+      "advertiser_id": "100001",
+      "captured_at": 2000000000.0,
+      "plans": [
+        {
+          "plan_id": "200001",
+          "advertiser_id": "100001",
+          "status": "active",
+          "products": [
+            "100002"
+          ],
+          "accounts": [
+            {
+              "handle": "sample_b"
+            }
+          ],
+          "relations": [
+            {
+              "product_id": "100002",
+              "account": {
+                "handle": "sample_b"
+              }
+            }
+          ],
+          "products_complete": true,
+          "accounts_complete": true,
+          "relations_complete": true
+        }
+      ],
+      "complete": true,
+      "scope_verified": true,
+      "lookup": "product_filter",
+      "total": 1,
+      "read_count": 1,
+      "scope": "合成全部",
+      "warnings": [],
+      "filter_product_ids": [
+        "100002"
+      ]
+    },
+    "owner": "100001",
+    "products": [
+      "100002"
+    ],
+    "handles": [
+      "sample_a"
+    ],
+    "separate": true,
+    "final": true,
+    "universe": [
+      {
+        "id": "sample_a",
+        "name": "sample_a"
+      },
+      {
+        "id": "sample_b",
+        "name": "sample_b"
+      }
+    ]
+  },
+  {
+    "name": "error-ordinary-True",
+    "snapshot": {
+      "source": "workbench_current_plans",
+      "advertiser_id": "100001",
+      "captured_at": 2000000000.0,
+      "complete": true,
+      "scope_verified": true,
+      "lookup": "product_filter",
+      "filter_product_ids": [
+        "100002"
+      ],
+      "plans": [],
+      "total": 0,
+      "read_count": 0,
+      "warnings": []
+    },
+    "owner": "100001",
+    "products": [
+      "100002"
+    ],
+    "handles": [
+      "sample_a"
+    ],
+    "separate": false,
+    "final": true,
+    "error": "ordinary",
+    "universe": [
+      {
+        "id": "sample_a",
+        "name": "sample_a"
+      },
+      {
+        "id": "sample_b",
+        "name": "sample_b"
+      }
+    ]
+  },
+  {
+    "name": "error-unavailable-True",
+    "snapshot": {
+      "source": "workbench_current_plans",
+      "advertiser_id": "100001",
+      "captured_at": 2000000000.0,
+      "complete": true,
+      "scope_verified": true,
+      "lookup": "product_filter",
+      "filter_product_ids": [
+        "100002"
+      ],
+      "plans": [],
+      "total": 0,
+      "read_count": 0,
+      "warnings": []
+    },
+    "owner": "100001",
+    "products": [
+      "100002"
+    ],
+    "handles": [
+      "sample_a"
+    ],
+    "separate": false,
+    "final": true,
+    "error": "unavailable",
+    "universe": [
+      {
+        "id": "sample_a",
+        "name": "sample_a"
+      },
+      {
+        "id": "sample_b",
+        "name": "sample_b"
+      }
+    ]
+  },
+  {
+    "name": "error-unverified-True",
+    "snapshot": {
+      "source": "workbench_current_plans",
+      "advertiser_id": "100001",
+      "captured_at": 2000000000.0,
+      "complete": true,
+      "scope_verified": true,
+      "lookup": "product_filter",
+      "filter_product_ids": [
+        "100002"
+      ],
+      "plans": [],
+      "total": 0,
+      "read_count": 0,
+      "warnings": []
+    },
+    "owner": "100001",
+    "products": [
+      "100002"
+    ],
+    "handles": [
+      "sample_a"
+    ],
+    "separate": false,
+    "final": true,
+    "error": "unverified",
+    "universe": [
+      {
+        "id": "sample_a",
+        "name": "sample_a"
+      },
+      {
+        "id": "sample_b",
+        "name": "sample_b"
+      }
+    ]
+  },
+  {
+    "name": "error-incomplete-True",
+    "snapshot": {
+      "source": "workbench_current_plans",
+      "advertiser_id": "100001",
+      "captured_at": 2000000000.0,
+      "complete": true,
+      "scope_verified": true,
+      "lookup": "product_filter",
+      "filter_product_ids": [
+        "100002"
+      ],
+      "plans": [],
+      "total": 0,
+      "read_count": 0,
+      "warnings": []
+    },
+    "owner": "100001",
+    "products": [
+      "100002"
+    ],
+    "handles": [
+      "sample_a"
+    ],
+    "separate": false,
+    "final": true,
+    "error": "incomplete",
+    "universe": [
+      {
+        "id": "sample_a",
+        "name": "sample_a"
+      },
+      {
+        "id": "sample_b",
+        "name": "sample_b"
+      }
+    ]
+  },
+  {
+    "name": "error-incomplete-other-owner-True",
+    "snapshot": {
+      "source": "workbench_current_plans",
+      "advertiser_id": "100001",
+      "captured_at": 2000000000.0,
+      "complete": true,
+      "scope_verified": true,
+      "lookup": "product_filter",
+      "filter_product_ids": [
+        "100002"
+      ],
+      "plans": [],
+      "total": 0,
+      "read_count": 0,
+      "warnings": []
+    },
+    "owner": "100001",
+    "products": [
+      "100002"
+    ],
+    "handles": [
+      "sample_a"
+    ],
+    "separate": false,
+    "final": true,
+    "error": "incomplete-other-owner",
+    "universe": [
+      {
+        "id": "sample_a",
+        "name": "sample_a"
+      },
+      {
+        "id": "sample_b",
+        "name": "sample_b"
+      }
+    ]
+  },
+  {
+    "name": "error-session-True",
+    "snapshot": {
+      "source": "workbench_current_plans",
+      "advertiser_id": "100001",
+      "captured_at": 2000000000.0,
+      "complete": true,
+      "scope_verified": true,
+      "lookup": "product_filter",
+      "filter_product_ids": [
+        "100002"
+      ],
+      "plans": [],
+      "total": 0,
+      "read_count": 0,
+      "warnings": []
+    },
+    "owner": "100001",
+    "products": [
+      "100002"
+    ],
+    "handles": [
+      "sample_a"
+    ],
+    "separate": false,
+    "final": true,
+    "error": "session",
+    "universe": [
+      {
+        "id": "sample_a",
+        "name": "sample_a"
+      },
+      {
+        "id": "sample_b",
+        "name": "sample_b"
+      }
+    ]
+  }
+]

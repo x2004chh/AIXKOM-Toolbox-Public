@@ -1,0 +1,60 @@
+[package]
+name = "aixkom-toolbox-rustdev"
+version = "1.12.0-dev.0"
+edition.workspace = true
+rust-version.workspace = true
+
+[features]
+test-doubles = ["aixkom-grade/test-doubles", "tauri-plugin-aixkom-assets/test-doubles", "aixkom-qianchuan-http/test-doubles", "aixkom-dedicated-session/test-doubles"]
+# L11a: delivery tier. Embeds packaging/rust/release-pins.json (compile error if incomplete)
+# and makes the four LiveClip self-test groups release-enforced. Enabled only by archive.py.
+release-bundle = ["aixkom-self-test/release-pins"]
+
+[build-dependencies]
+tauri-build = "2"
+
+[dependencies]
+live-source = { path = "../crates/live-source" }
+liveclip-capture = { path = "../crates/liveclip-capture" }
+liveclip-export = { path = "../crates/liveclip-export" }
+liveclip-legacy = { path = "../crates/liveclip-legacy" }
+liveclip-rules = { path = "../crates/liveclip-rules" }
+liveclip-service = { path = "../crates/liveclip-service" }
+media-process = { path = "../crates/media-process" }
+aixkom-dedicated-session = { path = "../crates/dedicated-session" }
+aixkom-upgrade-import = { path = "../crates/upgrade-import" }
+aixkom-qianchuan-library = { path = "../crates/qianchuan-library" }
+aixkom-uid = { path = "../crates/uid" }
+aixkom-doudian = { path = "../crates/doudian" }
+aixkom-qianchuan-http = { path = "../crates/qianchuan-http" }
+qianchuan-domain = { path = "../crates/qianchuan-domain" }
+aixkom-store = { path = "../crates/store" }
+aixkom-self-test = { path = "../crates/self-test" }
+aixkom-watermark = { path = "../crates/watermark" }
+aixkom-watermark-core = { path = "../crates/watermark-core" }
+reqwest = { version = "=0.12.28", default-features = false, features = ["blocking", "rustls-tls"] }
+base64 = "0.22"
+chrono = "0.4"
+image = { version = "0.25.9", default-features = false, features = ["png"] }
+rfd = { version = "0.16", default-features = false }
+sha2 = "0.10"
+tempfile = "3"
+regex = "=1.13.2"
+aixkom-compression = { path = "../crates/compression" }
+aixkom-grade = { path = "../crates/grade" }
+aixkom-assets = { path = "../crates/assets" }
+tauri-plugin-aixkom-assets = { path = "../crates/desktop-integrations" }
+uuid = { version = "1", features = ["v4"] }
+aixkom-contracts = { path = "../crates/contracts" }
+serde.workspace = true
+serde_json = { workspace = true, features = ["preserve_order", "float_roundtrip", "raw_value"] }
+tauri = { version = "2", features = ["custom-protocol"] }
+tauri-plugin-single-instance = "2"
+windows-sys = { version = "0.61", features = ["Win32_System_Com", "Win32_UI_Shell", "Win32_Security_Authorization", "Win32_Security_Cryptography", "Win32_Storage_FileSystem", "Win32_System_Threading", "Win32_Graphics_Gdi", "Win32_UI_HiDpi", "Win32_UI_WindowsAndMessaging", "Win32_Foundation", "Win32_System_Console"] }
+
+[dev-dependencies]
+live-source = { path = "../crates/live-source", features = ["loopback-fixture"] }
+tauri = { version = "2", default-features = false, features = ["test"] }
+
+[lints]
+workspace = true

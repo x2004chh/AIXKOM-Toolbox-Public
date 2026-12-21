@@ -1,0 +1,5188 @@
+[
+  {
+    "case": {
+      "name": "casefold-sharp-s",
+      "action": "accounts",
+      "product": "100001",
+      "fixture": {
+        "evidence": {
+          "qianchuan": {
+            "business": true,
+            "accounts": [
+              "100001"
+            ]
+          }
+        },
+        "ops": {
+          "accounts:state": [
+            {
+              "hasMain": true,
+              "empty": true,
+              "products": true,
+              "accounts": true,
+              "onlyOne": true
+            }
+          ],
+          "accounts:opening": [
+            {
+              "kind": "ready"
+            }
+          ],
+          "accounts:prepareMode": [
+            "ready"
+          ],
+          "accounts:baseline": [
+            {}
+          ],
+          "accounts:setProduct": [
+            true
+          ],
+          "accounts:submitSearch": [
+            true
+          ],
+          "accounts:result": [
+            {
+              "kind": "match",
+              "selected": 0,
+              "checked": false
+            }
+          ],
+          "accounts:selectProduct": [
+            true
+          ],
+          "accounts:candidate": [
+            {
+              "checked": true,
+              "selected": 1
+            }
+          ],
+          "accounts:next": [
+            true
+          ],
+          "accounts:read": [
+            {
+              "records": [
+                {
+                  "id": "ß",
+                  "name": "合成号0",
+                  "eligible": true,
+                  "mall": true,
+                  "selected": false
+                }
+              ],
+              "total": 1,
+              "selected": 0,
+              "filtered": false,
+              "empty": false,
+              "next": false,
+              "page": 1
+            }
+          ]
+        }
+      }
+    },
+    "expected": {
+      "reply": {
+        "ok": true,
+        "data": {
+          "product_id": "100001",
+          "account_id": "100001",
+          "accounts": [
+            {
+              "id": "ß",
+              "name": "合成号0",
+              "eligible": true,
+              "mall": true,
+              "selected": false
+            }
+          ],
+          "accounts_complete": true,
+          "roster_complete": true,
+          "selection_complete": true,
+          "message": "已读完本商品的候选抖音号名单。"
+        }
+      },
+      "calls": [
+        [
+          "navigate",
+          "worker",
+          "https://qianchuan.jinritemai.com/create-ad/overall-product?aavid=100001"
+        ],
+        [
+          "url",
+          "worker",
+          null
+        ],
+        [
+          "url",
+          "worker",
+          null
+        ],
+        [
+          "url",
+          "worker",
+          null
+        ],
+        [
+          "url",
+          "worker",
+          null
+        ],
+        [
+          "evaluate",
+          "worker",
+          "qianchuan"
+        ],
+        [
+          "url",
+          "worker",
+          null
+        ],
+        [
+          "url",
+          "worker",
+          null
+        ],
+        [
+          "evaluate",
+          "worker",
+          {
+            "op": "state",
+            "product": "100001",
+            "search_key": "6222e8b3fbb445d7b02f77e10b53872b",
+            "account": "100001",
+            "origin": "https://qianchuan.jinritemai.com",
+            "route": "/create-ad/overall-product"
+          }
+        ],
+        [
+          "url",
+          "worker",
+          null
+        ],
+        [
+          "evaluate",
+          "worker",
+          {
+            "op": "opening",
+            "product": "100001",
+            "search_key": "6222e8b3fbb445d7b02f77e10b53872b",
+            "account": "100001",
+            "origin": "https://qianchuan.jinritemai.com",
+            "route": "/create-ad/overall-product"
+          }
+        ],
+        [
+          "url",
+          "worker",
+          null
+        ],
+        [
+          "evaluate",
+          "worker",
+          {
+            "op": "prepareMode",
+            "product": "100001",
+            "search_key": "6222e8b3fbb445d7b02f77e10b53872b",
+            "account": "100001",
+            "origin": "https://qianchuan.jinritemai.com",
+            "route": "/create-ad/overall-product"
+          }
+        ],
+        [
+          "url",
+          "worker",
+          null
+        ],
+        [
+          "evaluate",
+          "worker",
+          {
+            "op": "baseline",
+            "product": "100001",
+            "search_key": "6222e8b3fbb445d7b02f77e10b53872b",
+            "account": "100001",
+            "origin": "https://qianchuan.jinritemai.com",
+            "route": "/create-ad/overall-product"
+          }
+        ],
+        [
+          "url",
+          "worker",
+          null
+        ],
+        [
+          "evaluate",
+          "worker",
+          {
+            "op": "setProduct",
+            "product": "100001",
+            "search_key": "6222e8b3fbb445d7b02f77e10b53872b",
+            "account": "100001",
+            "origin": "https://qianchuan.jinritemai.com",
+            "route": "/create-ad/overall-product"
+          }
+        ],
+        [
+          "url",
+          "worker",
+          null
+        ],
+        [
+          "evaluate",
+          "worker",
+          {
+            "op": "submitSearch",
+            "product": "100001",
+            "search_key": "6222e8b3fbb445d7b02f77e10b53872b",
+            "account": "100001",
+            "origin": "https://qianchuan.jinritemai.com",
+            "route": "/create-ad/overall-product"
+          }
+        ],
+        [
+          "url",
+          "worker",
+          null
+        ],
+        [
+          "evaluate",
+          "worker",
+          {
+            "op": "result",
+            "product": "100001",
+            "search_key": "6222e8b3fbb445d7b02f77e10b53872b",
+            "account": "100001",
+            "origin": "https://qianchuan.jinritemai.com",
+            "route": "/create-ad/overall-product"
+          }
+        ],
+        [
+          "url",
+          "worker",
+          null
+        ],
+        [
+          "evaluate",
+          "worker",
+          {
+            "op": "result",
+            "product": "100001",
+            "search_key": "6222e8b3fbb445d7b02f77e10b53872b",
+            "account": "100001",
+            "origin": "https://qianchuan.jinritemai.com",
+            "route": "/create-ad/overall-product"
+          }
+        ],
+        [
+          "url",
+          "worker",
+          null
+        ],
+        [
+          "evaluate",
+          "worker",
+          {
+            "op": "selectProduct",
+            "product": "100001",
+            "search_key": "6222e8b3fbb445d7b02f77e10b53872b",
+            "account": "100001",
+            "origin": "https://qianchuan.jinritemai.com",
+            "route": "/create-ad/overall-product"
+          }
+        ],
+        [
+          "url",
+          "worker",
+          null
+        ],
+        [
+          "evaluate",
+          "worker",
+          {
+            "op": "candidate",
+            "product": "100001",
+            "search_key": "6222e8b3fbb445d7b02f77e10b53872b",
+            "account": "100001",
+            "origin": "https://qianchuan.jinritemai.com",
+            "route": "/create-ad/overall-product"
+          }
+        ],
+        [
+          "url",
+          "worker",
+          null
+        ],
+        [
+          "evaluate",
+          "worker",
+          {
+            "op": "next",
+            "product": "100001",
+            "search_key": "6222e8b3fbb445d7b02f77e10b53872b",
+            "account": "100001",
+            "origin": "https://qianchuan.jinritemai.com",
+            "route": "/create-ad/overall-product"
+          }
+        ],
+        [
+          "url",
+          "worker",
+          null
+        ],
+        [
+          "evaluate",
+          "worker",
+          {
+            "op": "state",
+            "product": "100001",
+            "search_key": "6222e8b3fbb445d7b02f77e10b53872b",
+            "account": "100001",
+            "origin": "https://qianchuan.jinritemai.com",
+            "route": "/create-ad/overall-product"
+          }
+        ],
+        [
+          "url",
+          "worker",
+          null
+        ],
+        [
+          "evaluate",
+          "worker",
+          {
+            "op": "state",
+            "product": "100001",
+            "search_key": "6222e8b3fbb445d7b02f77e10b53872b",
+            "account": "100001",
+            "origin": "https://qianchuan.jinritemai.com",
+            "route": "/create-ad/overall-product"
+          }
+        ],
+        [
+          "url",
+          "worker",
+          null
+        ],
+        [
+          "evaluate",
+          "worker",
+          {
+            "op": "read",
+            "product": "100001",
+            "search_key": "6222e8b3fbb445d7b02f77e10b53872b",
+            "account": "100001",
+            "origin": "https://qianchuan.jinritemai.com",
+            "route": "/create-ad/overall-product"
+          }
+        ],
+        [
+          "url",
+          "worker",
+          null
+        ],
+        [
+          "navigate",
+          "worker",
+          "about:blank"
+        ],
+        [
+          "close"
+        ]
+      ]
+    }
+  },
+  {
+    "case": {
+      "name": "casefold-capital-sharp-s",
+      "action": "accounts",
+      "product": "100001",
+      "fixture": {
+        "evidence": {
+          "qianchuan": {
+            "business": true,
+            "accounts": [
+              "100001"
+            ]
+          }
+        },
+        "ops": {
+          "accounts:state": [
+            {
+              "hasMain": true,
+              "empty": true,
+              "products": true,
+              "accounts": true,
+              "onlyOne": true
+            }
+          ],
+          "accounts:opening": [
+            {
+              "kind": "ready"
+            }
+          ],
+          "accounts:prepareMode": [
+            "ready"
+          ],
+          "accounts:baseline": [
+            {}
+          ],
+          "accounts:setProduct": [
+            true
+          ],
+          "accounts:submitSearch": [
+            true
+          ],
+          "accounts:result": [
+            {
+              "kind": "match",
+              "selected": 0,
+              "checked": false
+            }
+          ],
+          "accounts:selectProduct": [
+            true
+          ],
+          "accounts:candidate": [
+            {
+              "checked": true,
+              "selected": 1
+            }
+          ],
+          "accounts:next": [
+            true
+          ],
+          "accounts:read": [
+            {
+              "records": [
+                {
+                  "id": "ẞ",
+                  "name": "合成号0",
+                  "eligible": true,
+                  "mall": true,
+                  "selected": false
+                }
+              ],
+              "total": 1,
+              "selected": 0,
+              "filtered": false,
+              "empty": false,
+              "next": false,
+              "page": 1
+            }
+          ]
+        }
+      }
+    },
+    "expected": {
+      "reply": {
+        "ok": true,
+        "data": {
+          "product_id": "100001",
+          "account_id": "100001",
+          "accounts": [
+            {
+              "id": "ẞ",
+              "name": "合成号0",
+              "eligible": true,
+              "mall": true,
+              "selected": false
+            }
+          ],
+          "accounts_complete": true,
+          "roster_complete": true,
+          "selection_complete": true,
+          "message": "已读完本商品的候选抖音号名单。"
+        }
+      },
+      "calls": [
+        [
+          "navigate",
+          "worker",
+          "https://qianchuan.jinritemai.com/create-ad/overall-product?aavid=100001"
+        ],
+        [
+          "url",
+          "worker",
+          null
+        ],
+        [
+          "url",
+          "worker",
+          null
+        ],
+        [
+          "url",
+          "worker",
+          null
+        ],
+        [
+          "url",
+          "worker",
+          null
+        ],
+        [
+          "evaluate",
+          "worker",
+          "qianchuan"
+        ],
+        [
+          "url",
+          "worker",
+          null
+        ],
+        [
+          "url",
+          "worker",
+          null
+        ],
+        [
+          "evaluate",
+          "worker",
+          {
+            "op": "state",
+            "product": "100001",
+            "search_key": "22ad0b70d081449fb31342ab4929f269",
+            "account": "100001",
+            "origin": "https://qianchuan.jinritemai.com",
+            "route": "/create-ad/overall-product"
+          }
+        ],
+        [
+          "url",
+          "worker",
+          null
+        ],
+        [
+          "evaluate",
+          "worker",
+          {
+            "op": "opening",
+            "product": "100001",
+            "search_key": "22ad0b70d081449fb31342ab4929f269",
+            "account": "100001",
+            "origin": "https://qianchuan.jinritemai.com",
+            "route": "/create-ad/overall-product"
+          }
+        ],
+        [
+          "url",
+          "worker",
+          null
+        ],
+        [
+          "evaluate",
+          "worker",
+          {
+            "op": "prepareMode",
+            "product": "100001",
+            "search_key": "22ad0b70d081449fb31342ab4929f269",
+            "account": "100001",
+            "origin": "https://qianchuan.jinritemai.com",
+            "route": "/create-ad/overall-product"
+          }
+        ],
+        [
+          "url",
+          "worker",
+          null
+        ],
+        [
+          "evaluate",
+          "worker",
+          {
+            "op": "baseline",
+            "product": "100001",
+            "search_key": "22ad0b70d081449fb31342ab4929f269",
+            "account": "100001",
+            "origin": "https://qianchuan.jinritemai.com",
+            "route": "/create-ad/overall-product"
+          }
+        ],
+        [
+          "url",
+          "worker",
+          null
+        ],
+        [
+          "evaluate",
+          "worker",
+          {
+            "op": "setProduct",
+            "product": "100001",
+            "search_key": "22ad0b70d081449fb31342ab4929f269",
+            "account": "100001",
+            "origin": "https://qianchuan.jinritemai.com",
+            "route": "/create-ad/overall-product"
+          }
+        ],
+        [
+          "url",
+          "worker",
+          null
+        ],
+        [
+          "evaluate",
+          "worker",
+          {
+            "op": "submitSearch",
+            "product": "100001",
+            "search_key": "22ad0b70d081449fb31342ab4929f269",
+            "account": "100001",
+            "origin": "https://qianchuan.jinritemai.com",
+            "route": "/create-ad/overall-product"
+          }
+        ],
+        [
+          "url",
+          "worker",
+          null
+        ],
+        [
+          "evaluate",
+          "worker",
+          {
+            "op": "result",
+            "product": "100001",
+            "search_key": "22ad0b70d081449fb31342ab4929f269",
+            "account": "100001",
+            "origin": "https://qianchuan.jinritemai.com",
+            "route": "/create-ad/overall-product"
+          }
+        ],
+        [
+          "url",
+          "worker",
+          null
+        ],
+        [
+          "evaluate",
+          "worker",
+          {
+            "op": "result",
+            "product": "100001",
+            "search_key": "22ad0b70d081449fb31342ab4929f269",
+            "account": "100001",
+            "origin": "https://qianchuan.jinritemai.com",
+            "route": "/create-ad/overall-product"
+          }
+        ],
+        [
+          "url",
+          "worker",
+          null
+        ],
+        [
+          "evaluate",
+          "worker",
+          {
+            "op": "selectProduct",
+            "product": "100001",
+            "search_key": "22ad0b70d081449fb31342ab4929f269",
+            "account": "100001",
+            "origin": "https://qianchuan.jinritemai.com",
+            "route": "/create-ad/overall-product"
+          }
+        ],
+        [
+          "url",
+          "worker",
+          null
+        ],
+        [
+          "evaluate",
+          "worker",
+          {
+            "op": "candidate",
+            "product": "100001",
+            "search_key": "22ad0b70d081449fb31342ab4929f269",
+            "account": "100001",
+            "origin": "https://qianchuan.jinritemai.com",
+            "route": "/create-ad/overall-product"
+          }
+        ],
+        [
+          "url",
+          "worker",
+          null
+        ],
+        [
+          "evaluate",
+          "worker",
+          {
+            "op": "next",
+            "product": "100001",
+            "search_key": "22ad0b70d081449fb31342ab4929f269",
+            "account": "100001",
+            "origin": "https://qianchuan.jinritemai.com",
+            "route": "/create-ad/overall-product"
+          }
+        ],
+        [
+          "url",
+          "worker",
+          null
+        ],
+        [
+          "evaluate",
+          "worker",
+          {
+            "op": "state",
+            "product": "100001",
+            "search_key": "22ad0b70d081449fb31342ab4929f269",
+            "account": "100001",
+            "origin": "https://qianchuan.jinritemai.com",
+            "route": "/create-ad/overall-product"
+          }
+        ],
+        [
+          "url",
+          "worker",
+          null
+        ],
+        [
+          "evaluate",
+          "worker",
+          {
+            "op": "state",
+            "product": "100001",
+            "search_key": "22ad0b70d081449fb31342ab4929f269",
+            "account": "100001",
+            "origin": "https://qianchuan.jinritemai.com",
+            "route": "/create-ad/overall-product"
+          }
+        ],
+        [
+          "url",
+          "worker",
+          null
+        ],
+        [
+          "evaluate",
+          "worker",
+          {
+            "op": "read",
+            "product": "100001",
+            "search_key": "22ad0b70d081449fb31342ab4929f269",
+            "account": "100001",
+            "origin": "https://qianchuan.jinritemai.com",
+            "route": "/create-ad/overall-product"
+          }
+        ],
+        [
+          "url",
+          "worker",
+          null
+        ],
+        [
+          "navigate",
+          "worker",
+          "about:blank"
+        ],
+        [
+          "close"
+        ]
+      ]
+    }
+  },
+  {
+    "case": {
+      "name": "casefold-sigma-upper",
+      "action": "accounts",
+      "product": "100001",
+      "fixture": {
+        "evidence": {
+          "qianchuan": {
+            "business": true,
+            "accounts": [
+              "100001"
+            ]
+          }
+        },
+        "ops": {
+          "accounts:state": [
+            {
+              "hasMain": true,
+              "empty": true,
+              "products": true,
+              "accounts": true,
+              "onlyOne": true
+            }
+          ],
+          "accounts:opening": [
+            {
+              "kind": "ready"
+            }
+          ],
+          "accounts:prepareMode": [
+            "ready"
+          ],
+          "accounts:baseline": [
+            {}
+          ],
+          "accounts:setProduct": [
+            true
+          ],
+          "accounts:submitSearch": [
+            true
+          ],
+          "accounts:result": [
+            {
+              "kind": "match",
+              "selected": 0,
+              "checked": false
+            }
+          ],
+          "accounts:selectProduct": [
+            true
+          ],
+          "accounts:candidate": [
+            {
+              "checked": true,
+              "selected": 1
+            }
+          ],
+          "accounts:next": [
+            true
+          ],
+          "accounts:read": [
+            {
+              "records": [
+                {
+                  "id": "Σ",
+                  "name": "合成号0",
+                  "eligible": true,
+                  "mall": true,
+                  "selected": false
+                }
+              ],
+              "total": 1,
+              "selected": 0,
+              "filtered": false,
+              "empty": false,
+              "next": false,
+              "page": 1
+            }
+          ]
+        }
+      }
+    },
+    "expected": {
+      "reply": {
+        "ok": true,
+        "data": {
+          "product_id": "100001",
+          "account_id": "100001",
+          "accounts": [
+            {
+              "id": "Σ",
+              "name": "合成号0",
+              "eligible": true,
+              "mall": true,
+              "selected": false
+            }
+          ],
+          "accounts_complete": true,
+          "roster_complete": true,
+          "selection_complete": true,
+          "message": "已读完本商品的候选抖音号名单。"
+        }
+      },
+      "calls": [
+        [
+          "navigate",
+          "worker",
+          "https://qianchuan.jinritemai.com/create-ad/overall-product?aavid=100001"
+        ],
+        [
+          "url",
+          "worker",
+          null
+        ],
+        [
+          "url",
+          "worker",
+          null
+        ],
+        [
+          "url",
+          "worker",
+          null
+        ],
+        [
+          "url",
+          "worker",
+          null
+        ],
+        [
+          "evaluate",
+          "worker",
+          "qianchuan"
+        ],
+        [
+          "url",
+          "worker",
+          null
+        ],
+        [
+          "url",
+          "worker",
+          null
+        ],
+        [
+          "evaluate",
+          "worker",
+          {
+            "op": "state",
+            "product": "100001",
+            "search_key": "d3ef1e1d81274590a1cc0b59de7d1a91",
+            "account": "100001",
+            "origin": "https://qianchuan.jinritemai.com",
+            "route": "/create-ad/overall-product"
+          }
+        ],
+        [
+          "url",
+          "worker",
+          null
+        ],
+        [
+          "evaluate",
+          "worker",
+          {
+            "op": "opening",
+            "product": "100001",
+            "search_key": "d3ef1e1d81274590a1cc0b59de7d1a91",
+            "account": "100001",
+            "origin": "https://qianchuan.jinritemai.com",
+            "route": "/create-ad/overall-product"
+          }
+        ],
+        [
+          "url",
+          "worker",
+          null
+        ],
+        [
+          "evaluate",
+          "worker",
+          {
+            "op": "prepareMode",
+            "product": "100001",
+            "search_key": "d3ef1e1d81274590a1cc0b59de7d1a91",
+            "account": "100001",
+            "origin": "https://qianchuan.jinritemai.com",
+            "route": "/create-ad/overall-product"
+          }
+        ],
+        [
+          "url",
+          "worker",
+          null
+        ],
+        [
+          "evaluate",
+          "worker",
+          {
+            "op": "baseline",
+            "product": "100001",
+            "search_key": "d3ef1e1d81274590a1cc0b59de7d1a91",
+            "account": "100001",
+            "origin": "https://qianchuan.jinritemai.com",
+            "route": "/create-ad/overall-product"
+          }
+        ],
+        [
+          "url",
+          "worker",
+          null
+        ],
+        [
+          "evaluate",
+          "worker",
+          {
+            "op": "setProduct",
+            "product": "100001",
+            "search_key": "d3ef1e1d81274590a1cc0b59de7d1a91",
+            "account": "100001",
+            "origin": "https://qianchuan.jinritemai.com",
+            "route": "/create-ad/overall-product"
+          }
+        ],
+        [
+          "url",
+          "worker",
+          null
+        ],
+        [
+          "evaluate",
+          "worker",
+          {
+            "op": "submitSearch",
+            "product": "100001",
+            "search_key": "d3ef1e1d81274590a1cc0b59de7d1a91",
+            "account": "100001",
+            "origin": "https://qianchuan.jinritemai.com",
+            "route": "/create-ad/overall-product"
+          }
+        ],
+        [
+          "url",
+          "worker",
+          null
+        ],
+        [
+          "evaluate",
+          "worker",
+          {
+            "op": "result",
+            "product": "100001",
+            "search_key": "d3ef1e1d81274590a1cc0b59de7d1a91",
+            "account": "100001",
+            "origin": "https://qianchuan.jinritemai.com",
+            "route": "/create-ad/overall-product"
+          }
+        ],
+        [
+          "url",
+          "worker",
+          null
+        ],
+        [
+          "evaluate",
+          "worker",
+          {
+            "op": "result",
+            "product": "100001",
+            "search_key": "d3ef1e1d81274590a1cc0b59de7d1a91",
+            "account": "100001",
+            "origin": "https://qianchuan.jinritemai.com",
+            "route": "/create-ad/overall-product"
+          }
+        ],
+        [
+          "url",
+          "worker",
+          null
+        ],
+        [
+          "evaluate",
+          "worker",
+          {
+            "op": "selectProduct",
+            "product": "100001",
+            "search_key": "d3ef1e1d81274590a1cc0b59de7d1a91",
+            "account": "100001",
+            "origin": "https://qianchuan.jinritemai.com",
+            "route": "/create-ad/overall-product"
+          }
+        ],
+        [
+          "url",
+          "worker",
+          null
+        ],
+        [
+          "evaluate",
+          "worker",
+          {
+            "op": "candidate",
+            "product": "100001",
+            "search_key": "d3ef1e1d81274590a1cc0b59de7d1a91",
+            "account": "100001",
+            "origin": "https://qianchuan.jinritemai.com",
+            "route": "/create-ad/overall-product"
+          }
+        ],
+        [
+          "url",
+          "worker",
+          null
+        ],
+        [
+          "evaluate",
+          "worker",
+          {
+            "op": "next",
+            "product": "100001",
+            "search_key": "d3ef1e1d81274590a1cc0b59de7d1a91",
+            "account": "100001",
+            "origin": "https://qianchuan.jinritemai.com",
+            "route": "/create-ad/overall-product"
+          }
+        ],
+        [
+          "url",
+          "worker",
+          null
+        ],
+        [
+          "evaluate",
+          "worker",
+          {
+            "op": "state",
+            "product": "100001",
+            "search_key": "d3ef1e1d81274590a1cc0b59de7d1a91",
+            "account": "100001",
+            "origin": "https://qianchuan.jinritemai.com",
+            "route": "/create-ad/overall-product"
+          }
+        ],
+        [
+          "url",
+          "worker",
+          null
+        ],
+        [
+          "evaluate",
+          "worker",
+          {
+            "op": "state",
+            "product": "100001",
+            "search_key": "d3ef1e1d81274590a1cc0b59de7d1a91",
+            "account": "100001",
+            "origin": "https://qianchuan.jinritemai.com",
+            "route": "/create-ad/overall-product"
+          }
+        ],
+        [
+          "url",
+          "worker",
+          null
+        ],
+        [
+          "evaluate",
+          "worker",
+          {
+            "op": "read",
+            "product": "100001",
+            "search_key": "d3ef1e1d81274590a1cc0b59de7d1a91",
+            "account": "100001",
+            "origin": "https://qianchuan.jinritemai.com",
+            "route": "/create-ad/overall-product"
+          }
+        ],
+        [
+          "url",
+          "worker",
+          null
+        ],
+        [
+          "navigate",
+          "worker",
+          "about:blank"
+        ],
+        [
+          "close"
+        ]
+      ]
+    }
+  },
+  {
+    "case": {
+      "name": "casefold-sigma-final",
+      "action": "accounts",
+      "product": "100001",
+      "fixture": {
+        "evidence": {
+          "qianchuan": {
+            "business": true,
+            "accounts": [
+              "100001"
+            ]
+          }
+        },
+        "ops": {
+          "accounts:state": [
+            {
+              "hasMain": true,
+              "empty": true,
+              "products": true,
+              "accounts": true,
+              "onlyOne": true
+            }
+          ],
+          "accounts:opening": [
+            {
+              "kind": "ready"
+            }
+          ],
+          "accounts:prepareMode": [
+            "ready"
+          ],
+          "accounts:baseline": [
+            {}
+          ],
+          "accounts:setProduct": [
+            true
+          ],
+          "accounts:submitSearch": [
+            true
+          ],
+          "accounts:result": [
+            {
+              "kind": "match",
+              "selected": 0,
+              "checked": false
+            }
+          ],
+          "accounts:selectProduct": [
+            true
+          ],
+          "accounts:candidate": [
+            {
+              "checked": true,
+              "selected": 1
+            }
+          ],
+          "accounts:next": [
+            true
+          ],
+          "accounts:read": [
+            {
+              "records": [
+                {
+                  "id": "ς",
+                  "name": "合成号0",
+                  "eligible": true,
+                  "mall": true,
+                  "selected": false
+                }
+              ],
+              "total": 1,
+              "selected": 0,
+              "filtered": false,
+              "empty": false,
+              "next": false,
+              "page": 1
+            }
+          ]
+        }
+      }
+    },
+    "expected": {
+      "reply": {
+        "ok": true,
+        "data": {
+          "product_id": "100001",
+          "account_id": "100001",
+          "accounts": [
+            {
+              "id": "ς",
+              "name": "合成号0",
+              "eligible": true,
+              "mall": true,
+              "selected": false
+            }
+          ],
+          "accounts_complete": true,
+          "roster_complete": true,
+          "selection_complete": true,
+          "message": "已读完本商品的候选抖音号名单。"
+        }
+      },
+      "calls": [
+        [
+          "navigate",
+          "worker",
+          "https://qianchuan.jinritemai.com/create-ad/overall-product?aavid=100001"
+        ],
+        [
+          "url",
+          "worker",
+          null
+        ],
+        [
+          "url",
+          "worker",
+          null
+        ],
+        [
+          "url",
+          "worker",
+          null
+        ],
+        [
+          "url",
+          "worker",
+          null
+        ],
+        [
+          "evaluate",
+          "worker",
+          "qianchuan"
+        ],
+        [
+          "url",
+          "worker",
+          null
+        ],
+        [
+          "url",
+          "worker",
+          null
+        ],
+        [
+          "evaluate",
+          "worker",
+          {
+            "op": "state",
+            "product": "100001",
+            "search_key": "cdaa700f1aa9498fbca60ecacd9a6a36",
+            "account": "100001",
+            "origin": "https://qianchuan.jinritemai.com",
+            "route": "/create-ad/overall-product"
+          }
+        ],
+        [
+          "url",
+          "worker",
+          null
+        ],
+        [
+          "evaluate",
+          "worker",
+          {
+            "op": "opening",
+            "product": "100001",
+            "search_key": "cdaa700f1aa9498fbca60ecacd9a6a36",
+            "account": "100001",
+            "origin": "https://qianchuan.jinritemai.com",
+            "route": "/create-ad/overall-product"
+          }
+        ],
+        [
+          "url",
+          "worker",
+          null
+        ],
+        [
+          "evaluate",
+          "worker",
+          {
+            "op": "prepareMode",
+            "product": "100001",
+            "search_key": "cdaa700f1aa9498fbca60ecacd9a6a36",
+            "account": "100001",
+            "origin": "https://qianchuan.jinritemai.com",
+            "route": "/create-ad/overall-product"
+          }
+        ],
+        [
+          "url",
+          "worker",
+          null
+        ],
+        [
+          "evaluate",
+          "worker",
+          {
+            "op": "baseline",
+            "product": "100001",
+            "search_key": "cdaa700f1aa9498fbca60ecacd9a6a36",
+            "account": "100001",
+            "origin": "https://qianchuan.jinritemai.com",
+            "route": "/create-ad/overall-product"
+          }
+        ],
+        [
+          "url",
+          "worker",
+          null
+        ],
+        [
+          "evaluate",
+          "worker",
+          {
+            "op": "setProduct",
+            "product": "100001",
+            "search_key": "cdaa700f1aa9498fbca60ecacd9a6a36",
+            "account": "100001",
+            "origin": "https://qianchuan.jinritemai.com",
+            "route": "/create-ad/overall-product"
+          }
+        ],
+        [
+          "url",
+          "worker",
+          null
+        ],
+        [
+          "evaluate",
+          "worker",
+          {
+            "op": "submitSearch",
+            "product": "100001",
+            "search_key": "cdaa700f1aa9498fbca60ecacd9a6a36",
+            "account": "100001",
+            "origin": "https://qianchuan.jinritemai.com",
+            "route": "/create-ad/overall-product"
+          }
+        ],
+        [
+          "url",
+          "worker",
+          null
+        ],
+        [
+          "evaluate",
+          "worker",
+          {
+            "op": "result",
+            "product": "100001",
+            "search_key": "cdaa700f1aa9498fbca60ecacd9a6a36",
+            "account": "100001",
+            "origin": "https://qianchuan.jinritemai.com",
+            "route": "/create-ad/overall-product"
+          }
+        ],
+        [
+          "url",
+          "worker",
+          null
+        ],
+        [
+          "evaluate",
+          "worker",
+          {
+            "op": "result",
+            "product": "100001",
+            "search_key": "cdaa700f1aa9498fbca60ecacd9a6a36",
+            "account": "100001",
+            "origin": "https://qianchuan.jinritemai.com",
+            "route": "/create-ad/overall-product"
+          }
+        ],
+        [
+          "url",
+          "worker",
+          null
+        ],
+        [
+          "evaluate",
+          "worker",
+          {
+            "op": "selectProduct",
+            "product": "100001",
+            "search_key": "cdaa700f1aa9498fbca60ecacd9a6a36",
+            "account": "100001",
+            "origin": "https://qianchuan.jinritemai.com",
+            "route": "/create-ad/overall-product"
+          }
+        ],
+        [
+          "url",
+          "worker",
+          null
+        ],
+        [
+          "evaluate",
+          "worker",
+          {
+            "op": "candidate",
+            "product": "100001",
+            "search_key": "cdaa700f1aa9498fbca60ecacd9a6a36",
+            "account": "100001",
+            "origin": "https://qianchuan.jinritemai.com",
+            "route": "/create-ad/overall-product"
+          }
+        ],
+        [
+          "url",
+          "worker",
+          null
+        ],
+        [
+          "evaluate",
+          "worker",
+          {
+            "op": "next",
+            "product": "100001",
+            "search_key": "cdaa700f1aa9498fbca60ecacd9a6a36",
+            "account": "100001",
+            "origin": "https://qianchuan.jinritemai.com",
+            "route": "/create-ad/overall-product"
+          }
+        ],
+        [
+          "url",
+          "worker",
+          null
+        ],
+        [
+          "evaluate",
+          "worker",
+          {
+            "op": "state",
+            "product": "100001",
+            "search_key": "cdaa700f1aa9498fbca60ecacd9a6a36",
+            "account": "100001",
+            "origin": "https://qianchuan.jinritemai.com",
+            "route": "/create-ad/overall-product"
+          }
+        ],
+        [
+          "url",
+          "worker",
+          null
+        ],
+        [
+          "evaluate",
+          "worker",
+          {
+            "op": "state",
+            "product": "100001",
+            "search_key": "cdaa700f1aa9498fbca60ecacd9a6a36",
+            "account": "100001",
+            "origin": "https://qianchuan.jinritemai.com",
+            "route": "/create-ad/overall-product"
+          }
+        ],
+        [
+          "url",
+          "worker",
+          null
+        ],
+        [
+          "evaluate",
+          "worker",
+          {
+            "op": "read",
+            "product": "100001",
+            "search_key": "cdaa700f1aa9498fbca60ecacd9a6a36",
+            "account": "100001",
+            "origin": "https://qianchuan.jinritemai.com",
+            "route": "/create-ad/overall-product"
+          }
+        ],
+        [
+          "url",
+          "worker",
+          null
+        ],
+        [
+          "navigate",
+          "worker",
+          "about:blank"
+        ],
+        [
+          "close"
+        ]
+      ]
+    }
+  },
+  {
+    "case": {
+      "name": "casefold-post-15-single",
+      "action": "accounts",
+      "product": "100001",
+      "fixture": {
+        "evidence": {
+          "qianchuan": {
+            "business": true,
+            "accounts": [
+              "100001"
+            ]
+          }
+        },
+        "ops": {
+          "accounts:state": [
+            {
+              "hasMain": true,
+              "empty": true,
+              "products": true,
+              "accounts": true,
+              "onlyOne": true
+            }
+          ],
+          "accounts:opening": [
+            {
+              "kind": "ready"
+            }
+          ],
+          "accounts:prepareMode": [
+            "ready"
+          ],
+          "accounts:baseline": [
+            {}
+          ],
+          "accounts:setProduct": [
+            true
+          ],
+          "accounts:submitSearch": [
+            true
+          ],
+          "accounts:result": [
+            {
+              "kind": "match",
+              "selected": 0,
+              "checked": false
+            }
+          ],
+          "accounts:selectProduct": [
+            true
+          ],
+          "accounts:candidate": [
+            {
+              "checked": true,
+              "selected": 1
+            }
+          ],
+          "accounts:next": [
+            true
+          ],
+          "accounts:read": [
+            {
+              "records": [
+                {
+                  "id": "Ᲊ",
+                  "name": "合成号0",
+                  "eligible": true,
+                  "mall": true,
+                  "selected": false
+                }
+              ],
+              "total": 1,
+              "selected": 0,
+              "filtered": false,
+              "empty": false,
+              "next": false,
+              "page": 1
+            }
+          ]
+        }
+      }
+    },
+    "expected": {
+      "reply": {
+        "ok": true,
+        "data": {
+          "product_id": "100001",
+          "account_id": "100001",
+          "accounts": [
+            {
+              "id": "Ᲊ",
+              "name": "合成号0",
+              "eligible": true,
+              "mall": true,
+              "selected": false
+            }
+          ],
+          "accounts_complete": true,
+          "roster_complete": true,
+          "selection_complete": true,
+          "message": "已读完本商品的候选抖音号名单。"
+        }
+      },
+      "calls": [
+        [
+          "navigate",
+          "worker",
+          "https://qianchuan.jinritemai.com/create-ad/overall-product?aavid=100001"
+        ],
+        [
+          "url",
+          "worker",
+          null
+        ],
+        [
+          "url",
+          "worker",
+          null
+        ],
+        [
+          "url",
+          "worker",
+          null
+        ],
+        [
+          "url",
+          "worker",
+          null
+        ],
+        [
+          "evaluate",
+          "worker",
+          "qianchuan"
+        ],
+        [
+          "url",
+          "worker",
+          null
+        ],
+        [
+          "url",
+          "worker",
+          null
+        ],
+        [
+          "evaluate",
+          "worker",
+          {
+            "op": "state",
+            "product": "100001",
+            "search_key": "1590c3bbf60949cea512758efdbe3e81",
+            "account": "100001",
+            "origin": "https://qianchuan.jinritemai.com",
+            "route": "/create-ad/overall-product"
+          }
+        ],
+        [
+          "url",
+          "worker",
+          null
+        ],
+        [
+          "evaluate",
+          "worker",
+          {
+            "op": "opening",
+            "product": "100001",
+            "search_key": "1590c3bbf60949cea512758efdbe3e81",
+            "account": "100001",
+            "origin": "https://qianchuan.jinritemai.com",
+            "route": "/create-ad/overall-product"
+          }
+        ],
+        [
+          "url",
+          "worker",
+          null
+        ],
+        [
+          "evaluate",
+          "worker",
+          {
+            "op": "prepareMode",
+            "product": "100001",
+            "search_key": "1590c3bbf60949cea512758efdbe3e81",
+            "account": "100001",
+            "origin": "https://qianchuan.jinritemai.com",
+            "route": "/create-ad/overall-product"
+          }
+        ],
+        [
+          "url",
+          "worker",
+          null
+        ],
+        [
+          "evaluate",
+          "worker",
+          {
+            "op": "baseline",
+            "product": "100001",
+            "search_key": "1590c3bbf60949cea512758efdbe3e81",
+            "account": "100001",
+            "origin": "https://qianchuan.jinritemai.com",
+            "route": "/create-ad/overall-product"
+          }
+        ],
+        [
+          "url",
+          "worker",
+          null
+        ],
+        [
+          "evaluate",
+          "worker",
+          {
+            "op": "setProduct",
+            "product": "100001",
+            "search_key": "1590c3bbf60949cea512758efdbe3e81",
+            "account": "100001",
+            "origin": "https://qianchuan.jinritemai.com",
+            "route": "/create-ad/overall-product"
+          }
+        ],
+        [
+          "url",
+          "worker",
+          null
+        ],
+        [
+          "evaluate",
+          "worker",
+          {
+            "op": "submitSearch",
+            "product": "100001",
+            "search_key": "1590c3bbf60949cea512758efdbe3e81",
+            "account": "100001",
+            "origin": "https://qianchuan.jinritemai.com",
+            "route": "/create-ad/overall-product"
+          }
+        ],
+        [
+          "url",
+          "worker",
+          null
+        ],
+        [
+          "evaluate",
+          "worker",
+          {
+            "op": "result",
+            "product": "100001",
+            "search_key": "1590c3bbf60949cea512758efdbe3e81",
+            "account": "100001",
+            "origin": "https://qianchuan.jinritemai.com",
+            "route": "/create-ad/overall-product"
+          }
+        ],
+        [
+          "url",
+          "worker",
+          null
+        ],
+        [
+          "evaluate",
+          "worker",
+          {
+            "op": "result",
+            "product": "100001",
+            "search_key": "1590c3bbf60949cea512758efdbe3e81",
+            "account": "100001",
+            "origin": "https://qianchuan.jinritemai.com",
+            "route": "/create-ad/overall-product"
+          }
+        ],
+        [
+          "url",
+          "worker",
+          null
+        ],
+        [
+          "evaluate",
+          "worker",
+          {
+            "op": "selectProduct",
+            "product": "100001",
+            "search_key": "1590c3bbf60949cea512758efdbe3e81",
+            "account": "100001",
+            "origin": "https://qianchuan.jinritemai.com",
+            "route": "/create-ad/overall-product"
+          }
+        ],
+        [
+          "url",
+          "worker",
+          null
+        ],
+        [
+          "evaluate",
+          "worker",
+          {
+            "op": "candidate",
+            "product": "100001",
+            "search_key": "1590c3bbf60949cea512758efdbe3e81",
+            "account": "100001",
+            "origin": "https://qianchuan.jinritemai.com",
+            "route": "/create-ad/overall-product"
+          }
+        ],
+        [
+          "url",
+          "worker",
+          null
+        ],
+        [
+          "evaluate",
+          "worker",
+          {
+            "op": "next",
+            "product": "100001",
+            "search_key": "1590c3bbf60949cea512758efdbe3e81",
+            "account": "100001",
+            "origin": "https://qianchuan.jinritemai.com",
+            "route": "/create-ad/overall-product"
+          }
+        ],
+        [
+          "url",
+          "worker",
+          null
+        ],
+        [
+          "evaluate",
+          "worker",
+          {
+            "op": "state",
+            "product": "100001",
+            "search_key": "1590c3bbf60949cea512758efdbe3e81",
+            "account": "100001",
+            "origin": "https://qianchuan.jinritemai.com",
+            "route": "/create-ad/overall-product"
+          }
+        ],
+        [
+          "url",
+          "worker",
+          null
+        ],
+        [
+          "evaluate",
+          "worker",
+          {
+            "op": "state",
+            "product": "100001",
+            "search_key": "1590c3bbf60949cea512758efdbe3e81",
+            "account": "100001",
+            "origin": "https://qianchuan.jinritemai.com",
+            "route": "/create-ad/overall-product"
+          }
+        ],
+        [
+          "url",
+          "worker",
+          null
+        ],
+        [
+          "evaluate",
+          "worker",
+          {
+            "op": "read",
+            "product": "100001",
+            "search_key": "1590c3bbf60949cea512758efdbe3e81",
+            "account": "100001",
+            "origin": "https://qianchuan.jinritemai.com",
+            "route": "/create-ad/overall-product"
+          }
+        ],
+        [
+          "url",
+          "worker",
+          null
+        ],
+        [
+          "navigate",
+          "worker",
+          "about:blank"
+        ],
+        [
+          "close"
+        ]
+      ]
+    }
+  },
+  {
+    "case": {
+      "name": "casefold-sharp-s-duplicate",
+      "action": "accounts",
+      "product": "100001",
+      "fixture": {
+        "evidence": {
+          "qianchuan": {
+            "business": true,
+            "accounts": [
+              "100001"
+            ]
+          }
+        },
+        "ops": {
+          "accounts:state": [
+            {
+              "hasMain": true,
+              "empty": true,
+              "products": true,
+              "accounts": true,
+              "onlyOne": true
+            }
+          ],
+          "accounts:opening": [
+            {
+              "kind": "ready"
+            }
+          ],
+          "accounts:prepareMode": [
+            "ready"
+          ],
+          "accounts:baseline": [
+            {}
+          ],
+          "accounts:setProduct": [
+            true
+          ],
+          "accounts:submitSearch": [
+            true
+          ],
+          "accounts:result": [
+            {
+              "kind": "match",
+              "selected": 0,
+              "checked": false
+            }
+          ],
+          "accounts:selectProduct": [
+            true
+          ],
+          "accounts:candidate": [
+            {
+              "checked": true,
+              "selected": 1
+            }
+          ],
+          "accounts:next": [
+            true
+          ],
+          "accounts:read": [
+            {
+              "records": [
+                {
+                  "id": "ß",
+                  "name": "合成号0",
+                  "eligible": true,
+                  "mall": true,
+                  "selected": false
+                },
+                {
+                  "id": "SS",
+                  "name": "合成号1",
+                  "eligible": true,
+                  "mall": true,
+                  "selected": false
+                }
+              ],
+              "total": 2,
+              "selected": 0,
+              "filtered": false,
+              "empty": false,
+              "next": false,
+              "page": 1
+            }
+          ]
+        }
+      }
+    },
+    "expected": {
+      "reply": {
+        "ok": true,
+        "data": {
+          "product_id": "100001",
+          "account_id": "100001",
+          "accounts": [
+            {
+              "id": "ß",
+              "name": "合成号0",
+              "eligible": null,
+              "mall": true,
+              "selected": false,
+              "authorization_status": "unverified",
+              "reason": "本商品的候选列表出现了重复抖音号 ID。"
+            }
+          ],
+          "accounts_complete": false,
+          "roster_complete": false,
+          "selection_complete": false,
+          "message": "本商品的候选列表出现了重复抖音号 ID：SS。"
+        }
+      },
+      "calls": [
+        [
+          "navigate",
+          "worker",
+          "https://qianchuan.jinritemai.com/create-ad/overall-product?aavid=100001"
+        ],
+        [
+          "url",
+          "worker",
+          null
+        ],
+        [
+          "url",
+          "worker",
+          null
+        ],
+        [
+          "url",
+          "worker",
+          null
+        ],
+        [
+          "url",
+          "worker",
+          null
+        ],
+        [
+          "evaluate",
+          "worker",
+          "qianchuan"
+        ],
+        [
+          "url",
+          "worker",
+          null
+        ],
+        [
+          "url",
+          "worker",
+          null
+        ],
+        [
+          "evaluate",
+          "worker",
+          {
+            "op": "state",
+            "product": "100001",
+            "search_key": "c22b8e7048e14dd781368105ae09d0c0",
+            "account": "100001",
+            "origin": "https://qianchuan.jinritemai.com",
+            "route": "/create-ad/overall-product"
+          }
+        ],
+        [
+          "url",
+          "worker",
+          null
+        ],
+        [
+          "evaluate",
+          "worker",
+          {
+            "op": "opening",
+            "product": "100001",
+            "search_key": "c22b8e7048e14dd781368105ae09d0c0",
+            "account": "100001",
+            "origin": "https://qianchuan.jinritemai.com",
+            "route": "/create-ad/overall-product"
+          }
+        ],
+        [
+          "url",
+          "worker",
+          null
+        ],
+        [
+          "evaluate",
+          "worker",
+          {
+            "op": "prepareMode",
+            "product": "100001",
+            "search_key": "c22b8e7048e14dd781368105ae09d0c0",
+            "account": "100001",
+            "origin": "https://qianchuan.jinritemai.com",
+            "route": "/create-ad/overall-product"
+          }
+        ],
+        [
+          "url",
+          "worker",
+          null
+        ],
+        [
+          "evaluate",
+          "worker",
+          {
+            "op": "baseline",
+            "product": "100001",
+            "search_key": "c22b8e7048e14dd781368105ae09d0c0",
+            "account": "100001",
+            "origin": "https://qianchuan.jinritemai.com",
+            "route": "/create-ad/overall-product"
+          }
+        ],
+        [
+          "url",
+          "worker",
+          null
+        ],
+        [
+          "evaluate",
+          "worker",
+          {
+            "op": "setProduct",
+            "product": "100001",
+            "search_key": "c22b8e7048e14dd781368105ae09d0c0",
+            "account": "100001",
+            "origin": "https://qianchuan.jinritemai.com",
+            "route": "/create-ad/overall-product"
+          }
+        ],
+        [
+          "url",
+          "worker",
+          null
+        ],
+        [
+          "evaluate",
+          "worker",
+          {
+            "op": "submitSearch",
+            "product": "100001",
+            "search_key": "c22b8e7048e14dd781368105ae09d0c0",
+            "account": "100001",
+            "origin": "https://qianchuan.jinritemai.com",
+            "route": "/create-ad/overall-product"
+          }
+        ],
+        [
+          "url",
+          "worker",
+          null
+        ],
+        [
+          "evaluate",
+          "worker",
+          {
+            "op": "result",
+            "product": "100001",
+            "search_key": "c22b8e7048e14dd781368105ae09d0c0",
+            "account": "100001",
+            "origin": "https://qianchuan.jinritemai.com",
+            "route": "/create-ad/overall-product"
+          }
+        ],
+        [
+          "url",
+          "worker",
+          null
+        ],
+        [
+          "evaluate",
+          "worker",
+          {
+            "op": "result",
+            "product": "100001",
+            "search_key": "c22b8e7048e14dd781368105ae09d0c0",
+            "account": "100001",
+            "origin": "https://qianchuan.jinritemai.com",
+            "route": "/create-ad/overall-product"
+          }
+        ],
+        [
+          "url",
+          "worker",
+          null
+        ],
+        [
+          "evaluate",
+          "worker",
+          {
+            "op": "selectProduct",
+            "product": "100001",
+            "search_key": "c22b8e7048e14dd781368105ae09d0c0",
+            "account": "100001",
+            "origin": "https://qianchuan.jinritemai.com",
+            "route": "/create-ad/overall-product"
+          }
+        ],
+        [
+          "url",
+          "worker",
+          null
+        ],
+        [
+          "evaluate",
+          "worker",
+          {
+            "op": "candidate",
+            "product": "100001",
+            "search_key": "c22b8e7048e14dd781368105ae09d0c0",
+            "account": "100001",
+            "origin": "https://qianchuan.jinritemai.com",
+            "route": "/create-ad/overall-product"
+          }
+        ],
+        [
+          "url",
+          "worker",
+          null
+        ],
+        [
+          "evaluate",
+          "worker",
+          {
+            "op": "next",
+            "product": "100001",
+            "search_key": "c22b8e7048e14dd781368105ae09d0c0",
+            "account": "100001",
+            "origin": "https://qianchuan.jinritemai.com",
+            "route": "/create-ad/overall-product"
+          }
+        ],
+        [
+          "url",
+          "worker",
+          null
+        ],
+        [
+          "evaluate",
+          "worker",
+          {
+            "op": "state",
+            "product": "100001",
+            "search_key": "c22b8e7048e14dd781368105ae09d0c0",
+            "account": "100001",
+            "origin": "https://qianchuan.jinritemai.com",
+            "route": "/create-ad/overall-product"
+          }
+        ],
+        [
+          "url",
+          "worker",
+          null
+        ],
+        [
+          "evaluate",
+          "worker",
+          {
+            "op": "state",
+            "product": "100001",
+            "search_key": "c22b8e7048e14dd781368105ae09d0c0",
+            "account": "100001",
+            "origin": "https://qianchuan.jinritemai.com",
+            "route": "/create-ad/overall-product"
+          }
+        ],
+        [
+          "url",
+          "worker",
+          null
+        ],
+        [
+          "evaluate",
+          "worker",
+          {
+            "op": "read",
+            "product": "100001",
+            "search_key": "c22b8e7048e14dd781368105ae09d0c0",
+            "account": "100001",
+            "origin": "https://qianchuan.jinritemai.com",
+            "route": "/create-ad/overall-product"
+          }
+        ],
+        [
+          "url",
+          "worker",
+          null
+        ],
+        [
+          "navigate",
+          "worker",
+          "about:blank"
+        ],
+        [
+          "close"
+        ]
+      ]
+    }
+  },
+  {
+    "case": {
+      "name": "casefold-capital-sharp-s-duplicate",
+      "action": "accounts",
+      "product": "100001",
+      "fixture": {
+        "evidence": {
+          "qianchuan": {
+            "business": true,
+            "accounts": [
+              "100001"
+            ]
+          }
+        },
+        "ops": {
+          "accounts:state": [
+            {
+              "hasMain": true,
+              "empty": true,
+              "products": true,
+              "accounts": true,
+              "onlyOne": true
+            }
+          ],
+          "accounts:opening": [
+            {
+              "kind": "ready"
+            }
+          ],
+          "accounts:prepareMode": [
+            "ready"
+          ],
+          "accounts:baseline": [
+            {}
+          ],
+          "accounts:setProduct": [
+            true
+          ],
+          "accounts:submitSearch": [
+            true
+          ],
+          "accounts:result": [
+            {
+              "kind": "match",
+              "selected": 0,
+              "checked": false
+            }
+          ],
+          "accounts:selectProduct": [
+            true
+          ],
+          "accounts:candidate": [
+            {
+              "checked": true,
+              "selected": 1
+            }
+          ],
+          "accounts:next": [
+            true
+          ],
+          "accounts:read": [
+            {
+              "records": [
+                {
+                  "id": "ẞ",
+                  "name": "合成号0",
+                  "eligible": true,
+                  "mall": true,
+                  "selected": false
+                },
+                {
+                  "id": "SS",
+                  "name": "合成号1",
+                  "eligible": true,
+                  "mall": true,
+                  "selected": false
+                }
+              ],
+              "total": 2,
+              "selected": 0,
+              "filtered": false,
+              "empty": false,
+              "next": false,
+              "page": 1
+            }
+          ]
+        }
+      }
+    },
+    "expected": {
+      "reply": {
+        "ok": true,
+        "data": {
+          "product_id": "100001",
+          "account_id": "100001",
+          "accounts": [
+            {
+              "id": "ẞ",
+              "name": "合成号0",
+              "eligible": null,
+              "mall": true,
+              "selected": false,
+              "authorization_status": "unverified",
+              "reason": "本商品的候选列表出现了重复抖音号 ID。"
+            }
+          ],
+          "accounts_complete": false,
+          "roster_complete": false,
+          "selection_complete": false,
+          "message": "本商品的候选列表出现了重复抖音号 ID：SS。"
+        }
+      },
+      "calls": [
+        [
+          "navigate",
+          "worker",
+          "https://qianchuan.jinritemai.com/create-ad/overall-product?aavid=100001"
+        ],
+        [
+          "url",
+          "worker",
+          null
+        ],
+        [
+          "url",
+          "worker",
+          null
+        ],
+        [
+          "url",
+          "worker",
+          null
+        ],
+        [
+          "url",
+          "worker",
+          null
+        ],
+        [
+          "evaluate",
+          "worker",
+          "qianchuan"
+        ],
+        [
+          "url",
+          "worker",
+          null
+        ],
+        [
+          "url",
+          "worker",
+          null
+        ],
+        [
+          "evaluate",
+          "worker",
+          {
+            "op": "state",
+            "product": "100001",
+            "search_key": "6df770d10e4d49f58d50d111b7845c3b",
+            "account": "100001",
+            "origin": "https://qianchuan.jinritemai.com",
+            "route": "/create-ad/overall-product"
+          }
+        ],
+        [
+          "url",
+          "worker",
+          null
+        ],
+        [
+          "evaluate",
+          "worker",
+          {
+            "op": "opening",
+            "product": "100001",
+            "search_key": "6df770d10e4d49f58d50d111b7845c3b",
+            "account": "100001",
+            "origin": "https://qianchuan.jinritemai.com",
+            "route": "/create-ad/overall-product"
+          }
+        ],
+        [
+          "url",
+          "worker",
+          null
+        ],
+        [
+          "evaluate",
+          "worker",
+          {
+            "op": "prepareMode",
+            "product": "100001",
+            "search_key": "6df770d10e4d49f58d50d111b7845c3b",
+            "account": "100001",
+            "origin": "https://qianchuan.jinritemai.com",
+            "route": "/create-ad/overall-product"
+          }
+        ],
+        [
+          "url",
+          "worker",
+          null
+        ],
+        [
+          "evaluate",
+          "worker",
+          {
+            "op": "baseline",
+            "product": "100001",
+            "search_key": "6df770d10e4d49f58d50d111b7845c3b",
+            "account": "100001",
+            "origin": "https://qianchuan.jinritemai.com",
+            "route": "/create-ad/overall-product"
+          }
+        ],
+        [
+          "url",
+          "worker",
+          null
+        ],
+        [
+          "evaluate",
+          "worker",
+          {
+            "op": "setProduct",
+            "product": "100001",
+            "search_key": "6df770d10e4d49f58d50d111b7845c3b",
+            "account": "100001",
+            "origin": "https://qianchuan.jinritemai.com",
+            "route": "/create-ad/overall-product"
+          }
+        ],
+        [
+          "url",
+          "worker",
+          null
+        ],
+        [
+          "evaluate",
+          "worker",
+          {
+            "op": "submitSearch",
+            "product": "100001",
+            "search_key": "6df770d10e4d49f58d50d111b7845c3b",
+            "account": "100001",
+            "origin": "https://qianchuan.jinritemai.com",
+            "route": "/create-ad/overall-product"
+          }
+        ],
+        [
+          "url",
+          "worker",
+          null
+        ],
+        [
+          "evaluate",
+          "worker",
+          {
+            "op": "result",
+            "product": "100001",
+            "search_key": "6df770d10e4d49f58d50d111b7845c3b",
+            "account": "100001",
+            "origin": "https://qianchuan.jinritemai.com",
+            "route": "/create-ad/overall-product"
+          }
+        ],
+        [
+          "url",
+          "worker",
+          null
+        ],
+        [
+          "evaluate",
+          "worker",
+          {
+            "op": "result",
+            "product": "100001",
+            "search_key": "6df770d10e4d49f58d50d111b7845c3b",
+            "account": "100001",
+            "origin": "https://qianchuan.jinritemai.com",
+            "route": "/create-ad/overall-product"
+          }
+        ],
+        [
+          "url",
+          "worker",
+          null
+        ],
+        [
+          "evaluate",
+          "worker",
+          {
+            "op": "selectProduct",
+            "product": "100001",
+            "search_key": "6df770d10e4d49f58d50d111b7845c3b",
+            "account": "100001",
+            "origin": "https://qianchuan.jinritemai.com",
+            "route": "/create-ad/overall-product"
+          }
+        ],
+        [
+          "url",
+          "worker",
+          null
+        ],
+        [
+          "evaluate",
+          "worker",
+          {
+            "op": "candidate",
+            "product": "100001",
+            "search_key": "6df770d10e4d49f58d50d111b7845c3b",
+            "account": "100001",
+            "origin": "https://qianchuan.jinritemai.com",
+            "route": "/create-ad/overall-product"
+          }
+        ],
+        [
+          "url",
+          "worker",
+          null
+        ],
+        [
+          "evaluate",
+          "worker",
+          {
+            "op": "next",
+            "product": "100001",
+            "search_key": "6df770d10e4d49f58d50d111b7845c3b",
+            "account": "100001",
+            "origin": "https://qianchuan.jinritemai.com",
+            "route": "/create-ad/overall-product"
+          }
+        ],
+        [
+          "url",
+          "worker",
+          null
+        ],
+        [
+          "evaluate",
+          "worker",
+          {
+            "op": "state",
+            "product": "100001",
+            "search_key": "6df770d10e4d49f58d50d111b7845c3b",
+            "account": "100001",
+            "origin": "https://qianchuan.jinritemai.com",
+            "route": "/create-ad/overall-product"
+          }
+        ],
+        [
+          "url",
+          "worker",
+          null
+        ],
+        [
+          "evaluate",
+          "worker",
+          {
+            "op": "state",
+            "product": "100001",
+            "search_key": "6df770d10e4d49f58d50d111b7845c3b",
+            "account": "100001",
+            "origin": "https://qianchuan.jinritemai.com",
+            "route": "/create-ad/overall-product"
+          }
+        ],
+        [
+          "url",
+          "worker",
+          null
+        ],
+        [
+          "evaluate",
+          "worker",
+          {
+            "op": "read",
+            "product": "100001",
+            "search_key": "6df770d10e4d49f58d50d111b7845c3b",
+            "account": "100001",
+            "origin": "https://qianchuan.jinritemai.com",
+            "route": "/create-ad/overall-product"
+          }
+        ],
+        [
+          "url",
+          "worker",
+          null
+        ],
+        [
+          "navigate",
+          "worker",
+          "about:blank"
+        ],
+        [
+          "close"
+        ]
+      ]
+    }
+  },
+  {
+    "case": {
+      "name": "casefold-sharp-s-capital-duplicate",
+      "action": "accounts",
+      "product": "100001",
+      "fixture": {
+        "evidence": {
+          "qianchuan": {
+            "business": true,
+            "accounts": [
+              "100001"
+            ]
+          }
+        },
+        "ops": {
+          "accounts:state": [
+            {
+              "hasMain": true,
+              "empty": true,
+              "products": true,
+              "accounts": true,
+              "onlyOne": true
+            }
+          ],
+          "accounts:opening": [
+            {
+              "kind": "ready"
+            }
+          ],
+          "accounts:prepareMode": [
+            "ready"
+          ],
+          "accounts:baseline": [
+            {}
+          ],
+          "accounts:setProduct": [
+            true
+          ],
+          "accounts:submitSearch": [
+            true
+          ],
+          "accounts:result": [
+            {
+              "kind": "match",
+              "selected": 0,
+              "checked": false
+            }
+          ],
+          "accounts:selectProduct": [
+            true
+          ],
+          "accounts:candidate": [
+            {
+              "checked": true,
+              "selected": 1
+            }
+          ],
+          "accounts:next": [
+            true
+          ],
+          "accounts:read": [
+            {
+              "records": [
+                {
+                  "id": "ß",
+                  "name": "合成号0",
+                  "eligible": true,
+                  "mall": true,
+                  "selected": false
+                },
+                {
+                  "id": "ẞ",
+                  "name": "合成号1",
+                  "eligible": true,
+                  "mall": true,
+                  "selected": false
+                }
+              ],
+              "total": 2,
+              "selected": 0,
+              "filtered": false,
+              "empty": false,
+              "next": false,
+              "page": 1
+            }
+          ]
+        }
+      }
+    },
+    "expected": {
+      "reply": {
+        "ok": true,
+        "data": {
+          "product_id": "100001",
+          "account_id": "100001",
+          "accounts": [
+            {
+              "id": "ß",
+              "name": "合成号0",
+              "eligible": null,
+              "mall": true,
+              "selected": false,
+              "authorization_status": "unverified",
+              "reason": "本商品的候选列表出现了重复抖音号 ID。"
+            }
+          ],
+          "accounts_complete": false,
+          "roster_complete": false,
+          "selection_complete": false,
+          "message": "本商品的候选列表出现了重复抖音号 ID：ẞ。"
+        }
+      },
+      "calls": [
+        [
+          "navigate",
+          "worker",
+          "https://qianchuan.jinritemai.com/create-ad/overall-product?aavid=100001"
+        ],
+        [
+          "url",
+          "worker",
+          null
+        ],
+        [
+          "url",
+          "worker",
+          null
+        ],
+        [
+          "url",
+          "worker",
+          null
+        ],
+        [
+          "url",
+          "worker",
+          null
+        ],
+        [
+          "evaluate",
+          "worker",
+          "qianchuan"
+        ],
+        [
+          "url",
+          "worker",
+          null
+        ],
+        [
+          "url",
+          "worker",
+          null
+        ],
+        [
+          "evaluate",
+          "worker",
+          {
+            "op": "state",
+            "product": "100001",
+            "search_key": "c09fc0fc375e42219bb57ba860e0628c",
+            "account": "100001",
+            "origin": "https://qianchuan.jinritemai.com",
+            "route": "/create-ad/overall-product"
+          }
+        ],
+        [
+          "url",
+          "worker",
+          null
+        ],
+        [
+          "evaluate",
+          "worker",
+          {
+            "op": "opening",
+            "product": "100001",
+            "search_key": "c09fc0fc375e42219bb57ba860e0628c",
+            "account": "100001",
+            "origin": "https://qianchuan.jinritemai.com",
+            "route": "/create-ad/overall-product"
+          }
+        ],
+        [
+          "url",
+          "worker",
+          null
+        ],
+        [
+          "evaluate",
+          "worker",
+          {
+            "op": "prepareMode",
+            "product": "100001",
+            "search_key": "c09fc0fc375e42219bb57ba860e0628c",
+            "account": "100001",
+            "origin": "https://qianchuan.jinritemai.com",
+            "route": "/create-ad/overall-product"
+          }
+        ],
+        [
+          "url",
+          "worker",
+          null
+        ],
+        [
+          "evaluate",
+          "worker",
+          {
+            "op": "baseline",
+            "product": "100001",
+            "search_key": "c09fc0fc375e42219bb57ba860e0628c",
+            "account": "100001",
+            "origin": "https://qianchuan.jinritemai.com",
+            "route": "/create-ad/overall-product"
+          }
+        ],
+        [
+          "url",
+          "worker",
+          null
+        ],
+        [
+          "evaluate",
+          "worker",
+          {
+            "op": "setProduct",
+            "product": "100001",
+            "search_key": "c09fc0fc375e42219bb57ba860e0628c",
+            "account": "100001",
+            "origin": "https://qianchuan.jinritemai.com",
+            "route": "/create-ad/overall-product"
+          }
+        ],
+        [
+          "url",
+          "worker",
+          null
+        ],
+        [
+          "evaluate",
+          "worker",
+          {
+            "op": "submitSearch",
+            "product": "100001",
+            "search_key": "c09fc0fc375e42219bb57ba860e0628c",
+            "account": "100001",
+            "origin": "https://qianchuan.jinritemai.com",
+            "route": "/create-ad/overall-product"
+          }
+        ],
+        [
+          "url",
+          "worker",
+          null
+        ],
+        [
+          "evaluate",
+          "worker",
+          {
+            "op": "result",
+            "product": "100001",
+            "search_key": "c09fc0fc375e42219bb57ba860e0628c",
+            "account": "100001",
+            "origin": "https://qianchuan.jinritemai.com",
+            "route": "/create-ad/overall-product"
+          }
+        ],
+        [
+          "url",
+          "worker",
+          null
+        ],
+        [
+          "evaluate",
+          "worker",
+          {
+            "op": "result",
+            "product": "100001",
+            "search_key": "c09fc0fc375e42219bb57ba860e0628c",
+            "account": "100001",
+            "origin": "https://qianchuan.jinritemai.com",
+            "route": "/create-ad/overall-product"
+          }
+        ],
+        [
+          "url",
+          "worker",
+          null
+        ],
+        [
+          "evaluate",
+          "worker",
+          {
+            "op": "selectProduct",
+            "product": "100001",
+            "search_key": "c09fc0fc375e42219bb57ba860e0628c",
+            "account": "100001",
+            "origin": "https://qianchuan.jinritemai.com",
+            "route": "/create-ad/overall-product"
+          }
+        ],
+        [
+          "url",
+          "worker",
+          null
+        ],
+        [
+          "evaluate",
+          "worker",
+          {
+            "op": "candidate",
+            "product": "100001",
+            "search_key": "c09fc0fc375e42219bb57ba860e0628c",
+            "account": "100001",
+            "origin": "https://qianchuan.jinritemai.com",
+            "route": "/create-ad/overall-product"
+          }
+        ],
+        [
+          "url",
+          "worker",
+          null
+        ],
+        [
+          "evaluate",
+          "worker",
+          {
+            "op": "next",
+            "product": "100001",
+            "search_key": "c09fc0fc375e42219bb57ba860e0628c",
+            "account": "100001",
+            "origin": "https://qianchuan.jinritemai.com",
+            "route": "/create-ad/overall-product"
+          }
+        ],
+        [
+          "url",
+          "worker",
+          null
+        ],
+        [
+          "evaluate",
+          "worker",
+          {
+            "op": "state",
+            "product": "100001",
+            "search_key": "c09fc0fc375e42219bb57ba860e0628c",
+            "account": "100001",
+            "origin": "https://qianchuan.jinritemai.com",
+            "route": "/create-ad/overall-product"
+          }
+        ],
+        [
+          "url",
+          "worker",
+          null
+        ],
+        [
+          "evaluate",
+          "worker",
+          {
+            "op": "state",
+            "product": "100001",
+            "search_key": "c09fc0fc375e42219bb57ba860e0628c",
+            "account": "100001",
+            "origin": "https://qianchuan.jinritemai.com",
+            "route": "/create-ad/overall-product"
+          }
+        ],
+        [
+          "url",
+          "worker",
+          null
+        ],
+        [
+          "evaluate",
+          "worker",
+          {
+            "op": "read",
+            "product": "100001",
+            "search_key": "c09fc0fc375e42219bb57ba860e0628c",
+            "account": "100001",
+            "origin": "https://qianchuan.jinritemai.com",
+            "route": "/create-ad/overall-product"
+          }
+        ],
+        [
+          "url",
+          "worker",
+          null
+        ],
+        [
+          "navigate",
+          "worker",
+          "about:blank"
+        ],
+        [
+          "close"
+        ]
+      ]
+    }
+  },
+  {
+    "case": {
+      "name": "casefold-sigma-duplicate",
+      "action": "accounts",
+      "product": "100001",
+      "fixture": {
+        "evidence": {
+          "qianchuan": {
+            "business": true,
+            "accounts": [
+              "100001"
+            ]
+          }
+        },
+        "ops": {
+          "accounts:state": [
+            {
+              "hasMain": true,
+              "empty": true,
+              "products": true,
+              "accounts": true,
+              "onlyOne": true
+            }
+          ],
+          "accounts:opening": [
+            {
+              "kind": "ready"
+            }
+          ],
+          "accounts:prepareMode": [
+            "ready"
+          ],
+          "accounts:baseline": [
+            {}
+          ],
+          "accounts:setProduct": [
+            true
+          ],
+          "accounts:submitSearch": [
+            true
+          ],
+          "accounts:result": [
+            {
+              "kind": "match",
+              "selected": 0,
+              "checked": false
+            }
+          ],
+          "accounts:selectProduct": [
+            true
+          ],
+          "accounts:candidate": [
+            {
+              "checked": true,
+              "selected": 1
+            }
+          ],
+          "accounts:next": [
+            true
+          ],
+          "accounts:read": [
+            {
+              "records": [
+                {
+                  "id": "Σ",
+                  "name": "合成号0",
+                  "eligible": true,
+                  "mall": true,
+                  "selected": false
+                },
+                {
+                  "id": "σ",
+                  "name": "合成号1",
+                  "eligible": true,
+                  "mall": true,
+                  "selected": false
+                }
+              ],
+              "total": 2,
+              "selected": 0,
+              "filtered": false,
+              "empty": false,
+              "next": false,
+              "page": 1
+            }
+          ]
+        }
+      }
+    },
+    "expected": {
+      "reply": {
+        "ok": true,
+        "data": {
+          "product_id": "100001",
+          "account_id": "100001",
+          "accounts": [
+            {
+              "id": "Σ",
+              "name": "合成号0",
+              "eligible": null,
+              "mall": true,
+              "selected": false,
+              "authorization_status": "unverified",
+              "reason": "本商品的候选列表出现了重复抖音号 ID。"
+            }
+          ],
+          "accounts_complete": false,
+          "roster_complete": false,
+          "selection_complete": false,
+          "message": "本商品的候选列表出现了重复抖音号 ID：σ。"
+        }
+      },
+      "calls": [
+        [
+          "navigate",
+          "worker",
+          "https://qianchuan.jinritemai.com/create-ad/overall-product?aavid=100001"
+        ],
+        [
+          "url",
+          "worker",
+          null
+        ],
+        [
+          "url",
+          "worker",
+          null
+        ],
+        [
+          "url",
+          "worker",
+          null
+        ],
+        [
+          "url",
+          "worker",
+          null
+        ],
+        [
+          "evaluate",
+          "worker",
+          "qianchuan"
+        ],
+        [
+          "url",
+          "worker",
+          null
+        ],
+        [
+          "url",
+          "worker",
+          null
+        ],
+        [
+          "evaluate",
+          "worker",
+          {
+            "op": "state",
+            "product": "100001",
+            "search_key": "035ab60f827d44868fad16d279816850",
+            "account": "100001",
+            "origin": "https://qianchuan.jinritemai.com",
+            "route": "/create-ad/overall-product"
+          }
+        ],
+        [
+          "url",
+          "worker",
+          null
+        ],
+        [
+          "evaluate",
+          "worker",
+          {
+            "op": "opening",
+            "product": "100001",
+            "search_key": "035ab60f827d44868fad16d279816850",
+            "account": "100001",
+            "origin": "https://qianchuan.jinritemai.com",
+            "route": "/create-ad/overall-product"
+          }
+        ],
+        [
+          "url",
+          "worker",
+          null
+        ],
+        [
+          "evaluate",
+          "worker",
+          {
+            "op": "prepareMode",
+            "product": "100001",
+            "search_key": "035ab60f827d44868fad16d279816850",
+            "account": "100001",
+            "origin": "https://qianchuan.jinritemai.com",
+            "route": "/create-ad/overall-product"
+          }
+        ],
+        [
+          "url",
+          "worker",
+          null
+        ],
+        [
+          "evaluate",
+          "worker",
+          {
+            "op": "baseline",
+            "product": "100001",
+            "search_key": "035ab60f827d44868fad16d279816850",
+            "account": "100001",
+            "origin": "https://qianchuan.jinritemai.com",
+            "route": "/create-ad/overall-product"
+          }
+        ],
+        [
+          "url",
+          "worker",
+          null
+        ],
+        [
+          "evaluate",
+          "worker",
+          {
+            "op": "setProduct",
+            "product": "100001",
+            "search_key": "035ab60f827d44868fad16d279816850",
+            "account": "100001",
+            "origin": "https://qianchuan.jinritemai.com",
+            "route": "/create-ad/overall-product"
+          }
+        ],
+        [
+          "url",
+          "worker",
+          null
+        ],
+        [
+          "evaluate",
+          "worker",
+          {
+            "op": "submitSearch",
+            "product": "100001",
+            "search_key": "035ab60f827d44868fad16d279816850",
+            "account": "100001",
+            "origin": "https://qianchuan.jinritemai.com",
+            "route": "/create-ad/overall-product"
+          }
+        ],
+        [
+          "url",
+          "worker",
+          null
+        ],
+        [
+          "evaluate",
+          "worker",
+          {
+            "op": "result",
+            "product": "100001",
+            "search_key": "035ab60f827d44868fad16d279816850",
+            "account": "100001",
+            "origin": "https://qianchuan.jinritemai.com",
+            "route": "/create-ad/overall-product"
+          }
+        ],
+        [
+          "url",
+          "worker",
+          null
+        ],
+        [
+          "evaluate",
+          "worker",
+          {
+            "op": "result",
+            "product": "100001",
+            "search_key": "035ab60f827d44868fad16d279816850",
+            "account": "100001",
+            "origin": "https://qianchuan.jinritemai.com",
+            "route": "/create-ad/overall-product"
+          }
+        ],
+        [
+          "url",
+          "worker",
+          null
+        ],
+        [
+          "evaluate",
+          "worker",
+          {
+            "op": "selectProduct",
+            "product": "100001",
+            "search_key": "035ab60f827d44868fad16d279816850",
+            "account": "100001",
+            "origin": "https://qianchuan.jinritemai.com",
+            "route": "/create-ad/overall-product"
+          }
+        ],
+        [
+          "url",
+          "worker",
+          null
+        ],
+        [
+          "evaluate",
+          "worker",
+          {
+            "op": "candidate",
+            "product": "100001",
+            "search_key": "035ab60f827d44868fad16d279816850",
+            "account": "100001",
+            "origin": "https://qianchuan.jinritemai.com",
+            "route": "/create-ad/overall-product"
+          }
+        ],
+        [
+          "url",
+          "worker",
+          null
+        ],
+        [
+          "evaluate",
+          "worker",
+          {
+            "op": "next",
+            "product": "100001",
+            "search_key": "035ab60f827d44868fad16d279816850",
+            "account": "100001",
+            "origin": "https://qianchuan.jinritemai.com",
+            "route": "/create-ad/overall-product"
+          }
+        ],
+        [
+          "url",
+          "worker",
+          null
+        ],
+        [
+          "evaluate",
+          "worker",
+          {
+            "op": "state",
+            "product": "100001",
+            "search_key": "035ab60f827d44868fad16d279816850",
+            "account": "100001",
+            "origin": "https://qianchuan.jinritemai.com",
+            "route": "/create-ad/overall-product"
+          }
+        ],
+        [
+          "url",
+          "worker",
+          null
+        ],
+        [
+          "evaluate",
+          "worker",
+          {
+            "op": "state",
+            "product": "100001",
+            "search_key": "035ab60f827d44868fad16d279816850",
+            "account": "100001",
+            "origin": "https://qianchuan.jinritemai.com",
+            "route": "/create-ad/overall-product"
+          }
+        ],
+        [
+          "url",
+          "worker",
+          null
+        ],
+        [
+          "evaluate",
+          "worker",
+          {
+            "op": "read",
+            "product": "100001",
+            "search_key": "035ab60f827d44868fad16d279816850",
+            "account": "100001",
+            "origin": "https://qianchuan.jinritemai.com",
+            "route": "/create-ad/overall-product"
+          }
+        ],
+        [
+          "url",
+          "worker",
+          null
+        ],
+        [
+          "navigate",
+          "worker",
+          "about:blank"
+        ],
+        [
+          "close"
+        ]
+      ]
+    }
+  },
+  {
+    "case": {
+      "name": "casefold-sigma-final-duplicate",
+      "action": "accounts",
+      "product": "100001",
+      "fixture": {
+        "evidence": {
+          "qianchuan": {
+            "business": true,
+            "accounts": [
+              "100001"
+            ]
+          }
+        },
+        "ops": {
+          "accounts:state": [
+            {
+              "hasMain": true,
+              "empty": true,
+              "products": true,
+              "accounts": true,
+              "onlyOne": true
+            }
+          ],
+          "accounts:opening": [
+            {
+              "kind": "ready"
+            }
+          ],
+          "accounts:prepareMode": [
+            "ready"
+          ],
+          "accounts:baseline": [
+            {}
+          ],
+          "accounts:setProduct": [
+            true
+          ],
+          "accounts:submitSearch": [
+            true
+          ],
+          "accounts:result": [
+            {
+              "kind": "match",
+              "selected": 0,
+              "checked": false
+            }
+          ],
+          "accounts:selectProduct": [
+            true
+          ],
+          "accounts:candidate": [
+            {
+              "checked": true,
+              "selected": 1
+            }
+          ],
+          "accounts:next": [
+            true
+          ],
+          "accounts:read": [
+            {
+              "records": [
+                {
+                  "id": "σ",
+                  "name": "合成号0",
+                  "eligible": true,
+                  "mall": true,
+                  "selected": false
+                },
+                {
+                  "id": "ς",
+                  "name": "合成号1",
+                  "eligible": true,
+                  "mall": true,
+                  "selected": false
+                }
+              ],
+              "total": 2,
+              "selected": 0,
+              "filtered": false,
+              "empty": false,
+              "next": false,
+              "page": 1
+            }
+          ]
+        }
+      }
+    },
+    "expected": {
+      "reply": {
+        "ok": true,
+        "data": {
+          "product_id": "100001",
+          "account_id": "100001",
+          "accounts": [
+            {
+              "id": "σ",
+              "name": "合成号0",
+              "eligible": null,
+              "mall": true,
+              "selected": false,
+              "authorization_status": "unverified",
+              "reason": "本商品的候选列表出现了重复抖音号 ID。"
+            }
+          ],
+          "accounts_complete": false,
+          "roster_complete": false,
+          "selection_complete": false,
+          "message": "本商品的候选列表出现了重复抖音号 ID：ς。"
+        }
+      },
+      "calls": [
+        [
+          "navigate",
+          "worker",
+          "https://qianchuan.jinritemai.com/create-ad/overall-product?aavid=100001"
+        ],
+        [
+          "url",
+          "worker",
+          null
+        ],
+        [
+          "url",
+          "worker",
+          null
+        ],
+        [
+          "url",
+          "worker",
+          null
+        ],
+        [
+          "url",
+          "worker",
+          null
+        ],
+        [
+          "evaluate",
+          "worker",
+          "qianchuan"
+        ],
+        [
+          "url",
+          "worker",
+          null
+        ],
+        [
+          "url",
+          "worker",
+          null
+        ],
+        [
+          "evaluate",
+          "worker",
+          {
+            "op": "state",
+            "product": "100001",
+            "search_key": "d493c219315444368d0ca64fb48c5131",
+            "account": "100001",
+            "origin": "https://qianchuan.jinritemai.com",
+            "route": "/create-ad/overall-product"
+          }
+        ],
+        [
+          "url",
+          "worker",
+          null
+        ],
+        [
+          "evaluate",
+          "worker",
+          {
+            "op": "opening",
+            "product": "100001",
+            "search_key": "d493c219315444368d0ca64fb48c5131",
+            "account": "100001",
+            "origin": "https://qianchuan.jinritemai.com",
+            "route": "/create-ad/overall-product"
+          }
+        ],
+        [
+          "url",
+          "worker",
+          null
+        ],
+        [
+          "evaluate",
+          "worker",
+          {
+            "op": "prepareMode",
+            "product": "100001",
+            "search_key": "d493c219315444368d0ca64fb48c5131",
+            "account": "100001",
+            "origin": "https://qianchuan.jinritemai.com",
+            "route": "/create-ad/overall-product"
+          }
+        ],
+        [
+          "url",
+          "worker",
+          null
+        ],
+        [
+          "evaluate",
+          "worker",
+          {
+            "op": "baseline",
+            "product": "100001",
+            "search_key": "d493c219315444368d0ca64fb48c5131",
+            "account": "100001",
+            "origin": "https://qianchuan.jinritemai.com",
+            "route": "/create-ad/overall-product"
+          }
+        ],
+        [
+          "url",
+          "worker",
+          null
+        ],
+        [
+          "evaluate",
+          "worker",
+          {
+            "op": "setProduct",
+            "product": "100001",
+            "search_key": "d493c219315444368d0ca64fb48c5131",
+            "account": "100001",
+            "origin": "https://qianchuan.jinritemai.com",
+            "route": "/create-ad/overall-product"
+          }
+        ],
+        [
+          "url",
+          "worker",
+          null
+        ],
+        [
+          "evaluate",
+          "worker",
+          {
+            "op": "submitSearch",
+            "product": "100001",
+            "search_key": "d493c219315444368d0ca64fb48c5131",
+            "account": "100001",
+            "origin": "https://qianchuan.jinritemai.com",
+            "route": "/create-ad/overall-product"
+          }
+        ],
+        [
+          "url",
+          "worker",
+          null
+        ],
+        [
+          "evaluate",
+          "worker",
+          {
+            "op": "result",
+            "product": "100001",
+            "search_key": "d493c219315444368d0ca64fb48c5131",
+            "account": "100001",
+            "origin": "https://qianchuan.jinritemai.com",
+            "route": "/create-ad/overall-product"
+          }
+        ],
+        [
+          "url",
+          "worker",
+          null
+        ],
+        [
+          "evaluate",
+          "worker",
+          {
+            "op": "result",
+            "product": "100001",
+            "search_key": "d493c219315444368d0ca64fb48c5131",
+            "account": "100001",
+            "origin": "https://qianchuan.jinritemai.com",
+            "route": "/create-ad/overall-product"
+          }
+        ],
+        [
+          "url",
+          "worker",
+          null
+        ],
+        [
+          "evaluate",
+          "worker",
+          {
+            "op": "selectProduct",
+            "product": "100001",
+            "search_key": "d493c219315444368d0ca64fb48c5131",
+            "account": "100001",
+            "origin": "https://qianchuan.jinritemai.com",
+            "route": "/create-ad/overall-product"
+          }
+        ],
+        [
+          "url",
+          "worker",
+          null
+        ],
+        [
+          "evaluate",
+          "worker",
+          {
+            "op": "candidate",
+            "product": "100001",
+            "search_key": "d493c219315444368d0ca64fb48c5131",
+            "account": "100001",
+            "origin": "https://qianchuan.jinritemai.com",
+            "route": "/create-ad/overall-product"
+          }
+        ],
+        [
+          "url",
+          "worker",
+          null
+        ],
+        [
+          "evaluate",
+          "worker",
+          {
+            "op": "next",
+            "product": "100001",
+            "search_key": "d493c219315444368d0ca64fb48c5131",
+            "account": "100001",
+            "origin": "https://qianchuan.jinritemai.com",
+            "route": "/create-ad/overall-product"
+          }
+        ],
+        [
+          "url",
+          "worker",
+          null
+        ],
+        [
+          "evaluate",
+          "worker",
+          {
+            "op": "state",
+            "product": "100001",
+            "search_key": "d493c219315444368d0ca64fb48c5131",
+            "account": "100001",
+            "origin": "https://qianchuan.jinritemai.com",
+            "route": "/create-ad/overall-product"
+          }
+        ],
+        [
+          "url",
+          "worker",
+          null
+        ],
+        [
+          "evaluate",
+          "worker",
+          {
+            "op": "state",
+            "product": "100001",
+            "search_key": "d493c219315444368d0ca64fb48c5131",
+            "account": "100001",
+            "origin": "https://qianchuan.jinritemai.com",
+            "route": "/create-ad/overall-product"
+          }
+        ],
+        [
+          "url",
+          "worker",
+          null
+        ],
+        [
+          "evaluate",
+          "worker",
+          {
+            "op": "read",
+            "product": "100001",
+            "search_key": "d493c219315444368d0ca64fb48c5131",
+            "account": "100001",
+            "origin": "https://qianchuan.jinritemai.com",
+            "route": "/create-ad/overall-product"
+          }
+        ],
+        [
+          "url",
+          "worker",
+          null
+        ],
+        [
+          "navigate",
+          "worker",
+          "about:blank"
+        ],
+        [
+          "close"
+        ]
+      ]
+    }
+  },
+  {
+    "case": {
+      "name": "casefold-post-15-distinct",
+      "action": "accounts",
+      "product": "100001",
+      "fixture": {
+        "evidence": {
+          "qianchuan": {
+            "business": true,
+            "accounts": [
+              "100001"
+            ]
+          }
+        },
+        "ops": {
+          "accounts:state": [
+            {
+              "hasMain": true,
+              "empty": true,
+              "products": true,
+              "accounts": true,
+              "onlyOne": true
+            }
+          ],
+          "accounts:opening": [
+            {
+              "kind": "ready"
+            }
+          ],
+          "accounts:prepareMode": [
+            "ready"
+          ],
+          "accounts:baseline": [
+            {}
+          ],
+          "accounts:setProduct": [
+            true
+          ],
+          "accounts:submitSearch": [
+            true
+          ],
+          "accounts:result": [
+            {
+              "kind": "match",
+              "selected": 0,
+              "checked": false
+            }
+          ],
+          "accounts:selectProduct": [
+            true
+          ],
+          "accounts:candidate": [
+            {
+              "checked": true,
+              "selected": 1
+            }
+          ],
+          "accounts:next": [
+            true
+          ],
+          "accounts:read": [
+            {
+              "records": [
+                {
+                  "id": "Ᲊ",
+                  "name": "合成号0",
+                  "eligible": true,
+                  "mall": true,
+                  "selected": false
+                },
+                {
+                  "id": "ᲊ",
+                  "name": "合成号1",
+                  "eligible": true,
+                  "mall": true,
+                  "selected": false
+                }
+              ],
+              "total": 2,
+              "selected": 0,
+              "filtered": false,
+              "empty": false,
+              "next": false,
+              "page": 1
+            }
+          ]
+        }
+      }
+    },
+    "expected": {
+      "reply": {
+        "ok": true,
+        "data": {
+          "product_id": "100001",
+          "account_id": "100001",
+          "accounts": [
+            {
+              "id": "Ᲊ",
+              "name": "合成号0",
+              "eligible": true,
+              "mall": true,
+              "selected": false
+            },
+            {
+              "id": "ᲊ",
+              "name": "合成号1",
+              "eligible": true,
+              "mall": true,
+              "selected": false
+            }
+          ],
+          "accounts_complete": true,
+          "roster_complete": true,
+          "selection_complete": true,
+          "message": "已读完本商品的候选抖音号名单。"
+        }
+      },
+      "calls": [
+        [
+          "navigate",
+          "worker",
+          "https://qianchuan.jinritemai.com/create-ad/overall-product?aavid=100001"
+        ],
+        [
+          "url",
+          "worker",
+          null
+        ],
+        [
+          "url",
+          "worker",
+          null
+        ],
+        [
+          "url",
+          "worker",
+          null
+        ],
+        [
+          "url",
+          "worker",
+          null
+        ],
+        [
+          "evaluate",
+          "worker",
+          "qianchuan"
+        ],
+        [
+          "url",
+          "worker",
+          null
+        ],
+        [
+          "url",
+          "worker",
+          null
+        ],
+        [
+          "evaluate",
+          "worker",
+          {
+            "op": "state",
+            "product": "100001",
+            "search_key": "1fdf9969dc5e429b9945ebf41192d0d5",
+            "account": "100001",
+            "origin": "https://qianchuan.jinritemai.com",
+            "route": "/create-ad/overall-product"
+          }
+        ],
+        [
+          "url",
+          "worker",
+          null
+        ],
+        [
+          "evaluate",
+          "worker",
+          {
+            "op": "opening",
+            "product": "100001",
+            "search_key": "1fdf9969dc5e429b9945ebf41192d0d5",
+            "account": "100001",
+            "origin": "https://qianchuan.jinritemai.com",
+            "route": "/create-ad/overall-product"
+          }
+        ],
+        [
+          "url",
+          "worker",
+          null
+        ],
+        [
+          "evaluate",
+          "worker",
+          {
+            "op": "prepareMode",
+            "product": "100001",
+            "search_key": "1fdf9969dc5e429b9945ebf41192d0d5",
+            "account": "100001",
+            "origin": "https://qianchuan.jinritemai.com",
+            "route": "/create-ad/overall-product"
+          }
+        ],
+        [
+          "url",
+          "worker",
+          null
+        ],
+        [
+          "evaluate",
+          "worker",
+          {
+            "op": "baseline",
+            "product": "100001",
+            "search_key": "1fdf9969dc5e429b9945ebf41192d0d5",
+            "account": "100001",
+            "origin": "https://qianchuan.jinritemai.com",
+            "route": "/create-ad/overall-product"
+          }
+        ],
+        [
+          "url",
+          "worker",
+          null
+        ],
+        [
+          "evaluate",
+          "worker",
+          {
+            "op": "setProduct",
+            "product": "100001",
+            "search_key": "1fdf9969dc5e429b9945ebf41192d0d5",
+            "account": "100001",
+            "origin": "https://qianchuan.jinritemai.com",
+            "route": "/create-ad/overall-product"
+          }
+        ],
+        [
+          "url",
+          "worker",
+          null
+        ],
+        [
+          "evaluate",
+          "worker",
+          {
+            "op": "submitSearch",
+            "product": "100001",
+            "search_key": "1fdf9969dc5e429b9945ebf41192d0d5",
+            "account": "100001",
+            "origin": "https://qianchuan.jinritemai.com",
+            "route": "/create-ad/overall-product"
+          }
+        ],
+        [
+          "url",
+          "worker",
+          null
+        ],
+        [
+          "evaluate",
+          "worker",
+          {
+            "op": "result",
+            "product": "100001",
+            "search_key": "1fdf9969dc5e429b9945ebf41192d0d5",
+            "account": "100001",
+            "origin": "https://qianchuan.jinritemai.com",
+            "route": "/create-ad/overall-product"
+          }
+        ],
+        [
+          "url",
+          "worker",
+          null
+        ],
+        [
+          "evaluate",
+          "worker",
+          {
+            "op": "result",
+            "product": "100001",
+            "search_key": "1fdf9969dc5e429b9945ebf41192d0d5",
+            "account": "100001",
+            "origin": "https://qianchuan.jinritemai.com",
+            "route": "/create-ad/overall-product"
+          }
+        ],
+        [
+          "url",
+          "worker",
+          null
+        ],
+        [
+          "evaluate",
+          "worker",
+          {
+            "op": "selectProduct",
+            "product": "100001",
+            "search_key": "1fdf9969dc5e429b9945ebf41192d0d5",
+            "account": "100001",
+            "origin": "https://qianchuan.jinritemai.com",
+            "route": "/create-ad/overall-product"
+          }
+        ],
+        [
+          "url",
+          "worker",
+          null
+        ],
+        [
+          "evaluate",
+          "worker",
+          {
+            "op": "candidate",
+            "product": "100001",
+            "search_key": "1fdf9969dc5e429b9945ebf41192d0d5",
+            "account": "100001",
+            "origin": "https://qianchuan.jinritemai.com",
+            "route": "/create-ad/overall-product"
+          }
+        ],
+        [
+          "url",
+          "worker",
+          null
+        ],
+        [
+          "evaluate",
+          "worker",
+          {
+            "op": "next",
+            "product": "100001",
+            "search_key": "1fdf9969dc5e429b9945ebf41192d0d5",
+            "account": "100001",
+            "origin": "https://qianchuan.jinritemai.com",
+            "route": "/create-ad/overall-product"
+          }
+        ],
+        [
+          "url",
+          "worker",
+          null
+        ],
+        [
+          "evaluate",
+          "worker",
+          {
+            "op": "state",
+            "product": "100001",
+            "search_key": "1fdf9969dc5e429b9945ebf41192d0d5",
+            "account": "100001",
+            "origin": "https://qianchuan.jinritemai.com",
+            "route": "/create-ad/overall-product"
+          }
+        ],
+        [
+          "url",
+          "worker",
+          null
+        ],
+        [
+          "evaluate",
+          "worker",
+          {
+            "op": "state",
+            "product": "100001",
+            "search_key": "1fdf9969dc5e429b9945ebf41192d0d5",
+            "account": "100001",
+            "origin": "https://qianchuan.jinritemai.com",
+            "route": "/create-ad/overall-product"
+          }
+        ],
+        [
+          "url",
+          "worker",
+          null
+        ],
+        [
+          "evaluate",
+          "worker",
+          {
+            "op": "read",
+            "product": "100001",
+            "search_key": "1fdf9969dc5e429b9945ebf41192d0d5",
+            "account": "100001",
+            "origin": "https://qianchuan.jinritemai.com",
+            "route": "/create-ad/overall-product"
+          }
+        ],
+        [
+          "url",
+          "worker",
+          null
+        ],
+        [
+          "navigate",
+          "worker",
+          "about:blank"
+        ],
+        [
+          "close"
+        ]
+      ]
+    }
+  },
+  {
+    "case": {
+      "name": "casefold-post-15-identical",
+      "action": "accounts",
+      "product": "100001",
+      "fixture": {
+        "evidence": {
+          "qianchuan": {
+            "business": true,
+            "accounts": [
+              "100001"
+            ]
+          }
+        },
+        "ops": {
+          "accounts:state": [
+            {
+              "hasMain": true,
+              "empty": true,
+              "products": true,
+              "accounts": true,
+              "onlyOne": true
+            }
+          ],
+          "accounts:opening": [
+            {
+              "kind": "ready"
+            }
+          ],
+          "accounts:prepareMode": [
+            "ready"
+          ],
+          "accounts:baseline": [
+            {}
+          ],
+          "accounts:setProduct": [
+            true
+          ],
+          "accounts:submitSearch": [
+            true
+          ],
+          "accounts:result": [
+            {
+              "kind": "match",
+              "selected": 0,
+              "checked": false
+            }
+          ],
+          "accounts:selectProduct": [
+            true
+          ],
+          "accounts:candidate": [
+            {
+              "checked": true,
+              "selected": 1
+            }
+          ],
+          "accounts:next": [
+            true
+          ],
+          "accounts:read": [
+            {
+              "records": [
+                {
+                  "id": "Ᲊ",
+                  "name": "合成号0",
+                  "eligible": true,
+                  "mall": true,
+                  "selected": false
+                },
+                {
+                  "id": "Ᲊ",
+                  "name": "合成号1",
+                  "eligible": true,
+                  "mall": true,
+                  "selected": false
+                }
+              ],
+              "total": 2,
+              "selected": 0,
+              "filtered": false,
+              "empty": false,
+              "next": false,
+              "page": 1
+            }
+          ]
+        }
+      }
+    },
+    "expected": {
+      "reply": {
+        "ok": true,
+        "data": {
+          "product_id": "100001",
+          "account_id": "100001",
+          "accounts": [
+            {
+              "id": "Ᲊ",
+              "name": "合成号0",
+              "eligible": null,
+              "mall": true,
+              "selected": false,
+              "authorization_status": "unverified",
+              "reason": "本商品的候选列表出现了重复抖音号 ID。"
+            }
+          ],
+          "accounts_complete": false,
+          "roster_complete": false,
+          "selection_complete": false,
+          "message": "本商品的候选列表出现了重复抖音号 ID：Ᲊ。"
+        }
+      },
+      "calls": [
+        [
+          "navigate",
+          "worker",
+          "https://qianchuan.jinritemai.com/create-ad/overall-product?aavid=100001"
+        ],
+        [
+          "url",
+          "worker",
+          null
+        ],
+        [
+          "url",
+          "worker",
+          null
+        ],
+        [
+          "url",
+          "worker",
+          null
+        ],
+        [
+          "url",
+          "worker",
+          null
+        ],
+        [
+          "evaluate",
+          "worker",
+          "qianchuan"
+        ],
+        [
+          "url",
+          "worker",
+          null
+        ],
+        [
+          "url",
+          "worker",
+          null
+        ],
+        [
+          "evaluate",
+          "worker",
+          {
+            "op": "state",
+            "product": "100001",
+            "search_key": "2950fd60591b43a5b533ad51cfbe9df4",
+            "account": "100001",
+            "origin": "https://qianchuan.jinritemai.com",
+            "route": "/create-ad/overall-product"
+          }
+        ],
+        [
+          "url",
+          "worker",
+          null
+        ],
+        [
+          "evaluate",
+          "worker",
+          {
+            "op": "opening",
+            "product": "100001",
+            "search_key": "2950fd60591b43a5b533ad51cfbe9df4",
+            "account": "100001",
+            "origin": "https://qianchuan.jinritemai.com",
+            "route": "/create-ad/overall-product"
+          }
+        ],
+        [
+          "url",
+          "worker",
+          null
+        ],
+        [
+          "evaluate",
+          "worker",
+          {
+            "op": "prepareMode",
+            "product": "100001",
+            "search_key": "2950fd60591b43a5b533ad51cfbe9df4",
+            "account": "100001",
+            "origin": "https://qianchuan.jinritemai.com",
+            "route": "/create-ad/overall-product"
+          }
+        ],
+        [
+          "url",
+          "worker",
+          null
+        ],
+        [
+          "evaluate",
+          "worker",
+          {
+            "op": "baseline",
+            "product": "100001",
+            "search_key": "2950fd60591b43a5b533ad51cfbe9df4",
+            "account": "100001",
+            "origin": "https://qianchuan.jinritemai.com",
+            "route": "/create-ad/overall-product"
+          }
+        ],
+        [
+          "url",
+          "worker",
+          null
+        ],
+        [
+          "evaluate",
+          "worker",
+          {
+            "op": "setProduct",
+            "product": "100001",
+            "search_key": "2950fd60591b43a5b533ad51cfbe9df4",
+            "account": "100001",
+            "origin": "https://qianchuan.jinritemai.com",
+            "route": "/create-ad/overall-product"
+          }
+        ],
+        [
+          "url",
+          "worker",
+          null
+        ],
+        [
+          "evaluate",
+          "worker",
+          {
+            "op": "submitSearch",
+            "product": "100001",
+            "search_key": "2950fd60591b43a5b533ad51cfbe9df4",
+            "account": "100001",
+            "origin": "https://qianchuan.jinritemai.com",
+            "route": "/create-ad/overall-product"
+          }
+        ],
+        [
+          "url",
+          "worker",
+          null
+        ],
+        [
+          "evaluate",
+          "worker",
+          {
+            "op": "result",
+            "product": "100001",
+            "search_key": "2950fd60591b43a5b533ad51cfbe9df4",
+            "account": "100001",
+            "origin": "https://qianchuan.jinritemai.com",
+            "route": "/create-ad/overall-product"
+          }
+        ],
+        [
+          "url",
+          "worker",
+          null
+        ],
+        [
+          "evaluate",
+          "worker",
+          {
+            "op": "result",
+            "product": "100001",
+            "search_key": "2950fd60591b43a5b533ad51cfbe9df4",
+            "account": "100001",
+            "origin": "https://qianchuan.jinritemai.com",
+            "route": "/create-ad/overall-product"
+          }
+        ],
+        [
+          "url",
+          "worker",
+          null
+        ],
+        [
+          "evaluate",
+          "worker",
+          {
+            "op": "selectProduct",
+            "product": "100001",
+            "search_key": "2950fd60591b43a5b533ad51cfbe9df4",
+            "account": "100001",
+            "origin": "https://qianchuan.jinritemai.com",
+            "route": "/create-ad/overall-product"
+          }
+        ],
+        [
+          "url",
+          "worker",
+          null
+        ],
+        [
+          "evaluate",
+          "worker",
+          {
+            "op": "candidate",
+            "product": "100001",
+            "search_key": "2950fd60591b43a5b533ad51cfbe9df4",
+            "account": "100001",
+            "origin": "https://qianchuan.jinritemai.com",
+            "route": "/create-ad/overall-product"
+          }
+        ],
+        [
+          "url",
+          "worker",
+          null
+        ],
+        [
+          "evaluate",
+          "worker",
+          {
+            "op": "next",
+            "product": "100001",
+            "search_key": "2950fd60591b43a5b533ad51cfbe9df4",
+            "account": "100001",
+            "origin": "https://qianchuan.jinritemai.com",
+            "route": "/create-ad/overall-product"
+          }
+        ],
+        [
+          "url",
+          "worker",
+          null
+        ],
+        [
+          "evaluate",
+          "worker",
+          {
+            "op": "state",
+            "product": "100001",
+            "search_key": "2950fd60591b43a5b533ad51cfbe9df4",
+            "account": "100001",
+            "origin": "https://qianchuan.jinritemai.com",
+            "route": "/create-ad/overall-product"
+          }
+        ],
+        [
+          "url",
+          "worker",
+          null
+        ],
+        [
+          "evaluate",
+          "worker",
+          {
+            "op": "state",
+            "product": "100001",
+            "search_key": "2950fd60591b43a5b533ad51cfbe9df4",
+            "account": "100001",
+            "origin": "https://qianchuan.jinritemai.com",
+            "route": "/create-ad/overall-product"
+          }
+        ],
+        [
+          "url",
+          "worker",
+          null
+        ],
+        [
+          "evaluate",
+          "worker",
+          {
+            "op": "read",
+            "product": "100001",
+            "search_key": "2950fd60591b43a5b533ad51cfbe9df4",
+            "account": "100001",
+            "origin": "https://qianchuan.jinritemai.com",
+            "route": "/create-ad/overall-product"
+          }
+        ],
+        [
+          "url",
+          "worker",
+          null
+        ],
+        [
+          "navigate",
+          "worker",
+          "about:blank"
+        ],
+        [
+          "close"
+        ]
+      ]
+    }
+  },
+  {
+    "case": {
+      "name": "casefold-ligature-duplicate",
+      "action": "accounts",
+      "product": "100001",
+      "fixture": {
+        "evidence": {
+          "qianchuan": {
+            "business": true,
+            "accounts": [
+              "100001"
+            ]
+          }
+        },
+        "ops": {
+          "accounts:state": [
+            {
+              "hasMain": true,
+              "empty": true,
+              "products": true,
+              "accounts": true,
+              "onlyOne": true
+            }
+          ],
+          "accounts:opening": [
+            {
+              "kind": "ready"
+            }
+          ],
+          "accounts:prepareMode": [
+            "ready"
+          ],
+          "accounts:baseline": [
+            {}
+          ],
+          "accounts:setProduct": [
+            true
+          ],
+          "accounts:submitSearch": [
+            true
+          ],
+          "accounts:result": [
+            {
+              "kind": "match",
+              "selected": 0,
+              "checked": false
+            }
+          ],
+          "accounts:selectProduct": [
+            true
+          ],
+          "accounts:candidate": [
+            {
+              "checked": true,
+              "selected": 1
+            }
+          ],
+          "accounts:next": [
+            true
+          ],
+          "accounts:read": [
+            {
+              "records": [
+                {
+                  "id": "ﬀ",
+                  "name": "合成号0",
+                  "eligible": true,
+                  "mall": true,
+                  "selected": false
+                },
+                {
+                  "id": "ff",
+                  "name": "合成号1",
+                  "eligible": true,
+                  "mall": true,
+                  "selected": false
+                }
+              ],
+              "total": 2,
+              "selected": 0,
+              "filtered": false,
+              "empty": false,
+              "next": false,
+              "page": 1
+            }
+          ]
+        }
+      }
+    },
+    "expected": {
+      "reply": {
+        "ok": true,
+        "data": {
+          "product_id": "100001",
+          "account_id": "100001",
+          "accounts": [
+            {
+              "id": "ﬀ",
+              "name": "合成号0",
+              "eligible": null,
+              "mall": true,
+              "selected": false,
+              "authorization_status": "unverified",
+              "reason": "本商品的候选列表出现了重复抖音号 ID。"
+            }
+          ],
+          "accounts_complete": false,
+          "roster_complete": false,
+          "selection_complete": false,
+          "message": "本商品的候选列表出现了重复抖音号 ID：ff。"
+        }
+      },
+      "calls": [
+        [
+          "navigate",
+          "worker",
+          "https://qianchuan.jinritemai.com/create-ad/overall-product?aavid=100001"
+        ],
+        [
+          "url",
+          "worker",
+          null
+        ],
+        [
+          "url",
+          "worker",
+          null
+        ],
+        [
+          "url",
+          "worker",
+          null
+        ],
+        [
+          "url",
+          "worker",
+          null
+        ],
+        [
+          "evaluate",
+          "worker",
+          "qianchuan"
+        ],
+        [
+          "url",
+          "worker",
+          null
+        ],
+        [
+          "url",
+          "worker",
+          null
+        ],
+        [
+          "evaluate",
+          "worker",
+          {
+            "op": "state",
+            "product": "100001",
+            "search_key": "6651823918e84fe1ba36f4dd79072989",
+            "account": "100001",
+            "origin": "https://qianchuan.jinritemai.com",
+            "route": "/create-ad/overall-product"
+          }
+        ],
+        [
+          "url",
+          "worker",
+          null
+        ],
+        [
+          "evaluate",
+          "worker",
+          {
+            "op": "opening",
+            "product": "100001",
+            "search_key": "6651823918e84fe1ba36f4dd79072989",
+            "account": "100001",
+            "origin": "https://qianchuan.jinritemai.com",
+            "route": "/create-ad/overall-product"
+          }
+        ],
+        [
+          "url",
+          "worker",
+          null
+        ],
+        [
+          "evaluate",
+          "worker",
+          {
+            "op": "prepareMode",
+            "product": "100001",
+            "search_key": "6651823918e84fe1ba36f4dd79072989",
+            "account": "100001",
+            "origin": "https://qianchuan.jinritemai.com",
+            "route": "/create-ad/overall-product"
+          }
+        ],
+        [
+          "url",
+          "worker",
+          null
+        ],
+        [
+          "evaluate",
+          "worker",
+          {
+            "op": "baseline",
+            "product": "100001",
+            "search_key": "6651823918e84fe1ba36f4dd79072989",
+            "account": "100001",
+            "origin": "https://qianchuan.jinritemai.com",
+            "route": "/create-ad/overall-product"
+          }
+        ],
+        [
+          "url",
+          "worker",
+          null
+        ],
+        [
+          "evaluate",
+          "worker",
+          {
+            "op": "setProduct",
+            "product": "100001",
+            "search_key": "6651823918e84fe1ba36f4dd79072989",
+            "account": "100001",
+            "origin": "https://qianchuan.jinritemai.com",
+            "route": "/create-ad/overall-product"
+          }
+        ],
+        [
+          "url",
+          "worker",
+          null
+        ],
+        [
+          "evaluate",
+          "worker",
+          {
+            "op": "submitSearch",
+            "product": "100001",
+            "search_key": "6651823918e84fe1ba36f4dd79072989",
+            "account": "100001",
+            "origin": "https://qianchuan.jinritemai.com",
+            "route": "/create-ad/overall-product"
+          }
+        ],
+        [
+          "url",
+          "worker",
+          null
+        ],
+        [
+          "evaluate",
+          "worker",
+          {
+            "op": "result",
+            "product": "100001",
+            "search_key": "6651823918e84fe1ba36f4dd79072989",
+            "account": "100001",
+            "origin": "https://qianchuan.jinritemai.com",
+            "route": "/create-ad/overall-product"
+          }
+        ],
+        [
+          "url",
+          "worker",
+          null
+        ],
+        [
+          "evaluate",
+          "worker",
+          {
+            "op": "result",
+            "product": "100001",
+            "search_key": "6651823918e84fe1ba36f4dd79072989",
+            "account": "100001",
+            "origin": "https://qianchuan.jinritemai.com",
+            "route": "/create-ad/overall-product"
+          }
+        ],
+        [
+          "url",
+          "worker",
+          null
+        ],
+        [
+          "evaluate",
+          "worker",
+          {
+            "op": "selectProduct",
+            "product": "100001",
+            "search_key": "6651823918e84fe1ba36f4dd79072989",
+            "account": "100001",
+            "origin": "https://qianchuan.jinritemai.com",
+            "route": "/create-ad/overall-product"
+          }
+        ],
+        [
+          "url",
+          "worker",
+          null
+        ],
+        [
+          "evaluate",
+          "worker",
+          {
+            "op": "candidate",
+            "product": "100001",
+            "search_key": "6651823918e84fe1ba36f4dd79072989",
+            "account": "100001",
+            "origin": "https://qianchuan.jinritemai.com",
+            "route": "/create-ad/overall-product"
+          }
+        ],
+        [
+          "url",
+          "worker",
+          null
+        ],
+        [
+          "evaluate",
+          "worker",
+          {
+            "op": "next",
+            "product": "100001",
+            "search_key": "6651823918e84fe1ba36f4dd79072989",
+            "account": "100001",
+            "origin": "https://qianchuan.jinritemai.com",
+            "route": "/create-ad/overall-product"
+          }
+        ],
+        [
+          "url",
+          "worker",
+          null
+        ],
+        [
+          "evaluate",
+          "worker",
+          {
+            "op": "state",
+            "product": "100001",
+            "search_key": "6651823918e84fe1ba36f4dd79072989",
+            "account": "100001",
+            "origin": "https://qianchuan.jinritemai.com",
+            "route": "/create-ad/overall-product"
+          }
+        ],
+        [
+          "url",
+          "worker",
+          null
+        ],
+        [
+          "evaluate",
+          "worker",
+          {
+            "op": "state",
+            "product": "100001",
+            "search_key": "6651823918e84fe1ba36f4dd79072989",
+            "account": "100001",
+            "origin": "https://qianchuan.jinritemai.com",
+            "route": "/create-ad/overall-product"
+          }
+        ],
+        [
+          "url",
+          "worker",
+          null
+        ],
+        [
+          "evaluate",
+          "worker",
+          {
+            "op": "read",
+            "product": "100001",
+            "search_key": "6651823918e84fe1ba36f4dd79072989",
+            "account": "100001",
+            "origin": "https://qianchuan.jinritemai.com",
+            "route": "/create-ad/overall-product"
+          }
+        ],
+        [
+          "url",
+          "worker",
+          null
+        ],
+        [
+          "navigate",
+          "worker",
+          "about:blank"
+        ],
+        [
+          "close"
+        ]
+      ]
+    }
+  }
+]

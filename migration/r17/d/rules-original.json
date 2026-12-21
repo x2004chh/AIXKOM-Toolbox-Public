@@ -1,0 +1,6401 @@
+[
+  {
+    "name": "guidance-0",
+    "reply": {
+      "ok": true,
+      "data": {
+        "category": "ready",
+        "cause": "本款在待处理队列中。",
+        "effect": "尚未开始本款发布。",
+        "solution": "确认本批商品范围和设置后继续；进度会逐款更新。",
+        "retry_kind": "manual_continue",
+        "retry_policy": "按本批确认范围继续",
+        "evidence_level": "structured"
+      }
+    }
+  },
+  {
+    "name": "guidance-1",
+    "reply": {
+      "ok": true,
+      "data": {
+        "category": "ready",
+        "cause": "本款在待处理队列中。",
+        "effect": "尚未开始本款发布。",
+        "solution": "确认本批商品范围和设置后继续；进度会逐款更新。",
+        "retry_kind": "manual_continue",
+        "retry_policy": "按本批确认范围继续",
+        "evidence_level": "structured"
+      }
+    }
+  },
+  {
+    "name": "guidance-2",
+    "reply": {
+      "ok": true,
+      "data": {
+        "category": "read_unverified",
+        "cause": "上次核对：视频库未读全。",
+        "effect": "本款读取未完成，已保留；现有记录不能证明正在自动重试。",
+        "solution": "恢复本批后，仅对本次确认范围内且尚未提交的商品继续读取；已提交款只核对回执。",
+        "retry_kind": "manual_retry",
+        "retry_policy": "恢复或手动重试后再处理，不会无限重跑",
+        "evidence_level": "recorded"
+      }
+    }
+  },
+  {
+    "name": "guidance-3",
+    "reply": {
+      "ok": true,
+      "data": {
+        "category": "read_unverified",
+        "cause": "上次核对：请核对视频。",
+        "effect": "上次已完成 3 轮自动重试并跳过本款。",
+        "solution": "待官方页面恢复后，选择「仅重试失败商品」重新处理本款。",
+        "retry_kind": "manual_retry",
+        "retry_policy": "恢复或手动重试后再处理，不会无限重跑",
+        "evidence_level": "recorded"
+      }
+    }
+  },
+  {
+    "name": "guidance-4",
+    "reply": {
+      "ok": true,
+      "data": {
+        "category": "read_unverified",
+        "cause": "上次核对：页面加载超时",
+        "effect": "连续 5 款读取共用页面失败，整批已暂停。",
+        "solution": "恢复本批后，仅对本次确认范围内且尚未提交的商品继续读取；已提交款只核对回执。",
+        "retry_kind": "manual_retry",
+        "retry_policy": "恢复或手动重试后再处理，不会无限重跑",
+        "evidence_level": "recorded"
+      }
+    }
+  },
+  {
+    "name": "guidance-5",
+    "reply": {
+      "ok": true,
+      "data": {
+        "category": "ready",
+        "cause": "本款在待处理队列中。",
+        "effect": "尚未开始本款发布。",
+        "solution": "确认本批商品范围和设置后继续；进度会逐款更新。",
+        "retry_kind": "manual_continue",
+        "retry_policy": "按本批确认范围继续",
+        "evidence_level": "structured"
+      }
+    }
+  },
+  {
+    "name": "guidance-6",
+    "reply": {
+      "ok": true,
+      "data": {
+        "category": "delivery_conflict",
+        "cause": "历史记录显示官方要求确认投放互斥。未保存当时的开关记录，不能确认当次选择。",
+        "effect": "本款保留为互斥待处理，尚未确认发布。",
+        "solution": "查看冲突计划和订单的影响，再按本批「互斥也直接发布」设置处理本款，或保留已有投放并跳过。",
+        "retry_kind": "manual_review",
+        "retry_policy": "互斥确认完成后仍需核对发布回执",
+        "evidence_level": "recorded"
+      }
+    }
+  },
+  {
+    "name": "guidance-7",
+    "reply": {
+      "ok": true,
+      "data": {
+        "category": "excluded",
+        "cause": "本商品在排除清单中。",
+        "effect": "本次不会为它建立新计划。",
+        "solution": "确需投放时，先在商品清单取消排除，再重新查漏。",
+        "retry_kind": "none",
+        "retry_policy": "取消排除后再处理",
+        "evidence_level": "recorded"
+      }
+    }
+  },
+  {
+    "name": "guidance-8",
+    "reply": {
+      "ok": true,
+      "data": {
+        "category": "ready",
+        "cause": "本款在待处理队列中。",
+        "effect": "尚未开始本款发布。",
+        "solution": "确认本批商品范围和设置后继续；进度会逐款更新。",
+        "retry_kind": "manual_continue",
+        "retry_policy": "按本批确认范围继续",
+        "evidence_level": "structured"
+      }
+    }
+  },
+  {
+    "name": "guidance-9",
+    "reply": {
+      "ok": true,
+      "data": {
+        "category": "ready",
+        "cause": "本款在待处理队列中。",
+        "effect": "尚未开始本款发布。",
+        "solution": "确认本批商品范围和设置后继续；进度会逐款更新。",
+        "retry_kind": "manual_continue",
+        "retry_policy": "按本批确认范围继续",
+        "evidence_level": "structured"
+      }
+    }
+  },
+  {
+    "name": "guidance-10",
+    "reply": {
+      "ok": true,
+      "data": {
+        "category": "ready",
+        "cause": "本款在待处理队列中。",
+        "effect": "尚未开始本款发布。",
+        "solution": "确认本批商品范围和设置后继续；进度会逐款更新。",
+        "retry_kind": "manual_continue",
+        "retry_policy": "按本批确认范围继续",
+        "evidence_level": "structured"
+      }
+    }
+  },
+  {
+    "name": "guidance-11",
+    "reply": {
+      "ok": true,
+      "data": {
+        "category": "ready",
+        "cause": "本款在待处理队列中。",
+        "effect": "尚未开始本款发布。",
+        "solution": "确认本批商品范围和设置后继续；进度会逐款更新。",
+        "retry_kind": "manual_continue",
+        "retry_policy": "按本批确认范围继续",
+        "evidence_level": "structured"
+      }
+    }
+  },
+  {
+    "name": "guidance-12",
+    "reply": {
+      "ok": true,
+      "data": {
+        "category": "ready",
+        "cause": "本款在待处理队列中。",
+        "effect": "尚未开始本款发布。",
+        "solution": "确认本批商品范围和设置后继续；进度会逐款更新。",
+        "retry_kind": "manual_continue",
+        "retry_policy": "按本批确认范围继续",
+        "evidence_level": "structured"
+      }
+    }
+  },
+  {
+    "name": "guidance-13",
+    "reply": {
+      "ok": true,
+      "data": {
+        "category": "ready",
+        "cause": "本款在待处理队列中。",
+        "effect": "尚未开始本款发布。",
+        "solution": "确认本批商品范围和设置后继续；进度会逐款更新。",
+        "retry_kind": "manual_continue",
+        "retry_policy": "按本批确认范围继续",
+        "evidence_level": "structured"
+      }
+    }
+  },
+  {
+    "name": "guidance-14",
+    "reply": {
+      "ok": true,
+      "data": {
+        "category": "unknown",
+        "cause": "现有记录不足以确定具体原因。",
+        "effect": "本款仍待核对；不能据此确认已发布或可直接重试。",
+        "solution": "查看本款诊断详情；若旧记录仍无细节，在核对无提交记录后，仅重新检查本款。",
+        "retry_kind": "manual_review",
+        "retry_policy": "先核实原因，不自动重发",
+        "evidence_level": "unknown"
+      }
+    }
+  },
+  {
+    "name": "guidance-15",
+    "reply": {
+      "ok": true,
+      "data": {
+        "category": "unknown",
+        "cause": "现有记录不足以确定具体原因。",
+        "effect": "本款仍待核对；不能据此确认已发布或可直接重试。",
+        "solution": "查看本款诊断详情；若旧记录仍无细节，在核对无提交记录后，仅重新检查本款。",
+        "retry_kind": "manual_review",
+        "retry_policy": "先核实原因，不自动重发",
+        "evidence_level": "unknown"
+      }
+    }
+  },
+  {
+    "name": "guidance-16",
+    "reply": {
+      "ok": true,
+      "data": {
+        "category": "read_unverified",
+        "cause": "上次核对：视频库未读全。",
+        "effect": "本款读取未完成，已保留；现有记录不能证明正在自动重试。",
+        "solution": "恢复本批后，仅对本次确认范围内且尚未提交的商品继续读取；已提交款只核对回执。",
+        "retry_kind": "manual_retry",
+        "retry_policy": "恢复或手动重试后再处理，不会无限重跑",
+        "evidence_level": "recorded"
+      }
+    }
+  },
+  {
+    "name": "guidance-17",
+    "reply": {
+      "ok": true,
+      "data": {
+        "category": "read_unverified",
+        "cause": "上次核对：请核对视频。",
+        "effect": "上次已完成 3 轮自动重试并跳过本款。",
+        "solution": "待官方页面恢复后，选择「仅重试失败商品」重新处理本款。",
+        "retry_kind": "manual_retry",
+        "retry_policy": "恢复或手动重试后再处理，不会无限重跑",
+        "evidence_level": "recorded"
+      }
+    }
+  },
+  {
+    "name": "guidance-18",
+    "reply": {
+      "ok": true,
+      "data": {
+        "category": "read_unverified",
+        "cause": "上次核对：页面加载超时",
+        "effect": "连续 5 款读取共用页面失败，整批已暂停。",
+        "solution": "恢复本批后，仅对本次确认范围内且尚未提交的商品继续读取；已提交款只核对回执。",
+        "retry_kind": "manual_retry",
+        "retry_policy": "恢复或手动重试后再处理，不会无限重跑",
+        "evidence_level": "recorded"
+      }
+    }
+  },
+  {
+    "name": "guidance-19",
+    "reply": {
+      "ok": true,
+      "data": {
+        "category": "unknown",
+        "cause": "现有记录不足以确定具体原因。 上次只记录：所选号尚未授权",
+        "effect": "本款仍待核对；不能据此确认已发布或可直接重试。",
+        "solution": "查看本款诊断详情；若旧记录仍无细节，在核对无提交记录后，仅重新检查本款。",
+        "retry_kind": "manual_review",
+        "retry_policy": "先核实原因，不自动重发",
+        "evidence_level": "unknown"
+      }
+    }
+  },
+  {
+    "name": "guidance-20",
+    "reply": {
+      "ok": true,
+      "data": {
+        "category": "delivery_conflict",
+        "cause": "历史记录显示官方要求确认投放互斥。未保存当时的开关记录，不能确认当次选择。",
+        "effect": "本款保留为互斥待处理，尚未确认发布。",
+        "solution": "查看冲突计划和订单的影响，再按本批「互斥也直接发布」设置处理本款，或保留已有投放并跳过。",
+        "retry_kind": "manual_review",
+        "retry_policy": "互斥确认完成后仍需核对发布回执",
+        "evidence_level": "recorded"
+      }
+    }
+  },
+  {
+    "name": "guidance-21",
+    "reply": {
+      "ok": true,
+      "data": {
+        "category": "excluded",
+        "cause": "本商品在排除清单中。",
+        "effect": "本次不会为它建立新计划。",
+        "solution": "确需投放时，先在商品清单取消排除，再重新查漏。",
+        "retry_kind": "none",
+        "retry_policy": "取消排除后再处理",
+        "evidence_level": "recorded"
+      }
+    }
+  },
+  {
+    "name": "guidance-22",
+    "reply": {
+      "ok": true,
+      "data": {
+        "category": "unknown",
+        "cause": "现有记录不足以确定具体原因。 上次只记录：未匹配到唯一计划。",
+        "effect": "本款仍待核对；不能据此确认已发布或可直接重试。",
+        "solution": "查看本款诊断详情；若旧记录仍无细节，在核对无提交记录后，仅重新检查本款。",
+        "retry_kind": "manual_review",
+        "retry_policy": "先核实原因，不自动重发",
+        "evidence_level": "unknown"
+      }
+    }
+  },
+  {
+    "name": "guidance-23",
+    "reply": {
+      "ok": true,
+      "data": {
+        "category": "unknown",
+        "cause": "现有记录不足以确定具体原因。 上次只记录：商品已有计划，先核对原计划。",
+        "effect": "本款仍待核对；不能据此确认已发布或可直接重试。",
+        "solution": "查看本款诊断详情；若旧记录仍无细节，在核对无提交记录后，仅重新检查本款。",
+        "retry_kind": "manual_review",
+        "retry_policy": "先核实原因，不自动重发",
+        "evidence_level": "unknown"
+      }
+    }
+  },
+  {
+    "name": "guidance-24",
+    "reply": {
+      "ok": true,
+      "data": {
+        "category": "unknown",
+        "cause": "现有记录不足以确定具体原因。 上次只记录：所选抖音号都已在计划中。",
+        "effect": "本款仍待核对；不能据此确认已发布或可直接重试。",
+        "solution": "查看本款诊断详情；若旧记录仍无细节，在核对无提交记录后，仅重新检查本款。",
+        "retry_kind": "manual_review",
+        "retry_policy": "先核实原因，不自动重发",
+        "evidence_level": "unknown"
+      }
+    }
+  },
+  {
+    "name": "guidance-25",
+    "reply": {
+      "ok": true,
+      "data": {
+        "category": "unknown",
+        "cause": "现有记录不足以确定具体原因。 上次只记录：视频列表有变化，请重读。",
+        "effect": "本款仍待核对；不能据此确认已发布或可直接重试。",
+        "solution": "查看本款诊断详情；若旧记录仍无细节，在核对无提交记录后，仅重新检查本款。",
+        "retry_kind": "manual_review",
+        "retry_policy": "先核实原因，不自动重发",
+        "evidence_level": "unknown"
+      }
+    }
+  },
+  {
+    "name": "guidance-26",
+    "reply": {
+      "ok": true,
+      "data": {
+        "category": "unknown",
+        "cause": "现有记录不足以确定具体原因。 上次只记录：预算或ROI未回显。",
+        "effect": "本款仍待核对；不能据此确认已发布或可直接重试。",
+        "solution": "查看本款诊断详情；若旧记录仍无细节，在核对无提交记录后，仅重新检查本款。",
+        "retry_kind": "manual_review",
+        "retry_policy": "先核实原因，不自动重发",
+        "evidence_level": "unknown"
+      }
+    }
+  },
+  {
+    "name": "guidance-27",
+    "reply": {
+      "ok": true,
+      "data": {
+        "category": "unknown",
+        "cause": "现有记录不足以确定具体原因。 上次只记录：没有素材，已核实零视频。",
+        "effect": "本款仍待核对；不能据此确认已发布或可直接重试。",
+        "solution": "查看本款诊断详情；若旧记录仍无细节，在核对无提交记录后，仅重新检查本款。",
+        "retry_kind": "manual_review",
+        "retry_policy": "先核实原因，不自动重发",
+        "evidence_level": "unknown"
+      }
+    }
+  },
+  {
+    "name": "guidance-28",
+    "reply": {
+      "ok": true,
+      "data": {
+        "category": "unknown",
+        "cause": "现有记录不足以确定具体原因。",
+        "effect": "本款已跳过，详细根因尚未保留。",
+        "solution": "查看本款诊断详情；若旧记录仍无细节，在核对无提交记录后，仅重新检查本款。",
+        "retry_kind": "manual_review",
+        "retry_policy": "先核实原因，不自动重发",
+        "evidence_level": "unknown"
+      }
+    }
+  },
+  {
+    "name": "guidance-29",
+    "reply": {
+      "ok": true,
+      "data": {
+        "category": "unknown",
+        "cause": "现有记录不足以确定具体原因。",
+        "effect": "本款已跳过，详细根因尚未保留。",
+        "solution": "查看本款诊断详情；若旧记录仍无细节，在核对无提交记录后，仅重新检查本款。",
+        "retry_kind": "manual_review",
+        "retry_policy": "先核实原因，不自动重发",
+        "evidence_level": "unknown"
+      }
+    }
+  },
+  {
+    "name": "guidance-30",
+    "reply": {
+      "ok": true,
+      "data": {
+        "category": "read_unverified",
+        "cause": "上次核对：视频库未读全。",
+        "effect": "本款读取未完成，已保留；现有记录不能证明正在自动重试。",
+        "solution": "待官方页面恢复后，选择「仅重试失败商品」重新处理本款。",
+        "retry_kind": "manual_retry",
+        "retry_policy": "恢复或手动重试后再处理，不会无限重跑",
+        "evidence_level": "recorded"
+      }
+    }
+  },
+  {
+    "name": "guidance-31",
+    "reply": {
+      "ok": true,
+      "data": {
+        "category": "read_unverified",
+        "cause": "上次核对：请核对视频。",
+        "effect": "上次已完成 3 轮自动重试并跳过本款。",
+        "solution": "待官方页面恢复后，选择「仅重试失败商品」重新处理本款。",
+        "retry_kind": "manual_retry",
+        "retry_policy": "恢复或手动重试后再处理，不会无限重跑",
+        "evidence_level": "recorded"
+      }
+    }
+  },
+  {
+    "name": "guidance-32",
+    "reply": {
+      "ok": true,
+      "data": {
+        "category": "read_unverified",
+        "cause": "上次核对：页面加载超时",
+        "effect": "连续 5 款读取共用页面失败，整批已暂停。",
+        "solution": "待官方页面恢复后，选择「仅重试失败商品」重新处理本款。",
+        "retry_kind": "manual_retry",
+        "retry_policy": "恢复或手动重试后再处理，不会无限重跑",
+        "evidence_level": "recorded"
+      }
+    }
+  },
+  {
+    "name": "guidance-33",
+    "reply": {
+      "ok": true,
+      "data": {
+        "category": "unknown",
+        "cause": "现有记录不足以确定具体原因。 上次只记录：所选号尚未授权",
+        "effect": "本款已跳过，详细根因尚未保留。",
+        "solution": "查看本款诊断详情；若旧记录仍无细节，在核对无提交记录后，仅重新检查本款。",
+        "retry_kind": "manual_review",
+        "retry_policy": "先核实原因，不自动重发",
+        "evidence_level": "unknown"
+      }
+    }
+  },
+  {
+    "name": "guidance-34",
+    "reply": {
+      "ok": true,
+      "data": {
+        "category": "delivery_conflict",
+        "cause": "历史记录显示官方要求确认投放互斥。未保存当时的开关记录，不能确认当次选择。",
+        "effect": "本款保留为互斥待处理，尚未确认发布。",
+        "solution": "查看冲突计划和订单的影响，再按本批「互斥也直接发布」设置处理本款，或保留已有投放并跳过。",
+        "retry_kind": "manual_review",
+        "retry_policy": "互斥确认完成后仍需核对发布回执",
+        "evidence_level": "recorded"
+      }
+    }
+  },
+  {
+    "name": "guidance-35",
+    "reply": {
+      "ok": true,
+      "data": {
+        "category": "excluded",
+        "cause": "本商品在排除清单中。",
+        "effect": "本次不会为它建立新计划。",
+        "solution": "确需投放时，先在商品清单取消排除，再重新查漏。",
+        "retry_kind": "none",
+        "retry_policy": "取消排除后再处理",
+        "evidence_level": "recorded"
+      }
+    }
+  },
+  {
+    "name": "guidance-36",
+    "reply": {
+      "ok": true,
+      "data": {
+        "category": "unknown",
+        "cause": "现有记录不足以确定具体原因。 上次只记录：未匹配到唯一计划。",
+        "effect": "本款已跳过，详细根因尚未保留。",
+        "solution": "查看本款诊断详情；若旧记录仍无细节，在核对无提交记录后，仅重新检查本款。",
+        "retry_kind": "manual_review",
+        "retry_policy": "先核实原因，不自动重发",
+        "evidence_level": "unknown"
+      }
+    }
+  },
+  {
+    "name": "guidance-37",
+    "reply": {
+      "ok": true,
+      "data": {
+        "category": "unknown",
+        "cause": "现有记录不足以确定具体原因。 上次只记录：商品已有计划，先核对原计划。",
+        "effect": "本款已跳过，详细根因尚未保留。",
+        "solution": "查看本款诊断详情；若旧记录仍无细节，在核对无提交记录后，仅重新检查本款。",
+        "retry_kind": "manual_review",
+        "retry_policy": "先核实原因，不自动重发",
+        "evidence_level": "unknown"
+      }
+    }
+  },
+  {
+    "name": "guidance-38",
+    "reply": {
+      "ok": true,
+      "data": {
+        "category": "unknown",
+        "cause": "现有记录不足以确定具体原因。 上次只记录：所选抖音号都已在计划中。",
+        "effect": "本款已跳过，详细根因尚未保留。",
+        "solution": "查看本款诊断详情；若旧记录仍无细节，在核对无提交记录后，仅重新检查本款。",
+        "retry_kind": "manual_review",
+        "retry_policy": "先核实原因，不自动重发",
+        "evidence_level": "unknown"
+      }
+    }
+  },
+  {
+    "name": "guidance-39",
+    "reply": {
+      "ok": true,
+      "data": {
+        "category": "unknown",
+        "cause": "现有记录不足以确定具体原因。 上次只记录：视频列表有变化，请重读。",
+        "effect": "本款已跳过，详细根因尚未保留。",
+        "solution": "查看本款诊断详情；若旧记录仍无细节，在核对无提交记录后，仅重新检查本款。",
+        "retry_kind": "manual_review",
+        "retry_policy": "先核实原因，不自动重发",
+        "evidence_level": "unknown"
+      }
+    }
+  },
+  {
+    "name": "guidance-40",
+    "reply": {
+      "ok": true,
+      "data": {
+        "category": "unknown",
+        "cause": "现有记录不足以确定具体原因。 上次只记录：预算或ROI未回显。",
+        "effect": "本款已跳过，详细根因尚未保留。",
+        "solution": "查看本款诊断详情；若旧记录仍无细节，在核对无提交记录后，仅重新检查本款。",
+        "retry_kind": "manual_review",
+        "retry_policy": "先核实原因，不自动重发",
+        "evidence_level": "unknown"
+      }
+    }
+  },
+  {
+    "name": "guidance-41",
+    "reply": {
+      "ok": true,
+      "data": {
+        "category": "unknown",
+        "cause": "现有记录不足以确定具体原因。 上次只记录：没有素材，已核实零视频。",
+        "effect": "本款已跳过，详细根因尚未保留。",
+        "solution": "查看本款诊断详情；若旧记录仍无细节，在核对无提交记录后，仅重新检查本款。",
+        "retry_kind": "manual_review",
+        "retry_policy": "先核实原因，不自动重发",
+        "evidence_level": "unknown"
+      }
+    }
+  },
+  {
+    "name": "guidance-42",
+    "reply": {
+      "ok": true,
+      "data": {
+        "category": "unknown",
+        "cause": "现有记录不足以确定具体原因。",
+        "effect": "本款仍待核对；不能据此确认已发布或可直接重试。",
+        "solution": "查看本款诊断详情；若旧记录仍无细节，在核对无提交记录后，仅重新检查本款。",
+        "retry_kind": "manual_review",
+        "retry_policy": "先核实原因，不自动重发",
+        "evidence_level": "unknown"
+      }
+    }
+  },
+  {
+    "name": "guidance-43",
+    "reply": {
+      "ok": true,
+      "data": {
+        "category": "unknown",
+        "cause": "现有记录不足以确定具体原因。",
+        "effect": "本款仍待核对；不能据此确认已发布或可直接重试。",
+        "solution": "查看本款诊断详情；若旧记录仍无细节，在核对无提交记录后，仅重新检查本款。",
+        "retry_kind": "manual_review",
+        "retry_policy": "先核实原因，不自动重发",
+        "evidence_level": "unknown"
+      }
+    }
+  },
+  {
+    "name": "guidance-44",
+    "reply": {
+      "ok": true,
+      "data": {
+        "category": "read_unverified",
+        "cause": "上次核对：视频库未读全。",
+        "effect": "本款读取未完成，已保留；现有记录不能证明正在自动重试。",
+        "solution": "恢复本批后，仅对本次确认范围内且尚未提交的商品继续读取；已提交款只核对回执。",
+        "retry_kind": "manual_retry",
+        "retry_policy": "恢复或手动重试后再处理，不会无限重跑",
+        "evidence_level": "recorded"
+      }
+    }
+  },
+  {
+    "name": "guidance-45",
+    "reply": {
+      "ok": true,
+      "data": {
+        "category": "read_unverified",
+        "cause": "上次核对：请核对视频。",
+        "effect": "上次已完成 3 轮自动重试并跳过本款。",
+        "solution": "待官方页面恢复后，选择「仅重试失败商品」重新处理本款。",
+        "retry_kind": "manual_retry",
+        "retry_policy": "恢复或手动重试后再处理，不会无限重跑",
+        "evidence_level": "recorded"
+      }
+    }
+  },
+  {
+    "name": "guidance-46",
+    "reply": {
+      "ok": true,
+      "data": {
+        "category": "read_unverified",
+        "cause": "上次核对：页面加载超时",
+        "effect": "连续 5 款读取共用页面失败，整批已暂停。",
+        "solution": "恢复本批后，仅对本次确认范围内且尚未提交的商品继续读取；已提交款只核对回执。",
+        "retry_kind": "manual_retry",
+        "retry_policy": "恢复或手动重试后再处理，不会无限重跑",
+        "evidence_level": "recorded"
+      }
+    }
+  },
+  {
+    "name": "guidance-47",
+    "reply": {
+      "ok": true,
+      "data": {
+        "category": "unknown",
+        "cause": "现有记录不足以确定具体原因。 上次只记录：所选号尚未授权",
+        "effect": "本款仍待核对；不能据此确认已发布或可直接重试。",
+        "solution": "查看本款诊断详情；若旧记录仍无细节，在核对无提交记录后，仅重新检查本款。",
+        "retry_kind": "manual_review",
+        "retry_policy": "先核实原因，不自动重发",
+        "evidence_level": "unknown"
+      }
+    }
+  },
+  {
+    "name": "guidance-48",
+    "reply": {
+      "ok": true,
+      "data": {
+        "category": "delivery_conflict",
+        "cause": "历史记录显示官方要求确认投放互斥。未保存当时的开关记录，不能确认当次选择。",
+        "effect": "本款保留为互斥待处理，尚未确认发布。",
+        "solution": "查看冲突计划和订单的影响，再按本批「互斥也直接发布」设置处理本款，或保留已有投放并跳过。",
+        "retry_kind": "manual_review",
+        "retry_policy": "互斥确认完成后仍需核对发布回执",
+        "evidence_level": "recorded"
+      }
+    }
+  },
+  {
+    "name": "guidance-49",
+    "reply": {
+      "ok": true,
+      "data": {
+        "category": "excluded",
+        "cause": "本商品在排除清单中。",
+        "effect": "本次不会为它建立新计划。",
+        "solution": "确需投放时，先在商品清单取消排除，再重新查漏。",
+        "retry_kind": "none",
+        "retry_policy": "取消排除后再处理",
+        "evidence_level": "recorded"
+      }
+    }
+  },
+  {
+    "name": "guidance-50",
+    "reply": {
+      "ok": true,
+      "data": {
+        "category": "unknown",
+        "cause": "现有记录不足以确定具体原因。 上次只记录：未匹配到唯一计划。",
+        "effect": "本款仍待核对；不能据此确认已发布或可直接重试。",
+        "solution": "查看本款诊断详情；若旧记录仍无细节，在核对无提交记录后，仅重新检查本款。",
+        "retry_kind": "manual_review",
+        "retry_policy": "先核实原因，不自动重发",
+        "evidence_level": "unknown"
+      }
+    }
+  },
+  {
+    "name": "guidance-51",
+    "reply": {
+      "ok": true,
+      "data": {
+        "category": "unknown",
+        "cause": "现有记录不足以确定具体原因。 上次只记录：商品已有计划，先核对原计划。",
+        "effect": "本款仍待核对；不能据此确认已发布或可直接重试。",
+        "solution": "查看本款诊断详情；若旧记录仍无细节，在核对无提交记录后，仅重新检查本款。",
+        "retry_kind": "manual_review",
+        "retry_policy": "先核实原因，不自动重发",
+        "evidence_level": "unknown"
+      }
+    }
+  },
+  {
+    "name": "guidance-52",
+    "reply": {
+      "ok": true,
+      "data": {
+        "category": "already_covered",
+        "cause": "上次核对时，所选抖音号已有计划覆盖。",
+        "effect": "已跳过重复创建。",
+        "solution": "需要更新现有计划时，进入原计划处理。",
+        "retry_kind": "none",
+        "retry_policy": "无需重复创建",
+        "evidence_level": "recorded"
+      }
+    }
+  },
+  {
+    "name": "guidance-53",
+    "reply": {
+      "ok": true,
+      "data": {
+        "category": "unknown",
+        "cause": "现有记录不足以确定具体原因。 上次只记录：视频列表有变化，请重读。",
+        "effect": "本款仍待核对；不能据此确认已发布或可直接重试。",
+        "solution": "查看本款诊断详情；若旧记录仍无细节，在核对无提交记录后，仅重新检查本款。",
+        "retry_kind": "manual_review",
+        "retry_policy": "先核实原因，不自动重发",
+        "evidence_level": "unknown"
+      }
+    }
+  },
+  {
+    "name": "guidance-54",
+    "reply": {
+      "ok": true,
+      "data": {
+        "category": "unknown",
+        "cause": "现有记录不足以确定具体原因。 上次只记录：预算或ROI未回显。",
+        "effect": "本款仍待核对；不能据此确认已发布或可直接重试。",
+        "solution": "查看本款诊断详情；若旧记录仍无细节，在核对无提交记录后，仅重新检查本款。",
+        "retry_kind": "manual_review",
+        "retry_policy": "先核实原因，不自动重发",
+        "evidence_level": "unknown"
+      }
+    }
+  },
+  {
+    "name": "guidance-55",
+    "reply": {
+      "ok": true,
+      "data": {
+        "category": "unknown",
+        "cause": "现有记录不足以确定具体原因。 上次只记录：没有素材，已核实零视频。",
+        "effect": "本款仍待核对；不能据此确认已发布或可直接重试。",
+        "solution": "查看本款诊断详情；若旧记录仍无细节，在核对无提交记录后，仅重新检查本款。",
+        "retry_kind": "manual_review",
+        "retry_policy": "先核实原因，不自动重发",
+        "evidence_level": "unknown"
+      }
+    }
+  },
+  {
+    "name": "guidance-56",
+    "reply": {
+      "ok": true,
+      "data": {
+        "category": "delivery_conflict",
+        "cause": "历史记录显示官方要求确认投放互斥。未保存当时的开关记录，不能确认当次选择。",
+        "effect": "本款保留为互斥待处理，尚未确认发布。",
+        "solution": "查看冲突计划和订单的影响，再按本批「互斥也直接发布」设置处理本款，或保留已有投放并跳过。",
+        "retry_kind": "manual_review",
+        "retry_policy": "互斥确认完成后仍需核对发布回执",
+        "evidence_level": "recorded"
+      }
+    }
+  },
+  {
+    "name": "guidance-57",
+    "reply": {
+      "ok": true,
+      "data": {
+        "category": "delivery_conflict",
+        "cause": "历史记录显示官方要求确认投放互斥。未保存当时的开关记录，不能确认当次选择。",
+        "effect": "本款保留为互斥待处理，尚未确认发布。",
+        "solution": "查看冲突计划和订单的影响，再按本批「互斥也直接发布」设置处理本款，或保留已有投放并跳过。",
+        "retry_kind": "manual_review",
+        "retry_policy": "互斥确认完成后仍需核对发布回执",
+        "evidence_level": "recorded"
+      }
+    }
+  },
+  {
+    "name": "guidance-58",
+    "reply": {
+      "ok": true,
+      "data": {
+        "category": "delivery_conflict",
+        "cause": "历史记录显示官方要求确认投放互斥。未保存当时的开关记录，不能确认当次选择。",
+        "effect": "本款保留为互斥待处理，尚未确认发布。",
+        "solution": "查看冲突计划和订单的影响，再按本批「互斥也直接发布」设置处理本款，或保留已有投放并跳过。",
+        "retry_kind": "manual_review",
+        "retry_policy": "互斥确认完成后仍需核对发布回执",
+        "evidence_level": "recorded"
+      }
+    }
+  },
+  {
+    "name": "guidance-59",
+    "reply": {
+      "ok": true,
+      "data": {
+        "category": "delivery_conflict",
+        "cause": "历史记录显示官方要求确认投放互斥。未保存当时的开关记录，不能确认当次选择。",
+        "effect": "本款保留为互斥待处理，尚未确认发布。",
+        "solution": "查看冲突计划和订单的影响，再按本批「互斥也直接发布」设置处理本款，或保留已有投放并跳过。",
+        "retry_kind": "manual_review",
+        "retry_policy": "互斥确认完成后仍需核对发布回执",
+        "evidence_level": "recorded"
+      }
+    }
+  },
+  {
+    "name": "guidance-60",
+    "reply": {
+      "ok": true,
+      "data": {
+        "category": "delivery_conflict",
+        "cause": "历史记录显示官方要求确认投放互斥。未保存当时的开关记录，不能确认当次选择。",
+        "effect": "本款保留为互斥待处理，尚未确认发布。",
+        "solution": "查看冲突计划和订单的影响，再按本批「互斥也直接发布」设置处理本款，或保留已有投放并跳过。",
+        "retry_kind": "manual_review",
+        "retry_policy": "互斥确认完成后仍需核对发布回执",
+        "evidence_level": "recorded"
+      }
+    }
+  },
+  {
+    "name": "guidance-61",
+    "reply": {
+      "ok": true,
+      "data": {
+        "category": "delivery_conflict",
+        "cause": "历史记录显示官方要求确认投放互斥。未保存当时的开关记录，不能确认当次选择。",
+        "effect": "本款保留为互斥待处理，尚未确认发布。",
+        "solution": "查看冲突计划和订单的影响，再按本批「互斥也直接发布」设置处理本款，或保留已有投放并跳过。",
+        "retry_kind": "manual_review",
+        "retry_policy": "互斥确认完成后仍需核对发布回执",
+        "evidence_level": "recorded"
+      }
+    }
+  },
+  {
+    "name": "guidance-62",
+    "reply": {
+      "ok": true,
+      "data": {
+        "category": "delivery_conflict",
+        "cause": "历史记录显示官方要求确认投放互斥。未保存当时的开关记录，不能确认当次选择。",
+        "effect": "本款保留为互斥待处理，尚未确认发布。",
+        "solution": "查看冲突计划和订单的影响，再按本批「互斥也直接发布」设置处理本款，或保留已有投放并跳过。",
+        "retry_kind": "manual_review",
+        "retry_policy": "互斥确认完成后仍需核对发布回执",
+        "evidence_level": "recorded"
+      }
+    }
+  },
+  {
+    "name": "guidance-63",
+    "reply": {
+      "ok": true,
+      "data": {
+        "category": "excluded",
+        "cause": "本商品在排除清单中。",
+        "effect": "本次不会为它建立新计划。",
+        "solution": "确需投放时，先在商品清单取消排除，再重新查漏。",
+        "retry_kind": "none",
+        "retry_policy": "取消排除后再处理",
+        "evidence_level": "recorded"
+      }
+    }
+  },
+  {
+    "name": "guidance-64",
+    "reply": {
+      "ok": true,
+      "data": {
+        "category": "delivery_conflict",
+        "cause": "历史记录显示官方要求确认投放互斥。未保存当时的开关记录，不能确认当次选择。",
+        "effect": "本款保留为互斥待处理，尚未确认发布。",
+        "solution": "查看冲突计划和订单的影响，再按本批「互斥也直接发布」设置处理本款，或保留已有投放并跳过。",
+        "retry_kind": "manual_review",
+        "retry_policy": "互斥确认完成后仍需核对发布回执",
+        "evidence_level": "recorded"
+      }
+    }
+  },
+  {
+    "name": "guidance-65",
+    "reply": {
+      "ok": true,
+      "data": {
+        "category": "delivery_conflict",
+        "cause": "历史记录显示官方要求确认投放互斥。未保存当时的开关记录，不能确认当次选择。",
+        "effect": "本款保留为互斥待处理，尚未确认发布。",
+        "solution": "查看冲突计划和订单的影响，再按本批「互斥也直接发布」设置处理本款，或保留已有投放并跳过。",
+        "retry_kind": "manual_review",
+        "retry_policy": "互斥确认完成后仍需核对发布回执",
+        "evidence_level": "recorded"
+      }
+    }
+  },
+  {
+    "name": "guidance-66",
+    "reply": {
+      "ok": true,
+      "data": {
+        "category": "delivery_conflict",
+        "cause": "历史记录显示官方要求确认投放互斥。未保存当时的开关记录，不能确认当次选择。",
+        "effect": "本款保留为互斥待处理，尚未确认发布。",
+        "solution": "查看冲突计划和订单的影响，再按本批「互斥也直接发布」设置处理本款，或保留已有投放并跳过。",
+        "retry_kind": "manual_review",
+        "retry_policy": "互斥确认完成后仍需核对发布回执",
+        "evidence_level": "recorded"
+      }
+    }
+  },
+  {
+    "name": "guidance-67",
+    "reply": {
+      "ok": true,
+      "data": {
+        "category": "delivery_conflict",
+        "cause": "历史记录显示官方要求确认投放互斥。未保存当时的开关记录，不能确认当次选择。",
+        "effect": "本款保留为互斥待处理，尚未确认发布。",
+        "solution": "查看冲突计划和订单的影响，再按本批「互斥也直接发布」设置处理本款，或保留已有投放并跳过。",
+        "retry_kind": "manual_review",
+        "retry_policy": "互斥确认完成后仍需核对发布回执",
+        "evidence_level": "recorded"
+      }
+    }
+  },
+  {
+    "name": "guidance-68",
+    "reply": {
+      "ok": true,
+      "data": {
+        "category": "delivery_conflict",
+        "cause": "历史记录显示官方要求确认投放互斥。未保存当时的开关记录，不能确认当次选择。",
+        "effect": "本款保留为互斥待处理，尚未确认发布。",
+        "solution": "查看冲突计划和订单的影响，再按本批「互斥也直接发布」设置处理本款，或保留已有投放并跳过。",
+        "retry_kind": "manual_review",
+        "retry_policy": "互斥确认完成后仍需核对发布回执",
+        "evidence_level": "recorded"
+      }
+    }
+  },
+  {
+    "name": "guidance-69",
+    "reply": {
+      "ok": true,
+      "data": {
+        "category": "delivery_conflict",
+        "cause": "历史记录显示官方要求确认投放互斥。未保存当时的开关记录，不能确认当次选择。",
+        "effect": "本款保留为互斥待处理，尚未确认发布。",
+        "solution": "查看冲突计划和订单的影响，再按本批「互斥也直接发布」设置处理本款，或保留已有投放并跳过。",
+        "retry_kind": "manual_review",
+        "retry_policy": "互斥确认完成后仍需核对发布回执",
+        "evidence_level": "recorded"
+      }
+    }
+  },
+  {
+    "name": "guidance-70",
+    "reply": {
+      "ok": true,
+      "data": {
+        "category": "receipt_pending",
+        "cause": "本款已有提交记录，尚未取得可核实的官方发布回执。",
+        "effect": "已保留本款提交记录，并暂缓同商品再次发布。",
+        "solution": "点击「核对回执」，确认对应官方计划及其当前状态。",
+        "retry_kind": "receipt_only",
+        "retry_policy": "仅核对回执，不重新提交",
+        "evidence_level": "structured"
+      }
+    }
+  },
+  {
+    "name": "guidance-71",
+    "reply": {
+      "ok": true,
+      "data": {
+        "category": "receipt_pending",
+        "cause": "本款已有提交记录，尚未取得可核实的官方发布回执。",
+        "effect": "已保留本款提交记录，并暂缓同商品再次发布。",
+        "solution": "点击「核对回执」，确认对应官方计划及其当前状态。",
+        "retry_kind": "receipt_only",
+        "retry_policy": "仅核对回执，不重新提交",
+        "evidence_level": "structured"
+      }
+    }
+  },
+  {
+    "name": "guidance-72",
+    "reply": {
+      "ok": true,
+      "data": {
+        "category": "receipt_pending",
+        "cause": "本款已有提交记录，尚未取得可核实的官方发布回执。 相关记录：视频库未读全。",
+        "effect": "已保留本款提交记录，并暂缓同商品再次发布。",
+        "solution": "点击「核对回执」，确认对应官方计划及其当前状态。",
+        "retry_kind": "receipt_only",
+        "retry_policy": "仅核对回执，不重新提交",
+        "evidence_level": "structured"
+      }
+    }
+  },
+  {
+    "name": "guidance-73",
+    "reply": {
+      "ok": true,
+      "data": {
+        "category": "receipt_pending",
+        "cause": "本款已有提交记录，尚未取得可核实的官方发布回执。 相关记录：请核对视频。",
+        "effect": "已保留本款提交记录，并暂缓同商品再次发布。",
+        "solution": "点击「核对回执」，确认对应官方计划及其当前状态。",
+        "retry_kind": "receipt_only",
+        "retry_policy": "仅核对回执，不重新提交",
+        "evidence_level": "structured"
+      }
+    }
+  },
+  {
+    "name": "guidance-74",
+    "reply": {
+      "ok": true,
+      "data": {
+        "category": "receipt_pending",
+        "cause": "本款已有提交记录，尚未取得可核实的官方发布回执。 相关记录：页面加载超时",
+        "effect": "已保留本款提交记录，并暂缓同商品再次发布。",
+        "solution": "点击「核对回执」，确认对应官方计划及其当前状态。",
+        "retry_kind": "receipt_only",
+        "retry_policy": "仅核对回执，不重新提交",
+        "evidence_level": "structured"
+      }
+    }
+  },
+  {
+    "name": "guidance-75",
+    "reply": {
+      "ok": true,
+      "data": {
+        "category": "receipt_pending",
+        "cause": "本款已有提交记录，尚未取得可核实的官方发布回执。 相关记录：所选号尚未授权",
+        "effect": "已保留本款提交记录，并暂缓同商品再次发布。",
+        "solution": "点击「核对回执」，确认对应官方计划及其当前状态。",
+        "retry_kind": "receipt_only",
+        "retry_policy": "仅核对回执，不重新提交",
+        "evidence_level": "structured"
+      }
+    }
+  },
+  {
+    "name": "guidance-76",
+    "reply": {
+      "ok": true,
+      "data": {
+        "category": "receipt_pending",
+        "cause": "本款已有提交记录，尚未取得可核实的官方发布回执。 相关记录：已按选择跳过本款的投放互斥确认。",
+        "effect": "已保留本款提交记录，并暂缓同商品再次发布。",
+        "solution": "点击「核对回执」，确认对应官方计划及其当前状态。",
+        "retry_kind": "receipt_only",
+        "retry_policy": "仅核对回执，不重新提交",
+        "evidence_level": "structured"
+      }
+    }
+  },
+  {
+    "name": "guidance-77",
+    "reply": {
+      "ok": true,
+      "data": {
+        "category": "receipt_pending",
+        "cause": "本款已有提交记录，尚未取得可核实的官方发布回执。 相关记录：本商品已加入排除清单。",
+        "effect": "已保留本款提交记录，并暂缓同商品再次发布。",
+        "solution": "点击「核对回执」，确认对应官方计划及其当前状态。",
+        "retry_kind": "receipt_only",
+        "retry_policy": "仅核对回执，不重新提交",
+        "evidence_level": "structured"
+      }
+    }
+  },
+  {
+    "name": "guidance-78",
+    "reply": {
+      "ok": true,
+      "data": {
+        "category": "receipt_pending",
+        "cause": "本款已有提交记录，但回读未能唯一匹配到对应的官方计划。 相关记录：未匹配到唯一计划。",
+        "effect": "已保留本款提交记录，并暂缓同商品再次发布。",
+        "solution": "点击「核对回执」，确认对应官方计划及其当前状态。",
+        "retry_kind": "receipt_only",
+        "retry_policy": "仅核对回执，不重新提交",
+        "evidence_level": "structured"
+      }
+    }
+  },
+  {
+    "name": "guidance-79",
+    "reply": {
+      "ok": true,
+      "data": {
+        "category": "receipt_pending",
+        "cause": "本款已有提交记录，尚未取得可核实的官方发布回执。 相关记录：商品已有计划，先核对原计划。",
+        "effect": "已保留本款提交记录，并暂缓同商品再次发布。",
+        "solution": "点击「核对回执」，确认对应官方计划及其当前状态。",
+        "retry_kind": "receipt_only",
+        "retry_policy": "仅核对回执，不重新提交",
+        "evidence_level": "structured"
+      }
+    }
+  },
+  {
+    "name": "guidance-80",
+    "reply": {
+      "ok": true,
+      "data": {
+        "category": "receipt_pending",
+        "cause": "本款已有提交记录，尚未取得可核实的官方发布回执。 相关记录：所选抖音号都已在计划中。",
+        "effect": "已保留本款提交记录，并暂缓同商品再次发布。",
+        "solution": "点击「核对回执」，确认对应官方计划及其当前状态。",
+        "retry_kind": "receipt_only",
+        "retry_policy": "仅核对回执，不重新提交",
+        "evidence_level": "structured"
+      }
+    }
+  },
+  {
+    "name": "guidance-81",
+    "reply": {
+      "ok": true,
+      "data": {
+        "category": "receipt_pending",
+        "cause": "本款已有提交记录，尚未取得可核实的官方发布回执。 相关记录：视频列表有变化，请重读。",
+        "effect": "已保留本款提交记录，并暂缓同商品再次发布。",
+        "solution": "点击「核对回执」，确认对应官方计划及其当前状态。",
+        "retry_kind": "receipt_only",
+        "retry_policy": "仅核对回执，不重新提交",
+        "evidence_level": "structured"
+      }
+    }
+  },
+  {
+    "name": "guidance-82",
+    "reply": {
+      "ok": true,
+      "data": {
+        "category": "receipt_pending",
+        "cause": "本款已有提交记录，尚未取得可核实的官方发布回执。 相关记录：预算或ROI未回显。",
+        "effect": "已保留本款提交记录，并暂缓同商品再次发布。",
+        "solution": "点击「核对回执」，确认对应官方计划及其当前状态。",
+        "retry_kind": "receipt_only",
+        "retry_policy": "仅核对回执，不重新提交",
+        "evidence_level": "structured"
+      }
+    }
+  },
+  {
+    "name": "guidance-83",
+    "reply": {
+      "ok": true,
+      "data": {
+        "category": "receipt_pending",
+        "cause": "本款已有提交记录，尚未取得可核实的官方发布回执。 相关记录：没有素材，已核实零视频。",
+        "effect": "已保留本款提交记录，并暂缓同商品再次发布。",
+        "solution": "点击「核对回执」，确认对应官方计划及其当前状态。",
+        "retry_kind": "receipt_only",
+        "retry_policy": "仅核对回执，不重新提交",
+        "evidence_level": "structured"
+      }
+    }
+  },
+  {
+    "name": "guidance-84",
+    "reply": {
+      "ok": true,
+      "data": {
+        "category": "receipt_pending",
+        "cause": "本款已有提交记录，尚未取得可核实的官方发布回执。",
+        "effect": "已保留本款提交记录，并暂缓同商品再次发布。",
+        "solution": "点击「核对回执」，确认对应官方计划及其当前状态。",
+        "retry_kind": "receipt_only",
+        "retry_policy": "仅核对回执，不重新提交",
+        "evidence_level": "structured"
+      }
+    }
+  },
+  {
+    "name": "guidance-85",
+    "reply": {
+      "ok": true,
+      "data": {
+        "category": "receipt_pending",
+        "cause": "本款已有提交记录，尚未取得可核实的官方发布回执。",
+        "effect": "已保留本款提交记录，并暂缓同商品再次发布。",
+        "solution": "点击「核对回执」，确认对应官方计划及其当前状态。",
+        "retry_kind": "receipt_only",
+        "retry_policy": "仅核对回执，不重新提交",
+        "evidence_level": "structured"
+      }
+    }
+  },
+  {
+    "name": "guidance-86",
+    "reply": {
+      "ok": true,
+      "data": {
+        "category": "receipt_pending",
+        "cause": "本款已有提交记录，尚未取得可核实的官方发布回执。 相关记录：视频库未读全。",
+        "effect": "已保留本款提交记录，并暂缓同商品再次发布。",
+        "solution": "点击「核对回执」，确认对应官方计划及其当前状态。",
+        "retry_kind": "receipt_only",
+        "retry_policy": "仅核对回执，不重新提交",
+        "evidence_level": "structured"
+      }
+    }
+  },
+  {
+    "name": "guidance-87",
+    "reply": {
+      "ok": true,
+      "data": {
+        "category": "receipt_pending",
+        "cause": "本款已有提交记录，尚未取得可核实的官方发布回执。 相关记录：请核对视频。",
+        "effect": "已保留本款提交记录，并暂缓同商品再次发布。",
+        "solution": "点击「核对回执」，确认对应官方计划及其当前状态。",
+        "retry_kind": "receipt_only",
+        "retry_policy": "仅核对回执，不重新提交",
+        "evidence_level": "structured"
+      }
+    }
+  },
+  {
+    "name": "guidance-88",
+    "reply": {
+      "ok": true,
+      "data": {
+        "category": "receipt_pending",
+        "cause": "本款已有提交记录，尚未取得可核实的官方发布回执。 相关记录：页面加载超时",
+        "effect": "已保留本款提交记录，并暂缓同商品再次发布。",
+        "solution": "点击「核对回执」，确认对应官方计划及其当前状态。",
+        "retry_kind": "receipt_only",
+        "retry_policy": "仅核对回执，不重新提交",
+        "evidence_level": "structured"
+      }
+    }
+  },
+  {
+    "name": "guidance-89",
+    "reply": {
+      "ok": true,
+      "data": {
+        "category": "receipt_pending",
+        "cause": "本款已有提交记录，尚未取得可核实的官方发布回执。 相关记录：所选号尚未授权",
+        "effect": "已保留本款提交记录，并暂缓同商品再次发布。",
+        "solution": "点击「核对回执」，确认对应官方计划及其当前状态。",
+        "retry_kind": "receipt_only",
+        "retry_policy": "仅核对回执，不重新提交",
+        "evidence_level": "structured"
+      }
+    }
+  },
+  {
+    "name": "guidance-90",
+    "reply": {
+      "ok": true,
+      "data": {
+        "category": "receipt_pending",
+        "cause": "本款已有提交记录，尚未取得可核实的官方发布回执。 相关记录：已按选择跳过本款的投放互斥确认。",
+        "effect": "已保留本款提交记录，并暂缓同商品再次发布。",
+        "solution": "点击「核对回执」，确认对应官方计划及其当前状态。",
+        "retry_kind": "receipt_only",
+        "retry_policy": "仅核对回执，不重新提交",
+        "evidence_level": "structured"
+      }
+    }
+  },
+  {
+    "name": "guidance-91",
+    "reply": {
+      "ok": true,
+      "data": {
+        "category": "receipt_pending",
+        "cause": "本款已有提交记录，尚未取得可核实的官方发布回执。 相关记录：本商品已加入排除清单。",
+        "effect": "已保留本款提交记录，并暂缓同商品再次发布。",
+        "solution": "点击「核对回执」，确认对应官方计划及其当前状态。",
+        "retry_kind": "receipt_only",
+        "retry_policy": "仅核对回执，不重新提交",
+        "evidence_level": "structured"
+      }
+    }
+  },
+  {
+    "name": "guidance-92",
+    "reply": {
+      "ok": true,
+      "data": {
+        "category": "receipt_pending",
+        "cause": "本款已有提交记录，但回读未能唯一匹配到对应的官方计划。 相关记录：未匹配到唯一计划。",
+        "effect": "已保留本款提交记录，并暂缓同商品再次发布。",
+        "solution": "点击「核对回执」，确认对应官方计划及其当前状态。",
+        "retry_kind": "receipt_only",
+        "retry_policy": "仅核对回执，不重新提交",
+        "evidence_level": "structured"
+      }
+    }
+  },
+  {
+    "name": "guidance-93",
+    "reply": {
+      "ok": true,
+      "data": {
+        "category": "receipt_pending",
+        "cause": "本款已有提交记录，尚未取得可核实的官方发布回执。 相关记录：商品已有计划，先核对原计划。",
+        "effect": "已保留本款提交记录，并暂缓同商品再次发布。",
+        "solution": "点击「核对回执」，确认对应官方计划及其当前状态。",
+        "retry_kind": "receipt_only",
+        "retry_policy": "仅核对回执，不重新提交",
+        "evidence_level": "structured"
+      }
+    }
+  },
+  {
+    "name": "guidance-94",
+    "reply": {
+      "ok": true,
+      "data": {
+        "category": "receipt_pending",
+        "cause": "本款已有提交记录，尚未取得可核实的官方发布回执。 相关记录：所选抖音号都已在计划中。",
+        "effect": "已保留本款提交记录，并暂缓同商品再次发布。",
+        "solution": "点击「核对回执」，确认对应官方计划及其当前状态。",
+        "retry_kind": "receipt_only",
+        "retry_policy": "仅核对回执，不重新提交",
+        "evidence_level": "structured"
+      }
+    }
+  },
+  {
+    "name": "guidance-95",
+    "reply": {
+      "ok": true,
+      "data": {
+        "category": "receipt_pending",
+        "cause": "本款已有提交记录，尚未取得可核实的官方发布回执。 相关记录：视频列表有变化，请重读。",
+        "effect": "已保留本款提交记录，并暂缓同商品再次发布。",
+        "solution": "点击「核对回执」，确认对应官方计划及其当前状态。",
+        "retry_kind": "receipt_only",
+        "retry_policy": "仅核对回执，不重新提交",
+        "evidence_level": "structured"
+      }
+    }
+  },
+  {
+    "name": "guidance-96",
+    "reply": {
+      "ok": true,
+      "data": {
+        "category": "receipt_pending",
+        "cause": "本款已有提交记录，尚未取得可核实的官方发布回执。 相关记录：预算或ROI未回显。",
+        "effect": "已保留本款提交记录，并暂缓同商品再次发布。",
+        "solution": "点击「核对回执」，确认对应官方计划及其当前状态。",
+        "retry_kind": "receipt_only",
+        "retry_policy": "仅核对回执，不重新提交",
+        "evidence_level": "structured"
+      }
+    }
+  },
+  {
+    "name": "guidance-97",
+    "reply": {
+      "ok": true,
+      "data": {
+        "category": "receipt_pending",
+        "cause": "本款已有提交记录，尚未取得可核实的官方发布回执。 相关记录：没有素材，已核实零视频。",
+        "effect": "已保留本款提交记录，并暂缓同商品再次发布。",
+        "solution": "点击「核对回执」，确认对应官方计划及其当前状态。",
+        "retry_kind": "receipt_only",
+        "retry_policy": "仅核对回执，不重新提交",
+        "evidence_level": "structured"
+      }
+    }
+  },
+  {
+    "name": "guidance-98",
+    "reply": {
+      "ok": true,
+      "data": {
+        "category": "receipt_pending",
+        "cause": "本款已有提交记录，尚未取得可核实的官方发布回执。",
+        "effect": "已保留本款提交记录，并暂缓同商品再次发布。",
+        "solution": "点击「核对回执」，确认对应官方计划及其当前状态。",
+        "retry_kind": "receipt_only",
+        "retry_policy": "仅核对回执，不重新提交",
+        "evidence_level": "structured"
+      }
+    }
+  },
+  {
+    "name": "guidance-99",
+    "reply": {
+      "ok": true,
+      "data": {
+        "category": "receipt_pending",
+        "cause": "本款已有提交记录，尚未取得可核实的官方发布回执。",
+        "effect": "已保留本款提交记录，并暂缓同商品再次发布。",
+        "solution": "点击「核对回执」，确认对应官方计划及其当前状态。",
+        "retry_kind": "receipt_only",
+        "retry_policy": "仅核对回执，不重新提交",
+        "evidence_level": "structured"
+      }
+    }
+  },
+  {
+    "name": "guidance-100",
+    "reply": {
+      "ok": true,
+      "data": {
+        "category": "receipt_pending",
+        "cause": "本款已有提交记录，尚未取得可核实的官方发布回执。 相关记录：视频库未读全。",
+        "effect": "已保留本款提交记录，并暂缓同商品再次发布。",
+        "solution": "点击「核对回执」，确认对应官方计划及其当前状态。",
+        "retry_kind": "receipt_only",
+        "retry_policy": "仅核对回执，不重新提交",
+        "evidence_level": "structured"
+      }
+    }
+  },
+  {
+    "name": "guidance-101",
+    "reply": {
+      "ok": true,
+      "data": {
+        "category": "receipt_pending",
+        "cause": "本款已有提交记录，尚未取得可核实的官方发布回执。 相关记录：请核对视频。",
+        "effect": "已保留本款提交记录，并暂缓同商品再次发布。",
+        "solution": "点击「核对回执」，确认对应官方计划及其当前状态。",
+        "retry_kind": "receipt_only",
+        "retry_policy": "仅核对回执，不重新提交",
+        "evidence_level": "structured"
+      }
+    }
+  },
+  {
+    "name": "guidance-102",
+    "reply": {
+      "ok": true,
+      "data": {
+        "category": "receipt_pending",
+        "cause": "本款已有提交记录，尚未取得可核实的官方发布回执。 相关记录：页面加载超时",
+        "effect": "已保留本款提交记录，并暂缓同商品再次发布。",
+        "solution": "点击「核对回执」，确认对应官方计划及其当前状态。",
+        "retry_kind": "receipt_only",
+        "retry_policy": "仅核对回执，不重新提交",
+        "evidence_level": "structured"
+      }
+    }
+  },
+  {
+    "name": "guidance-103",
+    "reply": {
+      "ok": true,
+      "data": {
+        "category": "receipt_pending",
+        "cause": "本款已有提交记录，尚未取得可核实的官方发布回执。 相关记录：所选号尚未授权",
+        "effect": "已保留本款提交记录，并暂缓同商品再次发布。",
+        "solution": "点击「核对回执」，确认对应官方计划及其当前状态。",
+        "retry_kind": "receipt_only",
+        "retry_policy": "仅核对回执，不重新提交",
+        "evidence_level": "structured"
+      }
+    }
+  },
+  {
+    "name": "guidance-104",
+    "reply": {
+      "ok": true,
+      "data": {
+        "category": "receipt_pending",
+        "cause": "本款已有提交记录，尚未取得可核实的官方发布回执。 相关记录：已按选择跳过本款的投放互斥确认。",
+        "effect": "已保留本款提交记录，并暂缓同商品再次发布。",
+        "solution": "点击「核对回执」，确认对应官方计划及其当前状态。",
+        "retry_kind": "receipt_only",
+        "retry_policy": "仅核对回执，不重新提交",
+        "evidence_level": "structured"
+      }
+    }
+  },
+  {
+    "name": "guidance-105",
+    "reply": {
+      "ok": true,
+      "data": {
+        "category": "receipt_pending",
+        "cause": "本款已有提交记录，尚未取得可核实的官方发布回执。 相关记录：本商品已加入排除清单。",
+        "effect": "已保留本款提交记录，并暂缓同商品再次发布。",
+        "solution": "点击「核对回执」，确认对应官方计划及其当前状态。",
+        "retry_kind": "receipt_only",
+        "retry_policy": "仅核对回执，不重新提交",
+        "evidence_level": "structured"
+      }
+    }
+  },
+  {
+    "name": "guidance-106",
+    "reply": {
+      "ok": true,
+      "data": {
+        "category": "receipt_pending",
+        "cause": "本款已有提交记录，但回读未能唯一匹配到对应的官方计划。 相关记录：未匹配到唯一计划。",
+        "effect": "已保留本款提交记录，并暂缓同商品再次发布。",
+        "solution": "点击「核对回执」，确认对应官方计划及其当前状态。",
+        "retry_kind": "receipt_only",
+        "retry_policy": "仅核对回执，不重新提交",
+        "evidence_level": "structured"
+      }
+    }
+  },
+  {
+    "name": "guidance-107",
+    "reply": {
+      "ok": true,
+      "data": {
+        "category": "receipt_pending",
+        "cause": "本款已有提交记录，尚未取得可核实的官方发布回执。 相关记录：商品已有计划，先核对原计划。",
+        "effect": "已保留本款提交记录，并暂缓同商品再次发布。",
+        "solution": "点击「核对回执」，确认对应官方计划及其当前状态。",
+        "retry_kind": "receipt_only",
+        "retry_policy": "仅核对回执，不重新提交",
+        "evidence_level": "structured"
+      }
+    }
+  },
+  {
+    "name": "guidance-108",
+    "reply": {
+      "ok": true,
+      "data": {
+        "category": "receipt_pending",
+        "cause": "本款已有提交记录，尚未取得可核实的官方发布回执。 相关记录：所选抖音号都已在计划中。",
+        "effect": "已保留本款提交记录，并暂缓同商品再次发布。",
+        "solution": "点击「核对回执」，确认对应官方计划及其当前状态。",
+        "retry_kind": "receipt_only",
+        "retry_policy": "仅核对回执，不重新提交",
+        "evidence_level": "structured"
+      }
+    }
+  },
+  {
+    "name": "guidance-109",
+    "reply": {
+      "ok": true,
+      "data": {
+        "category": "receipt_pending",
+        "cause": "本款已有提交记录，尚未取得可核实的官方发布回执。 相关记录：视频列表有变化，请重读。",
+        "effect": "已保留本款提交记录，并暂缓同商品再次发布。",
+        "solution": "点击「核对回执」，确认对应官方计划及其当前状态。",
+        "retry_kind": "receipt_only",
+        "retry_policy": "仅核对回执，不重新提交",
+        "evidence_level": "structured"
+      }
+    }
+  },
+  {
+    "name": "guidance-110",
+    "reply": {
+      "ok": true,
+      "data": {
+        "category": "receipt_pending",
+        "cause": "本款已有提交记录，尚未取得可核实的官方发布回执。 相关记录：预算或ROI未回显。",
+        "effect": "已保留本款提交记录，并暂缓同商品再次发布。",
+        "solution": "点击「核对回执」，确认对应官方计划及其当前状态。",
+        "retry_kind": "receipt_only",
+        "retry_policy": "仅核对回执，不重新提交",
+        "evidence_level": "structured"
+      }
+    }
+  },
+  {
+    "name": "guidance-111",
+    "reply": {
+      "ok": true,
+      "data": {
+        "category": "receipt_pending",
+        "cause": "本款已有提交记录，尚未取得可核实的官方发布回执。 相关记录：没有素材，已核实零视频。",
+        "effect": "已保留本款提交记录，并暂缓同商品再次发布。",
+        "solution": "点击「核对回执」，确认对应官方计划及其当前状态。",
+        "retry_kind": "receipt_only",
+        "retry_policy": "仅核对回执，不重新提交",
+        "evidence_level": "structured"
+      }
+    }
+  },
+  {
+    "name": "guidance-112",
+    "reply": {
+      "ok": true,
+      "data": {
+        "category": "pause_pending",
+        "cause": "计划已建立，但要求暂停后的官方状态尚未核实。",
+        "effect": "已保留提交记录；不重复创建本商品计划，也不重复切换暂停开关。",
+        "solution": "点击「核对回执」，确认对应官方计划及其当前状态。",
+        "retry_kind": "receipt_only",
+        "retry_policy": "仅核对回执，不重新提交",
+        "evidence_level": "structured"
+      }
+    }
+  },
+  {
+    "name": "guidance-113",
+    "reply": {
+      "ok": true,
+      "data": {
+        "category": "pause_pending",
+        "cause": "计划已建立，但要求暂停后的官方状态尚未核实。",
+        "effect": "已保留提交记录；不重复创建本商品计划，也不重复切换暂停开关。",
+        "solution": "点击「核对回执」，确认对应官方计划及其当前状态。",
+        "retry_kind": "receipt_only",
+        "retry_policy": "仅核对回执，不重新提交",
+        "evidence_level": "structured"
+      }
+    }
+  },
+  {
+    "name": "guidance-114",
+    "reply": {
+      "ok": true,
+      "data": {
+        "category": "pause_pending",
+        "cause": "计划已建立，但要求暂停后的官方状态尚未核实。 相关记录：视频库未读全。",
+        "effect": "已保留提交记录；不重复创建本商品计划，也不重复切换暂停开关。",
+        "solution": "点击「核对回执」，确认对应官方计划及其当前状态。",
+        "retry_kind": "receipt_only",
+        "retry_policy": "仅核对回执，不重新提交",
+        "evidence_level": "structured"
+      }
+    }
+  },
+  {
+    "name": "guidance-115",
+    "reply": {
+      "ok": true,
+      "data": {
+        "category": "pause_pending",
+        "cause": "计划已建立，但要求暂停后的官方状态尚未核实。 相关记录：请核对视频。",
+        "effect": "已保留提交记录；不重复创建本商品计划，也不重复切换暂停开关。",
+        "solution": "点击「核对回执」，确认对应官方计划及其当前状态。",
+        "retry_kind": "receipt_only",
+        "retry_policy": "仅核对回执，不重新提交",
+        "evidence_level": "structured"
+      }
+    }
+  },
+  {
+    "name": "guidance-116",
+    "reply": {
+      "ok": true,
+      "data": {
+        "category": "pause_pending",
+        "cause": "计划已建立，但要求暂停后的官方状态尚未核实。 相关记录：页面加载超时",
+        "effect": "已保留提交记录；不重复创建本商品计划，也不重复切换暂停开关。",
+        "solution": "点击「核对回执」，确认对应官方计划及其当前状态。",
+        "retry_kind": "receipt_only",
+        "retry_policy": "仅核对回执，不重新提交",
+        "evidence_level": "structured"
+      }
+    }
+  },
+  {
+    "name": "guidance-117",
+    "reply": {
+      "ok": true,
+      "data": {
+        "category": "pause_pending",
+        "cause": "计划已建立，但要求暂停后的官方状态尚未核实。 相关记录：所选号尚未授权",
+        "effect": "已保留提交记录；不重复创建本商品计划，也不重复切换暂停开关。",
+        "solution": "点击「核对回执」，确认对应官方计划及其当前状态。",
+        "retry_kind": "receipt_only",
+        "retry_policy": "仅核对回执，不重新提交",
+        "evidence_level": "structured"
+      }
+    }
+  },
+  {
+    "name": "guidance-118",
+    "reply": {
+      "ok": true,
+      "data": {
+        "category": "pause_pending",
+        "cause": "计划已建立，但要求暂停后的官方状态尚未核实。 相关记录：已按选择跳过本款的投放互斥确认。",
+        "effect": "已保留提交记录；不重复创建本商品计划，也不重复切换暂停开关。",
+        "solution": "点击「核对回执」，确认对应官方计划及其当前状态。",
+        "retry_kind": "receipt_only",
+        "retry_policy": "仅核对回执，不重新提交",
+        "evidence_level": "structured"
+      }
+    }
+  },
+  {
+    "name": "guidance-119",
+    "reply": {
+      "ok": true,
+      "data": {
+        "category": "pause_pending",
+        "cause": "计划已建立，但要求暂停后的官方状态尚未核实。 相关记录：本商品已加入排除清单。",
+        "effect": "已保留提交记录；不重复创建本商品计划，也不重复切换暂停开关。",
+        "solution": "点击「核对回执」，确认对应官方计划及其当前状态。",
+        "retry_kind": "receipt_only",
+        "retry_policy": "仅核对回执，不重新提交",
+        "evidence_level": "structured"
+      }
+    }
+  },
+  {
+    "name": "guidance-120",
+    "reply": {
+      "ok": true,
+      "data": {
+        "category": "pause_pending",
+        "cause": "计划已建立，但要求暂停后的官方状态尚未核实。 相关记录：未匹配到唯一计划。",
+        "effect": "已保留提交记录；不重复创建本商品计划，也不重复切换暂停开关。",
+        "solution": "点击「核对回执」，确认对应官方计划及其当前状态。",
+        "retry_kind": "receipt_only",
+        "retry_policy": "仅核对回执，不重新提交",
+        "evidence_level": "structured"
+      }
+    }
+  },
+  {
+    "name": "guidance-121",
+    "reply": {
+      "ok": true,
+      "data": {
+        "category": "pause_pending",
+        "cause": "计划已建立，但要求暂停后的官方状态尚未核实。 相关记录：商品已有计划，先核对原计划。",
+        "effect": "已保留提交记录；不重复创建本商品计划，也不重复切换暂停开关。",
+        "solution": "点击「核对回执」，确认对应官方计划及其当前状态。",
+        "retry_kind": "receipt_only",
+        "retry_policy": "仅核对回执，不重新提交",
+        "evidence_level": "structured"
+      }
+    }
+  },
+  {
+    "name": "guidance-122",
+    "reply": {
+      "ok": true,
+      "data": {
+        "category": "pause_pending",
+        "cause": "计划已建立，但要求暂停后的官方状态尚未核实。 相关记录：所选抖音号都已在计划中。",
+        "effect": "已保留提交记录；不重复创建本商品计划，也不重复切换暂停开关。",
+        "solution": "点击「核对回执」，确认对应官方计划及其当前状态。",
+        "retry_kind": "receipt_only",
+        "retry_policy": "仅核对回执，不重新提交",
+        "evidence_level": "structured"
+      }
+    }
+  },
+  {
+    "name": "guidance-123",
+    "reply": {
+      "ok": true,
+      "data": {
+        "category": "pause_pending",
+        "cause": "计划已建立，但要求暂停后的官方状态尚未核实。 相关记录：视频列表有变化，请重读。",
+        "effect": "已保留提交记录；不重复创建本商品计划，也不重复切换暂停开关。",
+        "solution": "点击「核对回执」，确认对应官方计划及其当前状态。",
+        "retry_kind": "receipt_only",
+        "retry_policy": "仅核对回执，不重新提交",
+        "evidence_level": "structured"
+      }
+    }
+  },
+  {
+    "name": "guidance-124",
+    "reply": {
+      "ok": true,
+      "data": {
+        "category": "pause_pending",
+        "cause": "计划已建立，但要求暂停后的官方状态尚未核实。 相关记录：预算或ROI未回显。",
+        "effect": "已保留提交记录；不重复创建本商品计划，也不重复切换暂停开关。",
+        "solution": "点击「核对回执」，确认对应官方计划及其当前状态。",
+        "retry_kind": "receipt_only",
+        "retry_policy": "仅核对回执，不重新提交",
+        "evidence_level": "structured"
+      }
+    }
+  },
+  {
+    "name": "guidance-125",
+    "reply": {
+      "ok": true,
+      "data": {
+        "category": "pause_pending",
+        "cause": "计划已建立，但要求暂停后的官方状态尚未核实。 相关记录：没有素材，已核实零视频。",
+        "effect": "已保留提交记录；不重复创建本商品计划，也不重复切换暂停开关。",
+        "solution": "点击「核对回执」，确认对应官方计划及其当前状态。",
+        "retry_kind": "receipt_only",
+        "retry_policy": "仅核对回执，不重新提交",
+        "evidence_level": "structured"
+      }
+    }
+  },
+  {
+    "name": "guidance-126",
+    "reply": {
+      "ok": true,
+      "data": {
+        "category": "published",
+        "cause": "计划已建立，官方计划 ID 已核实。",
+        "effect": "本款已完成；不会再次创建。",
+        "solution": "无需处理，可查看计划投放结果。",
+        "retry_kind": "none",
+        "retry_policy": "无需重试",
+        "evidence_level": "structured"
+      }
+    }
+  },
+  {
+    "name": "guidance-127",
+    "reply": {
+      "ok": true,
+      "data": {
+        "category": "published",
+        "cause": "计划已建立，官方计划 ID 已核实。",
+        "effect": "本款已完成；不会再次创建。",
+        "solution": "无需处理，可查看计划投放结果。",
+        "retry_kind": "none",
+        "retry_policy": "无需重试",
+        "evidence_level": "structured"
+      }
+    }
+  },
+  {
+    "name": "guidance-128",
+    "reply": {
+      "ok": true,
+      "data": {
+        "category": "published",
+        "cause": "计划已建立，官方计划 ID 已核实。",
+        "effect": "本款已完成；不会再次创建。",
+        "solution": "无需处理，可查看计划投放结果。",
+        "retry_kind": "none",
+        "retry_policy": "无需重试",
+        "evidence_level": "structured"
+      }
+    }
+  },
+  {
+    "name": "guidance-129",
+    "reply": {
+      "ok": true,
+      "data": {
+        "category": "published",
+        "cause": "计划已建立，官方计划 ID 已核实。",
+        "effect": "本款已完成；不会再次创建。",
+        "solution": "无需处理，可查看计划投放结果。",
+        "retry_kind": "none",
+        "retry_policy": "无需重试",
+        "evidence_level": "structured"
+      }
+    }
+  },
+  {
+    "name": "guidance-130",
+    "reply": {
+      "ok": true,
+      "data": {
+        "category": "published",
+        "cause": "计划已建立，官方计划 ID 已核实。",
+        "effect": "本款已完成；不会再次创建。",
+        "solution": "无需处理，可查看计划投放结果。",
+        "retry_kind": "none",
+        "retry_policy": "无需重试",
+        "evidence_level": "structured"
+      }
+    }
+  },
+  {
+    "name": "guidance-131",
+    "reply": {
+      "ok": true,
+      "data": {
+        "category": "published",
+        "cause": "计划已建立，官方计划 ID 已核实。",
+        "effect": "本款已完成；不会再次创建。",
+        "solution": "无需处理，可查看计划投放结果。",
+        "retry_kind": "none",
+        "retry_policy": "无需重试",
+        "evidence_level": "structured"
+      }
+    }
+  },
+  {
+    "name": "guidance-132",
+    "reply": {
+      "ok": true,
+      "data": {
+        "category": "published",
+        "cause": "计划已建立，官方计划 ID 已核实。",
+        "effect": "本款已完成；不会再次创建。",
+        "solution": "无需处理，可查看计划投放结果。",
+        "retry_kind": "none",
+        "retry_policy": "无需重试",
+        "evidence_level": "structured"
+      }
+    }
+  },
+  {
+    "name": "guidance-133",
+    "reply": {
+      "ok": true,
+      "data": {
+        "category": "published",
+        "cause": "计划已建立，官方计划 ID 已核实。",
+        "effect": "本款已完成；不会再次创建。",
+        "solution": "无需处理，可查看计划投放结果。",
+        "retry_kind": "none",
+        "retry_policy": "无需重试",
+        "evidence_level": "structured"
+      }
+    }
+  },
+  {
+    "name": "guidance-134",
+    "reply": {
+      "ok": true,
+      "data": {
+        "category": "published",
+        "cause": "计划已建立，官方计划 ID 已核实。",
+        "effect": "本款已完成；不会再次创建。",
+        "solution": "无需处理，可查看计划投放结果。",
+        "retry_kind": "none",
+        "retry_policy": "无需重试",
+        "evidence_level": "structured"
+      }
+    }
+  },
+  {
+    "name": "guidance-135",
+    "reply": {
+      "ok": true,
+      "data": {
+        "category": "published",
+        "cause": "计划已建立，官方计划 ID 已核实。",
+        "effect": "本款已完成；不会再次创建。",
+        "solution": "无需处理，可查看计划投放结果。",
+        "retry_kind": "none",
+        "retry_policy": "无需重试",
+        "evidence_level": "structured"
+      }
+    }
+  },
+  {
+    "name": "guidance-136",
+    "reply": {
+      "ok": true,
+      "data": {
+        "category": "published",
+        "cause": "计划已建立，官方计划 ID 已核实。",
+        "effect": "本款已完成；不会再次创建。",
+        "solution": "无需处理，可查看计划投放结果。",
+        "retry_kind": "none",
+        "retry_policy": "无需重试",
+        "evidence_level": "structured"
+      }
+    }
+  },
+  {
+    "name": "guidance-137",
+    "reply": {
+      "ok": true,
+      "data": {
+        "category": "published",
+        "cause": "计划已建立，官方计划 ID 已核实。",
+        "effect": "本款已完成；不会再次创建。",
+        "solution": "无需处理，可查看计划投放结果。",
+        "retry_kind": "none",
+        "retry_policy": "无需重试",
+        "evidence_level": "structured"
+      }
+    }
+  },
+  {
+    "name": "guidance-138",
+    "reply": {
+      "ok": true,
+      "data": {
+        "category": "published",
+        "cause": "计划已建立，官方计划 ID 已核实。",
+        "effect": "本款已完成；不会再次创建。",
+        "solution": "无需处理，可查看计划投放结果。",
+        "retry_kind": "none",
+        "retry_policy": "无需重试",
+        "evidence_level": "structured"
+      }
+    }
+  },
+  {
+    "name": "guidance-139",
+    "reply": {
+      "ok": true,
+      "data": {
+        "category": "published",
+        "cause": "计划已建立，官方计划 ID 已核实。",
+        "effect": "本款已完成；不会再次创建。",
+        "solution": "无需处理，可查看计划投放结果。",
+        "retry_kind": "none",
+        "retry_policy": "无需重试",
+        "evidence_level": "structured"
+      }
+    }
+  },
+  {
+    "name": "guidance-140",
+    "reply": {
+      "ok": true,
+      "data": {
+        "category": "paused",
+        "cause": "计划已建立，并已核实暂停。",
+        "effect": "本款已完成；不会再次创建。",
+        "solution": "需要恢复投放时，在官方后台核对后操作。",
+        "retry_kind": "none",
+        "retry_policy": "无需重试",
+        "evidence_level": "structured"
+      }
+    }
+  },
+  {
+    "name": "guidance-141",
+    "reply": {
+      "ok": true,
+      "data": {
+        "category": "paused",
+        "cause": "计划已建立，并已核实暂停。",
+        "effect": "本款已完成；不会再次创建。",
+        "solution": "需要恢复投放时，在官方后台核对后操作。",
+        "retry_kind": "none",
+        "retry_policy": "无需重试",
+        "evidence_level": "structured"
+      }
+    }
+  },
+  {
+    "name": "guidance-142",
+    "reply": {
+      "ok": true,
+      "data": {
+        "category": "paused",
+        "cause": "计划已建立，并已核实暂停。",
+        "effect": "本款已完成；不会再次创建。",
+        "solution": "需要恢复投放时，在官方后台核对后操作。",
+        "retry_kind": "none",
+        "retry_policy": "无需重试",
+        "evidence_level": "structured"
+      }
+    }
+  },
+  {
+    "name": "guidance-143",
+    "reply": {
+      "ok": true,
+      "data": {
+        "category": "paused",
+        "cause": "计划已建立，并已核实暂停。",
+        "effect": "本款已完成；不会再次创建。",
+        "solution": "需要恢复投放时，在官方后台核对后操作。",
+        "retry_kind": "none",
+        "retry_policy": "无需重试",
+        "evidence_level": "structured"
+      }
+    }
+  },
+  {
+    "name": "guidance-144",
+    "reply": {
+      "ok": true,
+      "data": {
+        "category": "paused",
+        "cause": "计划已建立，并已核实暂停。",
+        "effect": "本款已完成；不会再次创建。",
+        "solution": "需要恢复投放时，在官方后台核对后操作。",
+        "retry_kind": "none",
+        "retry_policy": "无需重试",
+        "evidence_level": "structured"
+      }
+    }
+  },
+  {
+    "name": "guidance-145",
+    "reply": {
+      "ok": true,
+      "data": {
+        "category": "paused",
+        "cause": "计划已建立，并已核实暂停。",
+        "effect": "本款已完成；不会再次创建。",
+        "solution": "需要恢复投放时，在官方后台核对后操作。",
+        "retry_kind": "none",
+        "retry_policy": "无需重试",
+        "evidence_level": "structured"
+      }
+    }
+  },
+  {
+    "name": "guidance-146",
+    "reply": {
+      "ok": true,
+      "data": {
+        "category": "paused",
+        "cause": "计划已建立，并已核实暂停。",
+        "effect": "本款已完成；不会再次创建。",
+        "solution": "需要恢复投放时，在官方后台核对后操作。",
+        "retry_kind": "none",
+        "retry_policy": "无需重试",
+        "evidence_level": "structured"
+      }
+    }
+  },
+  {
+    "name": "guidance-147",
+    "reply": {
+      "ok": true,
+      "data": {
+        "category": "paused",
+        "cause": "计划已建立，并已核实暂停。",
+        "effect": "本款已完成；不会再次创建。",
+        "solution": "需要恢复投放时，在官方后台核对后操作。",
+        "retry_kind": "none",
+        "retry_policy": "无需重试",
+        "evidence_level": "structured"
+      }
+    }
+  },
+  {
+    "name": "guidance-148",
+    "reply": {
+      "ok": true,
+      "data": {
+        "category": "paused",
+        "cause": "计划已建立，并已核实暂停。",
+        "effect": "本款已完成；不会再次创建。",
+        "solution": "需要恢复投放时，在官方后台核对后操作。",
+        "retry_kind": "none",
+        "retry_policy": "无需重试",
+        "evidence_level": "structured"
+      }
+    }
+  },
+  {
+    "name": "guidance-149",
+    "reply": {
+      "ok": true,
+      "data": {
+        "category": "paused",
+        "cause": "计划已建立，并已核实暂停。",
+        "effect": "本款已完成；不会再次创建。",
+        "solution": "需要恢复投放时，在官方后台核对后操作。",
+        "retry_kind": "none",
+        "retry_policy": "无需重试",
+        "evidence_level": "structured"
+      }
+    }
+  },
+  {
+    "name": "guidance-150",
+    "reply": {
+      "ok": true,
+      "data": {
+        "category": "paused",
+        "cause": "计划已建立，并已核实暂停。",
+        "effect": "本款已完成；不会再次创建。",
+        "solution": "需要恢复投放时，在官方后台核对后操作。",
+        "retry_kind": "none",
+        "retry_policy": "无需重试",
+        "evidence_level": "structured"
+      }
+    }
+  },
+  {
+    "name": "guidance-151",
+    "reply": {
+      "ok": true,
+      "data": {
+        "category": "paused",
+        "cause": "计划已建立，并已核实暂停。",
+        "effect": "本款已完成；不会再次创建。",
+        "solution": "需要恢复投放时，在官方后台核对后操作。",
+        "retry_kind": "none",
+        "retry_policy": "无需重试",
+        "evidence_level": "structured"
+      }
+    }
+  },
+  {
+    "name": "guidance-152",
+    "reply": {
+      "ok": true,
+      "data": {
+        "category": "paused",
+        "cause": "计划已建立，并已核实暂停。",
+        "effect": "本款已完成；不会再次创建。",
+        "solution": "需要恢复投放时，在官方后台核对后操作。",
+        "retry_kind": "none",
+        "retry_policy": "无需重试",
+        "evidence_level": "structured"
+      }
+    }
+  },
+  {
+    "name": "guidance-153",
+    "reply": {
+      "ok": true,
+      "data": {
+        "category": "paused",
+        "cause": "计划已建立，并已核实暂停。",
+        "effect": "本款已完成；不会再次创建。",
+        "solution": "需要恢复投放时，在官方后台核对后操作。",
+        "retry_kind": "none",
+        "retry_policy": "无需重试",
+        "evidence_level": "structured"
+      }
+    }
+  },
+  {
+    "name": "guidance-154",
+    "reply": {
+      "ok": true,
+      "data": {
+        "category": "product_unavailable",
+        "cause": "上次核对：官方明确返回本商品不可投放。",
+        "effect": "已跳过本款，没有继续创建计划。",
+        "solution": "先在抖店恢复商品的可售、可投状态，再仅重试本款。",
+        "retry_kind": "manual_after_fix",
+        "retry_policy": "商品条件修正后再重试",
+        "evidence_level": "structured"
+      }
+    }
+  },
+  {
+    "name": "guidance-155",
+    "reply": {
+      "ok": true,
+      "data": {
+        "category": "product_unavailable",
+        "cause": "上次核对：官方明确返回本商品不可投放。",
+        "effect": "已跳过本款，没有继续创建计划。",
+        "solution": "先在抖店恢复商品的可售、可投状态，再仅重试本款。",
+        "retry_kind": "manual_after_fix",
+        "retry_policy": "商品条件修正后再重试",
+        "evidence_level": "recorded"
+      }
+    }
+  },
+  {
+    "name": "guidance-156",
+    "reply": {
+      "ok": true,
+      "data": {
+        "category": "product_unavailable",
+        "cause": "上次核对：视频库未读全。",
+        "effect": "已跳过本款，没有继续创建计划。",
+        "solution": "先在抖店恢复商品的可售、可投状态，再仅重试本款。",
+        "retry_kind": "manual_after_fix",
+        "retry_policy": "商品条件修正后再重试",
+        "evidence_level": "recorded"
+      }
+    }
+  },
+  {
+    "name": "guidance-157",
+    "reply": {
+      "ok": true,
+      "data": {
+        "category": "product_unavailable",
+        "cause": "上次核对：请核对视频。",
+        "effect": "已跳过本款，没有继续创建计划。",
+        "solution": "先在抖店恢复商品的可售、可投状态，再仅重试本款。",
+        "retry_kind": "manual_after_fix",
+        "retry_policy": "商品条件修正后再重试",
+        "evidence_level": "recorded"
+      }
+    }
+  },
+  {
+    "name": "guidance-158",
+    "reply": {
+      "ok": true,
+      "data": {
+        "category": "product_unavailable",
+        "cause": "上次核对：页面加载超时",
+        "effect": "已跳过本款，没有继续创建计划。",
+        "solution": "先在抖店恢复商品的可售、可投状态，再仅重试本款。",
+        "retry_kind": "manual_after_fix",
+        "retry_policy": "商品条件修正后再重试",
+        "evidence_level": "recorded"
+      }
+    }
+  },
+  {
+    "name": "guidance-159",
+    "reply": {
+      "ok": true,
+      "data": {
+        "category": "product_unavailable",
+        "cause": "上次核对：所选号尚未授权",
+        "effect": "已跳过本款，没有继续创建计划。",
+        "solution": "先在抖店恢复商品的可售、可投状态，再仅重试本款。",
+        "retry_kind": "manual_after_fix",
+        "retry_policy": "商品条件修正后再重试",
+        "evidence_level": "recorded"
+      }
+    }
+  },
+  {
+    "name": "guidance-160",
+    "reply": {
+      "ok": true,
+      "data": {
+        "category": "product_unavailable",
+        "cause": "上次核对：已按选择跳过本款的投放互斥确认。",
+        "effect": "已跳过本款，没有继续创建计划。",
+        "solution": "先在抖店恢复商品的可售、可投状态，再仅重试本款。",
+        "retry_kind": "manual_after_fix",
+        "retry_policy": "商品条件修正后再重试",
+        "evidence_level": "recorded"
+      }
+    }
+  },
+  {
+    "name": "guidance-161",
+    "reply": {
+      "ok": true,
+      "data": {
+        "category": "excluded",
+        "cause": "本商品在排除清单中。",
+        "effect": "本次不会为它建立新计划。",
+        "solution": "确需投放时，先在商品清单取消排除，再重新查漏。",
+        "retry_kind": "none",
+        "retry_policy": "取消排除后再处理",
+        "evidence_level": "recorded"
+      }
+    }
+  },
+  {
+    "name": "guidance-162",
+    "reply": {
+      "ok": true,
+      "data": {
+        "category": "product_unavailable",
+        "cause": "上次核对：未匹配到唯一计划。",
+        "effect": "已跳过本款，没有继续创建计划。",
+        "solution": "先在抖店恢复商品的可售、可投状态，再仅重试本款。",
+        "retry_kind": "manual_after_fix",
+        "retry_policy": "商品条件修正后再重试",
+        "evidence_level": "recorded"
+      }
+    }
+  },
+  {
+    "name": "guidance-163",
+    "reply": {
+      "ok": true,
+      "data": {
+        "category": "product_unavailable",
+        "cause": "上次核对：商品已有计划，先核对原计划。",
+        "effect": "已跳过本款，没有继续创建计划。",
+        "solution": "先在抖店恢复商品的可售、可投状态，再仅重试本款。",
+        "retry_kind": "manual_after_fix",
+        "retry_policy": "商品条件修正后再重试",
+        "evidence_level": "recorded"
+      }
+    }
+  },
+  {
+    "name": "guidance-164",
+    "reply": {
+      "ok": true,
+      "data": {
+        "category": "product_unavailable",
+        "cause": "上次核对：所选抖音号都已在计划中。",
+        "effect": "已跳过本款，没有继续创建计划。",
+        "solution": "先在抖店恢复商品的可售、可投状态，再仅重试本款。",
+        "retry_kind": "manual_after_fix",
+        "retry_policy": "商品条件修正后再重试",
+        "evidence_level": "recorded"
+      }
+    }
+  },
+  {
+    "name": "guidance-165",
+    "reply": {
+      "ok": true,
+      "data": {
+        "category": "product_unavailable",
+        "cause": "上次核对：视频列表有变化，请重读。",
+        "effect": "已跳过本款，没有继续创建计划。",
+        "solution": "先在抖店恢复商品的可售、可投状态，再仅重试本款。",
+        "retry_kind": "manual_after_fix",
+        "retry_policy": "商品条件修正后再重试",
+        "evidence_level": "recorded"
+      }
+    }
+  },
+  {
+    "name": "guidance-166",
+    "reply": {
+      "ok": true,
+      "data": {
+        "category": "product_unavailable",
+        "cause": "上次核对：预算或ROI未回显。",
+        "effect": "已跳过本款，没有继续创建计划。",
+        "solution": "先在抖店恢复商品的可售、可投状态，再仅重试本款。",
+        "retry_kind": "manual_after_fix",
+        "retry_policy": "商品条件修正后再重试",
+        "evidence_level": "recorded"
+      }
+    }
+  },
+  {
+    "name": "guidance-167",
+    "reply": {
+      "ok": true,
+      "data": {
+        "category": "product_unavailable",
+        "cause": "上次核对：没有素材，已核实零视频。",
+        "effect": "已跳过本款，没有继续创建计划。",
+        "solution": "先在抖店恢复商品的可售、可投状态，再仅重试本款。",
+        "retry_kind": "manual_after_fix",
+        "retry_policy": "商品条件修正后再重试",
+        "evidence_level": "recorded"
+      }
+    }
+  },
+  {
+    "name": "guidance-168",
+    "reply": {
+      "ok": true,
+      "data": {
+        "category": "product_no_match",
+        "cause": "上次核对：完整商品范围未找到该商品。",
+        "effect": "已跳过本款，没有继续创建计划。",
+        "solution": "核对完整商品 ID、所属店铺和投放账户，确认商品存在后仅重试本款。",
+        "retry_kind": "manual_after_fix",
+        "retry_policy": "商品条件修正后再重试",
+        "evidence_level": "structured"
+      }
+    }
+  },
+  {
+    "name": "guidance-169",
+    "reply": {
+      "ok": true,
+      "data": {
+        "category": "product_no_match",
+        "cause": "上次核对：完整商品范围未找到该商品。",
+        "effect": "已跳过本款，没有继续创建计划。",
+        "solution": "核对完整商品 ID、所属店铺和投放账户，确认商品存在后仅重试本款。",
+        "retry_kind": "manual_after_fix",
+        "retry_policy": "商品条件修正后再重试",
+        "evidence_level": "recorded"
+      }
+    }
+  },
+  {
+    "name": "guidance-170",
+    "reply": {
+      "ok": true,
+      "data": {
+        "category": "product_no_match",
+        "cause": "上次核对：视频库未读全。",
+        "effect": "已跳过本款，没有继续创建计划。",
+        "solution": "核对完整商品 ID、所属店铺和投放账户，确认商品存在后仅重试本款。",
+        "retry_kind": "manual_after_fix",
+        "retry_policy": "商品条件修正后再重试",
+        "evidence_level": "recorded"
+      }
+    }
+  },
+  {
+    "name": "guidance-171",
+    "reply": {
+      "ok": true,
+      "data": {
+        "category": "product_no_match",
+        "cause": "上次核对：请核对视频。",
+        "effect": "已跳过本款，没有继续创建计划。",
+        "solution": "核对完整商品 ID、所属店铺和投放账户，确认商品存在后仅重试本款。",
+        "retry_kind": "manual_after_fix",
+        "retry_policy": "商品条件修正后再重试",
+        "evidence_level": "recorded"
+      }
+    }
+  },
+  {
+    "name": "guidance-172",
+    "reply": {
+      "ok": true,
+      "data": {
+        "category": "product_no_match",
+        "cause": "上次核对：页面加载超时",
+        "effect": "已跳过本款，没有继续创建计划。",
+        "solution": "核对完整商品 ID、所属店铺和投放账户，确认商品存在后仅重试本款。",
+        "retry_kind": "manual_after_fix",
+        "retry_policy": "商品条件修正后再重试",
+        "evidence_level": "recorded"
+      }
+    }
+  },
+  {
+    "name": "guidance-173",
+    "reply": {
+      "ok": true,
+      "data": {
+        "category": "product_no_match",
+        "cause": "上次核对：所选号尚未授权",
+        "effect": "已跳过本款，没有继续创建计划。",
+        "solution": "核对完整商品 ID、所属店铺和投放账户，确认商品存在后仅重试本款。",
+        "retry_kind": "manual_after_fix",
+        "retry_policy": "商品条件修正后再重试",
+        "evidence_level": "recorded"
+      }
+    }
+  },
+  {
+    "name": "guidance-174",
+    "reply": {
+      "ok": true,
+      "data": {
+        "category": "product_no_match",
+        "cause": "上次核对：已按选择跳过本款的投放互斥确认。",
+        "effect": "已跳过本款，没有继续创建计划。",
+        "solution": "核对完整商品 ID、所属店铺和投放账户，确认商品存在后仅重试本款。",
+        "retry_kind": "manual_after_fix",
+        "retry_policy": "商品条件修正后再重试",
+        "evidence_level": "recorded"
+      }
+    }
+  },
+  {
+    "name": "guidance-175",
+    "reply": {
+      "ok": true,
+      "data": {
+        "category": "excluded",
+        "cause": "本商品在排除清单中。",
+        "effect": "本次不会为它建立新计划。",
+        "solution": "确需投放时，先在商品清单取消排除，再重新查漏。",
+        "retry_kind": "none",
+        "retry_policy": "取消排除后再处理",
+        "evidence_level": "recorded"
+      }
+    }
+  },
+  {
+    "name": "guidance-176",
+    "reply": {
+      "ok": true,
+      "data": {
+        "category": "product_no_match",
+        "cause": "上次核对：未匹配到唯一计划。",
+        "effect": "已跳过本款，没有继续创建计划。",
+        "solution": "核对完整商品 ID、所属店铺和投放账户，确认商品存在后仅重试本款。",
+        "retry_kind": "manual_after_fix",
+        "retry_policy": "商品条件修正后再重试",
+        "evidence_level": "recorded"
+      }
+    }
+  },
+  {
+    "name": "guidance-177",
+    "reply": {
+      "ok": true,
+      "data": {
+        "category": "product_no_match",
+        "cause": "上次核对：商品已有计划，先核对原计划。",
+        "effect": "已跳过本款，没有继续创建计划。",
+        "solution": "核对完整商品 ID、所属店铺和投放账户，确认商品存在后仅重试本款。",
+        "retry_kind": "manual_after_fix",
+        "retry_policy": "商品条件修正后再重试",
+        "evidence_level": "recorded"
+      }
+    }
+  },
+  {
+    "name": "guidance-178",
+    "reply": {
+      "ok": true,
+      "data": {
+        "category": "product_no_match",
+        "cause": "上次核对：所选抖音号都已在计划中。",
+        "effect": "已跳过本款，没有继续创建计划。",
+        "solution": "核对完整商品 ID、所属店铺和投放账户，确认商品存在后仅重试本款。",
+        "retry_kind": "manual_after_fix",
+        "retry_policy": "商品条件修正后再重试",
+        "evidence_level": "recorded"
+      }
+    }
+  },
+  {
+    "name": "guidance-179",
+    "reply": {
+      "ok": true,
+      "data": {
+        "category": "product_no_match",
+        "cause": "上次核对：视频列表有变化，请重读。",
+        "effect": "已跳过本款，没有继续创建计划。",
+        "solution": "核对完整商品 ID、所属店铺和投放账户，确认商品存在后仅重试本款。",
+        "retry_kind": "manual_after_fix",
+        "retry_policy": "商品条件修正后再重试",
+        "evidence_level": "recorded"
+      }
+    }
+  },
+  {
+    "name": "guidance-180",
+    "reply": {
+      "ok": true,
+      "data": {
+        "category": "product_no_match",
+        "cause": "上次核对：预算或ROI未回显。",
+        "effect": "已跳过本款，没有继续创建计划。",
+        "solution": "核对完整商品 ID、所属店铺和投放账户，确认商品存在后仅重试本款。",
+        "retry_kind": "manual_after_fix",
+        "retry_policy": "商品条件修正后再重试",
+        "evidence_level": "recorded"
+      }
+    }
+  },
+  {
+    "name": "guidance-181",
+    "reply": {
+      "ok": true,
+      "data": {
+        "category": "product_no_match",
+        "cause": "上次核对：没有素材，已核实零视频。",
+        "effect": "已跳过本款，没有继续创建计划。",
+        "solution": "核对完整商品 ID、所属店铺和投放账户，确认商品存在后仅重试本款。",
+        "retry_kind": "manual_after_fix",
+        "retry_policy": "商品条件修正后再重试",
+        "evidence_level": "recorded"
+      }
+    }
+  },
+  {
+    "name": "guidance-182",
+    "reply": {
+      "ok": true,
+      "data": {
+        "category": "unknown",
+        "cause": "现有记录不足以确定具体原因。",
+        "effect": "本款仍待核对；不能据此确认已发布或可直接重试。",
+        "solution": "查看本款诊断详情；若旧记录仍无细节，在核对无提交记录后，仅重新检查本款。",
+        "retry_kind": "manual_review",
+        "retry_policy": "先核实原因，不自动重发",
+        "evidence_level": "unknown"
+      }
+    }
+  },
+  {
+    "name": "guidance-183",
+    "reply": {
+      "ok": true,
+      "data": {
+        "category": "unknown",
+        "cause": "现有记录不足以确定具体原因。",
+        "effect": "本款仍待核对；不能据此确认已发布或可直接重试。",
+        "solution": "查看本款诊断详情；若旧记录仍无细节，在核对无提交记录后，仅重新检查本款。",
+        "retry_kind": "manual_review",
+        "retry_policy": "先核实原因，不自动重发",
+        "evidence_level": "unknown"
+      }
+    }
+  },
+  {
+    "name": "guidance-184",
+    "reply": {
+      "ok": true,
+      "data": {
+        "category": "read_unverified",
+        "cause": "上次核对：视频库未读全。",
+        "effect": "本款读取未完成，已保留；现有记录不能证明正在自动重试。",
+        "solution": "恢复本批后，仅对本次确认范围内且尚未提交的商品继续读取；已提交款只核对回执。",
+        "retry_kind": "manual_retry",
+        "retry_policy": "恢复或手动重试后再处理，不会无限重跑",
+        "evidence_level": "recorded"
+      }
+    }
+  },
+  {
+    "name": "guidance-185",
+    "reply": {
+      "ok": true,
+      "data": {
+        "category": "read_unverified",
+        "cause": "上次核对：请核对视频。",
+        "effect": "上次已完成 3 轮自动重试并跳过本款。",
+        "solution": "待官方页面恢复后，选择「仅重试失败商品」重新处理本款。",
+        "retry_kind": "manual_retry",
+        "retry_policy": "恢复或手动重试后再处理，不会无限重跑",
+        "evidence_level": "recorded"
+      }
+    }
+  },
+  {
+    "name": "guidance-186",
+    "reply": {
+      "ok": true,
+      "data": {
+        "category": "read_unverified",
+        "cause": "上次核对：页面加载超时",
+        "effect": "连续 5 款读取共用页面失败，整批已暂停。",
+        "solution": "恢复本批后，仅对本次确认范围内且尚未提交的商品继续读取；已提交款只核对回执。",
+        "retry_kind": "manual_retry",
+        "retry_policy": "恢复或手动重试后再处理，不会无限重跑",
+        "evidence_level": "recorded"
+      }
+    }
+  },
+  {
+    "name": "guidance-187",
+    "reply": {
+      "ok": true,
+      "data": {
+        "category": "unknown",
+        "cause": "现有记录不足以确定具体原因。 上次只记录：所选号尚未授权",
+        "effect": "本款仍待核对；不能据此确认已发布或可直接重试。",
+        "solution": "查看本款诊断详情；若旧记录仍无细节，在核对无提交记录后，仅重新检查本款。",
+        "retry_kind": "manual_review",
+        "retry_policy": "先核实原因，不自动重发",
+        "evidence_level": "unknown"
+      }
+    }
+  },
+  {
+    "name": "guidance-188",
+    "reply": {
+      "ok": true,
+      "data": {
+        "category": "delivery_conflict",
+        "cause": "历史记录显示官方要求确认投放互斥。未保存当时的开关记录，不能确认当次选择。",
+        "effect": "本款保留为互斥待处理，尚未确认发布。",
+        "solution": "查看冲突计划和订单的影响，再按本批「互斥也直接发布」设置处理本款，或保留已有投放并跳过。",
+        "retry_kind": "manual_review",
+        "retry_policy": "互斥确认完成后仍需核对发布回执",
+        "evidence_level": "recorded"
+      }
+    }
+  },
+  {
+    "name": "guidance-189",
+    "reply": {
+      "ok": true,
+      "data": {
+        "category": "excluded",
+        "cause": "本商品在排除清单中。",
+        "effect": "本次不会为它建立新计划。",
+        "solution": "确需投放时，先在商品清单取消排除，再重新查漏。",
+        "retry_kind": "none",
+        "retry_policy": "取消排除后再处理",
+        "evidence_level": "recorded"
+      }
+    }
+  },
+  {
+    "name": "guidance-190",
+    "reply": {
+      "ok": true,
+      "data": {
+        "category": "unknown",
+        "cause": "现有记录不足以确定具体原因。 上次只记录：未匹配到唯一计划。",
+        "effect": "本款仍待核对；不能据此确认已发布或可直接重试。",
+        "solution": "查看本款诊断详情；若旧记录仍无细节，在核对无提交记录后，仅重新检查本款。",
+        "retry_kind": "manual_review",
+        "retry_policy": "先核实原因，不自动重发",
+        "evidence_level": "unknown"
+      }
+    }
+  },
+  {
+    "name": "guidance-191",
+    "reply": {
+      "ok": true,
+      "data": {
+        "category": "unknown",
+        "cause": "现有记录不足以确定具体原因。 上次只记录：商品已有计划，先核对原计划。",
+        "effect": "本款仍待核对；不能据此确认已发布或可直接重试。",
+        "solution": "查看本款诊断详情；若旧记录仍无细节，在核对无提交记录后，仅重新检查本款。",
+        "retry_kind": "manual_review",
+        "retry_policy": "先核实原因，不自动重发",
+        "evidence_level": "unknown"
+      }
+    }
+  },
+  {
+    "name": "guidance-192",
+    "reply": {
+      "ok": true,
+      "data": {
+        "category": "unknown",
+        "cause": "现有记录不足以确定具体原因。 上次只记录：所选抖音号都已在计划中。",
+        "effect": "本款仍待核对；不能据此确认已发布或可直接重试。",
+        "solution": "查看本款诊断详情；若旧记录仍无细节，在核对无提交记录后，仅重新检查本款。",
+        "retry_kind": "manual_review",
+        "retry_policy": "先核实原因，不自动重发",
+        "evidence_level": "unknown"
+      }
+    }
+  },
+  {
+    "name": "guidance-193",
+    "reply": {
+      "ok": true,
+      "data": {
+        "category": "unknown",
+        "cause": "现有记录不足以确定具体原因。 上次只记录：视频列表有变化，请重读。",
+        "effect": "本款仍待核对；不能据此确认已发布或可直接重试。",
+        "solution": "查看本款诊断详情；若旧记录仍无细节，在核对无提交记录后，仅重新检查本款。",
+        "retry_kind": "manual_review",
+        "retry_policy": "先核实原因，不自动重发",
+        "evidence_level": "unknown"
+      }
+    }
+  },
+  {
+    "name": "guidance-194",
+    "reply": {
+      "ok": true,
+      "data": {
+        "category": "unknown",
+        "cause": "现有记录不足以确定具体原因。 上次只记录：预算或ROI未回显。",
+        "effect": "本款仍待核对；不能据此确认已发布或可直接重试。",
+        "solution": "查看本款诊断详情；若旧记录仍无细节，在核对无提交记录后，仅重新检查本款。",
+        "retry_kind": "manual_review",
+        "retry_policy": "先核实原因，不自动重发",
+        "evidence_level": "unknown"
+      }
+    }
+  },
+  {
+    "name": "guidance-195",
+    "reply": {
+      "ok": true,
+      "data": {
+        "category": "unknown",
+        "cause": "现有记录不足以确定具体原因。 上次只记录：没有素材，已核实零视频。",
+        "effect": "本款仍待核对；不能据此确认已发布或可直接重试。",
+        "solution": "查看本款诊断详情；若旧记录仍无细节，在核对无提交记录后，仅重新检查本款。",
+        "retry_kind": "manual_review",
+        "retry_policy": "先核实原因，不自动重发",
+        "evidence_level": "unknown"
+      }
+    }
+  },
+  {
+    "name": "guidance-196",
+    "reply": {
+      "ok": true,
+      "data": {
+        "category": "session",
+        "cause": "上次核对：合成提示。",
+        "effect": "本款已保留，未自动继续操作。",
+        "solution": "打开原账号的专用窗口完成登录，再继续未完成商品。",
+        "retry_kind": "manual_continue",
+        "retry_policy": "恢复原会话并核实后手动继续",
+        "evidence_level": "structured"
+      }
+    }
+  },
+  {
+    "name": "guidance-197",
+    "reply": {
+      "ok": true,
+      "data": {
+        "category": "session",
+        "cause": "上次核对：合成提示。",
+        "effect": "本款已保留，未自动继续操作。",
+        "solution": "打开原账号的专用窗口完成登录，再继续未完成商品。",
+        "retry_kind": "manual_continue",
+        "retry_policy": "恢复原会话并核实后手动继续",
+        "evidence_level": "structured"
+      }
+    }
+  },
+  {
+    "name": "guidance-198",
+    "reply": {
+      "ok": true,
+      "data": {
+        "category": "receipt_pending",
+        "cause": "本款已有提交记录，尚未取得可核实的官方发布回执。 相关记录：合成提示。",
+        "effect": "已保留本款提交记录，并暂缓同商品再次发布。",
+        "solution": "打开原账号的专用窗口完成登录，再继续未完成商品。 然后核对本款回执。",
+        "retry_kind": "receipt_only",
+        "retry_policy": "仅核对回执，不重新提交",
+        "evidence_level": "structured"
+      }
+    }
+  },
+  {
+    "name": "guidance-199",
+    "reply": {
+      "ok": true,
+      "data": {
+        "category": "session",
+        "cause": "上次核对：合成提示。",
+        "effect": "本款已保留，未自动继续操作。",
+        "solution": "进入原广告账户的千川商品页，再点「重新核对状态」。",
+        "retry_kind": "manual_continue",
+        "retry_policy": "恢复原会话并核实后手动继续",
+        "evidence_level": "structured"
+      }
+    }
+  },
+  {
+    "name": "guidance-200",
+    "reply": {
+      "ok": true,
+      "data": {
+        "category": "session",
+        "cause": "上次核对：合成提示。",
+        "effect": "本款已保留，未自动继续操作。",
+        "solution": "进入原广告账户的千川商品页，再点「重新核对状态」。",
+        "retry_kind": "manual_continue",
+        "retry_policy": "恢复原会话并核实后手动继续",
+        "evidence_level": "structured"
+      }
+    }
+  },
+  {
+    "name": "guidance-201",
+    "reply": {
+      "ok": true,
+      "data": {
+        "category": "receipt_pending",
+        "cause": "本款已有提交记录，尚未取得可核实的官方发布回执。 相关记录：合成提示。",
+        "effect": "已保留本款提交记录，并暂缓同商品再次发布。",
+        "solution": "进入原广告账户的千川商品页，再点「重新核对状态」。 然后核对本款回执。",
+        "retry_kind": "receipt_only",
+        "retry_policy": "仅核对回执，不重新提交",
+        "evidence_level": "structured"
+      }
+    }
+  },
+  {
+    "name": "guidance-202",
+    "reply": {
+      "ok": true,
+      "data": {
+        "category": "session",
+        "cause": "上次核对：合成提示。",
+        "effect": "本款已保留，未自动继续操作。",
+        "solution": "切回本批指定广告账户，核对身份后手动继续。",
+        "retry_kind": "manual_continue",
+        "retry_policy": "恢复原会话并核实后手动继续",
+        "evidence_level": "structured"
+      }
+    }
+  },
+  {
+    "name": "guidance-203",
+    "reply": {
+      "ok": true,
+      "data": {
+        "category": "session",
+        "cause": "上次核对：合成提示。",
+        "effect": "本款已保留，未自动继续操作。",
+        "solution": "切回本批指定广告账户，核对身份后手动继续。",
+        "retry_kind": "manual_continue",
+        "retry_policy": "恢复原会话并核实后手动继续",
+        "evidence_level": "structured"
+      }
+    }
+  },
+  {
+    "name": "guidance-204",
+    "reply": {
+      "ok": true,
+      "data": {
+        "category": "receipt_pending",
+        "cause": "本款已有提交记录，尚未取得可核实的官方发布回执。 相关记录：合成提示。",
+        "effect": "已保留本款提交记录，并暂缓同商品再次发布。",
+        "solution": "切回本批指定广告账户，核对身份后手动继续。 然后核对本款回执。",
+        "retry_kind": "receipt_only",
+        "retry_policy": "仅核对回执，不重新提交",
+        "evidence_level": "structured"
+      }
+    }
+  },
+  {
+    "name": "guidance-205",
+    "reply": {
+      "ok": true,
+      "data": {
+        "category": "session",
+        "cause": "上次核对：合成提示。",
+        "effect": "本款已保留，未自动继续操作。",
+        "solution": "在千川选择本批指定的广告账户，再核对状态。",
+        "retry_kind": "manual_continue",
+        "retry_policy": "恢复原会话并核实后手动继续",
+        "evidence_level": "structured"
+      }
+    }
+  },
+  {
+    "name": "guidance-206",
+    "reply": {
+      "ok": true,
+      "data": {
+        "category": "session",
+        "cause": "上次核对：合成提示。",
+        "effect": "本款已保留，未自动继续操作。",
+        "solution": "在千川选择本批指定的广告账户，再核对状态。",
+        "retry_kind": "manual_continue",
+        "retry_policy": "恢复原会话并核实后手动继续",
+        "evidence_level": "structured"
+      }
+    }
+  },
+  {
+    "name": "guidance-207",
+    "reply": {
+      "ok": true,
+      "data": {
+        "category": "receipt_pending",
+        "cause": "本款已有提交记录，尚未取得可核实的官方发布回执。 相关记录：合成提示。",
+        "effect": "已保留本款提交记录，并暂缓同商品再次发布。",
+        "solution": "在千川选择本批指定的广告账户，再核对状态。 然后核对本款回执。",
+        "retry_kind": "receipt_only",
+        "retry_policy": "仅核对回执，不重新提交",
+        "evidence_level": "structured"
+      }
+    }
+  },
+  {
+    "name": "guidance-208",
+    "reply": {
+      "ok": true,
+      "data": {
+        "category": "session",
+        "cause": "上次核对：合成提示。",
+        "effect": "本款已保留，未自动继续操作。",
+        "solution": "在抖店选择原店铺并进入商品管理，再核对状态。",
+        "retry_kind": "manual_continue",
+        "retry_policy": "恢复原会话并核实后手动继续",
+        "evidence_level": "structured"
+      }
+    }
+  },
+  {
+    "name": "guidance-209",
+    "reply": {
+      "ok": true,
+      "data": {
+        "category": "session",
+        "cause": "上次核对：合成提示。",
+        "effect": "本款已保留，未自动继续操作。",
+        "solution": "在抖店选择原店铺并进入商品管理，再核对状态。",
+        "retry_kind": "manual_continue",
+        "retry_policy": "恢复原会话并核实后手动继续",
+        "evidence_level": "structured"
+      }
+    }
+  },
+  {
+    "name": "guidance-210",
+    "reply": {
+      "ok": true,
+      "data": {
+        "category": "receipt_pending",
+        "cause": "本款已有提交记录，尚未取得可核实的官方发布回执。 相关记录：合成提示。",
+        "effect": "已保留本款提交记录，并暂缓同商品再次发布。",
+        "solution": "在抖店选择原店铺并进入商品管理，再核对状态。 然后核对本款回执。",
+        "retry_kind": "receipt_only",
+        "retry_policy": "仅核对回执，不重新提交",
+        "evidence_level": "structured"
+      }
+    }
+  },
+  {
+    "name": "guidance-211",
+    "reply": {
+      "ok": true,
+      "data": {
+        "category": "session",
+        "cause": "上次核对：合成提示。",
+        "effect": "本款已保留，未自动继续操作。",
+        "solution": "在官方后台核实目标广告账户及对应操作权限，权限可用后再继续。",
+        "retry_kind": "manual_continue",
+        "retry_policy": "恢复原会话并核实后手动继续",
+        "evidence_level": "structured"
+      }
+    }
+  },
+  {
+    "name": "guidance-212",
+    "reply": {
+      "ok": true,
+      "data": {
+        "category": "session",
+        "cause": "上次核对：合成提示。",
+        "effect": "本款已保留，未自动继续操作。",
+        "solution": "在官方后台核实目标广告账户及对应操作权限，权限可用后再继续。",
+        "retry_kind": "manual_continue",
+        "retry_policy": "恢复原会话并核实后手动继续",
+        "evidence_level": "structured"
+      }
+    }
+  },
+  {
+    "name": "guidance-213",
+    "reply": {
+      "ok": true,
+      "data": {
+        "category": "receipt_pending",
+        "cause": "本款已有提交记录，尚未取得可核实的官方发布回执。 相关记录：合成提示。",
+        "effect": "已保留本款提交记录，并暂缓同商品再次发布。",
+        "solution": "在官方后台核实目标广告账户及对应操作权限，权限可用后再继续。 然后核对本款回执。",
+        "retry_kind": "receipt_only",
+        "retry_policy": "仅核对回执，不重新提交",
+        "evidence_level": "structured"
+      }
+    }
+  },
+  {
+    "name": "guidance-214",
+    "reply": {
+      "ok": true,
+      "data": {
+        "category": "session",
+        "cause": "上次核对：合成提示。",
+        "effect": "本款已保留，未自动继续操作。",
+        "solution": "重新打开专用窗口并核对原账户，再继续未完成商品。",
+        "retry_kind": "manual_continue",
+        "retry_policy": "恢复原会话并核实后手动继续",
+        "evidence_level": "structured"
+      }
+    }
+  },
+  {
+    "name": "guidance-215",
+    "reply": {
+      "ok": true,
+      "data": {
+        "category": "session",
+        "cause": "上次核对：合成提示。",
+        "effect": "本款已保留，未自动继续操作。",
+        "solution": "重新打开专用窗口并核对原账户，再继续未完成商品。",
+        "retry_kind": "manual_continue",
+        "retry_policy": "恢复原会话并核实后手动继续",
+        "evidence_level": "structured"
+      }
+    }
+  },
+  {
+    "name": "guidance-216",
+    "reply": {
+      "ok": true,
+      "data": {
+        "category": "receipt_pending",
+        "cause": "本款已有提交记录，尚未取得可核实的官方发布回执。 相关记录：合成提示。",
+        "effect": "已保留本款提交记录，并暂缓同商品再次发布。",
+        "solution": "重新打开专用窗口并核对原账户，再继续未完成商品。 然后核对本款回执。",
+        "retry_kind": "receipt_only",
+        "retry_policy": "仅核对回执，不重新提交",
+        "evidence_level": "structured"
+      }
+    }
+  },
+  {
+    "name": "guidance-217",
+    "reply": {
+      "ok": true,
+      "data": {
+        "category": "session",
+        "cause": "上次核对：合成提示。",
+        "effect": "本款已保留，未自动继续操作。",
+        "solution": "等待该任务结束，或正常退出占用会话的旧窗口，再继续。",
+        "retry_kind": "manual_continue",
+        "retry_policy": "恢复原会话并核实后手动继续",
+        "evidence_level": "structured"
+      }
+    }
+  },
+  {
+    "name": "guidance-218",
+    "reply": {
+      "ok": true,
+      "data": {
+        "category": "session",
+        "cause": "上次核对：合成提示。",
+        "effect": "本款已保留，未自动继续操作。",
+        "solution": "等待该任务结束，或正常退出占用会话的旧窗口，再继续。",
+        "retry_kind": "manual_continue",
+        "retry_policy": "恢复原会话并核实后手动继续",
+        "evidence_level": "structured"
+      }
+    }
+  },
+  {
+    "name": "guidance-219",
+    "reply": {
+      "ok": true,
+      "data": {
+        "category": "receipt_pending",
+        "cause": "本款已有提交记录，尚未取得可核实的官方发布回执。 相关记录：合成提示。",
+        "effect": "已保留本款提交记录，并暂缓同商品再次发布。",
+        "solution": "等待该任务结束，或正常退出占用会话的旧窗口，再继续。 然后核对本款回执。",
+        "retry_kind": "receipt_only",
+        "retry_policy": "仅核对回执，不重新提交",
+        "evidence_level": "structured"
+      }
+    }
+  },
+  {
+    "name": "guidance-220",
+    "reply": {
+      "ok": true,
+      "data": {
+        "category": "session",
+        "cause": "上次核对：合成提示。",
+        "effect": "本款已保留，未自动继续操作。",
+        "solution": "待官方选品服务恢复后，核对原账户并手动继续。",
+        "retry_kind": "manual_continue",
+        "retry_policy": "恢复原会话并核实后手动继续",
+        "evidence_level": "structured"
+      }
+    }
+  },
+  {
+    "name": "guidance-221",
+    "reply": {
+      "ok": true,
+      "data": {
+        "category": "session",
+        "cause": "上次核对：合成提示。",
+        "effect": "本款已保留，未自动继续操作。",
+        "solution": "待官方选品服务恢复后，核对原账户并手动继续。",
+        "retry_kind": "manual_continue",
+        "retry_policy": "恢复原会话并核实后手动继续",
+        "evidence_level": "structured"
+      }
+    }
+  },
+  {
+    "name": "guidance-222",
+    "reply": {
+      "ok": true,
+      "data": {
+        "category": "receipt_pending",
+        "cause": "本款已有提交记录，尚未取得可核实的官方发布回执。 相关记录：合成提示。",
+        "effect": "已保留本款提交记录，并暂缓同商品再次发布。",
+        "solution": "待官方选品服务恢复后，核对原账户并手动继续。 然后核对本款回执。",
+        "retry_kind": "receipt_only",
+        "retry_policy": "仅核对回执，不重新提交",
+        "evidence_level": "structured"
+      }
+    }
+  },
+  {
+    "name": "guidance-223",
+    "reply": {
+      "ok": true,
+      "data": {
+        "category": "session",
+        "cause": "上次核对：合成提示。",
+        "effect": "本款已保留，未自动继续操作。",
+        "solution": "核对当前商品、所选抖音号和素材面板，回到原商品后手动继续。",
+        "retry_kind": "manual_continue",
+        "retry_policy": "恢复原会话并核实后手动继续",
+        "evidence_level": "structured"
+      }
+    }
+  },
+  {
+    "name": "guidance-224",
+    "reply": {
+      "ok": true,
+      "data": {
+        "category": "session",
+        "cause": "上次核对：合成提示。",
+        "effect": "本款已保留，未自动继续操作。",
+        "solution": "核对当前商品、所选抖音号和素材面板，回到原商品后手动继续。",
+        "retry_kind": "manual_continue",
+        "retry_policy": "恢复原会话并核实后手动继续",
+        "evidence_level": "structured"
+      }
+    }
+  },
+  {
+    "name": "guidance-225",
+    "reply": {
+      "ok": true,
+      "data": {
+        "category": "receipt_pending",
+        "cause": "本款已有提交记录，尚未取得可核实的官方发布回执。 相关记录：合成提示。",
+        "effect": "已保留本款提交记录，并暂缓同商品再次发布。",
+        "solution": "核对当前商品、所选抖音号和素材面板，回到原商品后手动继续。 然后核对本款回执。",
+        "retry_kind": "receipt_only",
+        "retry_policy": "仅核对回执，不重新提交",
+        "evidence_level": "structured"
+      }
+    }
+  },
+  {
+    "name": "guidance-226",
+    "reply": {
+      "ok": true,
+      "data": {
+        "category": "session",
+        "cause": "上次核对：合成提示。",
+        "effect": "本款已保留，未自动继续操作。",
+        "solution": "按完整商品 ID 返回本款草稿，重新核对后再继续。",
+        "retry_kind": "manual_continue",
+        "retry_policy": "恢复原会话并核实后手动继续",
+        "evidence_level": "structured"
+      }
+    }
+  },
+  {
+    "name": "guidance-227",
+    "reply": {
+      "ok": true,
+      "data": {
+        "category": "session",
+        "cause": "上次核对：合成提示。",
+        "effect": "本款已保留，未自动继续操作。",
+        "solution": "按完整商品 ID 返回本款草稿，重新核对后再继续。",
+        "retry_kind": "manual_continue",
+        "retry_policy": "恢复原会话并核实后手动继续",
+        "evidence_level": "structured"
+      }
+    }
+  },
+  {
+    "name": "guidance-228",
+    "reply": {
+      "ok": true,
+      "data": {
+        "category": "receipt_pending",
+        "cause": "本款已有提交记录，尚未取得可核实的官方发布回执。 相关记录：合成提示。",
+        "effect": "已保留本款提交记录，并暂缓同商品再次发布。",
+        "solution": "按完整商品 ID 返回本款草稿，重新核对后再继续。 然后核对本款回执。",
+        "retry_kind": "receipt_only",
+        "retry_policy": "仅核对回执，不重新提交",
+        "evidence_level": "structured"
+      }
+    }
+  },
+  {
+    "name": "guidance-229",
+    "reply": {
+      "ok": true,
+      "data": {
+        "category": "read_unverified",
+        "cause": "上次核对：合成提示。",
+        "effect": "本款读取未完成，已保留；现有记录不能证明正在自动重试。",
+        "solution": "恢复本批后，仅对本次确认范围内且尚未提交的商品继续读取；已提交款只核对回执。",
+        "retry_kind": "manual_retry",
+        "retry_policy": "恢复或手动重试后再处理，不会无限重跑",
+        "evidence_level": "structured"
+      }
+    }
+  },
+  {
+    "name": "guidance-230",
+    "reply": {
+      "ok": true,
+      "data": {
+        "category": "read_unverified",
+        "cause": "上次核对：合成提示。",
+        "effect": "本款读取未完成，已保留；现有记录不能证明正在自动重试。",
+        "solution": "待官方页面恢复后，选择「仅重试失败商品」重新处理本款。",
+        "retry_kind": "manual_retry",
+        "retry_policy": "恢复或手动重试后再处理，不会无限重跑",
+        "evidence_level": "structured"
+      }
+    }
+  },
+  {
+    "name": "guidance-231",
+    "reply": {
+      "ok": true,
+      "data": {
+        "category": "receipt_pending",
+        "cause": "本款已有提交记录，尚未取得可核实的官方发布回执。 相关记录：合成提示。",
+        "effect": "已保留本款提交记录，并暂缓同商品再次发布。",
+        "solution": "点击「核对回执」，确认对应官方计划及其当前状态。",
+        "retry_kind": "receipt_only",
+        "retry_policy": "仅核对回执，不重新提交",
+        "evidence_level": "structured"
+      }
+    }
+  },
+  {
+    "name": "guidance-232",
+    "reply": {
+      "ok": true,
+      "data": {
+        "category": "read_unverified",
+        "cause": "上次核对：合成提示。",
+        "effect": "本款读取未完成，已保留；现有记录不能证明正在自动重试。",
+        "solution": "恢复本批后，仅对本次确认范围内且尚未提交的商品继续读取；已提交款只核对回执。",
+        "retry_kind": "manual_retry",
+        "retry_policy": "恢复或手动重试后再处理，不会无限重跑",
+        "evidence_level": "structured"
+      }
+    }
+  },
+  {
+    "name": "guidance-233",
+    "reply": {
+      "ok": true,
+      "data": {
+        "category": "read_unverified",
+        "cause": "上次核对：合成提示。",
+        "effect": "本款读取未完成，已保留；现有记录不能证明正在自动重试。",
+        "solution": "待官方页面恢复后，选择「仅重试失败商品」重新处理本款。",
+        "retry_kind": "manual_retry",
+        "retry_policy": "恢复或手动重试后再处理，不会无限重跑",
+        "evidence_level": "structured"
+      }
+    }
+  },
+  {
+    "name": "guidance-234",
+    "reply": {
+      "ok": true,
+      "data": {
+        "category": "receipt_pending",
+        "cause": "本款已有提交记录，尚未取得可核实的官方发布回执。 相关记录：合成提示。",
+        "effect": "已保留本款提交记录，并暂缓同商品再次发布。",
+        "solution": "点击「核对回执」，确认对应官方计划及其当前状态。",
+        "retry_kind": "receipt_only",
+        "retry_policy": "仅核对回执，不重新提交",
+        "evidence_level": "structured"
+      }
+    }
+  },
+  {
+    "name": "guidance-235",
+    "reply": {
+      "ok": true,
+      "data": {
+        "category": "read_unverified",
+        "cause": "上次核对：合成提示。",
+        "effect": "本款读取未完成，已保留；现有记录不能证明正在自动重试。",
+        "solution": "恢复本批后，仅对本次确认范围内且尚未提交的商品继续读取；已提交款只核对回执。",
+        "retry_kind": "manual_retry",
+        "retry_policy": "恢复或手动重试后再处理，不会无限重跑",
+        "evidence_level": "structured"
+      }
+    }
+  },
+  {
+    "name": "guidance-236",
+    "reply": {
+      "ok": true,
+      "data": {
+        "category": "read_unverified",
+        "cause": "上次核对：合成提示。",
+        "effect": "本款读取未完成，已保留；现有记录不能证明正在自动重试。",
+        "solution": "待官方页面恢复后，选择「仅重试失败商品」重新处理本款。",
+        "retry_kind": "manual_retry",
+        "retry_policy": "恢复或手动重试后再处理，不会无限重跑",
+        "evidence_level": "structured"
+      }
+    }
+  },
+  {
+    "name": "guidance-237",
+    "reply": {
+      "ok": true,
+      "data": {
+        "category": "receipt_pending",
+        "cause": "本款已有提交记录，尚未取得可核实的官方发布回执。 相关记录：合成提示。",
+        "effect": "已保留本款提交记录，并暂缓同商品再次发布。",
+        "solution": "点击「核对回执」，确认对应官方计划及其当前状态。",
+        "retry_kind": "receipt_only",
+        "retry_policy": "仅核对回执，不重新提交",
+        "evidence_level": "structured"
+      }
+    }
+  },
+  {
+    "name": "guidance-238",
+    "reply": {
+      "ok": true,
+      "data": {
+        "category": "read_unverified",
+        "cause": "上次核对：合成提示。",
+        "effect": "本款读取未完成，已保留；现有记录不能证明正在自动重试。",
+        "solution": "恢复本批后，仅对本次确认范围内且尚未提交的商品继续读取；已提交款只核对回执。",
+        "retry_kind": "manual_retry",
+        "retry_policy": "恢复或手动重试后再处理，不会无限重跑",
+        "evidence_level": "structured"
+      }
+    }
+  },
+  {
+    "name": "guidance-239",
+    "reply": {
+      "ok": true,
+      "data": {
+        "category": "read_unverified",
+        "cause": "上次核对：合成提示。",
+        "effect": "本款读取未完成，已保留；现有记录不能证明正在自动重试。",
+        "solution": "待官方页面恢复后，选择「仅重试失败商品」重新处理本款。",
+        "retry_kind": "manual_retry",
+        "retry_policy": "恢复或手动重试后再处理，不会无限重跑",
+        "evidence_level": "structured"
+      }
+    }
+  },
+  {
+    "name": "guidance-240",
+    "reply": {
+      "ok": true,
+      "data": {
+        "category": "receipt_pending",
+        "cause": "本款已有提交记录，尚未取得可核实的官方发布回执。 相关记录：合成提示。",
+        "effect": "已保留本款提交记录，并暂缓同商品再次发布。",
+        "solution": "点击「核对回执」，确认对应官方计划及其当前状态。",
+        "retry_kind": "receipt_only",
+        "retry_policy": "仅核对回执，不重新提交",
+        "evidence_level": "structured"
+      }
+    }
+  },
+  {
+    "name": "guidance-241",
+    "reply": {
+      "ok": true,
+      "data": {
+        "category": "read_unverified",
+        "cause": "上次核对：合成提示。",
+        "effect": "本款读取未完成，已保留；现有记录不能证明正在自动重试。",
+        "solution": "恢复本批后，仅对本次确认范围内且尚未提交的商品继续读取；已提交款只核对回执。",
+        "retry_kind": "manual_retry",
+        "retry_policy": "恢复或手动重试后再处理，不会无限重跑",
+        "evidence_level": "structured"
+      }
+    }
+  },
+  {
+    "name": "guidance-242",
+    "reply": {
+      "ok": true,
+      "data": {
+        "category": "read_unverified",
+        "cause": "上次核对：合成提示。",
+        "effect": "本款读取未完成，已保留；现有记录不能证明正在自动重试。",
+        "solution": "待官方页面恢复后，选择「仅重试失败商品」重新处理本款。",
+        "retry_kind": "manual_retry",
+        "retry_policy": "恢复或手动重试后再处理，不会无限重跑",
+        "evidence_level": "structured"
+      }
+    }
+  },
+  {
+    "name": "guidance-243",
+    "reply": {
+      "ok": true,
+      "data": {
+        "category": "receipt_pending",
+        "cause": "本款已有提交记录，尚未取得可核实的官方发布回执。 相关记录：合成提示。",
+        "effect": "已保留本款提交记录，并暂缓同商品再次发布。",
+        "solution": "点击「核对回执」，确认对应官方计划及其当前状态。",
+        "retry_kind": "receipt_only",
+        "retry_policy": "仅核对回执，不重新提交",
+        "evidence_level": "structured"
+      }
+    }
+  },
+  {
+    "name": "guidance-244",
+    "reply": {
+      "ok": true,
+      "data": {
+        "category": "read_unverified",
+        "cause": "上次核对：合成提示。",
+        "effect": "本款读取未完成，已保留；现有记录不能证明正在自动重试。",
+        "solution": "恢复本批后，仅对本次确认范围内且尚未提交的商品继续读取；已提交款只核对回执。",
+        "retry_kind": "manual_retry",
+        "retry_policy": "恢复或手动重试后再处理，不会无限重跑",
+        "evidence_level": "structured"
+      }
+    }
+  },
+  {
+    "name": "guidance-245",
+    "reply": {
+      "ok": true,
+      "data": {
+        "category": "read_unverified",
+        "cause": "上次核对：合成提示。",
+        "effect": "本款读取未完成，已保留；现有记录不能证明正在自动重试。",
+        "solution": "待官方页面恢复后，选择「仅重试失败商品」重新处理本款。",
+        "retry_kind": "manual_retry",
+        "retry_policy": "恢复或手动重试后再处理，不会无限重跑",
+        "evidence_level": "structured"
+      }
+    }
+  },
+  {
+    "name": "guidance-246",
+    "reply": {
+      "ok": true,
+      "data": {
+        "category": "receipt_pending",
+        "cause": "本款已有提交记录，尚未取得可核实的官方发布回执。 相关记录：合成提示。",
+        "effect": "已保留本款提交记录，并暂缓同商品再次发布。",
+        "solution": "点击「核对回执」，确认对应官方计划及其当前状态。",
+        "retry_kind": "receipt_only",
+        "retry_policy": "仅核对回执，不重新提交",
+        "evidence_level": "structured"
+      }
+    }
+  },
+  {
+    "name": "guidance-247",
+    "reply": {
+      "ok": true,
+      "data": {
+        "category": "read_unverified",
+        "cause": "上次核对：合成提示。",
+        "effect": "本款读取未完成，已保留；现有记录不能证明正在自动重试。",
+        "solution": "恢复本批后，仅对本次确认范围内且尚未提交的商品继续读取；已提交款只核对回执。",
+        "retry_kind": "manual_retry",
+        "retry_policy": "恢复或手动重试后再处理，不会无限重跑",
+        "evidence_level": "structured"
+      }
+    }
+  },
+  {
+    "name": "guidance-248",
+    "reply": {
+      "ok": true,
+      "data": {
+        "category": "read_unverified",
+        "cause": "上次核对：合成提示。",
+        "effect": "本款读取未完成，已保留；现有记录不能证明正在自动重试。",
+        "solution": "待官方页面恢复后，选择「仅重试失败商品」重新处理本款。",
+        "retry_kind": "manual_retry",
+        "retry_policy": "恢复或手动重试后再处理，不会无限重跑",
+        "evidence_level": "structured"
+      }
+    }
+  },
+  {
+    "name": "guidance-249",
+    "reply": {
+      "ok": true,
+      "data": {
+        "category": "receipt_pending",
+        "cause": "本款已有提交记录，尚未取得可核实的官方发布回执。 相关记录：合成提示。",
+        "effect": "已保留本款提交记录，并暂缓同商品再次发布。",
+        "solution": "点击「核对回执」，确认对应官方计划及其当前状态。",
+        "retry_kind": "receipt_only",
+        "retry_policy": "仅核对回执，不重新提交",
+        "evidence_level": "structured"
+      }
+    }
+  },
+  {
+    "name": "guidance-250",
+    "reply": {
+      "ok": true,
+      "data": {
+        "category": "read_unverified",
+        "cause": "上次核对：合成提示。",
+        "effect": "本款读取未完成，已保留；现有记录不能证明正在自动重试。",
+        "solution": "恢复本批后，仅对本次确认范围内且尚未提交的商品继续读取；已提交款只核对回执。",
+        "retry_kind": "manual_retry",
+        "retry_policy": "恢复或手动重试后再处理，不会无限重跑",
+        "evidence_level": "structured"
+      }
+    }
+  },
+  {
+    "name": "guidance-251",
+    "reply": {
+      "ok": true,
+      "data": {
+        "category": "read_unverified",
+        "cause": "上次核对：合成提示。",
+        "effect": "本款读取未完成，已保留；现有记录不能证明正在自动重试。",
+        "solution": "待官方页面恢复后，选择「仅重试失败商品」重新处理本款。",
+        "retry_kind": "manual_retry",
+        "retry_policy": "恢复或手动重试后再处理，不会无限重跑",
+        "evidence_level": "structured"
+      }
+    }
+  },
+  {
+    "name": "guidance-252",
+    "reply": {
+      "ok": true,
+      "data": {
+        "category": "receipt_pending",
+        "cause": "本款已有提交记录，尚未取得可核实的官方发布回执。 相关记录：合成提示。",
+        "effect": "已保留本款提交记录，并暂缓同商品再次发布。",
+        "solution": "点击「核对回执」，确认对应官方计划及其当前状态。",
+        "retry_kind": "receipt_only",
+        "retry_policy": "仅核对回执，不重新提交",
+        "evidence_level": "structured"
+      }
+    }
+  },
+  {
+    "name": "guidance-253",
+    "reply": {
+      "ok": true,
+      "data": {
+        "category": "read_unverified",
+        "cause": "上次核对：合成提示。",
+        "effect": "本款读取未完成，已保留；现有记录不能证明正在自动重试。",
+        "solution": "恢复本批后，仅对本次确认范围内且尚未提交的商品继续读取；已提交款只核对回执。",
+        "retry_kind": "manual_retry",
+        "retry_policy": "恢复或手动重试后再处理，不会无限重跑",
+        "evidence_level": "structured"
+      }
+    }
+  },
+  {
+    "name": "guidance-254",
+    "reply": {
+      "ok": true,
+      "data": {
+        "category": "read_unverified",
+        "cause": "上次核对：合成提示。",
+        "effect": "本款读取未完成，已保留；现有记录不能证明正在自动重试。",
+        "solution": "待官方页面恢复后，选择「仅重试失败商品」重新处理本款。",
+        "retry_kind": "manual_retry",
+        "retry_policy": "恢复或手动重试后再处理，不会无限重跑",
+        "evidence_level": "structured"
+      }
+    }
+  },
+  {
+    "name": "guidance-255",
+    "reply": {
+      "ok": true,
+      "data": {
+        "category": "receipt_pending",
+        "cause": "本款已有提交记录，尚未取得可核实的官方发布回执。 相关记录：合成提示。",
+        "effect": "已保留本款提交记录，并暂缓同商品再次发布。",
+        "solution": "点击「核对回执」，确认对应官方计划及其当前状态。",
+        "retry_kind": "receipt_only",
+        "retry_policy": "仅核对回执，不重新提交",
+        "evidence_level": "structured"
+      }
+    }
+  },
+  {
+    "name": "guidance-256",
+    "reply": {
+      "ok": true,
+      "data": {
+        "category": "read_unverified",
+        "cause": "上次核对：合成提示。",
+        "effect": "本款读取未完成，已保留；现有记录不能证明正在自动重试。",
+        "solution": "恢复本批后，仅对本次确认范围内且尚未提交的商品继续读取；已提交款只核对回执。",
+        "retry_kind": "manual_retry",
+        "retry_policy": "恢复或手动重试后再处理，不会无限重跑",
+        "evidence_level": "structured"
+      }
+    }
+  },
+  {
+    "name": "guidance-257",
+    "reply": {
+      "ok": true,
+      "data": {
+        "category": "read_unverified",
+        "cause": "上次核对：合成提示。",
+        "effect": "本款读取未完成，已保留；现有记录不能证明正在自动重试。",
+        "solution": "待官方页面恢复后，选择「仅重试失败商品」重新处理本款。",
+        "retry_kind": "manual_retry",
+        "retry_policy": "恢复或手动重试后再处理，不会无限重跑",
+        "evidence_level": "structured"
+      }
+    }
+  },
+  {
+    "name": "guidance-258",
+    "reply": {
+      "ok": true,
+      "data": {
+        "category": "receipt_pending",
+        "cause": "本款已有提交记录，尚未取得可核实的官方发布回执。 相关记录：合成提示。",
+        "effect": "已保留本款提交记录，并暂缓同商品再次发布。",
+        "solution": "点击「核对回执」，确认对应官方计划及其当前状态。",
+        "retry_kind": "receipt_only",
+        "retry_policy": "仅核对回执，不重新提交",
+        "evidence_level": "structured"
+      }
+    }
+  },
+  {
+    "name": "guidance-259",
+    "reply": {
+      "ok": true,
+      "data": {
+        "category": "receipt_pending",
+        "cause": "已点击正式发布，尚未核实对应的官方计划 ID。",
+        "effect": "已保留本款提交记录，并暂缓同商品再次发布。",
+        "solution": "点击「核对回执」，确认对应官方计划及其当前状态。",
+        "retry_kind": "receipt_only",
+        "retry_policy": "仅核对回执，不重新提交",
+        "evidence_level": "structured"
+      }
+    }
+  },
+  {
+    "name": "guidance-260",
+    "reply": {
+      "ok": true,
+      "data": {
+        "category": "delivery_conflict",
+        "cause": "历史记录显示官方要求确认投放互斥。未保存当时的开关记录，不能确认当次选择。",
+        "effect": "本款保留为互斥待处理，尚未确认发布。",
+        "solution": "查看冲突计划和订单的影响，再按本批「互斥也直接发布」设置处理本款，或保留已有投放并跳过。",
+        "retry_kind": "manual_review",
+        "retry_policy": "互斥确认完成后仍需核对发布回执",
+        "evidence_level": "recorded"
+      }
+    }
+  },
+  {
+    "name": "guidance-261",
+    "reply": {
+      "ok": true,
+      "data": {
+        "category": "unknown",
+        "cause": "现有记录不足以确定具体原因。",
+        "effect": "本款已跳过，详细根因尚未保留。",
+        "solution": "查看本款诊断详情；若旧记录仍无细节，在核对无提交记录后，仅重新检查本款。",
+        "retry_kind": "manual_review",
+        "retry_policy": "先核实原因，不自动重发",
+        "evidence_level": "unknown"
+      }
+    }
+  },
+  {
+    "name": "guidance-262",
+    "reply": {
+      "ok": true,
+      "data": {
+        "category": "receipt_pending",
+        "cause": "官方出现投放互斥确认，最终发布结果尚未核实。",
+        "effect": "已保留本款提交记录，并暂缓同商品再次发布。",
+        "solution": "点击「核对回执」，确认对应官方计划及其当前状态。",
+        "retry_kind": "receipt_only",
+        "retry_policy": "仅核对回执，不重新提交",
+        "evidence_level": "structured"
+      }
+    }
+  },
+  {
+    "name": "guidance-263",
+    "reply": {
+      "ok": true,
+      "data": {
+        "category": "delivery_conflict",
+        "cause": "历史记录显示官方要求确认投放互斥。未保存当时的开关记录，不能确认当次选择。",
+        "effect": "本款保留为互斥待处理，尚未确认发布。",
+        "solution": "查看冲突计划和订单的影响，再按本批「互斥也直接发布」设置处理本款，或保留已有投放并跳过。",
+        "retry_kind": "manual_review",
+        "retry_policy": "互斥确认完成后仍需核对发布回执",
+        "evidence_level": "recorded"
+      }
+    }
+  },
+  {
+    "name": "guidance-264",
+    "reply": {
+      "ok": true,
+      "data": {
+        "category": "unknown",
+        "cause": "现有记录不足以确定具体原因。",
+        "effect": "本款已跳过，详细根因尚未保留。",
+        "solution": "查看本款诊断详情；若旧记录仍无细节，在核对无提交记录后，仅重新检查本款。",
+        "retry_kind": "manual_review",
+        "retry_policy": "先核实原因，不自动重发",
+        "evidence_level": "unknown"
+      }
+    }
+  },
+  {
+    "name": "guidance-265",
+    "reply": {
+      "ok": true,
+      "data": {
+        "category": "receipt_pending",
+        "cause": "已确认投放互斥，但尚未核实对应的官方计划 ID。",
+        "effect": "已保留本款提交记录，并暂缓同商品再次发布。",
+        "solution": "点击「核对回执」，确认对应官方计划及其当前状态。",
+        "retry_kind": "receipt_only",
+        "retry_policy": "仅核对回执，不重新提交",
+        "evidence_level": "structured"
+      }
+    }
+  },
+  {
+    "name": "guidance-266",
+    "reply": {
+      "ok": true,
+      "data": {
+        "category": "delivery_conflict",
+        "cause": "历史记录显示官方要求确认投放互斥。未保存当时的开关记录，不能确认当次选择。",
+        "effect": "本款保留为互斥待处理，尚未确认发布。",
+        "solution": "查看冲突计划和订单的影响，再按本批「互斥也直接发布」设置处理本款，或保留已有投放并跳过。",
+        "retry_kind": "manual_review",
+        "retry_policy": "互斥确认完成后仍需核对发布回执",
+        "evidence_level": "recorded"
+      }
+    }
+  },
+  {
+    "name": "guidance-267",
+    "reply": {
+      "ok": true,
+      "data": {
+        "category": "unknown",
+        "cause": "现有记录不足以确定具体原因。",
+        "effect": "本款已跳过，详细根因尚未保留。",
+        "solution": "查看本款诊断详情；若旧记录仍无细节，在核对无提交记录后，仅重新检查本款。",
+        "retry_kind": "manual_review",
+        "retry_policy": "先核实原因，不自动重发",
+        "evidence_level": "unknown"
+      }
+    }
+  },
+  {
+    "name": "guidance-268",
+    "reply": {
+      "ok": true,
+      "data": {
+        "category": "receipt_pending",
+        "cause": "本次曾取消互斥确认，但仍留有待核实提交记录，需要先核对官方结果。",
+        "effect": "已保留本款提交记录，并暂缓同商品再次发布。",
+        "solution": "点击「核对回执」，确认对应官方计划及其当前状态。",
+        "retry_kind": "receipt_only",
+        "retry_policy": "仅核对回执，不重新提交",
+        "evidence_level": "structured"
+      }
+    }
+  },
+  {
+    "name": "guidance-269",
+    "reply": {
+      "ok": true,
+      "data": {
+        "category": "delivery_conflict",
+        "cause": "历史记录显示官方要求确认投放互斥。未保存当时的开关记录，不能确认当次选择。",
+        "effect": "本款保留为互斥待处理，尚未确认发布。",
+        "solution": "查看冲突计划和订单的影响，再按本批「互斥也直接发布」设置处理本款，或保留已有投放并跳过。",
+        "retry_kind": "manual_review",
+        "retry_policy": "互斥确认完成后仍需核对发布回执",
+        "evidence_level": "recorded"
+      }
+    }
+  },
+  {
+    "name": "guidance-270",
+    "reply": {
+      "ok": true,
+      "data": {
+        "category": "unknown",
+        "cause": "现有记录不足以确定具体原因。",
+        "effect": "本款已跳过，详细根因尚未保留。",
+        "solution": "查看本款诊断详情；若旧记录仍无细节，在核对无提交记录后，仅重新检查本款。",
+        "retry_kind": "manual_review",
+        "retry_policy": "先核实原因，不自动重发",
+        "evidence_level": "unknown"
+      }
+    }
+  },
+  {
+    "name": "guidance-271",
+    "reply": {
+      "ok": true,
+      "data": {
+        "category": "receipt_pending",
+        "cause": "发布后的确认页面未能核实，尚未确认本款是否建立成功。",
+        "effect": "已保留本款提交记录，并暂缓同商品再次发布。",
+        "solution": "点击「核对回执」，确认对应官方计划及其当前状态。",
+        "retry_kind": "receipt_only",
+        "retry_policy": "仅核对回执，不重新提交",
+        "evidence_level": "structured"
+      }
+    }
+  },
+  {
+    "name": "guidance-272",
+    "reply": {
+      "ok": true,
+      "data": {
+        "category": "delivery_conflict",
+        "cause": "历史记录显示官方要求确认投放互斥。未保存当时的开关记录，不能确认当次选择。",
+        "effect": "本款保留为互斥待处理，尚未确认发布。",
+        "solution": "查看冲突计划和订单的影响，再按本批「互斥也直接发布」设置处理本款，或保留已有投放并跳过。",
+        "retry_kind": "manual_review",
+        "retry_policy": "互斥确认完成后仍需核对发布回执",
+        "evidence_level": "recorded"
+      }
+    }
+  },
+  {
+    "name": "guidance-273",
+    "reply": {
+      "ok": true,
+      "data": {
+        "category": "unknown",
+        "cause": "现有记录不足以确定具体原因。",
+        "effect": "本款已跳过，详细根因尚未保留。",
+        "solution": "查看本款诊断详情；若旧记录仍无细节，在核对无提交记录后，仅重新检查本款。",
+        "retry_kind": "manual_review",
+        "retry_policy": "先核实原因，不自动重发",
+        "evidence_level": "unknown"
+      }
+    }
+  },
+  {
+    "name": "guidance-274",
+    "reply": {
+      "ok": true,
+      "data": {
+        "category": "receipt_pending",
+        "cause": "发布后等待官方回执超时，尚未核实对应的计划 ID。",
+        "effect": "已保留本款提交记录，并暂缓同商品再次发布。",
+        "solution": "点击「核对回执」，确认对应官方计划及其当前状态。",
+        "retry_kind": "receipt_only",
+        "retry_policy": "仅核对回执，不重新提交",
+        "evidence_level": "structured"
+      }
+    }
+  },
+  {
+    "name": "guidance-275",
+    "reply": {
+      "ok": true,
+      "data": {
+        "category": "delivery_conflict",
+        "cause": "历史记录显示官方要求确认投放互斥。未保存当时的开关记录，不能确认当次选择。",
+        "effect": "本款保留为互斥待处理，尚未确认发布。",
+        "solution": "查看冲突计划和订单的影响，再按本批「互斥也直接发布」设置处理本款，或保留已有投放并跳过。",
+        "retry_kind": "manual_review",
+        "retry_policy": "互斥确认完成后仍需核对发布回执",
+        "evidence_level": "recorded"
+      }
+    }
+  },
+  {
+    "name": "guidance-276",
+    "reply": {
+      "ok": true,
+      "data": {
+        "category": "unknown",
+        "cause": "现有记录不足以确定具体原因。",
+        "effect": "本款已跳过，详细根因尚未保留。",
+        "solution": "查看本款诊断详情；若旧记录仍无细节，在核对无提交记录后，仅重新检查本款。",
+        "retry_kind": "manual_review",
+        "retry_policy": "先核实原因，不自动重发",
+        "evidence_level": "unknown"
+      }
+    }
+  },
+  {
+    "name": "guidance-277",
+    "reply": {
+      "ok": true,
+      "data": {
+        "category": "receipt_pending",
+        "cause": "发布后页面发生跳转，尚未核实对应的官方计划 ID。",
+        "effect": "已保留本款提交记录，并暂缓同商品再次发布。",
+        "solution": "点击「核对回执」，确认对应官方计划及其当前状态。",
+        "retry_kind": "receipt_only",
+        "retry_policy": "仅核对回执，不重新提交",
+        "evidence_level": "structured"
+      }
+    }
+  },
+  {
+    "name": "guidance-278",
+    "reply": {
+      "ok": true,
+      "data": {
+        "category": "delivery_conflict",
+        "cause": "历史记录显示官方要求确认投放互斥。未保存当时的开关记录，不能确认当次选择。",
+        "effect": "本款保留为互斥待处理，尚未确认发布。",
+        "solution": "查看冲突计划和订单的影响，再按本批「互斥也直接发布」设置处理本款，或保留已有投放并跳过。",
+        "retry_kind": "manual_review",
+        "retry_policy": "互斥确认完成后仍需核对发布回执",
+        "evidence_level": "recorded"
+      }
+    }
+  },
+  {
+    "name": "guidance-279",
+    "reply": {
+      "ok": true,
+      "data": {
+        "category": "unknown",
+        "cause": "现有记录不足以确定具体原因。",
+        "effect": "本款已跳过，详细根因尚未保留。",
+        "solution": "查看本款诊断详情；若旧记录仍无细节，在核对无提交记录后，仅重新检查本款。",
+        "retry_kind": "manual_review",
+        "retry_policy": "先核实原因，不自动重发",
+        "evidence_level": "unknown"
+      }
+    }
+  },
+  {
+    "name": "guidance-280",
+    "reply": {
+      "ok": true,
+      "data": {
+        "category": "receipt_pending",
+        "cause": "发布后发现多个可能的计划 ID，尚未唯一确认本款对应的计划。",
+        "effect": "已保留本款提交记录，并暂缓同商品再次发布。",
+        "solution": "点击「核对回执」，确认对应官方计划及其当前状态。",
+        "retry_kind": "receipt_only",
+        "retry_policy": "仅核对回执，不重新提交",
+        "evidence_level": "structured"
+      }
+    }
+  },
+  {
+    "name": "guidance-281",
+    "reply": {
+      "ok": true,
+      "data": {
+        "category": "delivery_conflict",
+        "cause": "历史记录显示官方要求确认投放互斥。未保存当时的开关记录，不能确认当次选择。",
+        "effect": "本款保留为互斥待处理，尚未确认发布。",
+        "solution": "查看冲突计划和订单的影响，再按本批「互斥也直接发布」设置处理本款，或保留已有投放并跳过。",
+        "retry_kind": "manual_review",
+        "retry_policy": "互斥确认完成后仍需核对发布回执",
+        "evidence_level": "recorded"
+      }
+    }
+  },
+  {
+    "name": "guidance-282",
+    "reply": {
+      "ok": true,
+      "data": {
+        "category": "unknown",
+        "cause": "现有记录不足以确定具体原因。",
+        "effect": "本款已跳过，详细根因尚未保留。",
+        "solution": "查看本款诊断详情；若旧记录仍无细节，在核对无提交记录后，仅重新检查本款。",
+        "retry_kind": "manual_review",
+        "retry_policy": "先核实原因，不自动重发",
+        "evidence_level": "unknown"
+      }
+    }
+  },
+  {
+    "name": "guidance-283",
+    "reply": {
+      "ok": true,
+      "data": {
+        "category": "receipt_pending",
+        "cause": "已观察到发布回执，本款保存的结果仍需完成最终核实。",
+        "effect": "已保留本款提交记录，并暂缓同商品再次发布。",
+        "solution": "点击「核对回执」，确认对应官方计划及其当前状态。",
+        "retry_kind": "receipt_only",
+        "retry_policy": "仅核对回执，不重新提交",
+        "evidence_level": "structured"
+      }
+    }
+  },
+  {
+    "name": "guidance-284",
+    "reply": {
+      "ok": true,
+      "data": {
+        "category": "delivery_conflict",
+        "cause": "历史记录显示官方要求确认投放互斥。未保存当时的开关记录，不能确认当次选择。",
+        "effect": "本款保留为互斥待处理，尚未确认发布。",
+        "solution": "查看冲突计划和订单的影响，再按本批「互斥也直接发布」设置处理本款，或保留已有投放并跳过。",
+        "retry_kind": "manual_review",
+        "retry_policy": "互斥确认完成后仍需核对发布回执",
+        "evidence_level": "recorded"
+      }
+    }
+  },
+  {
+    "name": "guidance-285",
+    "reply": {
+      "ok": true,
+      "data": {
+        "category": "unknown",
+        "cause": "现有记录不足以确定具体原因。",
+        "effect": "本款已跳过，详细根因尚未保留。",
+        "solution": "查看本款诊断详情；若旧记录仍无细节，在核对无提交记录后，仅重新检查本款。",
+        "retry_kind": "manual_review",
+        "retry_policy": "先核实原因，不自动重发",
+        "evidence_level": "unknown"
+      }
+    }
+  },
+  {
+    "name": "guidance-286",
+    "reply": {
+      "ok": true,
+      "data": {
+        "category": "held_by_receipt",
+        "cause": "同商品另一个任务的提交结果尚未核实。",
+        "effect": "已暂缓本款，避免同一商品重复建立计划。",
+        "solution": "先核对同商品已有提交的回执，再决定是否继续本款。",
+        "retry_kind": "receipt_only",
+        "retry_policy": "先核对已有回执，暂不重新提交",
+        "evidence_level": "structured"
+      }
+    }
+  },
+  {
+    "name": "guidance-287",
+    "reply": {
+      "ok": true,
+      "data": {
+        "category": "excluded",
+        "cause": "本商品在排除清单中。",
+        "effect": "本次不会为它建立新计划。",
+        "solution": "确需投放时，先在商品清单取消排除，再重新查漏。",
+        "retry_kind": "none",
+        "retry_policy": "取消排除后再处理",
+        "evidence_level": "structured"
+      }
+    }
+  },
+  {
+    "name": "guidance-288",
+    "reply": {
+      "ok": true,
+      "data": {
+        "category": "unknown",
+        "cause": "现有记录不足以确定具体原因。",
+        "effect": "本款仍待核对；不能据此确认已发布或可直接重试。",
+        "solution": "查看本款诊断详情；若旧记录仍无细节，在核对无提交记录后，仅重新检查本款。",
+        "retry_kind": "manual_review",
+        "retry_policy": "先核实原因，不自动重发",
+        "evidence_level": "unknown"
+      }
+    }
+  },
+  {
+    "name": "guidance-289",
+    "reply": {
+      "ok": true,
+      "data": {
+        "category": "unknown",
+        "cause": "现有记录不足以确定具体原因。",
+        "effect": "本款仍待核对；不能据此确认已发布或可直接重试。",
+        "solution": "查看本款诊断详情；若旧记录仍无细节，在核对无提交记录后，仅重新检查本款。",
+        "retry_kind": "manual_review",
+        "retry_policy": "先核实原因，不自动重发",
+        "evidence_level": "unknown"
+      }
+    }
+  },
+  {
+    "name": "guidance-290",
+    "reply": {
+      "ok": true,
+      "data": {
+        "category": "user_paused",
+        "cause": "本批已按你的操作暂停。",
+        "effect": "已保留完成结果和未完成商品，当前不会继续创建。",
+        "solution": "准备好后继续本批；有提交记录的款先核对回执。",
+        "retry_kind": "manual_continue",
+        "retry_policy": "由你继续后再处理",
+        "evidence_level": "structured"
+      }
+    }
+  },
+  {
+    "name": "guidance-291",
+    "reply": {
+      "ok": true,
+      "data": {
+        "category": "user_paused",
+        "cause": "本批已按你的操作暂停。",
+        "effect": "已保留完成结果和未完成商品，当前不会继续创建。",
+        "solution": "准备好后继续本批；有提交记录的款先核对回执。",
+        "retry_kind": "manual_continue",
+        "retry_policy": "由你继续后再处理",
+        "evidence_level": "structured"
+      }
+    }
+  },
+  {
+    "name": "guidance-292",
+    "reply": {
+      "ok": true,
+      "data": {
+        "category": "unknown",
+        "cause": "现有记录不足以确定具体原因。 上次只记录：合成错误",
+        "effect": "本款已跳过，详细根因尚未保留。",
+        "solution": "查看本款诊断详情；若旧记录仍无细节，在核对无提交记录后，仅重新检查本款。",
+        "retry_kind": "manual_review",
+        "retry_policy": "先核实原因，不自动重发",
+        "evidence_level": "unknown"
+      }
+    }
+  },
+  {
+    "name": "guidance-293",
+    "reply": {
+      "ok": true,
+      "data": {
+        "category": "user_paused",
+        "cause": "本批已按你的操作暂停。",
+        "effect": "已保留完成结果和未完成商品，当前不会继续创建。",
+        "solution": "准备好后继续本批；有提交记录的款先核对回执。",
+        "retry_kind": "manual_continue",
+        "retry_policy": "由你继续后再处理",
+        "evidence_level": "structured"
+      }
+    }
+  },
+  {
+    "name": "guidance-294",
+    "reply": {
+      "ok": true,
+      "data": {
+        "category": "user_paused",
+        "cause": "本批已按你的操作暂停。",
+        "effect": "已保留完成结果和未完成商品，当前不会继续创建。",
+        "solution": "准备好后继续本批；有提交记录的款先核对回执。",
+        "retry_kind": "manual_continue",
+        "retry_policy": "由你继续后再处理",
+        "evidence_level": "structured"
+      }
+    }
+  },
+  {
+    "name": "guidance-295",
+    "reply": {
+      "ok": true,
+      "data": {
+        "category": "unknown",
+        "cause": "现有记录不足以确定具体原因。 上次只记录：合成错误",
+        "effect": "本款已跳过，详细根因尚未保留。",
+        "solution": "查看本款诊断详情；若旧记录仍无细节，在核对无提交记录后，仅重新检查本款。",
+        "retry_kind": "manual_review",
+        "retry_policy": "先核实原因，不自动重发",
+        "evidence_level": "unknown"
+      }
+    }
+  },
+  {
+    "name": "guidance-296",
+    "reply": {
+      "ok": true,
+      "data": {
+        "category": "ready",
+        "cause": "本款在待处理队列中。",
+        "effect": "尚未开始本款发布。",
+        "solution": "确认本批商品范围和设置后继续；进度会逐款更新。",
+        "retry_kind": "manual_continue",
+        "retry_policy": "按本批确认范围继续",
+        "evidence_level": "structured"
+      }
+    }
+  },
+  {
+    "name": "guidance-297",
+    "reply": {
+      "ok": true,
+      "data": {
+        "category": "unknown",
+        "cause": "现有记录不足以确定具体原因。 上次只记录：合成错误",
+        "effect": "本款仍待核对；不能据此确认已发布或可直接重试。",
+        "solution": "查看本款诊断详情；若旧记录仍无细节，在核对无提交记录后，仅重新检查本款。",
+        "retry_kind": "manual_review",
+        "retry_policy": "先核实原因，不自动重发",
+        "evidence_level": "unknown"
+      }
+    }
+  },
+  {
+    "name": "guidance-298",
+    "reply": {
+      "ok": true,
+      "data": {
+        "category": "unknown",
+        "cause": "现有记录不足以确定具体原因。 上次只记录：合成错误",
+        "effect": "本款已跳过，详细根因尚未保留。",
+        "solution": "查看本款诊断详情；若旧记录仍无细节，在核对无提交记录后，仅重新检查本款。",
+        "retry_kind": "manual_review",
+        "retry_policy": "先核实原因，不自动重发",
+        "evidence_level": "unknown"
+      }
+    }
+  },
+  {
+    "name": "guidance-299",
+    "reply": {
+      "ok": true,
+      "data": {
+        "category": "ready",
+        "cause": "本款在待处理队列中。",
+        "effect": "尚未开始本款发布。",
+        "solution": "确认本批商品范围和设置后继续；进度会逐款更新。",
+        "retry_kind": "manual_continue",
+        "retry_policy": "按本批确认范围继续",
+        "evidence_level": "structured"
+      }
+    }
+  },
+  {
+    "name": "guidance-300",
+    "reply": {
+      "ok": true,
+      "data": {
+        "category": "unknown",
+        "cause": "现有记录不足以确定具体原因。 上次只记录：合成错误",
+        "effect": "本款仍待核对；不能据此确认已发布或可直接重试。",
+        "solution": "查看本款诊断详情；若旧记录仍无细节，在核对无提交记录后，仅重新检查本款。",
+        "retry_kind": "manual_review",
+        "retry_policy": "先核实原因，不自动重发",
+        "evidence_level": "unknown"
+      }
+    }
+  },
+  {
+    "name": "guidance-301",
+    "reply": {
+      "ok": true,
+      "data": {
+        "category": "unknown",
+        "cause": "现有记录不足以确定具体原因。 上次只记录：合成错误",
+        "effect": "本款已跳过，详细根因尚未保留。",
+        "solution": "查看本款诊断详情；若旧记录仍无细节，在核对无提交记录后，仅重新检查本款。",
+        "retry_kind": "manual_review",
+        "retry_policy": "先核实原因，不自动重发",
+        "evidence_level": "unknown"
+      }
+    }
+  },
+  {
+    "name": "uuid-302",
+    "reply": {
+      "ok": true,
+      "data": "1b4db7eb40575ddf"
+    }
+  },
+  {
+    "name": "uuid-303",
+    "reply": {
+      "ok": true,
+      "data": "a5d0f1c71b6758f2"
+    }
+  },
+  {
+    "name": "uuid-304",
+    "reply": {
+      "ok": true,
+      "data": "efe0b036b12b5474"
+    }
+  },
+  {
+    "name": "uuid-305",
+    "reply": {
+      "ok": true,
+      "data": "8fcc9e94003855e4"
+    }
+  },
+  {
+    "name": "uuid-306",
+    "reply": {
+      "ok": true,
+      "data": "66965d9c89975a47"
+    }
+  },
+  {
+    "name": "uuid-307",
+    "reply": {
+      "ok": true,
+      "data": "38516eb93919574b"
+    }
+  },
+  {
+    "name": "uuid-308",
+    "reply": {
+      "ok": true,
+      "data": "b18474ae5fc65d04"
+    }
+  },
+  {
+    "name": "uuid-309",
+    "reply": {
+      "ok": true,
+      "data": "8fa6ffa992805899"
+    }
+  },
+  {
+    "name": "uuid-310",
+    "reply": {
+      "ok": true,
+      "data": "a7ea6783dd6255d7"
+    }
+  },
+  {
+    "name": "uuid-311",
+    "reply": {
+      "ok": true,
+      "data": "7d53dc82d70e58a6"
+    }
+  },
+  {
+    "name": "uuid-312",
+    "reply": {
+      "ok": true,
+      "data": "2a9679c859835f3a"
+    }
+  },
+  {
+    "name": "uuid-313",
+    "reply": {
+      "ok": true,
+      "data": "29ef27d43ce7524f"
+    }
+  },
+  {
+    "name": "uuid-314",
+    "reply": {
+      "ok": true,
+      "data": "65bee574985e52ec"
+    }
+  },
+  {
+    "name": "uuid-315",
+    "reply": {
+      "ok": true,
+      "data": "b5469932ee725956"
+    }
+  },
+  {
+    "name": "uuid-316",
+    "reply": {
+      "ok": true,
+      "data": "d7c769b2da3b59fa"
+    }
+  },
+  {
+    "name": "uuid-317",
+    "reply": {
+      "ok": true,
+      "data": "3626e090976f515f"
+    }
+  },
+  {
+    "name": "uuid-318",
+    "reply": {
+      "ok": true,
+      "data": "c3e0c9b360a359a5"
+    }
+  },
+  {
+    "name": "uuid-319",
+    "reply": {
+      "ok": true,
+      "data": "3c8be50f12175f4f"
+    }
+  },
+  {
+    "name": "uuid-320",
+    "reply": {
+      "ok": true,
+      "data": "9c2a426f21b054ae"
+    }
+  },
+  {
+    "name": "uuid-321",
+    "reply": {
+      "ok": true,
+      "data": "1e7d0d45635155a4"
+    }
+  },
+  {
+    "name": "uuid-322",
+    "reply": {
+      "ok": true,
+      "data": "a75e852cef9a5817"
+    }
+  },
+  {
+    "name": "uuid-323",
+    "reply": {
+      "ok": true,
+      "data": "e6f32fc5171a5b36"
+    }
+  },
+  {
+    "name": "uuid-324",
+    "reply": {
+      "ok": true,
+      "data": "8503e0f71f305603"
+    }
+  },
+  {
+    "name": "uuid-325",
+    "reply": {
+      "ok": true,
+      "data": "9d07bf9d42645f1e"
+    }
+  },
+  {
+    "name": "uuid-326",
+    "reply": {
+      "ok": true,
+      "data": "4abb1c59f382570f"
+    }
+  },
+  {
+    "name": "uuid-327",
+    "reply": {
+      "ok": true,
+      "data": "621cba6f09425684"
+    }
+  },
+  {
+    "name": "uuid-328",
+    "reply": {
+      "ok": true,
+      "data": "5dd11dd2942d5d07"
+    }
+  },
+  {
+    "name": "uuid-329",
+    "reply": {
+      "ok": true,
+      "data": "095b443be1875ff1"
+    }
+  },
+  {
+    "name": "uuid-330",
+    "reply": {
+      "ok": true,
+      "data": "e8b48acb839e5742"
+    }
+  },
+  {
+    "name": "uuid-331",
+    "reply": {
+      "ok": true,
+      "data": "62131fe012785d5b"
+    }
+  },
+  {
+    "name": "uuid-332",
+    "reply": {
+      "ok": true,
+      "data": "3ea1d1f6648a5f12"
+    }
+  },
+  {
+    "name": "uuid-333",
+    "reply": {
+      "ok": true,
+      "data": "c1b59592ecf252c8"
+    }
+  },
+  {
+    "name": "uuid-334",
+    "reply": {
+      "ok": true,
+      "data": "c9af24d0144f5bf5"
+    }
+  },
+  {
+    "name": "uuid-335",
+    "reply": {
+      "ok": true,
+      "data": "58c35e27175350e3"
+    }
+  },
+  {
+    "name": "uuid-336",
+    "reply": {
+      "ok": true,
+      "data": "ef6b122401a1575c"
+    }
+  },
+  {
+    "name": "uuid-337",
+    "reply": {
+      "ok": true,
+      "data": "7060e4e2586c5237"
+    }
+  },
+  {
+    "name": "uuid-338",
+    "reply": {
+      "ok": true,
+      "data": "653cbf9c520252f8"
+    }
+  },
+  {
+    "name": "uuid-339",
+    "reply": {
+      "ok": true,
+      "data": "3be65e6b17705f43"
+    }
+  },
+  {
+    "name": "uuid-340",
+    "reply": {
+      "ok": true,
+      "data": "97ab2a7fb27d5b7d"
+    }
+  },
+  {
+    "name": "uuid-341",
+    "reply": {
+      "ok": true,
+      "data": "70a9320a7fc750e7"
+    }
+  },
+  {
+    "name": "uuid-342",
+    "reply": {
+      "ok": true,
+      "data": "ab024919a6b954d1"
+    }
+  },
+  {
+    "name": "uuid-343",
+    "reply": {
+      "ok": true,
+      "data": "8f213ca651aa5789"
+    }
+  },
+  {
+    "name": "uuid-344",
+    "reply": {
+      "ok": true,
+      "data": "664856ad84d25194"
+    }
+  },
+  {
+    "name": "uuid-345",
+    "reply": {
+      "ok": true,
+      "data": "190b1555a502520e"
+    }
+  },
+  {
+    "name": "uuid-346",
+    "reply": {
+      "ok": true,
+      "data": "b9412d9f532c5457"
+    }
+  },
+  {
+    "name": "uuid-347",
+    "reply": {
+      "ok": true,
+      "data": "75ce09ecb8df51d4"
+    }
+  },
+  {
+    "name": "uuid-348",
+    "reply": {
+      "ok": true,
+      "data": "0f0fd270114d5ae2"
+    }
+  },
+  {
+    "name": "uuid-349",
+    "reply": {
+      "ok": true,
+      "data": "1b1fc2e5827a5823"
+    }
+  },
+  {
+    "name": "uuid-350",
+    "reply": {
+      "ok": true,
+      "data": "f563e7c973215b9e"
+    }
+  },
+  {
+    "name": "uuid-351",
+    "reply": {
+      "ok": true,
+      "data": "d9b014a17d745717"
+    }
+  },
+  {
+    "name": "uuid-352",
+    "reply": {
+      "ok": true,
+      "data": "71045e769c145c46"
+    }
+  },
+  {
+    "name": "uuid-353",
+    "reply": {
+      "ok": true,
+      "data": "8076d2f6f4405b67"
+    }
+  },
+  {
+    "name": "uuid-354",
+    "reply": {
+      "ok": true,
+      "data": "2e3c59790da75634"
+    }
+  },
+  {
+    "name": "uuid-355",
+    "reply": {
+      "ok": true,
+      "data": "4c2171fa090a5d86"
+    }
+  },
+  {
+    "name": "uuid-356",
+    "reply": {
+      "ok": true,
+      "data": "df61e7c36b1851f6"
+    }
+  },
+  {
+    "name": "uuid-357",
+    "reply": {
+      "ok": true,
+      "data": "f5e74566743f521c"
+    }
+  },
+  {
+    "name": "uuid-358",
+    "reply": {
+      "ok": true,
+      "data": "b9f7ed21806f5739"
+    }
+  },
+  {
+    "name": "uuid-359",
+    "reply": {
+      "ok": true,
+      "data": "00feee08e1da5a42"
+    }
+  },
+  {
+    "name": "uuid-360",
+    "reply": {
+      "ok": true,
+      "data": "26954a9109af5df9"
+    }
+  },
+  {
+    "name": "uuid-361",
+    "reply": {
+      "ok": true,
+      "data": "c4956a8fabe35d39"
+    }
+  },
+  {
+    "name": "uuid-362",
+    "reply": {
+      "ok": true,
+      "data": "0b77387d33355f66"
+    }
+  },
+  {
+    "name": "uuid-363",
+    "reply": {
+      "ok": true,
+      "data": "913b687896b95ff3"
+    }
+  },
+  {
+    "name": "uuid-364",
+    "reply": {
+      "ok": true,
+      "data": "d690283feed85514"
+    }
+  },
+  {
+    "name": "uuid-365",
+    "reply": {
+      "ok": true,
+      "data": "f73ecf9a6ec95147"
+    }
+  },
+  {
+    "name": "uuid-366",
+    "reply": {
+      "ok": true,
+      "data": "17ebfee0f0f15330"
+    }
+  },
+  {
+    "name": "uuid-367",
+    "reply": {
+      "ok": true,
+      "data": "86f0f32f1c425ff0"
+    }
+  },
+  {
+    "name": "uuid-368",
+    "reply": {
+      "ok": true,
+      "data": "1e02917a5a895d18"
+    }
+  },
+  {
+    "name": "uuid-369",
+    "reply": {
+      "ok": true,
+      "data": "8c41c9d84e875ba6"
+    }
+  },
+  {
+    "name": "uuid-370",
+    "reply": {
+      "ok": true,
+      "data": "0b9477b16713531a"
+    }
+  },
+  {
+    "name": "uuid-371",
+    "reply": {
+      "ok": true,
+      "data": "abd27ee92dbc5ecc"
+    }
+  },
+  {
+    "name": "uuid-372",
+    "reply": {
+      "ok": true,
+      "data": "aab9920250f3534a"
+    }
+  },
+  {
+    "name": "uuid-373",
+    "reply": {
+      "ok": true,
+      "data": "f531054feafa5f71"
+    }
+  },
+  {
+    "name": "uuid-374",
+    "reply": {
+      "ok": true,
+      "data": "69b4c5add4975dd4"
+    }
+  },
+  {
+    "name": "uuid-375",
+    "reply": {
+      "ok": true,
+      "data": "28dc876dfa9c5f6d"
+    }
+  },
+  {
+    "name": "uuid-376",
+    "reply": {
+      "ok": true,
+      "data": "d5dc7e7b91f55f0b"
+    }
+  },
+  {
+    "name": "uuid-377",
+    "reply": {
+      "ok": true,
+      "data": "48e1530300745732"
+    }
+  },
+  {
+    "name": "uuid-378",
+    "reply": {
+      "ok": true,
+      "data": "1e813e1e8cc45212"
+    }
+  },
+  {
+    "name": "uuid-379",
+    "reply": {
+      "ok": true,
+      "data": "7e2f56439acb588b"
+    }
+  },
+  {
+    "name": "uuid-380",
+    "reply": {
+      "ok": true,
+      "data": "b84cc5b41bb552d8"
+    }
+  },
+  {
+    "name": "uuid-381",
+    "reply": {
+      "ok": true,
+      "data": "2497c2dd1eb2577e"
+    }
+  },
+  {
+    "name": "uuid-382",
+    "reply": {
+      "ok": true,
+      "data": "827be1e23da55e62"
+    }
+  },
+  {
+    "name": "uuid-383",
+    "reply": {
+      "ok": true,
+      "data": "1a84b4bcbd1e54a6"
+    }
+  },
+  {
+    "name": "uuid-384",
+    "reply": {
+      "ok": true,
+      "data": "1ef127cd2d2354da"
+    }
+  },
+  {
+    "name": "uuid-385",
+    "reply": {
+      "ok": true,
+      "data": "9556f99536755d5b"
+    }
+  },
+  {
+    "name": "uuid-386",
+    "reply": {
+      "ok": true,
+      "data": "840a7edae048574f"
+    }
+  },
+  {
+    "name": "uuid-387",
+    "reply": {
+      "ok": true,
+      "data": "c3669a98feb05e1c"
+    }
+  },
+  {
+    "name": "uuid-388",
+    "reply": {
+      "ok": true,
+      "data": "c732531dd5d35f66"
+    }
+  },
+  {
+    "name": "uuid-389",
+    "reply": {
+      "ok": true,
+      "data": "a24d930b2155554f"
+    }
+  },
+  {
+    "name": "uuid-390",
+    "reply": {
+      "ok": true,
+      "data": "97d3c427b6545eef"
+    }
+  },
+  {
+    "name": "uuid-391",
+    "reply": {
+      "ok": true,
+      "data": "8bbfa0b77d0f5007"
+    }
+  },
+  {
+    "name": "uuid-392",
+    "reply": {
+      "ok": true,
+      "data": "914acaca096b5568"
+    }
+  },
+  {
+    "name": "uuid-393",
+    "reply": {
+      "ok": true,
+      "data": "8dfc36c675025a6d"
+    }
+  },
+  {
+    "name": "uuid-394",
+    "reply": {
+      "ok": true,
+      "data": "0cf29f7ecc425924"
+    }
+  },
+  {
+    "name": "uuid-395",
+    "reply": {
+      "ok": true,
+      "data": "18b0e6e5925e5bac"
+    }
+  },
+  {
+    "name": "uuid-396",
+    "reply": {
+      "ok": true,
+      "data": "ecb8bdd3402657c2"
+    }
+  },
+  {
+    "name": "uuid-397",
+    "reply": {
+      "ok": true,
+      "data": "64185ccc0c50531a"
+    }
+  },
+  {
+    "name": "uuid-398",
+    "reply": {
+      "ok": true,
+      "data": "5466933b64be529e"
+    }
+  },
+  {
+    "name": "uuid-399",
+    "reply": {
+      "ok": true,
+      "data": "68348fb6492a5fad"
+    }
+  },
+  {
+    "name": "uuid-400",
+    "reply": {
+      "ok": true,
+      "data": "94fd8120885e5bd9"
+    }
+  },
+  {
+    "name": "roster-401",
+    "reply": {
+      "ok": true,
+      "data": [
+        true,
+        ""
+      ]
+    }
+  },
+  {
+    "name": "roster-402",
+    "reply": {
+      "ok": true,
+      "data": [
+        null,
+        "可选号记录属于其他投放户，请核对当前登录。"
+      ]
+    }
+  },
+  {
+    "name": "roster-403",
+    "reply": {
+      "ok": true,
+      "data": [
+        null,
+        "未能确认可选号所属投放户。"
+      ]
+    }
+  },
+  {
+    "name": "roster-404",
+    "reply": {
+      "ok": true,
+      "data": [
+        true,
+        ""
+      ]
+    }
+  },
+  {
+    "name": "roster-405",
+    "reply": {
+      "ok": true,
+      "data": [
+        null,
+        "尚未取得该投放户、本商品的可选号记录。"
+      ]
+    }
+  },
+  {
+    "name": "roster-406",
+    "reply": {
+      "ok": true,
+      "data": [
+        true,
+        ""
+      ]
+    }
+  },
+  {
+    "name": "roster-407",
+    "reply": {
+      "ok": true,
+      "data": [
+        null,
+        "所选抖音号的本款资格尚未读全。"
+      ]
+    }
+  },
+  {
+    "name": "roster-408",
+    "reply": {
+      "ok": true,
+      "data": [
+        null,
+        "所选抖音号的本款资格尚未读全。"
+      ]
+    }
+  },
+  {
+    "name": "roster-409",
+    "reply": {
+      "ok": true,
+      "data": [
+        null,
+        "所选抖音号的本款资格尚未读全。"
+      ]
+    }
+  },
+  {
+    "name": "roster-410",
+    "reply": {
+      "ok": true,
+      "data": [
+        true,
+        ""
+      ]
+    }
+  },
+  {
+    "name": "roster-411",
+    "reply": {
+      "ok": true,
+      "data": [
+        null,
+        "所选抖音号的本款资格尚未读全。"
+      ]
+    }
+  },
+  {
+    "name": "roster-412",
+    "reply": {
+      "ok": true,
+      "data": [
+        null,
+        "所选抖音号的本款资格尚未读全。"
+      ]
+    }
+  },
+  {
+    "name": "roster-413",
+    "reply": {
+      "ok": true,
+      "data": [
+        null,
+        "所选抖音号的本款资格尚未读全。"
+      ]
+    }
+  },
+  {
+    "name": "roster-414",
+    "reply": {
+      "ok": true,
+      "data": [
+        true,
+        ""
+      ]
+    }
+  },
+  {
+    "name": "roster-415",
+    "reply": {
+      "ok": true,
+      "data": [
+        true,
+        ""
+      ]
+    }
+  },
+  {
+    "name": "roster-416",
+    "reply": {
+      "ok": true,
+      "data": [
+        true,
+        ""
+      ]
+    }
+  },
+  {
+    "name": "roster-417",
+    "reply": {
+      "ok": true,
+      "data": [
+        false,
+        "sample_a 未列入本商品的完整可选号名单。"
+      ]
+    }
+  },
+  {
+    "name": "roster-418",
+    "reply": {
+      "ok": true,
+      "data": [
+        null,
+        "所选抖音号的本款资格尚未读全。"
+      ]
+    }
+  },
+  {
+    "name": "roster-419",
+    "reply": {
+      "ok": true,
+      "data": [
+        false,
+        "sample_a 不能投放本商品。不支持"
+      ]
+    }
+  },
+  {
+    "name": "roster-420",
+    "reply": {
+      "ok": true,
+      "data": [
+        null,
+        "所选抖音号的本款资格尚未读全。"
+      ]
+    }
+  },
+  {
+    "name": "roster-421",
+    "reply": {
+      "ok": true,
+      "data": [
+        null,
+        "所选抖音号的本款资格尚未读全。"
+      ]
+    }
+  },
+  {
+    "name": "roster-422",
+    "reply": {
+      "ok": true,
+      "data": [
+        null,
+        "所选抖音号的本款资格尚未读全。"
+      ]
+    }
+  },
+  {
+    "name": "roster-423",
+    "reply": {
+      "ok": true,
+      "data": [
+        null,
+        "所选抖音号的本款资格尚未读全。"
+      ]
+    }
+  },
+  {
+    "name": "roster-424",
+    "reply": {
+      "ok": true,
+      "data": [
+        null,
+        "所选抖音号的本款资格尚未读全。"
+      ]
+    }
+  },
+  {
+    "name": "roster-425",
+    "reply": {
+      "ok": true,
+      "data": [
+        false,
+        "ᲊ 未列入本商品的完整可选号名单。"
+      ]
+    }
+  },
+  {
+    "name": "roster-426",
+    "reply": {
+      "ok": true,
+      "data": [
+        null,
+        "原批次选号记录已过期或与本次所选抖音号不符。"
+      ]
+    }
+  },
+  {
+    "name": "roster-427",
+    "reply": {
+      "ok": true,
+      "data": [
+        true,
+        ""
+      ]
+    }
+  },
+  {
+    "name": "roster-428",
+    "reply": {
+      "ok": true,
+      "data": [
+        true,
+        ""
+      ]
+    }
+  },
+  {
+    "name": "roster-429",
+    "reply": {
+      "ok": true,
+      "data": [
+        null,
+        "原批次选号记录已过期或与本次所选抖音号不符。"
+      ]
+    }
+  },
+  {
+    "name": "roster-430",
+    "reply": {
+      "ok": true,
+      "data": [
+        null,
+        "原批次选号记录已过期或与本次所选抖音号不符。"
+      ]
+    }
+  },
+  {
+    "name": "roster-431",
+    "reply": {
+      "ok": true,
+      "data": [
+        true,
+        ""
+      ]
+    }
+  },
+  {
+    "name": "roster-432",
+    "reply": {
+      "ok": true,
+      "data": [
+        true,
+        ""
+      ]
+    }
+  },
+  {
+    "name": "roster-433",
+    "reply": {
+      "ok": true,
+      "data": [
+        null,
+        "原批次选号记录已过期或与本次所选抖音号不符。"
+      ]
+    }
+  },
+  {
+    "name": "roster-434",
+    "reply": {
+      "ok": true,
+      "data": [
+        null,
+        "原批次选号记录已过期或与本次所选抖音号不符。"
+      ]
+    }
+  },
+  {
+    "name": "roster-435",
+    "reply": {
+      "ok": true,
+      "data": [
+        null,
+        "原批次选号记录已过期或与本次所选抖音号不符。"
+      ]
+    }
+  },
+  {
+    "name": "roster-436",
+    "reply": {
+      "ok": true,
+      "data": [
+        null,
+        "原批次选号记录已过期或与本次所选抖音号不符。"
+      ]
+    }
+  },
+  {
+    "name": "roster-437",
+    "reply": {
+      "ok": true,
+      "data": [
+        null,
+        "原批次选号记录已过期或与本次所选抖音号不符。"
+      ]
+    }
+  },
+  {
+    "name": "requested-438",
+    "reply": {
+      "ok": false,
+      "error": "请选择本次要处理的计划。"
+    }
+  },
+  {
+    "name": "requested-439",
+    "reply": {
+      "ok": true,
+      "data": [
+        "a"
+      ]
+    }
+  },
+  {
+    "name": "requested-440",
+    "reply": {
+      "ok": false,
+      "error": "商品已拆为多条计划或本批已变化，请按计划行重新选择。"
+    }
+  },
+  {
+    "name": "requested-441",
+    "reply": {
+      "ok": true,
+      "data": [
+        "a"
+      ]
+    }
+  },
+  {
+    "name": "requested-442",
+    "reply": {
+      "ok": false,
+      "error": "所选计划行已变化，请刷新批次后重新选择。"
+    }
+  },
+  {
+    "name": "requested-443",
+    "reply": {
+      "ok": false,
+      "error": "所选计划行已变化，请刷新批次后重新选择。"
+    }
+  },
+  {
+    "name": "requested-444",
+    "reply": {
+      "ok": false,
+      "error": "计划行与商品不一致，请刷新批次后确认。"
+    }
+  },
+  {
+    "name": "remaining-445",
+    "reply": {
+      "ok": true,
+      "data": [
+        {
+          "item_id": "0",
+          "status": "ready",
+          "has_submission_evidence": false,
+          "merchant_excluded": false
+        },
+        {
+          "item_id": "1",
+          "status": "needs_draft",
+          "has_submission_evidence": false,
+          "merchant_excluded": false
+        },
+        {
+          "item_id": "2",
+          "status": "product_failed",
+          "has_submission_evidence": false,
+          "merchant_excluded": false
+        }
+      ]
+    }
+  },
+  {
+    "name": "remaining-446",
+    "reply": {
+      "ok": true,
+      "data": [
+        {
+          "item_id": "0",
+          "status": "ready",
+          "has_submission_evidence": false,
+          "merchant_excluded": false
+        },
+        {
+          "item_id": "1",
+          "status": "needs_draft",
+          "has_submission_evidence": false,
+          "merchant_excluded": false
+        },
+        {
+          "item_id": "2",
+          "status": "product_failed",
+          "has_submission_evidence": false,
+          "merchant_excluded": false
+        },
+        {
+          "item_id": "4",
+          "status": "delivery_conflict",
+          "has_submission_evidence": false,
+          "merchant_excluded": false
+        }
+      ]
+    }
+  },
+  {
+    "name": "wait-447",
+    "reply": {
+      "ok": true,
+      "data": {
+        "activity": {
+          "phase": "submitting",
+          "product_id": "100002",
+          "item_id": "track",
+          "updated_at": 1999999995.0,
+          "started_at": 1999999980.0,
+          "wait_state": "waiting_platform",
+          "wait_seconds": 5
+        },
+        "rows": [],
+        "wait_state": "waiting_platform",
+        "wait_seconds": 5
+      }
+    }
+  },
+  {
+    "name": "wait-448",
+    "reply": {
+      "ok": true,
+      "data": {
+        "activity": {
+          "phase": "opening_videos",
+          "product_id": "100002",
+          "item_id": "track",
+          "updated_at": 1999999995.0,
+          "started_at": 1999999980.0,
+          "wait_state": "waiting_page",
+          "wait_seconds": 5
+        },
+        "rows": [],
+        "wait_state": "waiting_page",
+        "wait_seconds": 5
+      }
+    }
+  },
+  {
+    "name": "wait-449",
+    "reply": {
+      "ok": true,
+      "data": {
+        "activity": {
+          "phase": "checking_plans",
+          "product_id": "100002",
+          "item_id": "track",
+          "updated_at": 1999999995.0,
+          "started_at": 1999999980.0,
+          "wait_state": "waiting_page",
+          "wait_seconds": 20
+        },
+        "rows": [],
+        "wait_state": "waiting_page",
+        "wait_seconds": 20
+      }
+    }
+  },
+  {
+    "name": "wait-450",
+    "reply": {
+      "ok": true,
+      "data": {
+        "activity": {
+          "phase": "idle",
+          "product_id": "100002",
+          "item_id": "track",
+          "updated_at": 1999999995.0,
+          "started_at": 1999999980.0,
+          "wait_state": "idle",
+          "wait_seconds": 0
+        },
+        "rows": [],
+        "wait_state": "idle",
+        "wait_seconds": 0
+      }
+    }
+  },
+  {
+    "name": "guidance-451",
+    "reply": {
+      "ok": true,
+      "data": {
+        "category": "unknown",
+        "cause": "现有记录不足以确定具体原因。",
+        "effect": "本款仍待核对；不能据此确认已发布或可直接重试。",
+        "solution": "查看本款诊断详情；若旧记录仍无细节，在核对无提交记录后，仅重新检查本款。",
+        "retry_kind": "manual_review",
+        "retry_policy": "先核实原因，不自动重发",
+        "evidence_level": "unknown"
+      }
+    }
+  },
+  {
+    "name": "guidance-452",
+    "reply": {
+      "ok": true,
+      "data": {
+        "category": "unknown",
+        "cause": "现有记录不足以确定具体原因。 上次只记录：[链接]",
+        "effect": "本款仍待核对；不能据此确认已发布或可直接重试。",
+        "solution": "查看本款诊断详情；若旧记录仍无细节，在核对无提交记录后，仅重新检查本款。",
+        "retry_kind": "manual_review",
+        "retry_policy": "先核实原因，不自动重发",
+        "evidence_level": "unknown"
+      }
+    }
+  },
+  {
+    "name": "guidance-453",
+    "reply": {
+      "ok": true,
+      "data": {
+        "category": "unknown",
+        "cause": "现有记录不足以确定具体原因。",
+        "effect": "本款仍待核对；不能据此确认已发布或可直接重试。",
+        "solution": "查看本款诊断详情；若旧记录仍无细节，在核对无提交记录后，仅重新检查本款。",
+        "retry_kind": "manual_review",
+        "retry_policy": "先核实原因，不自动重发",
+        "evidence_level": "unknown"
+      }
+    }
+  },
+  {
+    "name": "guidance-454",
+    "reply": {
+      "ok": true,
+      "data": {
+        "category": "unknown",
+        "cause": "现有记录不足以确定具体原因。",
+        "effect": "本款仍待核对；不能据此确认已发布或可直接重试。",
+        "solution": "查看本款诊断详情；若旧记录仍无细节，在核对无提交记录后，仅重新检查本款。",
+        "retry_kind": "manual_review",
+        "retry_policy": "先核实原因，不自动重发",
+        "evidence_level": "unknown"
+      }
+    }
+  },
+  {
+    "name": "guidance-455",
+    "reply": {
+      "ok": true,
+      "data": {
+        "category": "unknown",
+        "cause": "现有记录不足以确定具体原因。",
+        "effect": "本款仍待核对；不能据此确认已发布或可直接重试。",
+        "solution": "查看本款诊断详情；若旧记录仍无细节，在核对无提交记录后，仅重新检查本款。",
+        "retry_kind": "manual_review",
+        "retry_policy": "先核实原因，不自动重发",
+        "evidence_level": "unknown"
+      }
+    }
+  },
+  {
+    "name": "guidance-456",
+    "reply": {
+      "ok": true,
+      "data": {
+        "category": "unknown",
+        "cause": "现有记录不足以确定具体原因。",
+        "effect": "本款仍待核对；不能据此确认已发布或可直接重试。",
+        "solution": "查看本款诊断详情；若旧记录仍无细节，在核对无提交记录后，仅重新检查本款。",
+        "retry_kind": "manual_review",
+        "retry_policy": "先核实原因，不自动重发",
+        "evidence_level": "unknown"
+      }
+    }
+  },
+  {
+    "name": "guidance-457",
+    "reply": {
+      "ok": true,
+      "data": {
+        "category": "unknown",
+        "cause": "现有记录不足以确定具体原因。",
+        "effect": "本款仍待核对；不能据此确认已发布或可直接重试。",
+        "solution": "查看本款诊断详情；若旧记录仍无细节，在核对无提交记录后，仅重新检查本款。",
+        "retry_kind": "manual_review",
+        "retry_policy": "先核实原因，不自动重发",
+        "evidence_level": "unknown"
+      }
+    }
+  },
+  {
+    "name": "guidance-458",
+    "reply": {
+      "ok": true,
+      "data": {
+        "category": "unknown",
+        "cause": "现有记录不足以确定具体原因。",
+        "effect": "本款仍待核对；不能据此确认已发布或可直接重试。",
+        "solution": "查看本款诊断详情；若旧记录仍无细节，在核对无提交记录后，仅重新检查本款。",
+        "retry_kind": "manual_review",
+        "retry_policy": "先核实原因，不自动重发",
+        "evidence_level": "unknown"
+      }
+    }
+  },
+  {
+    "name": "guidance-459",
+    "reply": {
+      "ok": true,
+      "data": {
+        "category": "unknown",
+        "cause": "现有记录不足以确定具体原因。 上次只记录：['中文']",
+        "effect": "本款仍待核对；不能据此确认已发布或可直接重试。",
+        "solution": "查看本款诊断详情；若旧记录仍无细节，在核对无提交记录后，仅重新检查本款。",
+        "retry_kind": "manual_review",
+        "retry_policy": "先核实原因，不自动重发",
+        "evidence_level": "unknown"
+      }
+    }
+  },
+  {
+    "name": "guidance-460",
+    "reply": {
+      "ok": true,
+      "data": {
+        "category": "unknown",
+        "cause": "现有记录不足以确定具体原因。 上次只记录：{'提示': '中文'}",
+        "effect": "本款仍待核对；不能据此确认已发布或可直接重试。",
+        "solution": "查看本款诊断详情；若旧记录仍无细节，在核对无提交记录后，仅重新检查本款。",
+        "retry_kind": "manual_review",
+        "retry_policy": "先核实原因，不自动重发",
+        "evidence_level": "unknown"
+      }
+    }
+  },
+  {
+    "name": "guidance-461",
+    "reply": {
+      "ok": true,
+      "data": {
+        "category": "unknown",
+        "cause": "现有记录不足以确定具体原因。 上次只记录：['英文', None, True]",
+        "effect": "本款仍待核对；不能据此确认已发布或可直接重试。",
+        "solution": "查看本款诊断详情；若旧记录仍无细节，在核对无提交记录后，仅重新检查本款。",
+        "retry_kind": "manual_review",
+        "retry_policy": "先核实原因，不自动重发",
+        "evidence_level": "unknown"
+      }
+    }
+  },
+  {
+    "name": "guidance-462",
+    "reply": {
+      "ok": true,
+      "data": {
+        "category": "unknown",
+        "cause": "现有记录不足以确定具体原因。",
+        "effect": "本款仍待核对；不能据此确认已发布或可直接重试。",
+        "solution": "查看本款诊断详情；若旧记录仍无细节，在核对无提交记录后，仅重新检查本款。",
+        "retry_kind": "manual_review",
+        "retry_policy": "先核实原因，不自动重发",
+        "evidence_level": "unknown"
+      }
+    }
+  },
+  {
+    "name": "guidance-463",
+    "reply": {
+      "ok": true,
+      "data": {
+        "category": "unknown",
+        "cause": "现有记录不足以确定具体原因。 上次只记录：[链接]",
+        "effect": "本款仍待核对；不能据此确认已发布或可直接重试。",
+        "solution": "查看本款诊断详情；若旧记录仍无细节，在核对无提交记录后，仅重新检查本款。",
+        "retry_kind": "manual_review",
+        "retry_policy": "先核实原因，不自动重发",
+        "evidence_level": "unknown"
+      }
+    }
+  },
+  {
+    "name": "guidance-464",
+    "reply": {
+      "ok": true,
+      "data": {
+        "category": "unknown",
+        "cause": "现有记录不足以确定具体原因。",
+        "effect": "本款仍待核对；不能据此确认已发布或可直接重试。",
+        "solution": "查看本款诊断详情；若旧记录仍无细节，在核对无提交记录后，仅重新检查本款。",
+        "retry_kind": "manual_review",
+        "retry_policy": "先核实原因，不自动重发",
+        "evidence_level": "unknown"
+      }
+    }
+  },
+  {
+    "name": "guidance-465",
+    "reply": {
+      "ok": true,
+      "data": {
+        "category": "unknown",
+        "cause": "现有记录不足以确定具体原因。",
+        "effect": "本款仍待核对；不能据此确认已发布或可直接重试。",
+        "solution": "查看本款诊断详情；若旧记录仍无细节，在核对无提交记录后，仅重新检查本款。",
+        "retry_kind": "manual_review",
+        "retry_policy": "先核实原因，不自动重发",
+        "evidence_level": "unknown"
+      }
+    }
+  },
+  {
+    "name": "guidance-466",
+    "reply": {
+      "ok": true,
+      "data": {
+        "category": "unknown",
+        "cause": "现有记录不足以确定具体原因。",
+        "effect": "本款仍待核对；不能据此确认已发布或可直接重试。",
+        "solution": "查看本款诊断详情；若旧记录仍无细节，在核对无提交记录后，仅重新检查本款。",
+        "retry_kind": "manual_review",
+        "retry_policy": "先核实原因，不自动重发",
+        "evidence_level": "unknown"
+      }
+    }
+  },
+  {
+    "name": "guidance-467",
+    "reply": {
+      "ok": true,
+      "data": {
+        "category": "unknown",
+        "cause": "现有记录不足以确定具体原因。",
+        "effect": "本款仍待核对；不能据此确认已发布或可直接重试。",
+        "solution": "查看本款诊断详情；若旧记录仍无细节，在核对无提交记录后，仅重新检查本款。",
+        "retry_kind": "manual_review",
+        "retry_policy": "先核实原因，不自动重发",
+        "evidence_level": "unknown"
+      }
+    }
+  },
+  {
+    "name": "guidance-468",
+    "reply": {
+      "ok": true,
+      "data": {
+        "category": "unknown",
+        "cause": "现有记录不足以确定具体原因。",
+        "effect": "本款仍待核对；不能据此确认已发布或可直接重试。",
+        "solution": "查看本款诊断详情；若旧记录仍无细节，在核对无提交记录后，仅重新检查本款。",
+        "retry_kind": "manual_review",
+        "retry_policy": "先核实原因，不自动重发",
+        "evidence_level": "unknown"
+      }
+    }
+  },
+  {
+    "name": "guidance-469",
+    "reply": {
+      "ok": true,
+      "data": {
+        "category": "unknown",
+        "cause": "现有记录不足以确定具体原因。",
+        "effect": "本款仍待核对；不能据此确认已发布或可直接重试。",
+        "solution": "查看本款诊断详情；若旧记录仍无细节，在核对无提交记录后，仅重新检查本款。",
+        "retry_kind": "manual_review",
+        "retry_policy": "先核实原因，不自动重发",
+        "evidence_level": "unknown"
+      }
+    }
+  },
+  {
+    "name": "guidance-470",
+    "reply": {
+      "ok": true,
+      "data": {
+        "category": "unknown",
+        "cause": "现有记录不足以确定具体原因。 上次只记录：['中文']",
+        "effect": "本款仍待核对；不能据此确认已发布或可直接重试。",
+        "solution": "查看本款诊断详情；若旧记录仍无细节，在核对无提交记录后，仅重新检查本款。",
+        "retry_kind": "manual_review",
+        "retry_policy": "先核实原因，不自动重发",
+        "evidence_level": "unknown"
+      }
+    }
+  },
+  {
+    "name": "guidance-471",
+    "reply": {
+      "ok": true,
+      "data": {
+        "category": "unknown",
+        "cause": "现有记录不足以确定具体原因。 上次只记录：{'提示': '中文'}",
+        "effect": "本款仍待核对；不能据此确认已发布或可直接重试。",
+        "solution": "查看本款诊断详情；若旧记录仍无细节，在核对无提交记录后，仅重新检查本款。",
+        "retry_kind": "manual_review",
+        "retry_policy": "先核实原因，不自动重发",
+        "evidence_level": "unknown"
+      }
+    }
+  },
+  {
+    "name": "guidance-472",
+    "reply": {
+      "ok": true,
+      "data": {
+        "category": "unknown",
+        "cause": "现有记录不足以确定具体原因。 上次只记录：['英文', None, True]",
+        "effect": "本款仍待核对；不能据此确认已发布或可直接重试。",
+        "solution": "查看本款诊断详情；若旧记录仍无细节，在核对无提交记录后，仅重新检查本款。",
+        "retry_kind": "manual_review",
+        "retry_policy": "先核实原因，不自动重发",
+        "evidence_level": "unknown"
+      }
+    }
+  },
+  {
+    "name": "guidance-473",
+    "reply": {
+      "ok": true,
+      "data": {
+        "category": "unknown",
+        "cause": "现有记录不足以确定具体原因。",
+        "effect": "本款仍待核对；不能据此确认已发布或可直接重试。",
+        "solution": "查看本款诊断详情；若旧记录仍无细节，在核对无提交记录后，仅重新检查本款。",
+        "retry_kind": "manual_review",
+        "retry_policy": "先核实原因，不自动重发",
+        "evidence_level": "unknown"
+      }
+    }
+  },
+  {
+    "name": "guidance-474",
+    "reply": {
+      "ok": true,
+      "data": {
+        "category": "unknown",
+        "cause": "现有记录不足以确定具体原因。 上次只记录：[链接]",
+        "effect": "本款仍待核对；不能据此确认已发布或可直接重试。",
+        "solution": "查看本款诊断详情；若旧记录仍无细节，在核对无提交记录后，仅重新检查本款。",
+        "retry_kind": "manual_review",
+        "retry_policy": "先核实原因，不自动重发",
+        "evidence_level": "unknown"
+      }
+    }
+  },
+  {
+    "name": "guidance-475",
+    "reply": {
+      "ok": true,
+      "data": {
+        "category": "unknown",
+        "cause": "现有记录不足以确定具体原因。",
+        "effect": "本款仍待核对；不能据此确认已发布或可直接重试。",
+        "solution": "查看本款诊断详情；若旧记录仍无细节，在核对无提交记录后，仅重新检查本款。",
+        "retry_kind": "manual_review",
+        "retry_policy": "先核实原因，不自动重发",
+        "evidence_level": "unknown"
+      }
+    }
+  },
+  {
+    "name": "guidance-476",
+    "reply": {
+      "ok": true,
+      "data": {
+        "category": "unknown",
+        "cause": "现有记录不足以确定具体原因。",
+        "effect": "本款仍待核对；不能据此确认已发布或可直接重试。",
+        "solution": "查看本款诊断详情；若旧记录仍无细节，在核对无提交记录后，仅重新检查本款。",
+        "retry_kind": "manual_review",
+        "retry_policy": "先核实原因，不自动重发",
+        "evidence_level": "unknown"
+      }
+    }
+  },
+  {
+    "name": "guidance-477",
+    "reply": {
+      "ok": true,
+      "data": {
+        "category": "unknown",
+        "cause": "现有记录不足以确定具体原因。",
+        "effect": "本款仍待核对；不能据此确认已发布或可直接重试。",
+        "solution": "查看本款诊断详情；若旧记录仍无细节，在核对无提交记录后，仅重新检查本款。",
+        "retry_kind": "manual_review",
+        "retry_policy": "先核实原因，不自动重发",
+        "evidence_level": "unknown"
+      }
+    }
+  },
+  {
+    "name": "guidance-478",
+    "reply": {
+      "ok": true,
+      "data": {
+        "category": "unknown",
+        "cause": "现有记录不足以确定具体原因。",
+        "effect": "本款仍待核对；不能据此确认已发布或可直接重试。",
+        "solution": "查看本款诊断详情；若旧记录仍无细节，在核对无提交记录后，仅重新检查本款。",
+        "retry_kind": "manual_review",
+        "retry_policy": "先核实原因，不自动重发",
+        "evidence_level": "unknown"
+      }
+    }
+  },
+  {
+    "name": "guidance-479",
+    "reply": {
+      "ok": true,
+      "data": {
+        "category": "unknown",
+        "cause": "现有记录不足以确定具体原因。",
+        "effect": "本款仍待核对；不能据此确认已发布或可直接重试。",
+        "solution": "查看本款诊断详情；若旧记录仍无细节，在核对无提交记录后，仅重新检查本款。",
+        "retry_kind": "manual_review",
+        "retry_policy": "先核实原因，不自动重发",
+        "evidence_level": "unknown"
+      }
+    }
+  },
+  {
+    "name": "guidance-480",
+    "reply": {
+      "ok": true,
+      "data": {
+        "category": "unknown",
+        "cause": "现有记录不足以确定具体原因。",
+        "effect": "本款仍待核对；不能据此确认已发布或可直接重试。",
+        "solution": "查看本款诊断详情；若旧记录仍无细节，在核对无提交记录后，仅重新检查本款。",
+        "retry_kind": "manual_review",
+        "retry_policy": "先核实原因，不自动重发",
+        "evidence_level": "unknown"
+      }
+    }
+  },
+  {
+    "name": "guidance-481",
+    "reply": {
+      "ok": true,
+      "data": {
+        "category": "unknown",
+        "cause": "现有记录不足以确定具体原因。 上次只记录：['中文']",
+        "effect": "本款仍待核对；不能据此确认已发布或可直接重试。",
+        "solution": "查看本款诊断详情；若旧记录仍无细节，在核对无提交记录后，仅重新检查本款。",
+        "retry_kind": "manual_review",
+        "retry_policy": "先核实原因，不自动重发",
+        "evidence_level": "unknown"
+      }
+    }
+  },
+  {
+    "name": "guidance-482",
+    "reply": {
+      "ok": true,
+      "data": {
+        "category": "unknown",
+        "cause": "现有记录不足以确定具体原因。 上次只记录：{'提示': '中文'}",
+        "effect": "本款仍待核对；不能据此确认已发布或可直接重试。",
+        "solution": "查看本款诊断详情；若旧记录仍无细节，在核对无提交记录后，仅重新检查本款。",
+        "retry_kind": "manual_review",
+        "retry_policy": "先核实原因，不自动重发",
+        "evidence_level": "unknown"
+      }
+    }
+  },
+  {
+    "name": "guidance-483",
+    "reply": {
+      "ok": true,
+      "data": {
+        "category": "unknown",
+        "cause": "现有记录不足以确定具体原因。 上次只记录：['英文', None, True]",
+        "effect": "本款仍待核对；不能据此确认已发布或可直接重试。",
+        "solution": "查看本款诊断详情；若旧记录仍无细节，在核对无提交记录后，仅重新检查本款。",
+        "retry_kind": "manual_review",
+        "retry_policy": "先核实原因，不自动重发",
+        "evidence_level": "unknown"
+      }
+    }
+  },
+  {
+    "name": "guidance-484",
+    "reply": {
+      "ok": true,
+      "data": {
+        "category": "unknown",
+        "cause": "现有记录不足以确定具体原因。",
+        "effect": "本款仍待核对；不能据此确认已发布或可直接重试。",
+        "solution": "查看本款诊断详情；若旧记录仍无细节，在核对无提交记录后，仅重新检查本款。",
+        "retry_kind": "manual_review",
+        "retry_policy": "先核实原因，不自动重发",
+        "evidence_level": "unknown"
+      }
+    }
+  },
+  {
+    "name": "guidance-485",
+    "reply": {
+      "ok": true,
+      "data": {
+        "category": "unknown",
+        "cause": "现有记录不足以确定具体原因。",
+        "effect": "本款仍待核对；不能据此确认已发布或可直接重试。",
+        "solution": "查看本款诊断详情；若旧记录仍无细节，在核对无提交记录后，仅重新检查本款。",
+        "retry_kind": "manual_review",
+        "retry_policy": "先核实原因，不自动重发",
+        "evidence_level": "unknown"
+      }
+    }
+  },
+  {
+    "name": "guidance-486",
+    "reply": {
+      "ok": true,
+      "data": {
+        "category": "unknown",
+        "cause": "现有记录不足以确定具体原因。",
+        "effect": "本款仍待核对；不能据此确认已发布或可直接重试。",
+        "solution": "查看本款诊断详情；若旧记录仍无细节，在核对无提交记录后，仅重新检查本款。",
+        "retry_kind": "manual_review",
+        "retry_policy": "先核实原因，不自动重发",
+        "evidence_level": "unknown"
+      }
+    }
+  },
+  {
+    "name": "guidance-487",
+    "reply": {
+      "ok": true,
+      "data": {
+        "category": "unknown",
+        "cause": "现有记录不足以确定具体原因。",
+        "effect": "本款仍待核对；不能据此确认已发布或可直接重试。",
+        "solution": "查看本款诊断详情；若旧记录仍无细节，在核对无提交记录后，仅重新检查本款。",
+        "retry_kind": "manual_review",
+        "retry_policy": "先核实原因，不自动重发",
+        "evidence_level": "unknown"
+      }
+    }
+  },
+  {
+    "name": "guidance-488",
+    "reply": {
+      "ok": true,
+      "data": {
+        "category": "unknown",
+        "cause": "现有记录不足以确定具体原因。",
+        "effect": "本款仍待核对；不能据此确认已发布或可直接重试。",
+        "solution": "查看本款诊断详情；若旧记录仍无细节，在核对无提交记录后，仅重新检查本款。",
+        "retry_kind": "manual_review",
+        "retry_policy": "先核实原因，不自动重发",
+        "evidence_level": "unknown"
+      }
+    }
+  },
+  {
+    "name": "guidance-489",
+    "reply": {
+      "ok": true,
+      "data": {
+        "category": "unknown",
+        "cause": "现有记录不足以确定具体原因。",
+        "effect": "本款仍待核对；不能据此确认已发布或可直接重试。",
+        "solution": "查看本款诊断详情；若旧记录仍无细节，在核对无提交记录后，仅重新检查本款。",
+        "retry_kind": "manual_review",
+        "retry_policy": "先核实原因，不自动重发",
+        "evidence_level": "unknown"
+      }
+    }
+  },
+  {
+    "name": "guidance-490",
+    "reply": {
+      "ok": true,
+      "data": {
+        "category": "unknown",
+        "cause": "现有记录不足以确定具体原因。 上次只记录：['中文']",
+        "effect": "本款仍待核对；不能据此确认已发布或可直接重试。",
+        "solution": "查看本款诊断详情；若旧记录仍无细节，在核对无提交记录后，仅重新检查本款。",
+        "retry_kind": "manual_review",
+        "retry_policy": "先核实原因，不自动重发",
+        "evidence_level": "unknown"
+      }
+    }
+  },
+  {
+    "name": "guidance-491",
+    "reply": {
+      "ok": true,
+      "data": {
+        "category": "unknown",
+        "cause": "现有记录不足以确定具体原因。 上次只记录：{'提示': '中文'}",
+        "effect": "本款仍待核对；不能据此确认已发布或可直接重试。",
+        "solution": "查看本款诊断详情；若旧记录仍无细节，在核对无提交记录后，仅重新检查本款。",
+        "retry_kind": "manual_review",
+        "retry_policy": "先核实原因，不自动重发",
+        "evidence_level": "unknown"
+      }
+    }
+  }
+]

@@ -1,0 +1,25 @@
+{
+  "identifier": "main-local",
+  "description": "IPC for the embedded desktop frontend",
+  "local": true,
+  "webviews": ["main"],
+  "permissions": [
+    "allow-ping",
+    "allow-app-info",
+    "allow-bridge-call",
+    "allow-bridge-snapshot",
+    "allow-shutdown-confirm",
+    "allow-liveclip-authorization",
+    "allow-liveclip-douyin",
+    "allow-liveclip-drop-media",
+    "allow-liveclip-quick-cut",
+    "allow-liveclip-task-history",
+    "allow-liveclip-ai",
+    "allow-liveclip-force-exit",
+    "core:event:allow-listen",
+    "core:event:allow-unlisten",
+    "aixkom-assets:allow-asset-preview",
+    "aixkom-assets:allow-copy-asset-path",
+    "aixkom-assets:allow-reveal-asset"
+  ]
+}

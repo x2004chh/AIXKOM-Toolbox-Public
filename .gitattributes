@@ -1,0 +1,6 @@
+# Preserve the exact bytes used for local build verification.
+* -text
+*.bin binary
+*.ttf binary
+*.png binary
+*.ico binary

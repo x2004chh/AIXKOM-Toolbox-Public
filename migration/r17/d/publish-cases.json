@@ -1,0 +1,533 @@
+[
+  {
+    "request": {
+      "product_id": "100002",
+      "plan_name": "synthetic",
+      "expected_account_id": "100001",
+      "accept_delivery_conflicts": false
+    },
+    "exact": {},
+    "before": [],
+    "ops": {
+      "draft:publish": [
+        {
+          "issued": true
+        }
+      ],
+      "unknown:draft_success": [
+        []
+      ],
+      "draft:delivery_probe": [
+        {
+          "state": "unknown"
+        }
+      ]
+    },
+    "name": "no_response_unknown"
+  },
+  {
+    "request": {
+      "product_id": "100002",
+      "plan_name": "synthetic",
+      "expected_account_id": "100001",
+      "accept_delivery_conflicts": false
+    },
+    "exact": {},
+    "before": [],
+    "ops": {
+      "draft:publish": [
+        {
+          "issued": true
+        }
+      ],
+      "unknown:draft_success": [
+        [
+          [
+            "发布成功",
+            "计划名称：synthetic",
+            "商品 ID：100002",
+            "计划 ID：300001"
+          ]
+        ]
+      ],
+      "draft:delivery_probe": [
+        {
+          "state": "unknown"
+        }
+      ]
+    },
+    "name": "unique_success"
+  },
+  {
+    "request": {
+      "product_id": "100002",
+      "plan_name": "synthetic",
+      "expected_account_id": "100001",
+      "accept_delivery_conflicts": false
+    },
+    "exact": {},
+    "before": [
+      "300001"
+    ],
+    "ops": {
+      "draft:publish": [
+        {
+          "issued": true
+        }
+      ],
+      "unknown:draft_success": [
+        [
+          [
+            "发布成功",
+            "计划名称：synthetic",
+            "商品 ID：100002",
+            "计划 ID：300001"
+          ]
+        ]
+      ],
+      "draft:delivery_probe": [
+        {
+          "state": "unknown"
+        }
+      ]
+    },
+    "name": "old_success_not_reused"
+  },
+  {
+    "request": {
+      "product_id": "100002",
+      "plan_name": "synthetic",
+      "expected_account_id": "100001",
+      "accept_delivery_conflicts": false
+    },
+    "exact": {},
+    "before": [],
+    "ops": {
+      "draft:publish": [
+        {
+          "issued": true
+        }
+      ],
+      "unknown:draft_success": [
+        [
+          [
+            "发布成功",
+            "计划名称：synthetic",
+            "商品 ID：100002",
+            "计划 ID：300001"
+          ],
+          [
+            "发布成功",
+            "计划名称：synthetic",
+            "商品 ID：100002",
+            "计划 ID：300002"
+          ]
+        ]
+      ],
+      "draft:delivery_probe": [
+        {
+          "state": "unknown"
+        }
+      ]
+    },
+    "name": "multiple_success_unknown"
+  },
+  {
+    "request": {
+      "product_id": "100002",
+      "plan_name": "synthetic",
+      "expected_account_id": "100001",
+      "accept_delivery_conflicts": false
+    },
+    "exact": {},
+    "before": [],
+    "ops": {
+      "draft:publish": [
+        {
+          "issued": true
+        }
+      ],
+      "unknown:draft_success": [
+        [
+          [
+            "发布成功",
+            "计划名称：other",
+            "商品 ID：100002",
+            "计划 ID：300001"
+          ]
+        ]
+      ],
+      "draft:delivery_probe": [
+        {
+          "state": "unknown"
+        }
+      ]
+    },
+    "name": "wrong_name"
+  },
+  {
+    "request": {
+      "product_id": "100002",
+      "plan_name": "synthetic",
+      "expected_account_id": "100001",
+      "accept_delivery_conflicts": false
+    },
+    "exact": {},
+    "before": [],
+    "ops": {
+      "draft:publish": [
+        {
+          "issued": true
+        }
+      ],
+      "unknown:draft_success": [
+        [
+          [
+            "发布成功",
+            "计划名称：synthetic",
+            "商品 ID：100003",
+            "计划 ID：300001"
+          ]
+        ]
+      ],
+      "draft:delivery_probe": [
+        {
+          "state": "unknown"
+        }
+      ]
+    },
+    "name": "wrong_product"
+  },
+  {
+    "request": {
+      "product_id": "100002",
+      "plan_name": "synthetic",
+      "expected_account_id": "100001",
+      "accept_delivery_conflicts": false
+    },
+    "exact": {},
+    "before": [],
+    "ops": {
+      "draft:publish": [
+        {
+          "issued": true
+        }
+      ],
+      "unknown:draft_success": [
+        [
+          [
+            "发布成功",
+            "计划名称：synthetic",
+            "商品 ID：100002",
+            "300001"
+          ]
+        ]
+      ],
+      "draft:delivery_probe": [
+        {
+          "state": "unknown"
+        }
+      ]
+    },
+    "name": "unlabelled_id"
+  },
+  {
+    "request": {
+      "product_id": "100002",
+      "plan_name": "synthetic",
+      "expected_account_id": "100001",
+      "accept_delivery_conflicts": false
+    },
+    "exact": {},
+    "before": [],
+    "ops": {
+      "draft:publish": [
+        {
+          "issued": true
+        }
+      ],
+      "unknown:draft_success": [
+        [
+          [
+            "处理中",
+            "计划名称：synthetic",
+            "商品 ID：100002",
+            "计划 ID：300001"
+          ]
+        ]
+      ],
+      "draft:delivery_probe": [
+        {
+          "state": "unknown"
+        }
+      ]
+    },
+    "name": "no_success_heading"
+  },
+  {
+    "request": {
+      "product_id": "100002",
+      "plan_name": "synthetic",
+      "expected_account_id": "100001",
+      "accept_delivery_conflicts": false
+    },
+    "exact": {},
+    "before": [],
+    "ops": {
+      "draft:publish": [
+        {
+          "issued": true
+        }
+      ],
+      "unknown:draft_success": [
+        []
+      ],
+      "draft:delivery_probe": [
+        {
+          "state": "conflict"
+        }
+      ],
+      "draft:delivery_confirm": [
+        {
+          "state": "dispatched"
+        }
+      ],
+      "draft:delivery_cancel": [
+        {
+          "state": "dispatched"
+        }
+      ],
+      "draft:delivery_cancelled": [
+        {
+          "state": "cancelled"
+        }
+      ]
+    },
+    "name": "conflict_cancelled_stable"
+  },
+  {
+    "request": {
+      "product_id": "100002",
+      "plan_name": "synthetic",
+      "expected_account_id": "100001",
+      "accept_delivery_conflicts": false
+    },
+    "exact": {},
+    "before": [],
+    "ops": {
+      "draft:publish": [
+        {
+          "issued": true
+        }
+      ],
+      "unknown:draft_success": [
+        []
+      ],
+      "draft:delivery_probe": [
+        {
+          "state": "conflict"
+        }
+      ],
+      "draft:delivery_confirm": [
+        {
+          "state": "dispatched"
+        }
+      ],
+      "draft:delivery_cancel": [
+        {
+          "state": "dispatched"
+        }
+      ],
+      "draft:delivery_cancelled": [
+        {
+          "state": "unknown"
+        }
+      ]
+    },
+    "name": "conflict_cancelled_unverified"
+  },
+  {
+    "request": {
+      "product_id": "100002",
+      "plan_name": "synthetic",
+      "expected_account_id": "100001",
+      "accept_delivery_conflicts": true
+    },
+    "exact": {},
+    "before": [],
+    "ops": {
+      "draft:publish": [
+        {
+          "issued": true
+        }
+      ],
+      "unknown:draft_success": [
+        []
+      ],
+      "draft:delivery_probe": [
+        {
+          "state": "conflict"
+        }
+      ],
+      "draft:delivery_confirm": [
+        {
+          "state": "dispatched"
+        }
+      ],
+      "draft:delivery_cancel": [
+        {
+          "state": "dispatched"
+        }
+      ],
+      "draft:delivery_cancelled": [
+        {
+          "state": "unknown"
+        }
+      ]
+    },
+    "name": "conflict_allowed"
+  },
+  {
+    "request": {
+      "product_id": "100002",
+      "plan_name": "synthetic",
+      "expected_account_id": "100001",
+      "accept_delivery_conflicts": false
+    },
+    "exact": {},
+    "before": [],
+    "ops": {
+      "draft:publish": [
+        {
+          "issued": true
+        }
+      ],
+      "unknown:draft_success": [
+        []
+      ],
+      "draft:delivery_probe": [
+        {
+          "state": "conflict"
+        }
+      ],
+      "draft:delivery_cancel": [
+        {
+          "state": "unknown"
+        }
+      ]
+    },
+    "name": "confirmation_response_lost"
+  },
+  {
+    "request": {
+      "product_id": "100002",
+      "plan_name": "synthetic",
+      "expected_account_id": "100001",
+      "accept_delivery_conflicts": false
+    },
+    "exact": {},
+    "before": [],
+    "ops": {
+      "draft:publish": [
+        {
+          "issued": false
+        }
+      ],
+      "unknown:draft_success": [
+        []
+      ],
+      "draft:delivery_probe": [
+        {
+          "state": "unknown"
+        }
+      ]
+    },
+    "name": "publish_no_issue"
+  },
+  {
+    "request": {
+      "product_id": "100002",
+      "plan_name": "synthetic",
+      "expected_account_id": "100001",
+      "accept_delivery_conflicts": false
+    },
+    "exact": {},
+    "before": [],
+    "ops": {
+      "draft:publish": [
+        {
+          "error": "synthetic lost result"
+        }
+      ],
+      "unknown:draft_success": [
+        []
+      ],
+      "draft:delivery_probe": [
+        {
+          "state": "unknown"
+        }
+      ]
+    },
+    "name": "publish_result_error"
+  },
+  {
+    "request": {
+      "product_id": "100002",
+      "plan_name": "synthetic",
+      "expected_account_id": "100001",
+      "accept_delivery_conflicts": false
+    },
+    "exact": {},
+    "before": [],
+    "ops": {
+      "draft:publish": [
+        {
+          "issued": true
+        }
+      ],
+      "unknown:draft_success": [
+        []
+      ],
+      "draft:delivery_probe": [
+        {
+          "error": "synthetic probe error"
+        }
+      ]
+    },
+    "name": "probe_error_remains_unknown"
+  },
+  {
+    "request": {
+      "product_id": "100002",
+      "plan_name": "synthetic",
+      "expected_account_id": "100001",
+      "accept_delivery_conflicts": false
+    },
+    "exact": {},
+    "before": [],
+    "ops": {
+      "draft:publish": [
+        {
+          "issued": true
+        }
+      ],
+      "unknown:draft_success": [
+        [
+          [
+            "发布成功",
+            "计划名称：synthetic",
+            "商品 ID：100002",
+            "计划 ID：300001",
+            "计划 ID：300002"
+          ]
+        ]
+      ],
+      "draft:delivery_probe": [
+        {
+          "state": "unknown"
+        }
+      ]
+    },
+    "name": "success_duplicate_labels"
+  }
+]

@@ -1,0 +1,37 @@
+{
+  "schema": 2,
+  "artifacts": [
+    {
+      "kind": "ffmpeg",
+      "path": "runtime/liveclip/bin/ffmpeg.exe",
+      "bytes": 105423872,
+      "sha256": "3256173F3F8BFFD7DF12227C68ADF68025EDB1832273A9530688A7BB1ED8EDEC",
+      "origin": "external",
+      "source": "gyan.dev 9.0.2-essentials_build（configure --enable-gpl --enable-version3，无 --enable-nonfree）",
+      "approval": "参考摘要，未随源码分发。请自行核对来源和使用许可。",
+      "version": "9.0.2-essentials_build-www.gyan.dev",
+      "license": "GPL-3.0-or-later"
+    },
+    {
+      "kind": "ffprobe",
+      "path": "runtime/liveclip/bin/ffprobe.exe",
+      "bytes": 105221120,
+      "sha256": "F0D36ECBBDD3BCFAC3EFA078C96C7271C2E68B3810595552AC3B7F17E9A65C52",
+      "origin": "external",
+      "source": "gyan.dev 9.0.2-essentials_build（configure --enable-gpl --enable-version3，无 --enable-nonfree）",
+      "approval": "参考摘要，未随源码分发。请自行核对来源和使用许可。",
+      "version": "9.0.2-essentials_build-www.gyan.dev",
+      "license": "GPL-3.0-or-later"
+    },
+    {
+      "kind": "speech_model",
+      "path": "runtime/liveclip/models/whisper/ggml-model.bin",
+      "bytes": 574041195,
+      "sha256": "394221709CD5AD1F40C46E6031CA61BCE88931E6E088C188294C6D5A55FFA7E2",
+      "origin": "external",
+      "source": "外部 Whisper 模型，来源和量化方式未核实",
+      "approval": "参考摘要，未随源码分发。请自行核对来源和使用许可。",
+      "license": "未核实，不随源码分发"
+    }
+  ]
+}

@@ -1,0 +1,6226 @@
+[
+  {
+    "name": "snapshot-worker",
+    "kind": "snapshot",
+    "before": {
+      "state": "active",
+      "settings": {
+        "fields": {
+          "投放日预算": {
+            "type": "text",
+            "value": "100"
+          },
+          "综合营销ROI目标": {
+            "type": "text",
+            "value": "2"
+          },
+          "计划名称": {
+            "type": "text",
+            "value": "合成计划"
+          },
+          "联盟合作达人自动投": {
+            "type": "checkbox",
+            "value": false
+          },
+          "含达人佣金出价": {
+            "type": "checkbox",
+            "value": false
+          },
+          "开启智能防停投": {
+            "type": "checkbox",
+            "value": false
+          },
+          "从今日起长期投放": {
+            "type": "radio",
+            "value": true
+          }
+        },
+        "sections": {
+          "增值权益": [
+            "合成权益"
+          ],
+          "素材创意": [
+            "合成素材"
+          ]
+        }
+      },
+      "products": {
+        "100002": {
+          "sample_a": {
+            "videos": [],
+            "images": [],
+            "posts": [],
+            "titles": []
+          }
+        }
+      }
+    },
+    "pages": [
+      []
+    ],
+    "override": {},
+    "rec": {
+      "account": "100001",
+      "product": "100002",
+      "name": "合成计划",
+      "plan": "200001",
+      "authors": [
+        "sample_a"
+      ],
+      "named": true
+    },
+    "plan": "200001",
+    "fixture": {
+      "evidence": {
+        "qianchuan": {
+          "business": true,
+          "accounts": [
+            "100001"
+          ]
+        }
+      },
+      "ops": {
+        "editor:list": [
+          {
+            "plan": true,
+            "product": false,
+            "row": true
+          },
+          {
+            "plan": true,
+            "product": false,
+            "row": true
+          }
+        ],
+        "editor:rowState": [
+          [
+            "投放中"
+          ]
+        ],
+        "editor:edit": [
+          {
+            "navigate": "https://qianchuan.jinritemai.com/overall-product/edit?aavid=100001&adId=200001",
+            "reply": true
+          }
+        ],
+        "editor:identity": [
+          {
+            "title": "编辑商品乘方",
+            "words": [
+              "编辑商品乘方",
+              "计划ID：200001"
+            ],
+            "buttons": [
+              "保存修改"
+            ],
+            "save_enabled": false,
+            "formal": false
+          },
+          {
+            "title": "编辑商品乘方",
+            "words": [
+              "编辑商品乘方",
+              "计划ID：200001"
+            ],
+            "buttons": [
+              "保存修改"
+            ],
+            "save_enabled": false,
+            "formal": false
+          },
+          {
+            "title": "编辑商品乘方",
+            "words": [
+              "编辑商品乘方",
+              "计划ID：200001"
+            ],
+            "buttons": [
+              "保存修改"
+            ],
+            "save_enabled": false,
+            "formal": false
+          },
+          {
+            "title": "编辑商品乘方",
+            "words": [
+              "编辑商品乘方",
+              "计划ID：200001"
+            ],
+            "buttons": [
+              "保存修改"
+            ],
+            "save_enabled": false,
+            "formal": false
+          },
+          {
+            "title": "编辑商品乘方",
+            "words": [
+              "编辑商品乘方",
+              "计划ID：200001"
+            ],
+            "buttons": [
+              "保存修改"
+            ],
+            "save_enabled": false,
+            "formal": false
+          },
+          {
+            "title": "编辑商品乘方",
+            "words": [
+              "编辑商品乘方",
+              "计划ID：200001"
+            ],
+            "buttons": [
+              "保存修改"
+            ],
+            "save_enabled": false,
+            "formal": false
+          },
+          {
+            "title": "编辑商品乘方",
+            "words": [
+              "编辑商品乘方",
+              "计划ID：200001"
+            ],
+            "buttons": [
+              "保存修改"
+            ],
+            "save_enabled": false,
+            "formal": false
+          },
+          {
+            "title": "编辑商品乘方",
+            "words": [
+              "编辑商品乘方",
+              "计划ID：200001"
+            ],
+            "buttons": [
+              "保存修改"
+            ],
+            "save_enabled": false,
+            "formal": false
+          },
+          {
+            "title": "编辑商品乘方",
+            "words": [
+              "编辑商品乘方",
+              "计划ID：200001"
+            ],
+            "buttons": [
+              "保存修改"
+            ],
+            "save_enabled": false,
+            "formal": false
+          },
+          {
+            "title": "编辑商品乘方",
+            "words": [
+              "编辑商品乘方",
+              "计划ID：200001"
+            ],
+            "buttons": [
+              "保存修改"
+            ],
+            "save_enabled": false,
+            "formal": false
+          },
+          {
+            "title": "编辑商品乘方",
+            "words": [
+              "编辑商品乘方",
+              "计划ID：200001"
+            ],
+            "buttons": [
+              "保存修改"
+            ],
+            "save_enabled": false,
+            "formal": false
+          },
+          {
+            "title": "编辑商品乘方",
+            "words": [
+              "编辑商品乘方",
+              "计划ID：200001"
+            ],
+            "buttons": [
+              "保存修改"
+            ],
+            "save_enabled": false,
+            "formal": false
+          },
+          {
+            "title": "编辑商品乘方",
+            "words": [
+              "编辑商品乘方",
+              "计划ID：200001"
+            ],
+            "buttons": [
+              "保存修改"
+            ],
+            "save_enabled": false,
+            "formal": false
+          },
+          {
+            "title": "编辑商品乘方",
+            "words": [
+              "编辑商品乘方",
+              "计划ID：200001"
+            ],
+            "buttons": [
+              "保存修改"
+            ],
+            "save_enabled": false,
+            "formal": false
+          },
+          {
+            "title": "编辑商品乘方",
+            "words": [
+              "编辑商品乘方",
+              "计划ID：200001"
+            ],
+            "buttons": [
+              "保存修改"
+            ],
+            "save_enabled": false,
+            "formal": false
+          },
+          {
+            "title": "编辑商品乘方",
+            "words": [
+              "编辑商品乘方",
+              "计划ID：200001"
+            ],
+            "buttons": [
+              "保存修改"
+            ],
+            "save_enabled": false,
+            "formal": false
+          },
+          {
+            "title": "编辑商品乘方",
+            "words": [
+              "编辑商品乘方",
+              "计划ID：200001"
+            ],
+            "buttons": [
+              "保存修改"
+            ],
+            "save_enabled": false,
+            "formal": false
+          },
+          {
+            "title": "编辑商品乘方",
+            "words": [
+              "编辑商品乘方",
+              "计划ID：200001"
+            ],
+            "buttons": [
+              "保存修改"
+            ],
+            "save_enabled": false,
+            "formal": false
+          }
+        ],
+        "editor:base": [
+          {
+            "products": [
+              {
+                "pid": "100002",
+                "count": 0,
+                "titles": 0
+              }
+            ],
+            "values": {
+              "投放日预算": {
+                "type": "text",
+                "value": "100"
+              },
+              "综合营销ROI目标": {
+                "type": "text",
+                "value": "2"
+              },
+              "计划名称": {
+                "type": "text",
+                "value": "合成计划"
+              },
+              "联盟合作达人自动投": {
+                "type": "checkbox",
+                "value": false
+              },
+              "含达人佣金出价": {
+                "type": "checkbox",
+                "value": false
+              },
+              "开启智能防停投": {
+                "type": "checkbox",
+                "value": false
+              },
+              "从今日起长期投放": {
+                "type": "radio",
+                "value": true
+              }
+            },
+            "sections": {
+              "增值权益": [
+                "合成权益"
+              ],
+              "素材创意": [
+                "合成素材"
+              ]
+            },
+            "state": [
+              "投放中"
+            ],
+            "formal": false
+          },
+          {
+            "products": [
+              {
+                "pid": "100002",
+                "count": 0,
+                "titles": 0
+              }
+            ],
+            "values": {
+              "投放日预算": {
+                "type": "text",
+                "value": "100"
+              },
+              "综合营销ROI目标": {
+                "type": "text",
+                "value": "2"
+              },
+              "计划名称": {
+                "type": "text",
+                "value": "合成计划"
+              },
+              "联盟合作达人自动投": {
+                "type": "checkbox",
+                "value": false
+              },
+              "含达人佣金出价": {
+                "type": "checkbox",
+                "value": false
+              },
+              "开启智能防停投": {
+                "type": "checkbox",
+                "value": false
+              },
+              "从今日起长期投放": {
+                "type": "radio",
+                "value": true
+              }
+            },
+            "sections": {
+              "增值权益": [
+                "合成权益"
+              ],
+              "素材创意": [
+                "合成素材"
+              ]
+            },
+            "state": [
+              "投放中"
+            ],
+            "formal": false
+          },
+          {
+            "products": [
+              {
+                "pid": "100002",
+                "count": 0,
+                "titles": 0
+              }
+            ],
+            "values": {
+              "投放日预算": {
+                "type": "text",
+                "value": "100"
+              },
+              "综合营销ROI目标": {
+                "type": "text",
+                "value": "2"
+              },
+              "计划名称": {
+                "type": "text",
+                "value": "合成计划"
+              },
+              "联盟合作达人自动投": {
+                "type": "checkbox",
+                "value": false
+              },
+              "含达人佣金出价": {
+                "type": "checkbox",
+                "value": false
+              },
+              "开启智能防停投": {
+                "type": "checkbox",
+                "value": false
+              },
+              "从今日起长期投放": {
+                "type": "radio",
+                "value": true
+              }
+            },
+            "sections": {
+              "增值权益": [
+                "合成权益"
+              ],
+              "素材创意": [
+                "合成素材"
+              ]
+            },
+            "state": [
+              "投放中"
+            ],
+            "formal": false
+          },
+          {
+            "products": [
+              {
+                "pid": "100002",
+                "count": 0,
+                "titles": 0
+              }
+            ],
+            "values": {
+              "投放日预算": {
+                "type": "text",
+                "value": "100"
+              },
+              "综合营销ROI目标": {
+                "type": "text",
+                "value": "2"
+              },
+              "计划名称": {
+                "type": "text",
+                "value": "合成计划"
+              },
+              "联盟合作达人自动投": {
+                "type": "checkbox",
+                "value": false
+              },
+              "含达人佣金出价": {
+                "type": "checkbox",
+                "value": false
+              },
+              "开启智能防停投": {
+                "type": "checkbox",
+                "value": false
+              },
+              "从今日起长期投放": {
+                "type": "radio",
+                "value": true
+              }
+            },
+            "sections": {
+              "增值权益": [
+                "合成权益"
+              ],
+              "素材创意": [
+                "合成素材"
+              ]
+            },
+            "state": [
+              "投放中"
+            ],
+            "formal": false
+          }
+        ],
+        "editor:openRoster": [
+          true
+        ],
+        "editor:read": [
+          {
+            "page": 1,
+            "total": 2,
+            "selected": 1,
+            "records": [
+              {
+                "id": "sample_a",
+                "name": "合成甲",
+                "eligible": true,
+                "mall": true,
+                "selected": true
+              },
+              {
+                "id": "sample_b",
+                "name": "合成乙",
+                "eligible": true,
+                "mall": true,
+                "selected": false
+              }
+            ],
+            "filtered": false,
+            "empty": false,
+            "next": false
+          }
+        ],
+        "editor:closeRoster": [
+          true
+        ],
+        "editor:rosterOpen": [
+          false,
+          false
+        ],
+        "materials:status": [
+          {
+            "material": false,
+            "library": false
+          },
+          {
+            "material": true,
+            "library": false
+          },
+          {
+            "material": true,
+            "library": false
+          },
+          {
+            "material": false,
+            "library": false
+          }
+        ],
+        "materials:open": [
+          true
+        ],
+        "materials:account": [
+          {
+            "owns": true
+          }
+        ],
+        "materials:assets": [
+          {
+            "body": [
+              "视频（0）",
+              "图片（0）",
+              "图文（0）",
+              "已添加：0"
+            ],
+            "titles": [
+              "已添加：0/30"
+            ],
+            "links": []
+          }
+        ],
+        "materials:closeM": [
+          true
+        ]
+      }
+    }
+  },
+  {
+    "name": "matching-empty",
+    "kind": "verify",
+    "before": {
+      "state": "active",
+      "settings": {
+        "fields": {
+          "投放日预算": {
+            "type": "text",
+            "value": "100"
+          },
+          "综合营销ROI目标": {
+            "type": "text",
+            "value": "2"
+          },
+          "计划名称": {
+            "type": "text",
+            "value": "合成计划"
+          },
+          "联盟合作达人自动投": {
+            "type": "checkbox",
+            "value": false
+          },
+          "含达人佣金出价": {
+            "type": "checkbox",
+            "value": false
+          },
+          "开启智能防停投": {
+            "type": "checkbox",
+            "value": false
+          },
+          "从今日起长期投放": {
+            "type": "radio",
+            "value": true
+          }
+        },
+        "sections": {
+          "增值权益": [
+            "合成权益"
+          ],
+          "素材创意": [
+            "合成素材"
+          ]
+        }
+      },
+      "products": {
+        "100002": {
+          "sample_a": {
+            "videos": [],
+            "images": [],
+            "posts": [],
+            "titles": []
+          }
+        }
+      }
+    },
+    "pages": [
+      []
+    ],
+    "override": {},
+    "rec": {
+      "account": "100001",
+      "product": "100002",
+      "name": "合成计划",
+      "plan": "200001",
+      "authors": [
+        "sample_a"
+      ],
+      "named": true
+    },
+    "plan": "200001",
+    "fixture": {
+      "evidence": {
+        "qianchuan": {
+          "business": true,
+          "accounts": [
+            "100001"
+          ]
+        }
+      },
+      "ops": {
+        "plans:select": [
+          {
+            "selected": true
+          },
+          {
+            "selected": true
+          }
+        ],
+        "unknown:read_restart": [
+          true
+        ],
+        "editor:list": [
+          {
+            "plan": true,
+            "product": false,
+            "row": true
+          },
+          {
+            "plan": true,
+            "product": false,
+            "row": true
+          }
+        ],
+        "editor:rowState": [
+          [
+            "投放中"
+          ]
+        ],
+        "editor:edit": [
+          {
+            "navigate": "https://qianchuan.jinritemai.com/overall-product/edit?aavid=100001&adId=200001",
+            "reply": true
+          }
+        ],
+        "editor:identity": [
+          {
+            "title": "编辑商品乘方",
+            "words": [
+              "编辑商品乘方",
+              "计划ID：200001"
+            ],
+            "buttons": [
+              "保存修改"
+            ],
+            "save_enabled": false,
+            "formal": false
+          },
+          {
+            "title": "编辑商品乘方",
+            "words": [
+              "编辑商品乘方",
+              "计划ID：200001"
+            ],
+            "buttons": [
+              "保存修改"
+            ],
+            "save_enabled": false,
+            "formal": false
+          },
+          {
+            "title": "编辑商品乘方",
+            "words": [
+              "编辑商品乘方",
+              "计划ID：200001"
+            ],
+            "buttons": [
+              "保存修改"
+            ],
+            "save_enabled": false,
+            "formal": false
+          },
+          {
+            "title": "编辑商品乘方",
+            "words": [
+              "编辑商品乘方",
+              "计划ID：200001"
+            ],
+            "buttons": [
+              "保存修改"
+            ],
+            "save_enabled": false,
+            "formal": false
+          },
+          {
+            "title": "编辑商品乘方",
+            "words": [
+              "编辑商品乘方",
+              "计划ID：200001"
+            ],
+            "buttons": [
+              "保存修改"
+            ],
+            "save_enabled": false,
+            "formal": false
+          },
+          {
+            "title": "编辑商品乘方",
+            "words": [
+              "编辑商品乘方",
+              "计划ID：200001"
+            ],
+            "buttons": [
+              "保存修改"
+            ],
+            "save_enabled": false,
+            "formal": false
+          },
+          {
+            "title": "编辑商品乘方",
+            "words": [
+              "编辑商品乘方",
+              "计划ID：200001"
+            ],
+            "buttons": [
+              "保存修改"
+            ],
+            "save_enabled": false,
+            "formal": false
+          },
+          {
+            "title": "编辑商品乘方",
+            "words": [
+              "编辑商品乘方",
+              "计划ID：200001"
+            ],
+            "buttons": [
+              "保存修改"
+            ],
+            "save_enabled": false,
+            "formal": false
+          },
+          {
+            "title": "编辑商品乘方",
+            "words": [
+              "编辑商品乘方",
+              "计划ID：200001"
+            ],
+            "buttons": [
+              "保存修改"
+            ],
+            "save_enabled": false,
+            "formal": false
+          },
+          {
+            "title": "编辑商品乘方",
+            "words": [
+              "编辑商品乘方",
+              "计划ID：200001"
+            ],
+            "buttons": [
+              "保存修改"
+            ],
+            "save_enabled": false,
+            "formal": false
+          },
+          {
+            "title": "编辑商品乘方",
+            "words": [
+              "编辑商品乘方",
+              "计划ID：200001"
+            ],
+            "buttons": [
+              "保存修改"
+            ],
+            "save_enabled": false,
+            "formal": false
+          },
+          {
+            "title": "编辑商品乘方",
+            "words": [
+              "编辑商品乘方",
+              "计划ID：200001"
+            ],
+            "buttons": [
+              "保存修改"
+            ],
+            "save_enabled": false,
+            "formal": false
+          },
+          {
+            "title": "编辑商品乘方",
+            "words": [
+              "编辑商品乘方",
+              "计划ID：200001"
+            ],
+            "buttons": [
+              "保存修改"
+            ],
+            "save_enabled": false,
+            "formal": false
+          },
+          {
+            "title": "编辑商品乘方",
+            "words": [
+              "编辑商品乘方",
+              "计划ID：200001"
+            ],
+            "buttons": [
+              "保存修改"
+            ],
+            "save_enabled": false,
+            "formal": false
+          },
+          {
+            "title": "编辑商品乘方",
+            "words": [
+              "编辑商品乘方",
+              "计划ID：200001"
+            ],
+            "buttons": [
+              "保存修改"
+            ],
+            "save_enabled": false,
+            "formal": false
+          },
+          {
+            "title": "编辑商品乘方",
+            "words": [
+              "编辑商品乘方",
+              "计划ID：200001"
+            ],
+            "buttons": [
+              "保存修改"
+            ],
+            "save_enabled": false,
+            "formal": false
+          },
+          {
+            "title": "编辑商品乘方",
+            "words": [
+              "编辑商品乘方",
+              "计划ID：200001"
+            ],
+            "buttons": [
+              "保存修改"
+            ],
+            "save_enabled": false,
+            "formal": false
+          },
+          {
+            "title": "编辑商品乘方",
+            "words": [
+              "编辑商品乘方",
+              "计划ID：200001"
+            ],
+            "buttons": [
+              "保存修改"
+            ],
+            "save_enabled": false,
+            "formal": false
+          }
+        ],
+        "editor:base": [
+          {
+            "products": [
+              {
+                "pid": "100002",
+                "count": 0,
+                "titles": 0
+              }
+            ],
+            "values": {
+              "投放日预算": {
+                "type": "text",
+                "value": "100"
+              },
+              "综合营销ROI目标": {
+                "type": "text",
+                "value": "2"
+              },
+              "计划名称": {
+                "type": "text",
+                "value": "合成计划"
+              },
+              "联盟合作达人自动投": {
+                "type": "checkbox",
+                "value": false
+              },
+              "含达人佣金出价": {
+                "type": "checkbox",
+                "value": false
+              },
+              "开启智能防停投": {
+                "type": "checkbox",
+                "value": false
+              },
+              "从今日起长期投放": {
+                "type": "radio",
+                "value": true
+              }
+            },
+            "sections": {
+              "增值权益": [
+                "合成权益"
+              ],
+              "素材创意": [
+                "合成素材"
+              ]
+            },
+            "state": [
+              "投放中"
+            ],
+            "formal": false
+          },
+          {
+            "products": [
+              {
+                "pid": "100002",
+                "count": 0,
+                "titles": 0
+              }
+            ],
+            "values": {
+              "投放日预算": {
+                "type": "text",
+                "value": "100"
+              },
+              "综合营销ROI目标": {
+                "type": "text",
+                "value": "2"
+              },
+              "计划名称": {
+                "type": "text",
+                "value": "合成计划"
+              },
+              "联盟合作达人自动投": {
+                "type": "checkbox",
+                "value": false
+              },
+              "含达人佣金出价": {
+                "type": "checkbox",
+                "value": false
+              },
+              "开启智能防停投": {
+                "type": "checkbox",
+                "value": false
+              },
+              "从今日起长期投放": {
+                "type": "radio",
+                "value": true
+              }
+            },
+            "sections": {
+              "增值权益": [
+                "合成权益"
+              ],
+              "素材创意": [
+                "合成素材"
+              ]
+            },
+            "state": [
+              "投放中"
+            ],
+            "formal": false
+          },
+          {
+            "products": [
+              {
+                "pid": "100002",
+                "count": 0,
+                "titles": 0
+              }
+            ],
+            "values": {
+              "投放日预算": {
+                "type": "text",
+                "value": "100"
+              },
+              "综合营销ROI目标": {
+                "type": "text",
+                "value": "2"
+              },
+              "计划名称": {
+                "type": "text",
+                "value": "合成计划"
+              },
+              "联盟合作达人自动投": {
+                "type": "checkbox",
+                "value": false
+              },
+              "含达人佣金出价": {
+                "type": "checkbox",
+                "value": false
+              },
+              "开启智能防停投": {
+                "type": "checkbox",
+                "value": false
+              },
+              "从今日起长期投放": {
+                "type": "radio",
+                "value": true
+              }
+            },
+            "sections": {
+              "增值权益": [
+                "合成权益"
+              ],
+              "素材创意": [
+                "合成素材"
+              ]
+            },
+            "state": [
+              "投放中"
+            ],
+            "formal": false
+          },
+          {
+            "products": [
+              {
+                "pid": "100002",
+                "count": 0,
+                "titles": 0
+              }
+            ],
+            "values": {
+              "投放日预算": {
+                "type": "text",
+                "value": "100"
+              },
+              "综合营销ROI目标": {
+                "type": "text",
+                "value": "2"
+              },
+              "计划名称": {
+                "type": "text",
+                "value": "合成计划"
+              },
+              "联盟合作达人自动投": {
+                "type": "checkbox",
+                "value": false
+              },
+              "含达人佣金出价": {
+                "type": "checkbox",
+                "value": false
+              },
+              "开启智能防停投": {
+                "type": "checkbox",
+                "value": false
+              },
+              "从今日起长期投放": {
+                "type": "radio",
+                "value": true
+              }
+            },
+            "sections": {
+              "增值权益": [
+                "合成权益"
+              ],
+              "素材创意": [
+                "合成素材"
+              ]
+            },
+            "state": [
+              "投放中"
+            ],
+            "formal": false
+          }
+        ],
+        "editor:openRoster": [
+          true
+        ],
+        "editor:read": [
+          {
+            "page": 1,
+            "total": 2,
+            "selected": 1,
+            "records": [
+              {
+                "id": "sample_a",
+                "name": "合成甲",
+                "eligible": true,
+                "mall": true,
+                "selected": true
+              },
+              {
+                "id": "sample_b",
+                "name": "合成乙",
+                "eligible": true,
+                "mall": true,
+                "selected": false
+              }
+            ],
+            "filtered": false,
+            "empty": false,
+            "next": false
+          }
+        ],
+        "editor:closeRoster": [
+          true
+        ],
+        "editor:rosterOpen": [
+          false,
+          false
+        ],
+        "materials:status": [
+          {
+            "material": false,
+            "library": false
+          },
+          {
+            "material": true,
+            "library": false
+          },
+          {
+            "material": true,
+            "library": false
+          },
+          {
+            "material": false,
+            "library": false
+          }
+        ],
+        "materials:open": [
+          true
+        ],
+        "materials:account": [
+          {
+            "owns": true
+          }
+        ],
+        "materials:assets": [
+          {
+            "body": [
+              "视频（0）",
+              "图片（0）",
+              "图文（0）",
+              "已添加：0"
+            ],
+            "titles": [
+              "已添加：0/30"
+            ],
+            "links": []
+          }
+        ],
+        "materials:closeM": [
+          true
+        ],
+        "unknown:read": [
+          [
+            {
+              "id": "200001",
+              "state": "active",
+              "control": true,
+              "signature": [
+                "synthetic-signature"
+              ],
+              "words": [
+                "商品ID：100002",
+                "所选抖音号 ID：sample_a",
+                "已选主页视频：0 条"
+              ]
+            }
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "name": "wrong-account",
+    "kind": "verify",
+    "before": {
+      "state": "active",
+      "settings": {
+        "fields": {
+          "投放日预算": {
+            "type": "text",
+            "value": "100"
+          },
+          "综合营销ROI目标": {
+            "type": "text",
+            "value": "2"
+          },
+          "计划名称": {
+            "type": "text",
+            "value": "合成计划"
+          },
+          "联盟合作达人自动投": {
+            "type": "checkbox",
+            "value": false
+          },
+          "含达人佣金出价": {
+            "type": "checkbox",
+            "value": false
+          },
+          "开启智能防停投": {
+            "type": "checkbox",
+            "value": false
+          },
+          "从今日起长期投放": {
+            "type": "radio",
+            "value": true
+          }
+        },
+        "sections": {
+          "增值权益": [
+            "合成权益"
+          ],
+          "素材创意": [
+            "合成素材"
+          ]
+        }
+      },
+      "products": {
+        "100002": {
+          "sample_a": {
+            "videos": [],
+            "images": [],
+            "posts": [],
+            "titles": []
+          }
+        }
+      }
+    },
+    "pages": [
+      []
+    ],
+    "override": {},
+    "rec": {
+      "account": "100003",
+      "product": "100002",
+      "name": "合成计划",
+      "plan": "200001",
+      "authors": [
+        "sample_a"
+      ],
+      "named": true
+    },
+    "plan": "200001",
+    "fixture": {
+      "evidence": {
+        "qianchuan": {
+          "business": true,
+          "accounts": [
+            "100001"
+          ]
+        }
+      },
+      "ops": {
+        "plans:select": [
+          {
+            "selected": true
+          }
+        ]
+      }
+    }
+  },
+  {
+    "name": "wrong-plan",
+    "kind": "verify",
+    "before": {
+      "state": "active",
+      "settings": {
+        "fields": {
+          "投放日预算": {
+            "type": "text",
+            "value": "100"
+          },
+          "综合营销ROI目标": {
+            "type": "text",
+            "value": "2"
+          },
+          "计划名称": {
+            "type": "text",
+            "value": "合成计划"
+          },
+          "联盟合作达人自动投": {
+            "type": "checkbox",
+            "value": false
+          },
+          "含达人佣金出价": {
+            "type": "checkbox",
+            "value": false
+          },
+          "开启智能防停投": {
+            "type": "checkbox",
+            "value": false
+          },
+          "从今日起长期投放": {
+            "type": "radio",
+            "value": true
+          }
+        },
+        "sections": {
+          "增值权益": [
+            "合成权益"
+          ],
+          "素材创意": [
+            "合成素材"
+          ]
+        }
+      },
+      "products": {
+        "100002": {
+          "sample_a": {
+            "videos": [],
+            "images": [],
+            "posts": [],
+            "titles": []
+          }
+        }
+      }
+    },
+    "pages": [
+      []
+    ],
+    "override": {},
+    "rec": {
+      "account": "100001",
+      "product": "100002",
+      "name": "合成计划",
+      "plan": "200002",
+      "authors": [
+        "sample_a"
+      ],
+      "named": true
+    },
+    "plan": "200001",
+    "fixture": {
+      "evidence": {
+        "qianchuan": {
+          "business": true,
+          "accounts": [
+            "100001"
+          ]
+        }
+      },
+      "ops": {
+        "plans:select": [
+          {
+            "selected": true
+          }
+        ]
+      }
+    }
+  },
+  {
+    "name": "restart-refused",
+    "kind": "verify",
+    "before": {
+      "state": "active",
+      "settings": {
+        "fields": {
+          "投放日预算": {
+            "type": "text",
+            "value": "100"
+          },
+          "综合营销ROI目标": {
+            "type": "text",
+            "value": "2"
+          },
+          "计划名称": {
+            "type": "text",
+            "value": "合成计划"
+          },
+          "联盟合作达人自动投": {
+            "type": "checkbox",
+            "value": false
+          },
+          "含达人佣金出价": {
+            "type": "checkbox",
+            "value": false
+          },
+          "开启智能防停投": {
+            "type": "checkbox",
+            "value": false
+          },
+          "从今日起长期投放": {
+            "type": "radio",
+            "value": true
+          }
+        },
+        "sections": {
+          "增值权益": [
+            "合成权益"
+          ],
+          "素材创意": [
+            "合成素材"
+          ]
+        }
+      },
+      "products": {
+        "100002": {
+          "sample_a": {
+            "videos": [],
+            "images": [],
+            "posts": [],
+            "titles": []
+          }
+        }
+      }
+    },
+    "pages": [
+      []
+    ],
+    "override": {},
+    "rec": {
+      "account": "100001",
+      "product": "100002",
+      "name": "合成计划",
+      "plan": "200001",
+      "authors": [
+        "sample_a"
+      ],
+      "named": true
+    },
+    "plan": "200001",
+    "restart": false,
+    "fixture": {
+      "evidence": {
+        "qianchuan": {
+          "business": true,
+          "accounts": [
+            "100001"
+          ]
+        }
+      },
+      "ops": {
+        "plans:select": [
+          {
+            "selected": true
+          }
+        ],
+        "unknown:read_restart": [
+          false
+        ]
+      }
+    }
+  },
+  {
+    "name": "name-mismatch",
+    "kind": "verify",
+    "before": {
+      "state": "active",
+      "settings": {
+        "fields": {
+          "投放日预算": {
+            "type": "text",
+            "value": "100"
+          },
+          "综合营销ROI目标": {
+            "type": "text",
+            "value": "2"
+          },
+          "计划名称": {
+            "type": "text",
+            "value": "合成计划"
+          },
+          "联盟合作达人自动投": {
+            "type": "checkbox",
+            "value": false
+          },
+          "含达人佣金出价": {
+            "type": "checkbox",
+            "value": false
+          },
+          "开启智能防停投": {
+            "type": "checkbox",
+            "value": false
+          },
+          "从今日起长期投放": {
+            "type": "radio",
+            "value": true
+          }
+        },
+        "sections": {
+          "增值权益": [
+            "合成权益"
+          ],
+          "素材创意": [
+            "合成素材"
+          ]
+        }
+      },
+      "products": {
+        "100002": {
+          "sample_a": {
+            "videos": [],
+            "images": [],
+            "posts": [],
+            "titles": []
+          }
+        }
+      }
+    },
+    "pages": [
+      []
+    ],
+    "override": {},
+    "rec": {
+      "account": "100001",
+      "product": "100002",
+      "name": "其他计划",
+      "plan": "200001",
+      "authors": [
+        "sample_a"
+      ],
+      "named": true
+    },
+    "plan": "200001",
+    "fixture": {
+      "evidence": {
+        "qianchuan": {
+          "business": true,
+          "accounts": [
+            "100001"
+          ]
+        }
+      },
+      "ops": {
+        "plans:select": [
+          {
+            "selected": true
+          },
+          {
+            "selected": true
+          }
+        ],
+        "unknown:read_restart": [
+          true
+        ],
+        "editor:list": [
+          {
+            "plan": true,
+            "product": false,
+            "row": true
+          },
+          {
+            "plan": true,
+            "product": false,
+            "row": true
+          }
+        ],
+        "editor:rowState": [
+          [
+            "投放中"
+          ]
+        ],
+        "editor:edit": [
+          {
+            "navigate": "https://qianchuan.jinritemai.com/overall-product/edit?aavid=100001&adId=200001",
+            "reply": true
+          }
+        ],
+        "editor:identity": [
+          {
+            "title": "编辑商品乘方",
+            "words": [
+              "编辑商品乘方",
+              "计划ID：200001"
+            ],
+            "buttons": [
+              "保存修改"
+            ],
+            "save_enabled": false,
+            "formal": false
+          },
+          {
+            "title": "编辑商品乘方",
+            "words": [
+              "编辑商品乘方",
+              "计划ID：200001"
+            ],
+            "buttons": [
+              "保存修改"
+            ],
+            "save_enabled": false,
+            "formal": false
+          },
+          {
+            "title": "编辑商品乘方",
+            "words": [
+              "编辑商品乘方",
+              "计划ID：200001"
+            ],
+            "buttons": [
+              "保存修改"
+            ],
+            "save_enabled": false,
+            "formal": false
+          },
+          {
+            "title": "编辑商品乘方",
+            "words": [
+              "编辑商品乘方",
+              "计划ID：200001"
+            ],
+            "buttons": [
+              "保存修改"
+            ],
+            "save_enabled": false,
+            "formal": false
+          },
+          {
+            "title": "编辑商品乘方",
+            "words": [
+              "编辑商品乘方",
+              "计划ID：200001"
+            ],
+            "buttons": [
+              "保存修改"
+            ],
+            "save_enabled": false,
+            "formal": false
+          },
+          {
+            "title": "编辑商品乘方",
+            "words": [
+              "编辑商品乘方",
+              "计划ID：200001"
+            ],
+            "buttons": [
+              "保存修改"
+            ],
+            "save_enabled": false,
+            "formal": false
+          },
+          {
+            "title": "编辑商品乘方",
+            "words": [
+              "编辑商品乘方",
+              "计划ID：200001"
+            ],
+            "buttons": [
+              "保存修改"
+            ],
+            "save_enabled": false,
+            "formal": false
+          },
+          {
+            "title": "编辑商品乘方",
+            "words": [
+              "编辑商品乘方",
+              "计划ID：200001"
+            ],
+            "buttons": [
+              "保存修改"
+            ],
+            "save_enabled": false,
+            "formal": false
+          },
+          {
+            "title": "编辑商品乘方",
+            "words": [
+              "编辑商品乘方",
+              "计划ID：200001"
+            ],
+            "buttons": [
+              "保存修改"
+            ],
+            "save_enabled": false,
+            "formal": false
+          },
+          {
+            "title": "编辑商品乘方",
+            "words": [
+              "编辑商品乘方",
+              "计划ID：200001"
+            ],
+            "buttons": [
+              "保存修改"
+            ],
+            "save_enabled": false,
+            "formal": false
+          },
+          {
+            "title": "编辑商品乘方",
+            "words": [
+              "编辑商品乘方",
+              "计划ID：200001"
+            ],
+            "buttons": [
+              "保存修改"
+            ],
+            "save_enabled": false,
+            "formal": false
+          },
+          {
+            "title": "编辑商品乘方",
+            "words": [
+              "编辑商品乘方",
+              "计划ID：200001"
+            ],
+            "buttons": [
+              "保存修改"
+            ],
+            "save_enabled": false,
+            "formal": false
+          },
+          {
+            "title": "编辑商品乘方",
+            "words": [
+              "编辑商品乘方",
+              "计划ID：200001"
+            ],
+            "buttons": [
+              "保存修改"
+            ],
+            "save_enabled": false,
+            "formal": false
+          },
+          {
+            "title": "编辑商品乘方",
+            "words": [
+              "编辑商品乘方",
+              "计划ID：200001"
+            ],
+            "buttons": [
+              "保存修改"
+            ],
+            "save_enabled": false,
+            "formal": false
+          },
+          {
+            "title": "编辑商品乘方",
+            "words": [
+              "编辑商品乘方",
+              "计划ID：200001"
+            ],
+            "buttons": [
+              "保存修改"
+            ],
+            "save_enabled": false,
+            "formal": false
+          },
+          {
+            "title": "编辑商品乘方",
+            "words": [
+              "编辑商品乘方",
+              "计划ID：200001"
+            ],
+            "buttons": [
+              "保存修改"
+            ],
+            "save_enabled": false,
+            "formal": false
+          },
+          {
+            "title": "编辑商品乘方",
+            "words": [
+              "编辑商品乘方",
+              "计划ID：200001"
+            ],
+            "buttons": [
+              "保存修改"
+            ],
+            "save_enabled": false,
+            "formal": false
+          },
+          {
+            "title": "编辑商品乘方",
+            "words": [
+              "编辑商品乘方",
+              "计划ID：200001"
+            ],
+            "buttons": [
+              "保存修改"
+            ],
+            "save_enabled": false,
+            "formal": false
+          }
+        ],
+        "editor:base": [
+          {
+            "products": [
+              {
+                "pid": "100002",
+                "count": 0,
+                "titles": 0
+              }
+            ],
+            "values": {
+              "投放日预算": {
+                "type": "text",
+                "value": "100"
+              },
+              "综合营销ROI目标": {
+                "type": "text",
+                "value": "2"
+              },
+              "计划名称": {
+                "type": "text",
+                "value": "合成计划"
+              },
+              "联盟合作达人自动投": {
+                "type": "checkbox",
+                "value": false
+              },
+              "含达人佣金出价": {
+                "type": "checkbox",
+                "value": false
+              },
+              "开启智能防停投": {
+                "type": "checkbox",
+                "value": false
+              },
+              "从今日起长期投放": {
+                "type": "radio",
+                "value": true
+              }
+            },
+            "sections": {
+              "增值权益": [
+                "合成权益"
+              ],
+              "素材创意": [
+                "合成素材"
+              ]
+            },
+            "state": [
+              "投放中"
+            ],
+            "formal": false
+          },
+          {
+            "products": [
+              {
+                "pid": "100002",
+                "count": 0,
+                "titles": 0
+              }
+            ],
+            "values": {
+              "投放日预算": {
+                "type": "text",
+                "value": "100"
+              },
+              "综合营销ROI目标": {
+                "type": "text",
+                "value": "2"
+              },
+              "计划名称": {
+                "type": "text",
+                "value": "合成计划"
+              },
+              "联盟合作达人自动投": {
+                "type": "checkbox",
+                "value": false
+              },
+              "含达人佣金出价": {
+                "type": "checkbox",
+                "value": false
+              },
+              "开启智能防停投": {
+                "type": "checkbox",
+                "value": false
+              },
+              "从今日起长期投放": {
+                "type": "radio",
+                "value": true
+              }
+            },
+            "sections": {
+              "增值权益": [
+                "合成权益"
+              ],
+              "素材创意": [
+                "合成素材"
+              ]
+            },
+            "state": [
+              "投放中"
+            ],
+            "formal": false
+          },
+          {
+            "products": [
+              {
+                "pid": "100002",
+                "count": 0,
+                "titles": 0
+              }
+            ],
+            "values": {
+              "投放日预算": {
+                "type": "text",
+                "value": "100"
+              },
+              "综合营销ROI目标": {
+                "type": "text",
+                "value": "2"
+              },
+              "计划名称": {
+                "type": "text",
+                "value": "合成计划"
+              },
+              "联盟合作达人自动投": {
+                "type": "checkbox",
+                "value": false
+              },
+              "含达人佣金出价": {
+                "type": "checkbox",
+                "value": false
+              },
+              "开启智能防停投": {
+                "type": "checkbox",
+                "value": false
+              },
+              "从今日起长期投放": {
+                "type": "radio",
+                "value": true
+              }
+            },
+            "sections": {
+              "增值权益": [
+                "合成权益"
+              ],
+              "素材创意": [
+                "合成素材"
+              ]
+            },
+            "state": [
+              "投放中"
+            ],
+            "formal": false
+          },
+          {
+            "products": [
+              {
+                "pid": "100002",
+                "count": 0,
+                "titles": 0
+              }
+            ],
+            "values": {
+              "投放日预算": {
+                "type": "text",
+                "value": "100"
+              },
+              "综合营销ROI目标": {
+                "type": "text",
+                "value": "2"
+              },
+              "计划名称": {
+                "type": "text",
+                "value": "合成计划"
+              },
+              "联盟合作达人自动投": {
+                "type": "checkbox",
+                "value": false
+              },
+              "含达人佣金出价": {
+                "type": "checkbox",
+                "value": false
+              },
+              "开启智能防停投": {
+                "type": "checkbox",
+                "value": false
+              },
+              "从今日起长期投放": {
+                "type": "radio",
+                "value": true
+              }
+            },
+            "sections": {
+              "增值权益": [
+                "合成权益"
+              ],
+              "素材创意": [
+                "合成素材"
+              ]
+            },
+            "state": [
+              "投放中"
+            ],
+            "formal": false
+          }
+        ],
+        "editor:openRoster": [
+          true
+        ],
+        "editor:read": [
+          {
+            "page": 1,
+            "total": 2,
+            "selected": 1,
+            "records": [
+              {
+                "id": "sample_a",
+                "name": "合成甲",
+                "eligible": true,
+                "mall": true,
+                "selected": true
+              },
+              {
+                "id": "sample_b",
+                "name": "合成乙",
+                "eligible": true,
+                "mall": true,
+                "selected": false
+              }
+            ],
+            "filtered": false,
+            "empty": false,
+            "next": false
+          }
+        ],
+        "editor:closeRoster": [
+          true
+        ],
+        "editor:rosterOpen": [
+          false,
+          false
+        ],
+        "materials:status": [
+          {
+            "material": false,
+            "library": false
+          },
+          {
+            "material": true,
+            "library": false
+          },
+          {
+            "material": true,
+            "library": false
+          },
+          {
+            "material": false,
+            "library": false
+          }
+        ],
+        "materials:open": [
+          true
+        ],
+        "materials:account": [
+          {
+            "owns": true
+          }
+        ],
+        "materials:assets": [
+          {
+            "body": [
+              "视频（0）",
+              "图片（0）",
+              "图文（0）",
+              "已添加：0"
+            ],
+            "titles": [
+              "已添加：0/30"
+            ],
+            "links": []
+          }
+        ],
+        "materials:closeM": [
+          true
+        ]
+      }
+    }
+  },
+  {
+    "name": "extra-product",
+    "kind": "verify",
+    "before": {
+      "state": "active",
+      "settings": {
+        "fields": {
+          "投放日预算": {
+            "type": "text",
+            "value": "100"
+          },
+          "综合营销ROI目标": {
+            "type": "text",
+            "value": "2"
+          },
+          "计划名称": {
+            "type": "text",
+            "value": "合成计划"
+          },
+          "联盟合作达人自动投": {
+            "type": "checkbox",
+            "value": false
+          },
+          "含达人佣金出价": {
+            "type": "checkbox",
+            "value": false
+          },
+          "开启智能防停投": {
+            "type": "checkbox",
+            "value": false
+          },
+          "从今日起长期投放": {
+            "type": "radio",
+            "value": true
+          }
+        },
+        "sections": {
+          "增值权益": [
+            "合成权益"
+          ],
+          "素材创意": [
+            "合成素材"
+          ]
+        }
+      },
+      "products": {
+        "100002": {
+          "sample_a": {
+            "videos": [],
+            "images": [],
+            "posts": [],
+            "titles": []
+          }
+        },
+        "100003": {
+          "sample_a": {
+            "videos": [],
+            "images": [],
+            "posts": [],
+            "titles": []
+          }
+        }
+      }
+    },
+    "pages": [
+      []
+    ],
+    "override": {},
+    "rec": {
+      "account": "100001",
+      "product": "100002",
+      "name": "合成计划",
+      "plan": "200001",
+      "authors": [
+        "sample_a"
+      ],
+      "named": true
+    },
+    "plan": "200001",
+    "fixture": {
+      "evidence": {
+        "qianchuan": {
+          "business": true,
+          "accounts": [
+            "100001"
+          ]
+        }
+      },
+      "ops": {
+        "plans:select": [
+          {
+            "selected": true
+          },
+          {
+            "selected": true
+          }
+        ],
+        "unknown:read_restart": [
+          true
+        ],
+        "editor:list": [
+          {
+            "plan": true,
+            "product": false,
+            "row": true
+          },
+          {
+            "plan": true,
+            "product": false,
+            "row": true
+          }
+        ],
+        "editor:rowState": [
+          [
+            "投放中"
+          ]
+        ],
+        "editor:edit": [
+          {
+            "navigate": "https://qianchuan.jinritemai.com/overall-product/edit?aavid=100001&adId=200001",
+            "reply": true
+          }
+        ],
+        "editor:identity": [
+          {
+            "title": "编辑商品乘方",
+            "words": [
+              "编辑商品乘方",
+              "计划ID：200001"
+            ],
+            "buttons": [
+              "保存修改"
+            ],
+            "save_enabled": false,
+            "formal": false
+          },
+          {
+            "title": "编辑商品乘方",
+            "words": [
+              "编辑商品乘方",
+              "计划ID：200001"
+            ],
+            "buttons": [
+              "保存修改"
+            ],
+            "save_enabled": false,
+            "formal": false
+          },
+          {
+            "title": "编辑商品乘方",
+            "words": [
+              "编辑商品乘方",
+              "计划ID：200001"
+            ],
+            "buttons": [
+              "保存修改"
+            ],
+            "save_enabled": false,
+            "formal": false
+          },
+          {
+            "title": "编辑商品乘方",
+            "words": [
+              "编辑商品乘方",
+              "计划ID：200001"
+            ],
+            "buttons": [
+              "保存修改"
+            ],
+            "save_enabled": false,
+            "formal": false
+          },
+          {
+            "title": "编辑商品乘方",
+            "words": [
+              "编辑商品乘方",
+              "计划ID：200001"
+            ],
+            "buttons": [
+              "保存修改"
+            ],
+            "save_enabled": false,
+            "formal": false
+          },
+          {
+            "title": "编辑商品乘方",
+            "words": [
+              "编辑商品乘方",
+              "计划ID：200001"
+            ],
+            "buttons": [
+              "保存修改"
+            ],
+            "save_enabled": false,
+            "formal": false
+          },
+          {
+            "title": "编辑商品乘方",
+            "words": [
+              "编辑商品乘方",
+              "计划ID：200001"
+            ],
+            "buttons": [
+              "保存修改"
+            ],
+            "save_enabled": false,
+            "formal": false
+          },
+          {
+            "title": "编辑商品乘方",
+            "words": [
+              "编辑商品乘方",
+              "计划ID：200001"
+            ],
+            "buttons": [
+              "保存修改"
+            ],
+            "save_enabled": false,
+            "formal": false
+          },
+          {
+            "title": "编辑商品乘方",
+            "words": [
+              "编辑商品乘方",
+              "计划ID：200001"
+            ],
+            "buttons": [
+              "保存修改"
+            ],
+            "save_enabled": false,
+            "formal": false
+          },
+          {
+            "title": "编辑商品乘方",
+            "words": [
+              "编辑商品乘方",
+              "计划ID：200001"
+            ],
+            "buttons": [
+              "保存修改"
+            ],
+            "save_enabled": false,
+            "formal": false
+          },
+          {
+            "title": "编辑商品乘方",
+            "words": [
+              "编辑商品乘方",
+              "计划ID：200001"
+            ],
+            "buttons": [
+              "保存修改"
+            ],
+            "save_enabled": false,
+            "formal": false
+          },
+          {
+            "title": "编辑商品乘方",
+            "words": [
+              "编辑商品乘方",
+              "计划ID：200001"
+            ],
+            "buttons": [
+              "保存修改"
+            ],
+            "save_enabled": false,
+            "formal": false
+          },
+          {
+            "title": "编辑商品乘方",
+            "words": [
+              "编辑商品乘方",
+              "计划ID：200001"
+            ],
+            "buttons": [
+              "保存修改"
+            ],
+            "save_enabled": false,
+            "formal": false
+          },
+          {
+            "title": "编辑商品乘方",
+            "words": [
+              "编辑商品乘方",
+              "计划ID：200001"
+            ],
+            "buttons": [
+              "保存修改"
+            ],
+            "save_enabled": false,
+            "formal": false
+          },
+          {
+            "title": "编辑商品乘方",
+            "words": [
+              "编辑商品乘方",
+              "计划ID：200001"
+            ],
+            "buttons": [
+              "保存修改"
+            ],
+            "save_enabled": false,
+            "formal": false
+          },
+          {
+            "title": "编辑商品乘方",
+            "words": [
+              "编辑商品乘方",
+              "计划ID：200001"
+            ],
+            "buttons": [
+              "保存修改"
+            ],
+            "save_enabled": false,
+            "formal": false
+          },
+          {
+            "title": "编辑商品乘方",
+            "words": [
+              "编辑商品乘方",
+              "计划ID：200001"
+            ],
+            "buttons": [
+              "保存修改"
+            ],
+            "save_enabled": false,
+            "formal": false
+          },
+          {
+            "title": "编辑商品乘方",
+            "words": [
+              "编辑商品乘方",
+              "计划ID：200001"
+            ],
+            "buttons": [
+              "保存修改"
+            ],
+            "save_enabled": false,
+            "formal": false
+          },
+          {
+            "title": "编辑商品乘方",
+            "words": [
+              "编辑商品乘方",
+              "计划ID：200001"
+            ],
+            "buttons": [
+              "保存修改"
+            ],
+            "save_enabled": false,
+            "formal": false
+          },
+          {
+            "title": "编辑商品乘方",
+            "words": [
+              "编辑商品乘方",
+              "计划ID：200001"
+            ],
+            "buttons": [
+              "保存修改"
+            ],
+            "save_enabled": false,
+            "formal": false
+          },
+          {
+            "title": "编辑商品乘方",
+            "words": [
+              "编辑商品乘方",
+              "计划ID：200001"
+            ],
+            "buttons": [
+              "保存修改"
+            ],
+            "save_enabled": false,
+            "formal": false
+          },
+          {
+            "title": "编辑商品乘方",
+            "words": [
+              "编辑商品乘方",
+              "计划ID：200001"
+            ],
+            "buttons": [
+              "保存修改"
+            ],
+            "save_enabled": false,
+            "formal": false
+          },
+          {
+            "title": "编辑商品乘方",
+            "words": [
+              "编辑商品乘方",
+              "计划ID：200001"
+            ],
+            "buttons": [
+              "保存修改"
+            ],
+            "save_enabled": false,
+            "formal": false
+          },
+          {
+            "title": "编辑商品乘方",
+            "words": [
+              "编辑商品乘方",
+              "计划ID：200001"
+            ],
+            "buttons": [
+              "保存修改"
+            ],
+            "save_enabled": false,
+            "formal": false
+          },
+          {
+            "title": "编辑商品乘方",
+            "words": [
+              "编辑商品乘方",
+              "计划ID：200001"
+            ],
+            "buttons": [
+              "保存修改"
+            ],
+            "save_enabled": false,
+            "formal": false
+          },
+          {
+            "title": "编辑商品乘方",
+            "words": [
+              "编辑商品乘方",
+              "计划ID：200001"
+            ],
+            "buttons": [
+              "保存修改"
+            ],
+            "save_enabled": false,
+            "formal": false
+          },
+          {
+            "title": "编辑商品乘方",
+            "words": [
+              "编辑商品乘方",
+              "计划ID：200001"
+            ],
+            "buttons": [
+              "保存修改"
+            ],
+            "save_enabled": false,
+            "formal": false
+          },
+          {
+            "title": "编辑商品乘方",
+            "words": [
+              "编辑商品乘方",
+              "计划ID：200001"
+            ],
+            "buttons": [
+              "保存修改"
+            ],
+            "save_enabled": false,
+            "formal": false
+          },
+          {
+            "title": "编辑商品乘方",
+            "words": [
+              "编辑商品乘方",
+              "计划ID：200001"
+            ],
+            "buttons": [
+              "保存修改"
+            ],
+            "save_enabled": false,
+            "formal": false
+          },
+          {
+            "title": "编辑商品乘方",
+            "words": [
+              "编辑商品乘方",
+              "计划ID：200001"
+            ],
+            "buttons": [
+              "保存修改"
+            ],
+            "save_enabled": false,
+            "formal": false
+          },
+          {
+            "title": "编辑商品乘方",
+            "words": [
+              "编辑商品乘方",
+              "计划ID：200001"
+            ],
+            "buttons": [
+              "保存修改"
+            ],
+            "save_enabled": false,
+            "formal": false
+          }
+        ],
+        "editor:base": [
+          {
+            "products": [
+              {
+                "pid": "100002",
+                "count": 0,
+                "titles": 0
+              },
+              {
+                "pid": "100003",
+                "count": 0,
+                "titles": 0
+              }
+            ],
+            "values": {
+              "投放日预算": {
+                "type": "text",
+                "value": "100"
+              },
+              "综合营销ROI目标": {
+                "type": "text",
+                "value": "2"
+              },
+              "计划名称": {
+                "type": "text",
+                "value": "合成计划"
+              },
+              "联盟合作达人自动投": {
+                "type": "checkbox",
+                "value": false
+              },
+              "含达人佣金出价": {
+                "type": "checkbox",
+                "value": false
+              },
+              "开启智能防停投": {
+                "type": "checkbox",
+                "value": false
+              },
+              "从今日起长期投放": {
+                "type": "radio",
+                "value": true
+              }
+            },
+            "sections": {
+              "增值权益": [
+                "合成权益"
+              ],
+              "素材创意": [
+                "合成素材"
+              ]
+            },
+            "state": [
+              "投放中"
+            ],
+            "formal": false
+          },
+          {
+            "products": [
+              {
+                "pid": "100002",
+                "count": 0,
+                "titles": 0
+              },
+              {
+                "pid": "100003",
+                "count": 0,
+                "titles": 0
+              }
+            ],
+            "values": {
+              "投放日预算": {
+                "type": "text",
+                "value": "100"
+              },
+              "综合营销ROI目标": {
+                "type": "text",
+                "value": "2"
+              },
+              "计划名称": {
+                "type": "text",
+                "value": "合成计划"
+              },
+              "联盟合作达人自动投": {
+                "type": "checkbox",
+                "value": false
+              },
+              "含达人佣金出价": {
+                "type": "checkbox",
+                "value": false
+              },
+              "开启智能防停投": {
+                "type": "checkbox",
+                "value": false
+              },
+              "从今日起长期投放": {
+                "type": "radio",
+                "value": true
+              }
+            },
+            "sections": {
+              "增值权益": [
+                "合成权益"
+              ],
+              "素材创意": [
+                "合成素材"
+              ]
+            },
+            "state": [
+              "投放中"
+            ],
+            "formal": false
+          },
+          {
+            "products": [
+              {
+                "pid": "100002",
+                "count": 0,
+                "titles": 0
+              },
+              {
+                "pid": "100003",
+                "count": 0,
+                "titles": 0
+              }
+            ],
+            "values": {
+              "投放日预算": {
+                "type": "text",
+                "value": "100"
+              },
+              "综合营销ROI目标": {
+                "type": "text",
+                "value": "2"
+              },
+              "计划名称": {
+                "type": "text",
+                "value": "合成计划"
+              },
+              "联盟合作达人自动投": {
+                "type": "checkbox",
+                "value": false
+              },
+              "含达人佣金出价": {
+                "type": "checkbox",
+                "value": false
+              },
+              "开启智能防停投": {
+                "type": "checkbox",
+                "value": false
+              },
+              "从今日起长期投放": {
+                "type": "radio",
+                "value": true
+              }
+            },
+            "sections": {
+              "增值权益": [
+                "合成权益"
+              ],
+              "素材创意": [
+                "合成素材"
+              ]
+            },
+            "state": [
+              "投放中"
+            ],
+            "formal": false
+          },
+          {
+            "products": [
+              {
+                "pid": "100002",
+                "count": 0,
+                "titles": 0
+              },
+              {
+                "pid": "100003",
+                "count": 0,
+                "titles": 0
+              }
+            ],
+            "values": {
+              "投放日预算": {
+                "type": "text",
+                "value": "100"
+              },
+              "综合营销ROI目标": {
+                "type": "text",
+                "value": "2"
+              },
+              "计划名称": {
+                "type": "text",
+                "value": "合成计划"
+              },
+              "联盟合作达人自动投": {
+                "type": "checkbox",
+                "value": false
+              },
+              "含达人佣金出价": {
+                "type": "checkbox",
+                "value": false
+              },
+              "开启智能防停投": {
+                "type": "checkbox",
+                "value": false
+              },
+              "从今日起长期投放": {
+                "type": "radio",
+                "value": true
+              }
+            },
+            "sections": {
+              "增值权益": [
+                "合成权益"
+              ],
+              "素材创意": [
+                "合成素材"
+              ]
+            },
+            "state": [
+              "投放中"
+            ],
+            "formal": false
+          }
+        ],
+        "editor:openRoster": [
+          true,
+          true
+        ],
+        "editor:read": [
+          {
+            "page": 1,
+            "total": 2,
+            "selected": 1,
+            "records": [
+              {
+                "id": "sample_a",
+                "name": "合成甲",
+                "eligible": true,
+                "mall": true,
+                "selected": true
+              },
+              {
+                "id": "sample_b",
+                "name": "合成乙",
+                "eligible": true,
+                "mall": true,
+                "selected": false
+              }
+            ],
+            "filtered": false,
+            "empty": false,
+            "next": false
+          },
+          {
+            "page": 1,
+            "total": 2,
+            "selected": 1,
+            "records": [
+              {
+                "id": "sample_a",
+                "name": "合成甲",
+                "eligible": true,
+                "mall": true,
+                "selected": true
+              },
+              {
+                "id": "sample_b",
+                "name": "合成乙",
+                "eligible": true,
+                "mall": true,
+                "selected": false
+              }
+            ],
+            "filtered": false,
+            "empty": false,
+            "next": false
+          }
+        ],
+        "editor:closeRoster": [
+          true,
+          true
+        ],
+        "editor:rosterOpen": [
+          false,
+          false,
+          false,
+          false
+        ],
+        "materials:status": [
+          {
+            "material": false,
+            "library": false
+          },
+          {
+            "material": true,
+            "library": false
+          },
+          {
+            "material": true,
+            "library": false
+          },
+          {
+            "material": false,
+            "library": false
+          },
+          {
+            "material": false,
+            "library": false
+          },
+          {
+            "material": true,
+            "library": false
+          },
+          {
+            "material": true,
+            "library": false
+          },
+          {
+            "material": false,
+            "library": false
+          }
+        ],
+        "materials:open": [
+          true,
+          true
+        ],
+        "materials:account": [
+          {
+            "owns": true
+          },
+          {
+            "owns": true
+          }
+        ],
+        "materials:assets": [
+          {
+            "body": [
+              "视频（0）",
+              "图片（0）",
+              "图文（0）",
+              "已添加：0"
+            ],
+            "titles": [
+              "已添加：0/30"
+            ],
+            "links": []
+          },
+          {
+            "body": [
+              "视频（0）",
+              "图片（0）",
+              "图文（0）",
+              "已添加：0"
+            ],
+            "titles": [
+              "已添加：0/30"
+            ],
+            "links": []
+          }
+        ],
+        "materials:closeM": [
+          true,
+          true
+        ]
+      }
+    }
+  },
+  {
+    "name": "author-mismatch",
+    "kind": "verify",
+    "before": {
+      "state": "active",
+      "settings": {
+        "fields": {
+          "投放日预算": {
+            "type": "text",
+            "value": "100"
+          },
+          "综合营销ROI目标": {
+            "type": "text",
+            "value": "2"
+          },
+          "计划名称": {
+            "type": "text",
+            "value": "合成计划"
+          },
+          "联盟合作达人自动投": {
+            "type": "checkbox",
+            "value": false
+          },
+          "含达人佣金出价": {
+            "type": "checkbox",
+            "value": false
+          },
+          "开启智能防停投": {
+            "type": "checkbox",
+            "value": false
+          },
+          "从今日起长期投放": {
+            "type": "radio",
+            "value": true
+          }
+        },
+        "sections": {
+          "增值权益": [
+            "合成权益"
+          ],
+          "素材创意": [
+            "合成素材"
+          ]
+        }
+      },
+      "products": {
+        "100002": {
+          "sample_b": {
+            "videos": [],
+            "images": [],
+            "posts": [],
+            "titles": []
+          }
+        }
+      }
+    },
+    "pages": [
+      []
+    ],
+    "override": {},
+    "rec": {
+      "account": "100001",
+      "product": "100002",
+      "name": "合成计划",
+      "plan": "200001",
+      "authors": [
+        "sample_a"
+      ],
+      "named": true
+    },
+    "plan": "200001",
+    "fixture": {
+      "evidence": {
+        "qianchuan": {
+          "business": true,
+          "accounts": [
+            "100001"
+          ]
+        }
+      },
+      "ops": {
+        "plans:select": [
+          {
+            "selected": true
+          },
+          {
+            "selected": true
+          }
+        ],
+        "unknown:read_restart": [
+          true
+        ],
+        "editor:list": [
+          {
+            "plan": true,
+            "product": false,
+            "row": true
+          },
+          {
+            "plan": true,
+            "product": false,
+            "row": true
+          }
+        ],
+        "editor:rowState": [
+          [
+            "投放中"
+          ]
+        ],
+        "editor:edit": [
+          {
+            "navigate": "https://qianchuan.jinritemai.com/overall-product/edit?aavid=100001&adId=200001",
+            "reply": true
+          }
+        ],
+        "editor:identity": [
+          {
+            "title": "编辑商品乘方",
+            "words": [
+              "编辑商品乘方",
+              "计划ID：200001"
+            ],
+            "buttons": [
+              "保存修改"
+            ],
+            "save_enabled": false,
+            "formal": false
+          },
+          {
+            "title": "编辑商品乘方",
+            "words": [
+              "编辑商品乘方",
+              "计划ID：200001"
+            ],
+            "buttons": [
+              "保存修改"
+            ],
+            "save_enabled": false,
+            "formal": false
+          },
+          {
+            "title": "编辑商品乘方",
+            "words": [
+              "编辑商品乘方",
+              "计划ID：200001"
+            ],
+            "buttons": [
+              "保存修改"
+            ],
+            "save_enabled": false,
+            "formal": false
+          },
+          {
+            "title": "编辑商品乘方",
+            "words": [
+              "编辑商品乘方",
+              "计划ID：200001"
+            ],
+            "buttons": [
+              "保存修改"
+            ],
+            "save_enabled": false,
+            "formal": false
+          },
+          {
+            "title": "编辑商品乘方",
+            "words": [
+              "编辑商品乘方",
+              "计划ID：200001"
+            ],
+            "buttons": [
+              "保存修改"
+            ],
+            "save_enabled": false,
+            "formal": false
+          },
+          {
+            "title": "编辑商品乘方",
+            "words": [
+              "编辑商品乘方",
+              "计划ID：200001"
+            ],
+            "buttons": [
+              "保存修改"
+            ],
+            "save_enabled": false,
+            "formal": false
+          },
+          {
+            "title": "编辑商品乘方",
+            "words": [
+              "编辑商品乘方",
+              "计划ID：200001"
+            ],
+            "buttons": [
+              "保存修改"
+            ],
+            "save_enabled": false,
+            "formal": false
+          },
+          {
+            "title": "编辑商品乘方",
+            "words": [
+              "编辑商品乘方",
+              "计划ID：200001"
+            ],
+            "buttons": [
+              "保存修改"
+            ],
+            "save_enabled": false,
+            "formal": false
+          },
+          {
+            "title": "编辑商品乘方",
+            "words": [
+              "编辑商品乘方",
+              "计划ID：200001"
+            ],
+            "buttons": [
+              "保存修改"
+            ],
+            "save_enabled": false,
+            "formal": false
+          },
+          {
+            "title": "编辑商品乘方",
+            "words": [
+              "编辑商品乘方",
+              "计划ID：200001"
+            ],
+            "buttons": [
+              "保存修改"
+            ],
+            "save_enabled": false,
+            "formal": false
+          },
+          {
+            "title": "编辑商品乘方",
+            "words": [
+              "编辑商品乘方",
+              "计划ID：200001"
+            ],
+            "buttons": [
+              "保存修改"
+            ],
+            "save_enabled": false,
+            "formal": false
+          },
+          {
+            "title": "编辑商品乘方",
+            "words": [
+              "编辑商品乘方",
+              "计划ID：200001"
+            ],
+            "buttons": [
+              "保存修改"
+            ],
+            "save_enabled": false,
+            "formal": false
+          },
+          {
+            "title": "编辑商品乘方",
+            "words": [
+              "编辑商品乘方",
+              "计划ID：200001"
+            ],
+            "buttons": [
+              "保存修改"
+            ],
+            "save_enabled": false,
+            "formal": false
+          },
+          {
+            "title": "编辑商品乘方",
+            "words": [
+              "编辑商品乘方",
+              "计划ID：200001"
+            ],
+            "buttons": [
+              "保存修改"
+            ],
+            "save_enabled": false,
+            "formal": false
+          },
+          {
+            "title": "编辑商品乘方",
+            "words": [
+              "编辑商品乘方",
+              "计划ID：200001"
+            ],
+            "buttons": [
+              "保存修改"
+            ],
+            "save_enabled": false,
+            "formal": false
+          },
+          {
+            "title": "编辑商品乘方",
+            "words": [
+              "编辑商品乘方",
+              "计划ID：200001"
+            ],
+            "buttons": [
+              "保存修改"
+            ],
+            "save_enabled": false,
+            "formal": false
+          },
+          {
+            "title": "编辑商品乘方",
+            "words": [
+              "编辑商品乘方",
+              "计划ID：200001"
+            ],
+            "buttons": [
+              "保存修改"
+            ],
+            "save_enabled": false,
+            "formal": false
+          },
+          {
+            "title": "编辑商品乘方",
+            "words": [
+              "编辑商品乘方",
+              "计划ID：200001"
+            ],
+            "buttons": [
+              "保存修改"
+            ],
+            "save_enabled": false,
+            "formal": false
+          }
+        ],
+        "editor:base": [
+          {
+            "products": [
+              {
+                "pid": "100002",
+                "count": 0,
+                "titles": 0
+              }
+            ],
+            "values": {
+              "投放日预算": {
+                "type": "text",
+                "value": "100"
+              },
+              "综合营销ROI目标": {
+                "type": "text",
+                "value": "2"
+              },
+              "计划名称": {
+                "type": "text",
+                "value": "合成计划"
+              },
+              "联盟合作达人自动投": {
+                "type": "checkbox",
+                "value": false
+              },
+              "含达人佣金出价": {
+                "type": "checkbox",
+                "value": false
+              },
+              "开启智能防停投": {
+                "type": "checkbox",
+                "value": false
+              },
+              "从今日起长期投放": {
+                "type": "radio",
+                "value": true
+              }
+            },
+            "sections": {
+              "增值权益": [
+                "合成权益"
+              ],
+              "素材创意": [
+                "合成素材"
+              ]
+            },
+            "state": [
+              "投放中"
+            ],
+            "formal": false
+          },
+          {
+            "products": [
+              {
+                "pid": "100002",
+                "count": 0,
+                "titles": 0
+              }
+            ],
+            "values": {
+              "投放日预算": {
+                "type": "text",
+                "value": "100"
+              },
+              "综合营销ROI目标": {
+                "type": "text",
+                "value": "2"
+              },
+              "计划名称": {
+                "type": "text",
+                "value": "合成计划"
+              },
+              "联盟合作达人自动投": {
+                "type": "checkbox",
+                "value": false
+              },
+              "含达人佣金出价": {
+                "type": "checkbox",
+                "value": false
+              },
+              "开启智能防停投": {
+                "type": "checkbox",
+                "value": false
+              },
+              "从今日起长期投放": {
+                "type": "radio",
+                "value": true
+              }
+            },
+            "sections": {
+              "增值权益": [
+                "合成权益"
+              ],
+              "素材创意": [
+                "合成素材"
+              ]
+            },
+            "state": [
+              "投放中"
+            ],
+            "formal": false
+          },
+          {
+            "products": [
+              {
+                "pid": "100002",
+                "count": 0,
+                "titles": 0
+              }
+            ],
+            "values": {
+              "投放日预算": {
+                "type": "text",
+                "value": "100"
+              },
+              "综合营销ROI目标": {
+                "type": "text",
+                "value": "2"
+              },
+              "计划名称": {
+                "type": "text",
+                "value": "合成计划"
+              },
+              "联盟合作达人自动投": {
+                "type": "checkbox",
+                "value": false
+              },
+              "含达人佣金出价": {
+                "type": "checkbox",
+                "value": false
+              },
+              "开启智能防停投": {
+                "type": "checkbox",
+                "value": false
+              },
+              "从今日起长期投放": {
+                "type": "radio",
+                "value": true
+              }
+            },
+            "sections": {
+              "增值权益": [
+                "合成权益"
+              ],
+              "素材创意": [
+                "合成素材"
+              ]
+            },
+            "state": [
+              "投放中"
+            ],
+            "formal": false
+          },
+          {
+            "products": [
+              {
+                "pid": "100002",
+                "count": 0,
+                "titles": 0
+              }
+            ],
+            "values": {
+              "投放日预算": {
+                "type": "text",
+                "value": "100"
+              },
+              "综合营销ROI目标": {
+                "type": "text",
+                "value": "2"
+              },
+              "计划名称": {
+                "type": "text",
+                "value": "合成计划"
+              },
+              "联盟合作达人自动投": {
+                "type": "checkbox",
+                "value": false
+              },
+              "含达人佣金出价": {
+                "type": "checkbox",
+                "value": false
+              },
+              "开启智能防停投": {
+                "type": "checkbox",
+                "value": false
+              },
+              "从今日起长期投放": {
+                "type": "radio",
+                "value": true
+              }
+            },
+            "sections": {
+              "增值权益": [
+                "合成权益"
+              ],
+              "素材创意": [
+                "合成素材"
+              ]
+            },
+            "state": [
+              "投放中"
+            ],
+            "formal": false
+          }
+        ],
+        "editor:openRoster": [
+          true
+        ],
+        "editor:read": [
+          {
+            "page": 1,
+            "total": 2,
+            "selected": 1,
+            "records": [
+              {
+                "id": "sample_a",
+                "name": "合成甲",
+                "eligible": true,
+                "mall": true,
+                "selected": false
+              },
+              {
+                "id": "sample_b",
+                "name": "合成乙",
+                "eligible": true,
+                "mall": true,
+                "selected": true
+              }
+            ],
+            "filtered": false,
+            "empty": false,
+            "next": false
+          }
+        ],
+        "editor:closeRoster": [
+          true
+        ],
+        "editor:rosterOpen": [
+          false,
+          false
+        ],
+        "materials:status": [
+          {
+            "material": false,
+            "library": false
+          },
+          {
+            "material": true,
+            "library": false
+          },
+          {
+            "material": true,
+            "library": false
+          },
+          {
+            "material": false,
+            "library": false
+          }
+        ],
+        "materials:open": [
+          true
+        ],
+        "materials:account": [
+          {
+            "owns": true
+          }
+        ],
+        "materials:assets": [
+          {
+            "body": [
+              "视频（0）",
+              "图片（0）",
+              "图文（0）",
+              "已添加：0"
+            ],
+            "titles": [
+              "已添加：0/30"
+            ],
+            "links": []
+          }
+        ],
+        "materials:closeM": [
+          true
+        ]
+      }
+    }
+  },
+  {
+    "name": "nonempty-videos",
+    "kind": "verify",
+    "before": {
+      "state": "active",
+      "settings": {
+        "fields": {
+          "投放日预算": {
+            "type": "text",
+            "value": "100"
+          },
+          "综合营销ROI目标": {
+            "type": "text",
+            "value": "2"
+          },
+          "计划名称": {
+            "type": "text",
+            "value": "合成计划"
+          },
+          "联盟合作达人自动投": {
+            "type": "checkbox",
+            "value": false
+          },
+          "含达人佣金出价": {
+            "type": "checkbox",
+            "value": false
+          },
+          "开启智能防停投": {
+            "type": "checkbox",
+            "value": false
+          },
+          "从今日起长期投放": {
+            "type": "radio",
+            "value": true
+          }
+        },
+        "sections": {
+          "增值权益": [
+            "合成权益"
+          ],
+          "素材创意": [
+            "合成素材"
+          ]
+        }
+      },
+      "products": {
+        "100002": {
+          "sample_a": {
+            "videos": [
+              "300001"
+            ],
+            "images": [],
+            "posts": [],
+            "titles": []
+          }
+        }
+      }
+    },
+    "pages": [
+      []
+    ],
+    "override": {},
+    "rec": {
+      "account": "100001",
+      "product": "100002",
+      "name": "合成计划",
+      "plan": "200001",
+      "authors": [
+        "sample_a"
+      ],
+      "named": true
+    },
+    "plan": "200001",
+    "fixture": {
+      "evidence": {
+        "qianchuan": {
+          "business": true,
+          "accounts": [
+            "100001"
+          ]
+        }
+      },
+      "ops": {
+        "plans:select": [
+          {
+            "selected": true
+          },
+          {
+            "selected": true
+          }
+        ],
+        "unknown:read_restart": [
+          true
+        ],
+        "editor:list": [
+          {
+            "plan": true,
+            "product": false,
+            "row": true
+          },
+          {
+            "plan": true,
+            "product": false,
+            "row": true
+          }
+        ],
+        "editor:rowState": [
+          [
+            "投放中"
+          ]
+        ],
+        "editor:edit": [
+          {
+            "navigate": "https://qianchuan.jinritemai.com/overall-product/edit?aavid=100001&adId=200001",
+            "reply": true
+          }
+        ],
+        "editor:identity": [
+          {
+            "title": "编辑商品乘方",
+            "words": [
+              "编辑商品乘方",
+              "计划ID：200001"
+            ],
+            "buttons": [
+              "保存修改"
+            ],
+            "save_enabled": false,
+            "formal": false
+          },
+          {
+            "title": "编辑商品乘方",
+            "words": [
+              "编辑商品乘方",
+              "计划ID：200001"
+            ],
+            "buttons": [
+              "保存修改"
+            ],
+            "save_enabled": false,
+            "formal": false
+          },
+          {
+            "title": "编辑商品乘方",
+            "words": [
+              "编辑商品乘方",
+              "计划ID：200001"
+            ],
+            "buttons": [
+              "保存修改"
+            ],
+            "save_enabled": false,
+            "formal": false
+          },
+          {
+            "title": "编辑商品乘方",
+            "words": [
+              "编辑商品乘方",
+              "计划ID：200001"
+            ],
+            "buttons": [
+              "保存修改"
+            ],
+            "save_enabled": false,
+            "formal": false
+          },
+          {
+            "title": "编辑商品乘方",
+            "words": [
+              "编辑商品乘方",
+              "计划ID：200001"
+            ],
+            "buttons": [
+              "保存修改"
+            ],
+            "save_enabled": false,
+            "formal": false
+          },
+          {
+            "title": "编辑商品乘方",
+            "words": [
+              "编辑商品乘方",
+              "计划ID：200001"
+            ],
+            "buttons": [
+              "保存修改"
+            ],
+            "save_enabled": false,
+            "formal": false
+          },
+          {
+            "title": "编辑商品乘方",
+            "words": [
+              "编辑商品乘方",
+              "计划ID：200001"
+            ],
+            "buttons": [
+              "保存修改"
+            ],
+            "save_enabled": false,
+            "formal": false
+          },
+          {
+            "title": "编辑商品乘方",
+            "words": [
+              "编辑商品乘方",
+              "计划ID：200001"
+            ],
+            "buttons": [
+              "保存修改"
+            ],
+            "save_enabled": false,
+            "formal": false
+          },
+          {
+            "title": "编辑商品乘方",
+            "words": [
+              "编辑商品乘方",
+              "计划ID：200001"
+            ],
+            "buttons": [
+              "保存修改"
+            ],
+            "save_enabled": false,
+            "formal": false
+          },
+          {
+            "title": "编辑商品乘方",
+            "words": [
+              "编辑商品乘方",
+              "计划ID：200001"
+            ],
+            "buttons": [
+              "保存修改"
+            ],
+            "save_enabled": false,
+            "formal": false
+          },
+          {
+            "title": "编辑商品乘方",
+            "words": [
+              "编辑商品乘方",
+              "计划ID：200001"
+            ],
+            "buttons": [
+              "保存修改"
+            ],
+            "save_enabled": false,
+            "formal": false
+          },
+          {
+            "title": "编辑商品乘方",
+            "words": [
+              "编辑商品乘方",
+              "计划ID：200001"
+            ],
+            "buttons": [
+              "保存修改"
+            ],
+            "save_enabled": false,
+            "formal": false
+          },
+          {
+            "title": "编辑商品乘方",
+            "words": [
+              "编辑商品乘方",
+              "计划ID：200001"
+            ],
+            "buttons": [
+              "保存修改"
+            ],
+            "save_enabled": false,
+            "formal": false
+          },
+          {
+            "title": "编辑商品乘方",
+            "words": [
+              "编辑商品乘方",
+              "计划ID：200001"
+            ],
+            "buttons": [
+              "保存修改"
+            ],
+            "save_enabled": false,
+            "formal": false
+          },
+          {
+            "title": "编辑商品乘方",
+            "words": [
+              "编辑商品乘方",
+              "计划ID：200001"
+            ],
+            "buttons": [
+              "保存修改"
+            ],
+            "save_enabled": false,
+            "formal": false
+          },
+          {
+            "title": "编辑商品乘方",
+            "words": [
+              "编辑商品乘方",
+              "计划ID：200001"
+            ],
+            "buttons": [
+              "保存修改"
+            ],
+            "save_enabled": false,
+            "formal": false
+          },
+          {
+            "title": "编辑商品乘方",
+            "words": [
+              "编辑商品乘方",
+              "计划ID：200001"
+            ],
+            "buttons": [
+              "保存修改"
+            ],
+            "save_enabled": false,
+            "formal": false
+          },
+          {
+            "title": "编辑商品乘方",
+            "words": [
+              "编辑商品乘方",
+              "计划ID：200001"
+            ],
+            "buttons": [
+              "保存修改"
+            ],
+            "save_enabled": false,
+            "formal": false
+          }
+        ],
+        "editor:base": [
+          {
+            "products": [
+              {
+                "pid": "100002",
+                "count": 1,
+                "titles": 0
+              }
+            ],
+            "values": {
+              "投放日预算": {
+                "type": "text",
+                "value": "100"
+              },
+              "综合营销ROI目标": {
+                "type": "text",
+                "value": "2"
+              },
+              "计划名称": {
+                "type": "text",
+                "value": "合成计划"
+              },
+              "联盟合作达人自动投": {
+                "type": "checkbox",
+                "value": false
+              },
+              "含达人佣金出价": {
+                "type": "checkbox",
+                "value": false
+              },
+              "开启智能防停投": {
+                "type": "checkbox",
+                "value": false
+              },
+              "从今日起长期投放": {
+                "type": "radio",
+                "value": true
+              }
+            },
+            "sections": {
+              "增值权益": [
+                "合成权益"
+              ],
+              "素材创意": [
+                "合成素材"
+              ]
+            },
+            "state": [
+              "投放中"
+            ],
+            "formal": false
+          },
+          {
+            "products": [
+              {
+                "pid": "100002",
+                "count": 1,
+                "titles": 0
+              }
+            ],
+            "values": {
+              "投放日预算": {
+                "type": "text",
+                "value": "100"
+              },
+              "综合营销ROI目标": {
+                "type": "text",
+                "value": "2"
+              },
+              "计划名称": {
+                "type": "text",
+                "value": "合成计划"
+              },
+              "联盟合作达人自动投": {
+                "type": "checkbox",
+                "value": false
+              },
+              "含达人佣金出价": {
+                "type": "checkbox",
+                "value": false
+              },
+              "开启智能防停投": {
+                "type": "checkbox",
+                "value": false
+              },
+              "从今日起长期投放": {
+                "type": "radio",
+                "value": true
+              }
+            },
+            "sections": {
+              "增值权益": [
+                "合成权益"
+              ],
+              "素材创意": [
+                "合成素材"
+              ]
+            },
+            "state": [
+              "投放中"
+            ],
+            "formal": false
+          },
+          {
+            "products": [
+              {
+                "pid": "100002",
+                "count": 1,
+                "titles": 0
+              }
+            ],
+            "values": {
+              "投放日预算": {
+                "type": "text",
+                "value": "100"
+              },
+              "综合营销ROI目标": {
+                "type": "text",
+                "value": "2"
+              },
+              "计划名称": {
+                "type": "text",
+                "value": "合成计划"
+              },
+              "联盟合作达人自动投": {
+                "type": "checkbox",
+                "value": false
+              },
+              "含达人佣金出价": {
+                "type": "checkbox",
+                "value": false
+              },
+              "开启智能防停投": {
+                "type": "checkbox",
+                "value": false
+              },
+              "从今日起长期投放": {
+                "type": "radio",
+                "value": true
+              }
+            },
+            "sections": {
+              "增值权益": [
+                "合成权益"
+              ],
+              "素材创意": [
+                "合成素材"
+              ]
+            },
+            "state": [
+              "投放中"
+            ],
+            "formal": false
+          },
+          {
+            "products": [
+              {
+                "pid": "100002",
+                "count": 1,
+                "titles": 0
+              }
+            ],
+            "values": {
+              "投放日预算": {
+                "type": "text",
+                "value": "100"
+              },
+              "综合营销ROI目标": {
+                "type": "text",
+                "value": "2"
+              },
+              "计划名称": {
+                "type": "text",
+                "value": "合成计划"
+              },
+              "联盟合作达人自动投": {
+                "type": "checkbox",
+                "value": false
+              },
+              "含达人佣金出价": {
+                "type": "checkbox",
+                "value": false
+              },
+              "开启智能防停投": {
+                "type": "checkbox",
+                "value": false
+              },
+              "从今日起长期投放": {
+                "type": "radio",
+                "value": true
+              }
+            },
+            "sections": {
+              "增值权益": [
+                "合成权益"
+              ],
+              "素材创意": [
+                "合成素材"
+              ]
+            },
+            "state": [
+              "投放中"
+            ],
+            "formal": false
+          }
+        ],
+        "editor:openRoster": [
+          true
+        ],
+        "editor:read": [
+          {
+            "page": 1,
+            "total": 2,
+            "selected": 1,
+            "records": [
+              {
+                "id": "sample_a",
+                "name": "合成甲",
+                "eligible": true,
+                "mall": true,
+                "selected": true
+              },
+              {
+                "id": "sample_b",
+                "name": "合成乙",
+                "eligible": true,
+                "mall": true,
+                "selected": false
+              }
+            ],
+            "filtered": false,
+            "empty": false,
+            "next": false
+          }
+        ],
+        "editor:closeRoster": [
+          true
+        ],
+        "editor:rosterOpen": [
+          false,
+          false
+        ],
+        "materials:status": [
+          {
+            "material": false,
+            "library": false
+          },
+          {
+            "material": true,
+            "library": false
+          },
+          {
+            "material": true,
+            "library": false
+          },
+          {
+            "material": false,
+            "library": false
+          }
+        ],
+        "materials:open": [
+          true
+        ],
+        "materials:account": [
+          {
+            "owns": true
+          }
+        ],
+        "materials:assets": [
+          {
+            "body": [
+              "视频（1）",
+              "视频 ID：300001",
+              "图片（0）",
+              "图文（0）",
+              "已添加：1"
+            ],
+            "titles": [
+              "已添加：0/30"
+            ],
+            "links": []
+          }
+        ],
+        "materials:closeM": [
+          true
+        ]
+      }
+    }
+  },
+  {
+    "name": "material-open-error",
+    "kind": "verify",
+    "before": {
+      "state": "active",
+      "settings": {
+        "fields": {
+          "投放日预算": {
+            "type": "text",
+            "value": "100"
+          },
+          "综合营销ROI目标": {
+            "type": "text",
+            "value": "2"
+          },
+          "计划名称": {
+            "type": "text",
+            "value": "合成计划"
+          },
+          "联盟合作达人自动投": {
+            "type": "checkbox",
+            "value": false
+          },
+          "含达人佣金出价": {
+            "type": "checkbox",
+            "value": false
+          },
+          "开启智能防停投": {
+            "type": "checkbox",
+            "value": false
+          },
+          "从今日起长期投放": {
+            "type": "radio",
+            "value": true
+          }
+        },
+        "sections": {
+          "增值权益": [
+            "合成权益"
+          ],
+          "素材创意": [
+            "合成素材"
+          ]
+        }
+      },
+      "products": {
+        "100002": {
+          "sample_a": {
+            "videos": [],
+            "images": [],
+            "posts": [],
+            "titles": []
+          }
+        }
+      }
+    },
+    "pages": [
+      []
+    ],
+    "override": {
+      "materials:open": [
+        false
+      ]
+    },
+    "rec": {
+      "account": "100001",
+      "product": "100002",
+      "name": "合成计划",
+      "plan": "200001",
+      "authors": [
+        "sample_a"
+      ],
+      "named": true
+    },
+    "plan": "200001",
+    "fixture": {
+      "evidence": {
+        "qianchuan": {
+          "business": true,
+          "accounts": [
+            "100001"
+          ]
+        }
+      },
+      "ops": {
+        "plans:select": [
+          {
+            "selected": true
+          },
+          {
+            "selected": true
+          }
+        ],
+        "unknown:read_restart": [
+          true
+        ],
+        "editor:list": [
+          {
+            "plan": true,
+            "product": false,
+            "row": true
+          },
+          {
+            "plan": true,
+            "product": false,
+            "row": true
+          }
+        ],
+        "editor:rowState": [
+          [
+            "投放中"
+          ]
+        ],
+        "editor:edit": [
+          {
+            "navigate": "https://qianchuan.jinritemai.com/overall-product/edit?aavid=100001&adId=200001",
+            "reply": true
+          }
+        ],
+        "editor:identity": [
+          {
+            "title": "编辑商品乘方",
+            "words": [
+              "编辑商品乘方",
+              "计划ID：200001"
+            ],
+            "buttons": [
+              "保存修改"
+            ],
+            "save_enabled": false,
+            "formal": false
+          },
+          {
+            "title": "编辑商品乘方",
+            "words": [
+              "编辑商品乘方",
+              "计划ID：200001"
+            ],
+            "buttons": [
+              "保存修改"
+            ],
+            "save_enabled": false,
+            "formal": false
+          },
+          {
+            "title": "编辑商品乘方",
+            "words": [
+              "编辑商品乘方",
+              "计划ID：200001"
+            ],
+            "buttons": [
+              "保存修改"
+            ],
+            "save_enabled": false,
+            "formal": false
+          },
+          {
+            "title": "编辑商品乘方",
+            "words": [
+              "编辑商品乘方",
+              "计划ID：200001"
+            ],
+            "buttons": [
+              "保存修改"
+            ],
+            "save_enabled": false,
+            "formal": false
+          },
+          {
+            "title": "编辑商品乘方",
+            "words": [
+              "编辑商品乘方",
+              "计划ID：200001"
+            ],
+            "buttons": [
+              "保存修改"
+            ],
+            "save_enabled": false,
+            "formal": false
+          },
+          {
+            "title": "编辑商品乘方",
+            "words": [
+              "编辑商品乘方",
+              "计划ID：200001"
+            ],
+            "buttons": [
+              "保存修改"
+            ],
+            "save_enabled": false,
+            "formal": false
+          },
+          {
+            "title": "编辑商品乘方",
+            "words": [
+              "编辑商品乘方",
+              "计划ID：200001"
+            ],
+            "buttons": [
+              "保存修改"
+            ],
+            "save_enabled": false,
+            "formal": false
+          },
+          {
+            "title": "编辑商品乘方",
+            "words": [
+              "编辑商品乘方",
+              "计划ID：200001"
+            ],
+            "buttons": [
+              "保存修改"
+            ],
+            "save_enabled": false,
+            "formal": false
+          },
+          {
+            "title": "编辑商品乘方",
+            "words": [
+              "编辑商品乘方",
+              "计划ID：200001"
+            ],
+            "buttons": [
+              "保存修改"
+            ],
+            "save_enabled": false,
+            "formal": false
+          },
+          {
+            "title": "编辑商品乘方",
+            "words": [
+              "编辑商品乘方",
+              "计划ID：200001"
+            ],
+            "buttons": [
+              "保存修改"
+            ],
+            "save_enabled": false,
+            "formal": false
+          }
+        ],
+        "editor:base": [
+          {
+            "products": [
+              {
+                "pid": "100002",
+                "count": 0,
+                "titles": 0
+              }
+            ],
+            "values": {
+              "投放日预算": {
+                "type": "text",
+                "value": "100"
+              },
+              "综合营销ROI目标": {
+                "type": "text",
+                "value": "2"
+              },
+              "计划名称": {
+                "type": "text",
+                "value": "合成计划"
+              },
+              "联盟合作达人自动投": {
+                "type": "checkbox",
+                "value": false
+              },
+              "含达人佣金出价": {
+                "type": "checkbox",
+                "value": false
+              },
+              "开启智能防停投": {
+                "type": "checkbox",
+                "value": false
+              },
+              "从今日起长期投放": {
+                "type": "radio",
+                "value": true
+              }
+            },
+            "sections": {
+              "增值权益": [
+                "合成权益"
+              ],
+              "素材创意": [
+                "合成素材"
+              ]
+            },
+            "state": [
+              "投放中"
+            ],
+            "formal": false
+          },
+          {
+            "products": [
+              {
+                "pid": "100002",
+                "count": 0,
+                "titles": 0
+              }
+            ],
+            "values": {
+              "投放日预算": {
+                "type": "text",
+                "value": "100"
+              },
+              "综合营销ROI目标": {
+                "type": "text",
+                "value": "2"
+              },
+              "计划名称": {
+                "type": "text",
+                "value": "合成计划"
+              },
+              "联盟合作达人自动投": {
+                "type": "checkbox",
+                "value": false
+              },
+              "含达人佣金出价": {
+                "type": "checkbox",
+                "value": false
+              },
+              "开启智能防停投": {
+                "type": "checkbox",
+                "value": false
+              },
+              "从今日起长期投放": {
+                "type": "radio",
+                "value": true
+              }
+            },
+            "sections": {
+              "增值权益": [
+                "合成权益"
+              ],
+              "素材创意": [
+                "合成素材"
+              ]
+            },
+            "state": [
+              "投放中"
+            ],
+            "formal": false
+          }
+        ],
+        "editor:openRoster": [
+          true
+        ],
+        "editor:read": [
+          {
+            "page": 1,
+            "total": 2,
+            "selected": 1,
+            "records": [
+              {
+                "id": "sample_a",
+                "name": "合成甲",
+                "eligible": true,
+                "mall": true,
+                "selected": true
+              },
+              {
+                "id": "sample_b",
+                "name": "合成乙",
+                "eligible": true,
+                "mall": true,
+                "selected": false
+              }
+            ],
+            "filtered": false,
+            "empty": false,
+            "next": false
+          }
+        ],
+        "editor:closeRoster": [
+          true
+        ],
+        "editor:rosterOpen": [
+          false,
+          false
+        ],
+        "materials:status": [
+          {
+            "material": false,
+            "library": false
+          }
+        ],
+        "materials:open": [
+          false
+        ]
+      }
+    }
+  },
+  {
+    "name": "guard-identity",
+    "kind": "verify",
+    "before": {
+      "state": "active",
+      "settings": {
+        "fields": {
+          "投放日预算": {
+            "type": "text",
+            "value": "100"
+          },
+          "综合营销ROI目标": {
+            "type": "text",
+            "value": "2"
+          },
+          "计划名称": {
+            "type": "text",
+            "value": "合成计划"
+          },
+          "联盟合作达人自动投": {
+            "type": "checkbox",
+            "value": false
+          },
+          "含达人佣金出价": {
+            "type": "checkbox",
+            "value": false
+          },
+          "开启智能防停投": {
+            "type": "checkbox",
+            "value": false
+          },
+          "从今日起长期投放": {
+            "type": "radio",
+            "value": true
+          }
+        },
+        "sections": {
+          "增值权益": [
+            "合成权益"
+          ],
+          "素材创意": [
+            "合成素材"
+          ]
+        }
+      },
+      "products": {
+        "100002": {
+          "sample_a": {
+            "videos": [],
+            "images": [],
+            "posts": [],
+            "titles": []
+          }
+        }
+      }
+    },
+    "pages": [
+      []
+    ],
+    "override": {
+      "editor:identity": [
+        {
+          "title": "编辑商品乘方",
+          "words": [
+            "编辑商品乘方",
+            "计划ID：200001"
+          ],
+          "buttons": [
+            "保存修改"
+          ],
+          "save_enabled": false,
+          "formal": false
+        },
+        null
+      ]
+    },
+    "rec": {
+      "account": "100001",
+      "product": "100002",
+      "name": "合成计划",
+      "plan": "200001",
+      "authors": [
+        "sample_a"
+      ],
+      "named": true
+    },
+    "plan": "200001",
+    "fixture": {
+      "evidence": {
+        "qianchuan": {
+          "business": true,
+          "accounts": [
+            "100001"
+          ]
+        }
+      },
+      "ops": {
+        "plans:select": [
+          {
+            "selected": true
+          },
+          {
+            "selected": true
+          }
+        ],
+        "unknown:read_restart": [
+          true
+        ],
+        "editor:list": [
+          {
+            "plan": true,
+            "product": false,
+            "row": true
+          },
+          {
+            "plan": true,
+            "product": false,
+            "row": true
+          }
+        ],
+        "editor:rowState": [
+          [
+            "投放中"
+          ]
+        ],
+        "editor:edit": [
+          {
+            "navigate": "https://qianchuan.jinritemai.com/overall-product/edit?aavid=100001&adId=200001",
+            "reply": true
+          }
+        ],
+        "editor:identity": [
+          {
+            "title": "编辑商品乘方",
+            "words": [
+              "编辑商品乘方",
+              "计划ID：200001"
+            ],
+            "buttons": [
+              "保存修改"
+            ],
+            "save_enabled": false,
+            "formal": false
+          },
+          null
+        ]
+      }
+    }
+  },
+  {
+    "name": "guard-title",
+    "kind": "verify",
+    "before": {
+      "state": "active",
+      "settings": {
+        "fields": {
+          "投放日预算": {
+            "type": "text",
+            "value": "100"
+          },
+          "综合营销ROI目标": {
+            "type": "text",
+            "value": "2"
+          },
+          "计划名称": {
+            "type": "text",
+            "value": "合成计划"
+          },
+          "联盟合作达人自动投": {
+            "type": "checkbox",
+            "value": false
+          },
+          "含达人佣金出价": {
+            "type": "checkbox",
+            "value": false
+          },
+          "开启智能防停投": {
+            "type": "checkbox",
+            "value": false
+          },
+          "从今日起长期投放": {
+            "type": "radio",
+            "value": true
+          }
+        },
+        "sections": {
+          "增值权益": [
+            "合成权益"
+          ],
+          "素材创意": [
+            "合成素材"
+          ]
+        }
+      },
+      "products": {
+        "100002": {
+          "sample_a": {
+            "videos": [],
+            "images": [],
+            "posts": [],
+            "titles": []
+          }
+        }
+      }
+    },
+    "pages": [
+      []
+    ],
+    "override": {
+      "editor:identity": [
+        {
+          "title": "编辑商品乘方",
+          "words": [
+            "编辑商品乘方",
+            "计划ID：200001"
+          ],
+          "buttons": [
+            "保存修改"
+          ],
+          "save_enabled": false,
+          "formal": false
+        },
+        {
+          "title": "其他页",
+          "words": [],
+          "buttons": [
+            "保存修改"
+          ],
+          "save_enabled": false,
+          "formal": false
+        }
+      ]
+    },
+    "rec": {
+      "account": "100001",
+      "product": "100002",
+      "name": "合成计划",
+      "plan": "200001",
+      "authors": [
+        "sample_a"
+      ],
+      "named": true
+    },
+    "plan": "200001",
+    "fixture": {
+      "evidence": {
+        "qianchuan": {
+          "business": true,
+          "accounts": [
+            "100001"
+          ]
+        }
+      },
+      "ops": {
+        "plans:select": [
+          {
+            "selected": true
+          },
+          {
+            "selected": true
+          }
+        ],
+        "unknown:read_restart": [
+          true
+        ],
+        "editor:list": [
+          {
+            "plan": true,
+            "product": false,
+            "row": true
+          },
+          {
+            "plan": true,
+            "product": false,
+            "row": true
+          }
+        ],
+        "editor:rowState": [
+          [
+            "投放中"
+          ]
+        ],
+        "editor:edit": [
+          {
+            "navigate": "https://qianchuan.jinritemai.com/overall-product/edit?aavid=100001&adId=200001",
+            "reply": true
+          }
+        ],
+        "editor:identity": [
+          {
+            "title": "编辑商品乘方",
+            "words": [
+              "编辑商品乘方",
+              "计划ID：200001"
+            ],
+            "buttons": [
+              "保存修改"
+            ],
+            "save_enabled": false,
+            "formal": false
+          },
+          {
+            "title": "其他页",
+            "words": [],
+            "buttons": [
+              "保存修改"
+            ],
+            "save_enabled": false,
+            "formal": false
+          }
+        ]
+      }
+    }
+  },
+  {
+    "name": "guard-save-control",
+    "kind": "verify",
+    "before": {
+      "state": "active",
+      "settings": {
+        "fields": {
+          "投放日预算": {
+            "type": "text",
+            "value": "100"
+          },
+          "综合营销ROI目标": {
+            "type": "text",
+            "value": "2"
+          },
+          "计划名称": {
+            "type": "text",
+            "value": "合成计划"
+          },
+          "联盟合作达人自动投": {
+            "type": "checkbox",
+            "value": false
+          },
+          "含达人佣金出价": {
+            "type": "checkbox",
+            "value": false
+          },
+          "开启智能防停投": {
+            "type": "checkbox",
+            "value": false
+          },
+          "从今日起长期投放": {
+            "type": "radio",
+            "value": true
+          }
+        },
+        "sections": {
+          "增值权益": [
+            "合成权益"
+          ],
+          "素材创意": [
+            "合成素材"
+          ]
+        }
+      },
+      "products": {
+        "100002": {
+          "sample_a": {
+            "videos": [],
+            "images": [],
+            "posts": [],
+            "titles": []
+          }
+        }
+      }
+    },
+    "pages": [
+      []
+    ],
+    "override": {
+      "editor:identity": [
+        {
+          "title": "编辑商品乘方",
+          "words": [
+            "编辑商品乘方",
+            "计划ID：200001"
+          ],
+          "buttons": [
+            "保存修改"
+          ],
+          "save_enabled": false,
+          "formal": false
+        },
+        {
+          "title": "编辑商品乘方",
+          "words": [
+            "编辑商品乘方",
+            "计划ID：200001"
+          ],
+          "buttons": [],
+          "save_enabled": false,
+          "formal": false
+        }
+      ]
+    },
+    "rec": {
+      "account": "100001",
+      "product": "100002",
+      "name": "合成计划",
+      "plan": "200001",
+      "authors": [
+        "sample_a"
+      ],
+      "named": true
+    },
+    "plan": "200001",
+    "fixture": {
+      "evidence": {
+        "qianchuan": {
+          "business": true,
+          "accounts": [
+            "100001"
+          ]
+        }
+      },
+      "ops": {
+        "plans:select": [
+          {
+            "selected": true
+          },
+          {
+            "selected": true
+          }
+        ],
+        "unknown:read_restart": [
+          true
+        ],
+        "editor:list": [
+          {
+            "plan": true,
+            "product": false,
+            "row": true
+          },
+          {
+            "plan": true,
+            "product": false,
+            "row": true
+          }
+        ],
+        "editor:rowState": [
+          [
+            "投放中"
+          ]
+        ],
+        "editor:edit": [
+          {
+            "navigate": "https://qianchuan.jinritemai.com/overall-product/edit?aavid=100001&adId=200001",
+            "reply": true
+          }
+        ],
+        "editor:identity": [
+          {
+            "title": "编辑商品乘方",
+            "words": [
+              "编辑商品乘方",
+              "计划ID：200001"
+            ],
+            "buttons": [
+              "保存修改"
+            ],
+            "save_enabled": false,
+            "formal": false
+          },
+          {
+            "title": "编辑商品乘方",
+            "words": [
+              "编辑商品乘方",
+              "计划ID：200001"
+            ],
+            "buttons": [],
+            "save_enabled": false,
+            "formal": false
+          }
+        ]
+      }
+    }
+  },
+  {
+    "name": "guard-url",
+    "kind": "verify",
+    "before": {
+      "state": "active",
+      "settings": {
+        "fields": {
+          "投放日预算": {
+            "type": "text",
+            "value": "100"
+          },
+          "综合营销ROI目标": {
+            "type": "text",
+            "value": "2"
+          },
+          "计划名称": {
+            "type": "text",
+            "value": "合成计划"
+          },
+          "联盟合作达人自动投": {
+            "type": "checkbox",
+            "value": false
+          },
+          "含达人佣金出价": {
+            "type": "checkbox",
+            "value": false
+          },
+          "开启智能防停投": {
+            "type": "checkbox",
+            "value": false
+          },
+          "从今日起长期投放": {
+            "type": "radio",
+            "value": true
+          }
+        },
+        "sections": {
+          "增值权益": [
+            "合成权益"
+          ],
+          "素材创意": [
+            "合成素材"
+          ]
+        }
+      },
+      "products": {
+        "100002": {
+          "sample_a": {
+            "videos": [],
+            "images": [],
+            "posts": [],
+            "titles": []
+          }
+        }
+      }
+    },
+    "pages": [
+      []
+    ],
+    "override": {
+      "editor:identity": [
+        {
+          "title": "编辑商品乘方",
+          "words": [
+            "编辑商品乘方",
+            "计划ID：200001"
+          ],
+          "buttons": [
+            "保存修改"
+          ],
+          "save_enabled": false,
+          "formal": false
+        },
+        {
+          "navigate": "https://qianchuan.jinritemai.com/overall-product/edit?aavid=100003&adId=200001",
+          "reply": {
+            "title": "编辑商品乘方",
+            "words": [
+              "编辑商品乘方",
+              "计划ID：200001"
+            ],
+            "buttons": [
+              "保存修改"
+            ],
+            "save_enabled": false,
+            "formal": false
+          }
+        }
+      ]
+    },
+    "rec": {
+      "account": "100001",
+      "product": "100002",
+      "name": "合成计划",
+      "plan": "200001",
+      "authors": [
+        "sample_a"
+      ],
+      "named": true
+    },
+    "plan": "200001",
+    "fixture": {
+      "evidence": {
+        "qianchuan": {
+          "business": true,
+          "accounts": [
+            "100001"
+          ]
+        }
+      },
+      "ops": {
+        "plans:select": [
+          {
+            "selected": true
+          },
+          {
+            "selected": true
+          }
+        ],
+        "unknown:read_restart": [
+          true
+        ],
+        "editor:list": [
+          {
+            "plan": true,
+            "product": false,
+            "row": true
+          },
+          {
+            "plan": true,
+            "product": false,
+            "row": true
+          }
+        ],
+        "editor:rowState": [
+          [
+            "投放中"
+          ]
+        ],
+        "editor:edit": [
+          {
+            "navigate": "https://qianchuan.jinritemai.com/overall-product/edit?aavid=100001&adId=200001",
+            "reply": true
+          }
+        ],
+        "editor:identity": [
+          {
+            "title": "编辑商品乘方",
+            "words": [
+              "编辑商品乘方",
+              "计划ID：200001"
+            ],
+            "buttons": [
+              "保存修改"
+            ],
+            "save_enabled": false,
+            "formal": false
+          },
+          {
+            "navigate": "https://qianchuan.jinritemai.com/overall-product/edit?aavid=100003&adId=200001",
+            "reply": {
+              "title": "编辑商品乘方",
+              "words": [
+                "编辑商品乘方",
+                "计划ID：200001"
+              ],
+              "buttons": [
+                "保存修改"
+              ],
+              "save_enabled": false,
+              "formal": false
+            }
+          }
+        ]
+      }
+    }
+  },
+  {
+    "name": "finally-select-error",
+    "kind": "verify",
+    "before": {
+      "state": "active",
+      "settings": {
+        "fields": {
+          "投放日预算": {
+            "type": "text",
+            "value": "100"
+          },
+          "综合营销ROI目标": {
+            "type": "text",
+            "value": "2"
+          },
+          "计划名称": {
+            "type": "text",
+            "value": "合成计划"
+          },
+          "联盟合作达人自动投": {
+            "type": "checkbox",
+            "value": false
+          },
+          "含达人佣金出价": {
+            "type": "checkbox",
+            "value": false
+          },
+          "开启智能防停投": {
+            "type": "checkbox",
+            "value": false
+          },
+          "从今日起长期投放": {
+            "type": "radio",
+            "value": true
+          }
+        },
+        "sections": {
+          "增值权益": [
+            "合成权益"
+          ],
+          "素材创意": [
+            "合成素材"
+          ]
+        }
+      },
+      "products": {
+        "100002": {
+          "sample_a": {
+            "videos": [],
+            "images": [],
+            "posts": [],
+            "titles": []
+          }
+        }
+      }
+    },
+    "pages": [
+      []
+    ],
+    "override": {},
+    "rec": {
+      "account": "100001",
+      "product": "100002",
+      "name": "合成计划",
+      "plan": "200001",
+      "authors": [
+        "sample_a"
+      ],
+      "named": true
+    },
+    "plan": "200001",
+    "restore_select_error": true,
+    "fixture": {
+      "evidence": {
+        "qianchuan": {
+          "business": true,
+          "accounts": [
+            "100001"
+          ]
+        }
+      },
+      "ops": {
+        "plans:select": [
+          {
+            "selected": true
+          },
+          {
+            "error": "恢复计划视图失败。"
+          },
+          {
+            "error": "恢复计划视图失败。"
+          },
+          {
+            "error": "恢复计划视图失败。"
+          },
+          {
+            "error": "恢复计划视图失败。"
+          },
+          {
+            "error": "恢复计划视图失败。"
+          },
+          {
+            "error": "恢复计划视图失败。"
+          },
+          {
+            "error": "恢复计划视图失败。"
+          },
+          {
+            "error": "恢复计划视图失败。"
+          },
+          {
+            "error": "恢复计划视图失败。"
+          },
+          {
+            "error": "恢复计划视图失败。"
+          },
+          {
+            "error": "恢复计划视图失败。"
+          },
+          {
+            "error": "恢复计划视图失败。"
+          },
+          {
+            "error": "恢复计划视图失败。"
+          },
+          {
+            "error": "恢复计划视图失败。"
+          },
+          {
+            "error": "恢复计划视图失败。"
+          },
+          {
+            "error": "恢复计划视图失败。"
+          },
+          {
+            "error": "恢复计划视图失败。"
+          },
+          {
+            "error": "恢复计划视图失败。"
+          },
+          {
+            "error": "恢复计划视图失败。"
+          },
+          {
+            "error": "恢复计划视图失败。"
+          },
+          {
+            "error": "恢复计划视图失败。"
+          },
+          {
+            "error": "恢复计划视图失败。"
+          },
+          {
+            "error": "恢复计划视图失败。"
+          },
+          {
+            "error": "恢复计划视图失败。"
+          },
+          {
+            "error": "恢复计划视图失败。"
+          },
+          {
+            "error": "恢复计划视图失败。"
+          },
+          {
+            "error": "恢复计划视图失败。"
+          },
+          {
+            "error": "恢复计划视图失败。"
+          },
+          {
+            "error": "恢复计划视图失败。"
+          },
+          {
+            "error": "恢复计划视图失败。"
+          },
+          {
+            "error": "恢复计划视图失败。"
+          },
+          {
+            "error": "恢复计划视图失败。"
+          },
+          {
+            "error": "恢复计划视图失败。"
+          },
+          {
+            "error": "恢复计划视图失败。"
+          },
+          {
+            "error": "恢复计划视图失败。"
+          },
+          {
+            "error": "恢复计划视图失败。"
+          },
+          {
+            "error": "恢复计划视图失败。"
+          },
+          {
+            "error": "恢复计划视图失败。"
+          },
+          {
+            "error": "恢复计划视图失败。"
+          },
+          {
+            "error": "恢复计划视图失败。"
+          },
+          {
+            "error": "恢复计划视图失败。"
+          },
+          {
+            "error": "恢复计划视图失败。"
+          },
+          {
+            "error": "恢复计划视图失败。"
+          },
+          {
+            "error": "恢复计划视图失败。"
+          },
+          {
+            "error": "恢复计划视图失败。"
+          },
+          {
+            "error": "恢复计划视图失败。"
+          },
+          {
+            "error": "恢复计划视图失败。"
+          },
+          {
+            "error": "恢复计划视图失败。"
+          },
+          {
+            "error": "恢复计划视图失败。"
+          },
+          {
+            "error": "恢复计划视图失败。"
+          },
+          {
+            "error": "恢复计划视图失败。"
+          },
+          {
+            "error": "恢复计划视图失败。"
+          },
+          {
+            "error": "恢复计划视图失败。"
+          },
+          {
+            "error": "恢复计划视图失败。"
+          },
+          {
+            "error": "恢复计划视图失败。"
+          },
+          {
+            "error": "恢复计划视图失败。"
+          },
+          {
+            "error": "恢复计划视图失败。"
+          },
+          {
+            "error": "恢复计划视图失败。"
+          },
+          {
+            "error": "恢复计划视图失败。"
+          },
+          {
+            "error": "恢复计划视图失败。"
+          },
+          {
+            "error": "恢复计划视图失败。"
+          },
+          {
+            "error": "恢复计划视图失败。"
+          },
+          {
+            "error": "恢复计划视图失败。"
+          },
+          {
+            "error": "恢复计划视图失败。"
+          },
+          {
+            "error": "恢复计划视图失败。"
+          },
+          {
+            "error": "恢复计划视图失败。"
+          },
+          {
+            "error": "恢复计划视图失败。"
+          },
+          {
+            "error": "恢复计划视图失败。"
+          },
+          {
+            "error": "恢复计划视图失败。"
+          },
+          {
+            "error": "恢复计划视图失败。"
+          },
+          {
+            "error": "恢复计划视图失败。"
+          },
+          {
+            "error": "恢复计划视图失败。"
+          },
+          {
+            "error": "恢复计划视图失败。"
+          },
+          {
+            "error": "恢复计划视图失败。"
+          },
+          {
+            "error": "恢复计划视图失败。"
+          },
+          {
+            "error": "恢复计划视图失败。"
+          },
+          {
+            "error": "恢复计划视图失败。"
+          },
+          {
+            "error": "恢复计划视图失败。"
+          },
+          {
+            "error": "恢复计划视图失败。"
+          },
+          {
+            "error": "恢复计划视图失败。"
+          },
+          {
+            "error": "恢复计划视图失败。"
+          },
+          {
+            "error": "恢复计划视图失败。"
+          },
+          {
+            "error": "恢复计划视图失败。"
+          },
+          {
+            "error": "恢复计划视图失败。"
+          },
+          {
+            "error": "恢复计划视图失败。"
+          },
+          {
+            "error": "恢复计划视图失败。"
+          },
+          {
+            "error": "恢复计划视图失败。"
+          },
+          {
+            "error": "恢复计划视图失败。"
+          },
+          {
+            "error": "恢复计划视图失败。"
+          },
+          {
+            "error": "恢复计划视图失败。"
+          },
+          {
+            "error": "恢复计划视图失败。"
+          },
+          {
+            "error": "恢复计划视图失败。"
+          },
+          {
+            "error": "恢复计划视图失败。"
+          },
+          {
+            "error": "恢复计划视图失败。"
+          },
+          {
+            "error": "恢复计划视图失败。"
+          },
+          {
+            "error": "恢复计划视图失败。"
+          },
+          {
+            "error": "恢复计划视图失败。"
+          },
+          {
+            "error": "恢复计划视图失败。"
+          },
+          {
+            "error": "恢复计划视图失败。"
+          },
+          {
+            "error": "恢复计划视图失败。"
+          },
+          {
+            "error": "恢复计划视图失败。"
+          }
+        ],
+        "unknown:read_restart": [
+          true
+        ],
+        "editor:list": [
+          {
+            "plan": true,
+            "product": false,
+            "row": true
+          },
+          {
+            "plan": true,
+            "product": false,
+            "row": true
+          }
+        ],
+        "editor:rowState": [
+          [
+            "投放中"
+          ]
+        ],
+        "editor:edit": [
+          {
+            "navigate": "https://qianchuan.jinritemai.com/overall-product/edit?aavid=100001&adId=200001",
+            "reply": true
+          }
+        ],
+        "editor:identity": [
+          {
+            "title": "编辑商品乘方",
+            "words": [
+              "编辑商品乘方",
+              "计划ID：200001"
+            ],
+            "buttons": [
+              "保存修改"
+            ],
+            "save_enabled": false,
+            "formal": false
+          },
+          {
+            "title": "编辑商品乘方",
+            "words": [
+              "编辑商品乘方",
+              "计划ID：200001"
+            ],
+            "buttons": [
+              "保存修改"
+            ],
+            "save_enabled": false,
+            "formal": false
+          },
+          {
+            "title": "编辑商品乘方",
+            "words": [
+              "编辑商品乘方",
+              "计划ID：200001"
+            ],
+            "buttons": [
+              "保存修改"
+            ],
+            "save_enabled": false,
+            "formal": false
+          },
+          {
+            "title": "编辑商品乘方",
+            "words": [
+              "编辑商品乘方",
+              "计划ID：200001"
+            ],
+            "buttons": [
+              "保存修改"
+            ],
+            "save_enabled": false,
+            "formal": false
+          },
+          {
+            "title": "编辑商品乘方",
+            "words": [
+              "编辑商品乘方",
+              "计划ID：200001"
+            ],
+            "buttons": [
+              "保存修改"
+            ],
+            "save_enabled": false,
+            "formal": false
+          },
+          {
+            "title": "编辑商品乘方",
+            "words": [
+              "编辑商品乘方",
+              "计划ID：200001"
+            ],
+            "buttons": [
+              "保存修改"
+            ],
+            "save_enabled": false,
+            "formal": false
+          },
+          {
+            "title": "编辑商品乘方",
+            "words": [
+              "编辑商品乘方",
+              "计划ID：200001"
+            ],
+            "buttons": [
+              "保存修改"
+            ],
+            "save_enabled": false,
+            "formal": false
+          },
+          {
+            "title": "编辑商品乘方",
+            "words": [
+              "编辑商品乘方",
+              "计划ID：200001"
+            ],
+            "buttons": [
+              "保存修改"
+            ],
+            "save_enabled": false,
+            "formal": false
+          },
+          {
+            "title": "编辑商品乘方",
+            "words": [
+              "编辑商品乘方",
+              "计划ID：200001"
+            ],
+            "buttons": [
+              "保存修改"
+            ],
+            "save_enabled": false,
+            "formal": false
+          },
+          {
+            "title": "编辑商品乘方",
+            "words": [
+              "编辑商品乘方",
+              "计划ID：200001"
+            ],
+            "buttons": [
+              "保存修改"
+            ],
+            "save_enabled": false,
+            "formal": false
+          },
+          {
+            "title": "编辑商品乘方",
+            "words": [
+              "编辑商品乘方",
+              "计划ID：200001"
+            ],
+            "buttons": [
+              "保存修改"
+            ],
+            "save_enabled": false,
+            "formal": false
+          },
+          {
+            "title": "编辑商品乘方",
+            "words": [
+              "编辑商品乘方",
+              "计划ID：200001"
+            ],
+            "buttons": [
+              "保存修改"
+            ],
+            "save_enabled": false,
+            "formal": false
+          },
+          {
+            "title": "编辑商品乘方",
+            "words": [
+              "编辑商品乘方",
+              "计划ID：200001"
+            ],
+            "buttons": [
+              "保存修改"
+            ],
+            "save_enabled": false,
+            "formal": false
+          },
+          {
+            "title": "编辑商品乘方",
+            "words": [
+              "编辑商品乘方",
+              "计划ID：200001"
+            ],
+            "buttons": [
+              "保存修改"
+            ],
+            "save_enabled": false,
+            "formal": false
+          },
+          {
+            "title": "编辑商品乘方",
+            "words": [
+              "编辑商品乘方",
+              "计划ID：200001"
+            ],
+            "buttons": [
+              "保存修改"
+            ],
+            "save_enabled": false,
+            "formal": false
+          },
+          {
+            "title": "编辑商品乘方",
+            "words": [
+              "编辑商品乘方",
+              "计划ID：200001"
+            ],
+            "buttons": [
+              "保存修改"
+            ],
+            "save_enabled": false,
+            "formal": false
+          },
+          {
+            "title": "编辑商品乘方",
+            "words": [
+              "编辑商品乘方",
+              "计划ID：200001"
+            ],
+            "buttons": [
+              "保存修改"
+            ],
+            "save_enabled": false,
+            "formal": false
+          },
+          {
+            "title": "编辑商品乘方",
+            "words": [
+              "编辑商品乘方",
+              "计划ID：200001"
+            ],
+            "buttons": [
+              "保存修改"
+            ],
+            "save_enabled": false,
+            "formal": false
+          }
+        ],
+        "editor:base": [
+          {
+            "products": [
+              {
+                "pid": "100002",
+                "count": 0,
+                "titles": 0
+              }
+            ],
+            "values": {
+              "投放日预算": {
+                "type": "text",
+                "value": "100"
+              },
+              "综合营销ROI目标": {
+                "type": "text",
+                "value": "2"
+              },
+              "计划名称": {
+                "type": "text",
+                "value": "合成计划"
+              },
+              "联盟合作达人自动投": {
+                "type": "checkbox",
+                "value": false
+              },
+              "含达人佣金出价": {
+                "type": "checkbox",
+                "value": false
+              },
+              "开启智能防停投": {
+                "type": "checkbox",
+                "value": false
+              },
+              "从今日起长期投放": {
+                "type": "radio",
+                "value": true
+              }
+            },
+            "sections": {
+              "增值权益": [
+                "合成权益"
+              ],
+              "素材创意": [
+                "合成素材"
+              ]
+            },
+            "state": [
+              "投放中"
+            ],
+            "formal": false
+          },
+          {
+            "products": [
+              {
+                "pid": "100002",
+                "count": 0,
+                "titles": 0
+              }
+            ],
+            "values": {
+              "投放日预算": {
+                "type": "text",
+                "value": "100"
+              },
+              "综合营销ROI目标": {
+                "type": "text",
+                "value": "2"
+              },
+              "计划名称": {
+                "type": "text",
+                "value": "合成计划"
+              },
+              "联盟合作达人自动投": {
+                "type": "checkbox",
+                "value": false
+              },
+              "含达人佣金出价": {
+                "type": "checkbox",
+                "value": false
+              },
+              "开启智能防停投": {
+                "type": "checkbox",
+                "value": false
+              },
+              "从今日起长期投放": {
+                "type": "radio",
+                "value": true
+              }
+            },
+            "sections": {
+              "增值权益": [
+                "合成权益"
+              ],
+              "素材创意": [
+                "合成素材"
+              ]
+            },
+            "state": [
+              "投放中"
+            ],
+            "formal": false
+          },
+          {
+            "products": [
+              {
+                "pid": "100002",
+                "count": 0,
+                "titles": 0
+              }
+            ],
+            "values": {
+              "投放日预算": {
+                "type": "text",
+                "value": "100"
+              },
+              "综合营销ROI目标": {
+                "type": "text",
+                "value": "2"
+              },
+              "计划名称": {
+                "type": "text",
+                "value": "合成计划"
+              },
+              "联盟合作达人自动投": {
+                "type": "checkbox",
+                "value": false
+              },
+              "含达人佣金出价": {
+                "type": "checkbox",
+                "value": false
+              },
+              "开启智能防停投": {
+                "type": "checkbox",
+                "value": false
+              },
+              "从今日起长期投放": {
+                "type": "radio",
+                "value": true
+              }
+            },
+            "sections": {
+              "增值权益": [
+                "合成权益"
+              ],
+              "素材创意": [
+                "合成素材"
+              ]
+            },
+            "state": [
+              "投放中"
+            ],
+            "formal": false
+          },
+          {
+            "products": [
+              {
+                "pid": "100002",
+                "count": 0,
+                "titles": 0
+              }
+            ],
+            "values": {
+              "投放日预算": {
+                "type": "text",
+                "value": "100"
+              },
+              "综合营销ROI目标": {
+                "type": "text",
+                "value": "2"
+              },
+              "计划名称": {
+                "type": "text",
+                "value": "合成计划"
+              },
+              "联盟合作达人自动投": {
+                "type": "checkbox",
+                "value": false
+              },
+              "含达人佣金出价": {
+                "type": "checkbox",
+                "value": false
+              },
+              "开启智能防停投": {
+                "type": "checkbox",
+                "value": false
+              },
+              "从今日起长期投放": {
+                "type": "radio",
+                "value": true
+              }
+            },
+            "sections": {
+              "增值权益": [
+                "合成权益"
+              ],
+              "素材创意": [
+                "合成素材"
+              ]
+            },
+            "state": [
+              "投放中"
+            ],
+            "formal": false
+          }
+        ],
+        "editor:openRoster": [
+          true
+        ],
+        "editor:read": [
+          {
+            "page": 1,
+            "total": 2,
+            "selected": 1,
+            "records": [
+              {
+                "id": "sample_a",
+                "name": "合成甲",
+                "eligible": true,
+                "mall": true,
+                "selected": true
+              },
+              {
+                "id": "sample_b",
+                "name": "合成乙",
+                "eligible": true,
+                "mall": true,
+                "selected": false
+              }
+            ],
+            "filtered": false,
+            "empty": false,
+            "next": false
+          }
+        ],
+        "editor:closeRoster": [
+          true
+        ],
+        "editor:rosterOpen": [
+          false,
+          false
+        ],
+        "materials:status": [
+          {
+            "material": false,
+            "library": false
+          },
+          {
+            "material": true,
+            "library": false
+          },
+          {
+            "material": true,
+            "library": false
+          },
+          {
+            "material": false,
+            "library": false
+          }
+        ],
+        "materials:open": [
+          true
+        ],
+        "materials:account": [
+          {
+            "owns": true
+          }
+        ],
+        "materials:assets": [
+          {
+            "body": [
+              "视频（0）",
+              "图片（0）",
+              "图文（0）",
+              "已添加：0"
+            ],
+            "titles": [
+              "已添加：0/30"
+            ],
+            "links": []
+          }
+        ],
+        "materials:closeM": [
+          true
+        ]
+      }
+    }
+  }
+]

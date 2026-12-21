@@ -1,0 +1,24 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <TargetFramework>net10.0</TargetFramework>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+    <AllowUnsafeBlocks>true</AllowUnsafeBlocks>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <PackageReference Include="OpenCvSharp4" />
+    <PackageReference Include="OpenCvSharp4.runtime.win.slim" Condition="!$(RuntimeIdentifier.StartsWith('osx-'))" />
+    <PackageReference Include="OpenCvSharp4.runtime.osx.arm64" Condition="'$(RuntimeIdentifier)' == 'osx-arm64'" />
+    <PackageReference Include="OpenCvSharp4.runtime.osx.x64" Condition="'$(RuntimeIdentifier)' == 'osx-x64'" />
+    <PackageReference Include="SkiaSharp" />
+    <PackageReference Include="SkiaSharp.NativeAssets.Win32" Condition="!$(RuntimeIdentifier.StartsWith('osx-'))" />
+    <PackageReference Include="SkiaSharp.NativeAssets.macOS" Condition="$(RuntimeIdentifier.StartsWith('osx-'))" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\EcommerceImageCompressor.Core\EcommerceImageCompressor.Core.csproj" />
+  </ItemGroup>
+
+</Project>

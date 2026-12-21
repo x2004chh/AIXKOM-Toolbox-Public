@@ -1,0 +1,413 @@
+[
+  {
+    "id": "fixed_transparent",
+    "source": "男装/款式甲/商品.png",
+    "settings": {
+      "image_path": "logo.png",
+      "trim": false,
+      "width_percent": 20,
+      "opacity": 67,
+      "margin": 5
+    },
+    "exact": true,
+    "repeat": 2,
+    "relative": "男装/黑色"
+  },
+  {
+    "id": "top_left",
+    "source": "男装/款式甲/商品.png",
+    "settings": {
+      "image_path": "logo.png",
+      "trim": false,
+      "width_percent": 20,
+      "opacity": 67,
+      "margin": 5,
+      "position": "左上"
+    },
+    "exact": true
+  },
+  {
+    "id": "top_middle",
+    "source": "男装/款式甲/商品.png",
+    "settings": {
+      "image_path": "logo.png",
+      "trim": false,
+      "width_percent": 20,
+      "opacity": 67,
+      "margin": 5,
+      "position": "上中"
+    },
+    "exact": true
+  },
+  {
+    "id": "top_right",
+    "source": "男装/款式甲/商品.png",
+    "settings": {
+      "image_path": "logo.png",
+      "trim": false,
+      "width_percent": 20,
+      "opacity": 67,
+      "margin": 5,
+      "position": "右上"
+    },
+    "exact": true
+  },
+  {
+    "id": "middle_left",
+    "source": "男装/款式甲/商品.png",
+    "settings": {
+      "image_path": "logo.png",
+      "trim": false,
+      "width_percent": 20,
+      "opacity": 67,
+      "margin": 5,
+      "position": "左中"
+    },
+    "exact": true
+  },
+  {
+    "id": "center",
+    "source": "男装/款式甲/商品.png",
+    "settings": {
+      "image_path": "logo.png",
+      "trim": false,
+      "width_percent": 20,
+      "opacity": 67,
+      "margin": 5,
+      "position": "居中"
+    },
+    "exact": true
+  },
+  {
+    "id": "middle_right",
+    "source": "男装/款式甲/商品.png",
+    "settings": {
+      "image_path": "logo.png",
+      "trim": false,
+      "width_percent": 20,
+      "opacity": 67,
+      "margin": 5,
+      "position": "右中"
+    },
+    "exact": true
+  },
+  {
+    "id": "bottom_left",
+    "source": "男装/款式甲/商品.png",
+    "settings": {
+      "image_path": "logo.png",
+      "trim": false,
+      "width_percent": 20,
+      "opacity": 67,
+      "margin": 5,
+      "position": "左下"
+    },
+    "exact": true
+  },
+  {
+    "id": "bottom_middle",
+    "source": "男装/款式甲/商品.png",
+    "settings": {
+      "image_path": "logo.png",
+      "trim": false,
+      "width_percent": 20,
+      "opacity": 67,
+      "margin": 5,
+      "position": "下中"
+    },
+    "exact": true
+  },
+  {
+    "id": "free_clamped",
+    "source": "男装/款式甲/商品.png",
+    "settings": {
+      "image_path": "logo.png",
+      "trim": false,
+      "width_percent": 20,
+      "opacity": 67,
+      "margin": 5,
+      "position": "自由",
+      "x_percent": 100,
+      "y_percent": 0
+    },
+    "exact": true
+  },
+  {
+    "id": "tiled_odd",
+    "source": "男装/款式甲/商品.png",
+    "settings": {
+      "image_path": "logo.png",
+      "trim": false,
+      "width_percent": 20,
+      "opacity": 67,
+      "margin": 5,
+      "tiled": true
+    },
+    "exact": true
+  },
+  {
+    "id": "right_angle",
+    "source": "男装/款式甲/商品.png",
+    "settings": {
+      "image_path": "logo.png",
+      "trim": false,
+      "width_percent": 20,
+      "opacity": 67,
+      "margin": 5,
+      "angle": 90
+    },
+    "exact": true
+  },
+  {
+    "id": "stretch_lanczos",
+    "source": "男装/款式甲/商品.png",
+    "settings": {
+      "image_path": "logo.png",
+      "trim": false,
+      "width_percent": 44.5,
+      "opacity": 67,
+      "margin": 5,
+      "height_percent": 5.5,
+      "position": "下中"
+    },
+    "exact": false
+  },
+  {
+    "id": "rotate_bicubic",
+    "source": "男装/款式甲/商品.png",
+    "settings": {
+      "image_path": "logo.png",
+      "trim": false,
+      "width_percent": 43.8,
+      "opacity": 67,
+      "margin": 5,
+      "angle": -37,
+      "position": "自由",
+      "x_percent": 98,
+      "y_percent": 78
+    },
+    "exact": false
+  },
+  {
+    "id": "rotate_tiled",
+    "source": "男装/款式甲/商品.png",
+    "settings": {
+      "image_path": "logo.png",
+      "trim": false,
+      "width_percent": 13.1,
+      "opacity": 67,
+      "margin": 5,
+      "angle": 29,
+      "tiled": true,
+      "color": "纯白"
+    },
+    "exact": false
+  },
+  {
+    "id": "white_removal",
+    "source": "男装/款式甲/商品.png",
+    "settings": {
+      "image_path": "白底标.png",
+      "trim": true,
+      "width_percent": 32.7,
+      "opacity": 67,
+      "margin": 5,
+      "remove_white": true,
+      "color": "纯黑"
+    },
+    "exact": false
+  },
+  {
+    "id": "tall",
+    "source": "长图.png",
+    "settings": {
+      "image_path": "logo.png",
+      "trim": false,
+      "width_percent": 49.8,
+      "opacity": 67,
+      "margin": 5,
+      "height_percent": 10.7,
+      "position": "右中"
+    },
+    "exact": false
+  },
+  {
+    "id": "exif_to_png",
+    "source": "方向6.JPG",
+    "settings": {
+      "image_path": "logo.png",
+      "trim": false,
+      "width_percent": 30.8,
+      "opacity": 82,
+      "margin": 5
+    },
+    "exact": false
+  },
+  {
+    "id": "lossy_jpeg",
+    "source": "男装/款式甲/商品.png",
+    "settings": {
+      "image_path": "logo.png",
+      "trim": false,
+      "width_percent": 55,
+      "opacity": 67,
+      "margin": 5,
+      "output_format": "统一为 JPG",
+      "jpeg_quality": 74,
+      "angle": 12
+    },
+    "exact": false
+  },
+  {
+    "id": "webp_metadata",
+    "source": "照片.webp",
+    "settings": {
+      "image_path": "logo.png",
+      "trim": false,
+      "width_percent": 32,
+      "opacity": 67,
+      "margin": 5,
+      "output_format": "保持原格式",
+      "jpeg_quality": 89
+    },
+    "exact": false
+  },
+  {
+    "id": "text",
+    "source": "男装/款式甲/商品.png",
+    "settings": {
+      "image_path": "logo.png",
+      "trim": false,
+      "width_percent": 71.5,
+      "opacity": 92,
+      "margin": 5,
+      "kind": "文字水印",
+      "text": "AIXKOM Ag 2026",
+      "position": "居中",
+      "color": "纯白"
+    },
+    "exact": false
+  },
+  {
+    "id": "thumbnail",
+    "source": "男装/款式甲/商品.png",
+    "preview_max": 128
+  },
+  {
+    "id": "thumbnail_exif",
+    "source": "方向6.JPG",
+    "preview_max": 96
+  },
+  {
+    "id": "multi",
+    "source": "男装/款式甲/商品.png",
+    "relative": "细节",
+    "folder": "款式甲",
+    "category": "备选/图",
+    "marks": [
+      {
+        "id": "cyan",
+        "name": "品牌/A",
+        "exact": true,
+        "settings": {
+          "image_path": "logo.png",
+          "trim": false,
+          "width_percent": 20,
+          "opacity": 100,
+          "margin": 5,
+          "position": "左上"
+        }
+      },
+      {
+        "id": "black",
+        "name": "品牌_A",
+        "settings": {
+          "image_path": "白底标.png",
+          "trim": false,
+          "width_percent": 39,
+          "opacity": 67,
+          "margin": 5,
+          "position": "自由",
+          "x_percent": 79,
+          "y_percent": 60,
+          "height_percent": 21,
+          "color": "纯黑",
+          "remove_white": true
+        }
+      }
+    ]
+  },
+  {
+    "id": "unsupported",
+    "source": "扩展名.txt",
+    "settings": {
+      "image_path": "logo.png",
+      "trim": false,
+      "width_percent": 20,
+      "opacity": 67,
+      "margin": 5
+    },
+    "exact": false
+  },
+  {
+    "id": "animated",
+    "source": "动图.png",
+    "settings": {
+      "image_path": "logo.png",
+      "trim": false,
+      "width_percent": 20,
+      "opacity": 67,
+      "margin": 5
+    },
+    "exact": false
+  },
+  {
+    "id": "broken",
+    "source": "坏图.png",
+    "settings": {
+      "image_path": "logo.png",
+      "trim": false,
+      "width_percent": 20,
+      "opacity": 67,
+      "margin": 5
+    },
+    "exact": false
+  },
+  {
+    "id": "transparent_mark",
+    "source": "男装/款式甲/商品.png",
+    "settings": {
+      "image_path": "透明标.png",
+      "trim": false,
+      "width_percent": 20,
+      "opacity": 67,
+      "margin": 5
+    },
+    "exact": false
+  },
+  {
+    "id": "missing_mark",
+    "source": "男装/款式甲/商品.png",
+    "settings": {
+      "image_path": "不存在.png",
+      "trim": false,
+      "width_percent": 20,
+      "opacity": 67,
+      "margin": 5
+    },
+    "exact": false
+  },
+  {
+    "id": "invalid_relative",
+    "source": "男装/款式甲/商品.png",
+    "settings": {
+      "image_path": "logo.png",
+      "trim": false,
+      "width_percent": 20,
+      "opacity": 67,
+      "margin": 5
+    },
+    "exact": false,
+    "relative": "../outside"
+  }
+]

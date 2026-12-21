@@ -1,0 +1,8 @@
+{
+  "name": "postcss",
+  "version": "8.5.32",
+  "license": "MIT",
+  "author": "Andrey Sitnik <andrey@sitnik.es>",
+  "homepage": "https://postcss.org/",
+  "repository": "postcss/postcss"
+}

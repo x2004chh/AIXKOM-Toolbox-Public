@@ -1,0 +1,11 @@
+{
+  "name": "rollup",
+  "version": "4.68.2",
+  "license": "MIT",
+  "author": "Rich Harris",
+  "homepage": "https://rollupjs.org/",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/rollup/rollup.git"
+  }
+}

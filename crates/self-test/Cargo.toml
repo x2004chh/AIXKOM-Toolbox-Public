@@ -1,0 +1,19 @@
+[package]
+name = "aixkom-self-test"
+version = "0.1.0"
+edition.workspace = true
+rust-version.workspace = true
+build = "build.rs"
+
+[features]
+# L11a: embed packaging/rust/release-pins.json at compile time. Missing, incomplete or
+# unapproved pins fail the build; there is no fallback to an empty manifest.
+release-pins = []
+
+[dependencies]
+serde_json.workspace = true
+sha2 = "0.10"
+tempfile = "3"
+
+[lints]
+workspace = true

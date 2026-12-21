@@ -1,0 +1,3 @@
+[in#0 @ 000002c05fd609c0] Error opening input: Server returned 404 Not Found
+Error opening input file http://127.0.0.1:58553/index.m3u8.
+Error opening input files: Server returned 404 Not Found

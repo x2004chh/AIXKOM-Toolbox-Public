@@ -1,0 +1,12 @@
+{
+  "name": "@astryxdesign/core",
+  "version": "0.4.7",
+  "license": "MIT",
+  "author": "Meta Open Source",
+  "homepage": "https://github.com/facebook/astryx#readme",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/facebook/astryx.git",
+    "directory": "packages/core"
+  }
+}

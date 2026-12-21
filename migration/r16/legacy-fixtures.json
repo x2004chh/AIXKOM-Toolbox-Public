@@ -1,0 +1,784 @@
+[
+  {
+    "name": "official_selection/valid",
+    "proof": {
+      "product_id": "100002",
+      "account_id": "100001",
+      "source": "legacy_batch",
+      "cache_source": "legacy",
+      "evidence_scope": "selection",
+      "legacy_origin": "official_selection",
+      "evidence_handles": [
+        "sample1"
+      ],
+      "evidence_at": 900.0,
+      "expires_at": 2000.0,
+      "selection_ready": true,
+      "accounts_complete": false,
+      "roster_complete": false,
+      "batch_id": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "group": [
+        "sample1"
+      ],
+      "message": "original proof text",
+      "accounts": [
+        {
+          "id": "sample1",
+          "name": "sample1",
+          "eligible": true,
+          "mall": null,
+          "issue": ""
+        }
+      ]
+    },
+    "row": {
+      "product_id": "100002",
+      "name": "sample",
+      "status": "complete",
+      "account_id": "100001",
+      "accounts_complete": false,
+      "roster_complete": false,
+      "accounts": [
+        {
+          "id": "sample1",
+          "name": "sample1",
+          "eligible": true,
+          "selected": false,
+          "mall": null,
+          "reason": "",
+          "issue": ""
+        }
+      ],
+      "message": "上次批次已逐款核对本组抖音号。",
+      "source": "legacy_batch",
+      "cache_source": "legacy",
+      "evidence_scope": "selection",
+      "legacy_origin": "official_selection",
+      "evidence_handles": [
+        "sample1"
+      ],
+      "evidence_at": 900.0,
+      "expires_at": 2000.0,
+      "selection_ready": true,
+      "selection_reason": "",
+      "requires_mall": false
+    },
+    "retry_same": false,
+    "retry_changed": true
+  },
+  {
+    "name": "official_selection/other_owner",
+    "proof": {
+      "product_id": "100002",
+      "account_id": "100099",
+      "source": "legacy_batch",
+      "cache_source": "legacy",
+      "evidence_scope": "selection",
+      "legacy_origin": "official_selection",
+      "evidence_handles": [
+        "sample1"
+      ],
+      "evidence_at": 900.0,
+      "expires_at": 2000.0,
+      "selection_ready": true,
+      "accounts_complete": false,
+      "roster_complete": false,
+      "batch_id": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "group": [
+        "sample1"
+      ],
+      "message": "original proof text",
+      "accounts": [
+        {
+          "id": "sample1",
+          "name": "sample1",
+          "eligible": true,
+          "mall": null,
+          "issue": ""
+        }
+      ]
+    },
+    "row": null,
+    "retry_same": null,
+    "retry_changed": null
+  },
+  {
+    "name": "official_selection/other_product",
+    "proof": {
+      "product_id": "100099",
+      "account_id": "100001",
+      "source": "legacy_batch",
+      "cache_source": "legacy",
+      "evidence_scope": "selection",
+      "legacy_origin": "official_selection",
+      "evidence_handles": [
+        "sample1"
+      ],
+      "evidence_at": 900.0,
+      "expires_at": 2000.0,
+      "selection_ready": true,
+      "accounts_complete": false,
+      "roster_complete": false,
+      "batch_id": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "group": [
+        "sample1"
+      ],
+      "message": "original proof text",
+      "accounts": [
+        {
+          "id": "sample1",
+          "name": "sample1",
+          "eligible": true,
+          "mall": null,
+          "issue": ""
+        }
+      ]
+    },
+    "row": null,
+    "retry_same": null,
+    "retry_changed": null
+  },
+  {
+    "name": "official_selection/other_group",
+    "proof": {
+      "product_id": "100002",
+      "account_id": "100001",
+      "source": "legacy_batch",
+      "cache_source": "legacy",
+      "evidence_scope": "selection",
+      "legacy_origin": "official_selection",
+      "evidence_handles": [
+        "other"
+      ],
+      "evidence_at": 900.0,
+      "expires_at": 2000.0,
+      "selection_ready": true,
+      "accounts_complete": false,
+      "roster_complete": false,
+      "batch_id": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "group": [
+        "sample1"
+      ],
+      "message": "original proof text",
+      "accounts": [
+        {
+          "id": "sample1",
+          "name": "sample1",
+          "eligible": true,
+          "mall": null,
+          "issue": ""
+        }
+      ]
+    },
+    "row": null,
+    "retry_same": null,
+    "retry_changed": null
+  },
+  {
+    "name": "official_selection/expired",
+    "proof": {
+      "product_id": "100002",
+      "account_id": "100001",
+      "source": "legacy_batch",
+      "cache_source": "legacy",
+      "evidence_scope": "selection",
+      "legacy_origin": "official_selection",
+      "evidence_handles": [
+        "sample1"
+      ],
+      "evidence_at": 1.0,
+      "expires_at": 999.0,
+      "selection_ready": true,
+      "accounts_complete": false,
+      "roster_complete": false,
+      "batch_id": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "group": [
+        "sample1"
+      ],
+      "message": "original proof text",
+      "accounts": [
+        {
+          "id": "sample1",
+          "name": "sample1",
+          "eligible": true,
+          "mall": null,
+          "issue": ""
+        }
+      ]
+    },
+    "row": null,
+    "retry_same": null,
+    "retry_changed": null
+  },
+  {
+    "name": "official_selection/expiry_equal",
+    "proof": {
+      "product_id": "100002",
+      "account_id": "100001",
+      "source": "legacy_batch",
+      "cache_source": "legacy",
+      "evidence_scope": "selection",
+      "legacy_origin": "official_selection",
+      "evidence_handles": [
+        "sample1"
+      ],
+      "evidence_at": 900.0,
+      "expires_at": 1000.0,
+      "selection_ready": true,
+      "accounts_complete": false,
+      "roster_complete": false,
+      "batch_id": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "group": [
+        "sample1"
+      ],
+      "message": "original proof text",
+      "accounts": [
+        {
+          "id": "sample1",
+          "name": "sample1",
+          "eligible": true,
+          "mall": null,
+          "issue": ""
+        }
+      ]
+    },
+    "row": null,
+    "retry_same": null,
+    "retry_changed": null
+  },
+  {
+    "name": "official_selection/future",
+    "proof": {
+      "product_id": "100002",
+      "account_id": "100001",
+      "source": "legacy_batch",
+      "cache_source": "legacy",
+      "evidence_scope": "selection",
+      "legacy_origin": "official_selection",
+      "evidence_handles": [
+        "sample1"
+      ],
+      "evidence_at": 1000.001,
+      "expires_at": 2000.0,
+      "selection_ready": true,
+      "accounts_complete": false,
+      "roster_complete": false,
+      "batch_id": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "group": [
+        "sample1"
+      ],
+      "message": "original proof text",
+      "accounts": [
+        {
+          "id": "sample1",
+          "name": "sample1",
+          "eligible": true,
+          "mall": null,
+          "issue": ""
+        }
+      ]
+    },
+    "row": null,
+    "retry_same": null,
+    "retry_changed": null
+  },
+  {
+    "name": "official_selection/bool_time",
+    "proof": {
+      "product_id": "100002",
+      "account_id": "100001",
+      "source": "legacy_batch",
+      "cache_source": "legacy",
+      "evidence_scope": "selection",
+      "legacy_origin": "official_selection",
+      "evidence_handles": [
+        "sample1"
+      ],
+      "evidence_at": true,
+      "expires_at": 2000.0,
+      "selection_ready": true,
+      "accounts_complete": false,
+      "roster_complete": false,
+      "batch_id": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "group": [
+        "sample1"
+      ],
+      "message": "original proof text",
+      "accounts": [
+        {
+          "id": "sample1",
+          "name": "sample1",
+          "eligible": true,
+          "mall": null,
+          "issue": ""
+        }
+      ]
+    },
+    "row": null,
+    "retry_same": null,
+    "retry_changed": null
+  },
+  {
+    "name": "official_selection/wrong_eligible",
+    "proof": {
+      "product_id": "100002",
+      "account_id": "100001",
+      "source": "legacy_batch",
+      "cache_source": "legacy",
+      "evidence_scope": "selection",
+      "legacy_origin": "official_selection",
+      "evidence_handles": [
+        "sample1"
+      ],
+      "evidence_at": 900.0,
+      "expires_at": 2000.0,
+      "selection_ready": true,
+      "accounts_complete": false,
+      "roster_complete": false,
+      "batch_id": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "group": [
+        "sample1"
+      ],
+      "message": "original proof text",
+      "accounts": [
+        {
+          "id": "sample1",
+          "name": "sample1",
+          "eligible": false,
+          "mall": null,
+          "issue": ""
+        }
+      ]
+    },
+    "row": null,
+    "retry_same": null,
+    "retry_changed": null
+  },
+  {
+    "name": "official_selection/not_ready",
+    "proof": {
+      "product_id": "100002",
+      "account_id": "100001",
+      "source": "legacy_batch",
+      "cache_source": "legacy",
+      "evidence_scope": "selection",
+      "legacy_origin": "official_selection",
+      "evidence_handles": [
+        "sample1"
+      ],
+      "evidence_at": 900.0,
+      "expires_at": 2000.0,
+      "selection_ready": false,
+      "accounts_complete": false,
+      "roster_complete": false,
+      "batch_id": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "group": [
+        "sample1"
+      ],
+      "message": "original proof text",
+      "accounts": [
+        {
+          "id": "sample1",
+          "name": "sample1",
+          "eligible": true,
+          "mall": null,
+          "issue": ""
+        }
+      ]
+    },
+    "row": null,
+    "retry_same": null,
+    "retry_changed": null
+  },
+  {
+    "name": "saved_selection/valid",
+    "proof": {
+      "product_id": "100002",
+      "account_id": "100001",
+      "source": "legacy_batch",
+      "cache_source": "legacy",
+      "evidence_scope": "selection",
+      "legacy_origin": "saved_selection",
+      "evidence_handles": [
+        "sample1"
+      ],
+      "evidence_at": 900.0,
+      "expires_at": 2000.0,
+      "selection_ready": true,
+      "accounts_complete": false,
+      "roster_complete": false,
+      "batch_id": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "group": [
+        "sample1"
+      ],
+      "message": "original proof text",
+      "accounts": [
+        {
+          "id": "sample1",
+          "name": "sample1",
+          "eligible": null,
+          "mall": null,
+          "issue": ""
+        }
+      ]
+    },
+    "row": {
+      "product_id": "100002",
+      "name": "sample",
+      "status": "complete",
+      "account_id": "100001",
+      "accounts_complete": false,
+      "roster_complete": false,
+      "accounts": [
+        {
+          "id": "sample1",
+          "name": "sample1",
+          "eligible": null,
+          "selected": false,
+          "mall": null,
+          "reason": "",
+          "issue": ""
+        }
+      ],
+      "message": "上次批次已选本组抖音号。",
+      "source": "legacy_batch",
+      "cache_source": "legacy",
+      "evidence_scope": "selection",
+      "legacy_origin": "saved_selection",
+      "evidence_handles": [
+        "sample1"
+      ],
+      "evidence_at": 900.0,
+      "expires_at": 2000.0,
+      "selection_ready": true,
+      "selection_reason": "",
+      "requires_mall": false
+    },
+    "retry_same": false,
+    "retry_changed": true
+  },
+  {
+    "name": "saved_selection/other_owner",
+    "proof": {
+      "product_id": "100002",
+      "account_id": "100099",
+      "source": "legacy_batch",
+      "cache_source": "legacy",
+      "evidence_scope": "selection",
+      "legacy_origin": "saved_selection",
+      "evidence_handles": [
+        "sample1"
+      ],
+      "evidence_at": 900.0,
+      "expires_at": 2000.0,
+      "selection_ready": true,
+      "accounts_complete": false,
+      "roster_complete": false,
+      "batch_id": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "group": [
+        "sample1"
+      ],
+      "message": "original proof text",
+      "accounts": [
+        {
+          "id": "sample1",
+          "name": "sample1",
+          "eligible": null,
+          "mall": null,
+          "issue": ""
+        }
+      ]
+    },
+    "row": null,
+    "retry_same": null,
+    "retry_changed": null
+  },
+  {
+    "name": "saved_selection/other_product",
+    "proof": {
+      "product_id": "100099",
+      "account_id": "100001",
+      "source": "legacy_batch",
+      "cache_source": "legacy",
+      "evidence_scope": "selection",
+      "legacy_origin": "saved_selection",
+      "evidence_handles": [
+        "sample1"
+      ],
+      "evidence_at": 900.0,
+      "expires_at": 2000.0,
+      "selection_ready": true,
+      "accounts_complete": false,
+      "roster_complete": false,
+      "batch_id": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "group": [
+        "sample1"
+      ],
+      "message": "original proof text",
+      "accounts": [
+        {
+          "id": "sample1",
+          "name": "sample1",
+          "eligible": null,
+          "mall": null,
+          "issue": ""
+        }
+      ]
+    },
+    "row": null,
+    "retry_same": null,
+    "retry_changed": null
+  },
+  {
+    "name": "saved_selection/other_group",
+    "proof": {
+      "product_id": "100002",
+      "account_id": "100001",
+      "source": "legacy_batch",
+      "cache_source": "legacy",
+      "evidence_scope": "selection",
+      "legacy_origin": "saved_selection",
+      "evidence_handles": [
+        "other"
+      ],
+      "evidence_at": 900.0,
+      "expires_at": 2000.0,
+      "selection_ready": true,
+      "accounts_complete": false,
+      "roster_complete": false,
+      "batch_id": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "group": [
+        "sample1"
+      ],
+      "message": "original proof text",
+      "accounts": [
+        {
+          "id": "sample1",
+          "name": "sample1",
+          "eligible": null,
+          "mall": null,
+          "issue": ""
+        }
+      ]
+    },
+    "row": null,
+    "retry_same": null,
+    "retry_changed": null
+  },
+  {
+    "name": "saved_selection/expired",
+    "proof": {
+      "product_id": "100002",
+      "account_id": "100001",
+      "source": "legacy_batch",
+      "cache_source": "legacy",
+      "evidence_scope": "selection",
+      "legacy_origin": "saved_selection",
+      "evidence_handles": [
+        "sample1"
+      ],
+      "evidence_at": 1.0,
+      "expires_at": 999.0,
+      "selection_ready": true,
+      "accounts_complete": false,
+      "roster_complete": false,
+      "batch_id": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "group": [
+        "sample1"
+      ],
+      "message": "original proof text",
+      "accounts": [
+        {
+          "id": "sample1",
+          "name": "sample1",
+          "eligible": null,
+          "mall": null,
+          "issue": ""
+        }
+      ]
+    },
+    "row": null,
+    "retry_same": null,
+    "retry_changed": null
+  },
+  {
+    "name": "saved_selection/expiry_equal",
+    "proof": {
+      "product_id": "100002",
+      "account_id": "100001",
+      "source": "legacy_batch",
+      "cache_source": "legacy",
+      "evidence_scope": "selection",
+      "legacy_origin": "saved_selection",
+      "evidence_handles": [
+        "sample1"
+      ],
+      "evidence_at": 900.0,
+      "expires_at": 1000.0,
+      "selection_ready": true,
+      "accounts_complete": false,
+      "roster_complete": false,
+      "batch_id": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "group": [
+        "sample1"
+      ],
+      "message": "original proof text",
+      "accounts": [
+        {
+          "id": "sample1",
+          "name": "sample1",
+          "eligible": null,
+          "mall": null,
+          "issue": ""
+        }
+      ]
+    },
+    "row": null,
+    "retry_same": null,
+    "retry_changed": null
+  },
+  {
+    "name": "saved_selection/future",
+    "proof": {
+      "product_id": "100002",
+      "account_id": "100001",
+      "source": "legacy_batch",
+      "cache_source": "legacy",
+      "evidence_scope": "selection",
+      "legacy_origin": "saved_selection",
+      "evidence_handles": [
+        "sample1"
+      ],
+      "evidence_at": 1000.001,
+      "expires_at": 2000.0,
+      "selection_ready": true,
+      "accounts_complete": false,
+      "roster_complete": false,
+      "batch_id": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "group": [
+        "sample1"
+      ],
+      "message": "original proof text",
+      "accounts": [
+        {
+          "id": "sample1",
+          "name": "sample1",
+          "eligible": null,
+          "mall": null,
+          "issue": ""
+        }
+      ]
+    },
+    "row": null,
+    "retry_same": null,
+    "retry_changed": null
+  },
+  {
+    "name": "saved_selection/bool_time",
+    "proof": {
+      "product_id": "100002",
+      "account_id": "100001",
+      "source": "legacy_batch",
+      "cache_source": "legacy",
+      "evidence_scope": "selection",
+      "legacy_origin": "saved_selection",
+      "evidence_handles": [
+        "sample1"
+      ],
+      "evidence_at": true,
+      "expires_at": 2000.0,
+      "selection_ready": true,
+      "accounts_complete": false,
+      "roster_complete": false,
+      "batch_id": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "group": [
+        "sample1"
+      ],
+      "message": "original proof text",
+      "accounts": [
+        {
+          "id": "sample1",
+          "name": "sample1",
+          "eligible": null,
+          "mall": null,
+          "issue": ""
+        }
+      ]
+    },
+    "row": null,
+    "retry_same": null,
+    "retry_changed": null
+  },
+  {
+    "name": "saved_selection/wrong_eligible",
+    "proof": {
+      "product_id": "100002",
+      "account_id": "100001",
+      "source": "legacy_batch",
+      "cache_source": "legacy",
+      "evidence_scope": "selection",
+      "legacy_origin": "saved_selection",
+      "evidence_handles": [
+        "sample1"
+      ],
+      "evidence_at": 900.0,
+      "expires_at": 2000.0,
+      "selection_ready": true,
+      "accounts_complete": false,
+      "roster_complete": false,
+      "batch_id": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "group": [
+        "sample1"
+      ],
+      "message": "original proof text",
+      "accounts": [
+        {
+          "id": "sample1",
+          "name": "sample1",
+          "eligible": false,
+          "mall": null,
+          "issue": ""
+        }
+      ]
+    },
+    "row": null,
+    "retry_same": null,
+    "retry_changed": null
+  },
+  {
+    "name": "saved_selection/not_ready",
+    "proof": {
+      "product_id": "100002",
+      "account_id": "100001",
+      "source": "legacy_batch",
+      "cache_source": "legacy",
+      "evidence_scope": "selection",
+      "legacy_origin": "saved_selection",
+      "evidence_handles": [
+        "sample1"
+      ],
+      "evidence_at": 900.0,
+      "expires_at": 2000.0,
+      "selection_ready": false,
+      "accounts_complete": false,
+      "roster_complete": false,
+      "batch_id": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "group": [
+        "sample1"
+      ],
+      "message": "original proof text",
+      "accounts": [
+        {
+          "id": "sample1",
+          "name": "sample1",
+          "eligible": null,
+          "mall": null,
+          "issue": ""
+        }
+      ]
+    },
+    "row": null,
+    "retry_same": null,
+    "retry_changed": null
+  }
+]

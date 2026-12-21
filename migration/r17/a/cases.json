@@ -1,0 +1,2118 @@
+[
+  {
+    "name": "empty-status",
+    "kind": "status",
+    "receipts": [],
+    "tables": {}
+  },
+  {
+    "name": "status-waiting",
+    "kind": "status",
+    "receipts": [
+      {
+        "account": "100001",
+        "product": "100002",
+        "name": "track",
+        "authors": [
+          "sample_a"
+        ],
+        "created": 2000000000.0,
+        "plan": "200001",
+        "stage": "waiting",
+        "message": ""
+      }
+    ],
+    "tables": {}
+  },
+  {
+    "name": "status-review",
+    "kind": "status",
+    "receipts": [
+      {
+        "account": "100001",
+        "product": "100002",
+        "name": "track",
+        "authors": [
+          "sample_a"
+        ],
+        "created": 2000000000.0,
+        "plan": "200001",
+        "stage": "review",
+        "message": ""
+      }
+    ],
+    "tables": {}
+  },
+  {
+    "name": "status-needs_confirmation",
+    "kind": "status",
+    "receipts": [
+      {
+        "account": "100001",
+        "product": "100002",
+        "name": "track",
+        "authors": [
+          "sample_a"
+        ],
+        "created": 2000000000.0,
+        "plan": "200001",
+        "stage": "needs_confirmation",
+        "message": ""
+      }
+    ],
+    "tables": {}
+  },
+  {
+    "name": "status-pause_requested",
+    "kind": "status",
+    "receipts": [
+      {
+        "account": "100001",
+        "product": "100002",
+        "name": "track",
+        "authors": [
+          "sample_a"
+        ],
+        "created": 2000000000.0,
+        "plan": "200001",
+        "stage": "pause_requested",
+        "message": ""
+      }
+    ],
+    "tables": {}
+  },
+  {
+    "name": "status-paused",
+    "kind": "status",
+    "receipts": [
+      {
+        "account": "100001",
+        "product": "100002",
+        "name": "track",
+        "authors": [
+          "sample_a"
+        ],
+        "created": 2000000000.0,
+        "plan": "200001",
+        "stage": "paused",
+        "message": ""
+      }
+    ],
+    "tables": {}
+  },
+  {
+    "name": "read-active",
+    "kind": "reconcile",
+    "receipts": [
+      {
+        "account": "100001",
+        "product": "100002",
+        "name": "track",
+        "authors": [
+          "sample_a"
+        ],
+        "created": 2000000000.0,
+        "plan": "200001",
+        "stage": "needs_confirmation",
+        "message": ""
+      }
+    ],
+    "tables": {},
+    "observed": {
+      "id": "200001",
+      "state": "active",
+      "control": true,
+      "same_roster": true,
+      "words": [
+        "已选主页视频：0 条",
+        "所选抖音号ID：sample_a"
+      ]
+    }
+  },
+  {
+    "name": "read-paused",
+    "kind": "reconcile",
+    "receipts": [
+      {
+        "account": "100001",
+        "product": "100002",
+        "name": "track",
+        "authors": [
+          "sample_a"
+        ],
+        "created": 2000000000.0,
+        "plan": "200001",
+        "stage": "needs_confirmation",
+        "message": ""
+      }
+    ],
+    "tables": {},
+    "observed": {
+      "id": "200001",
+      "state": "paused",
+      "control": true,
+      "same_roster": true,
+      "words": [
+        "已选主页视频：0 条",
+        "所选抖音号ID：sample_a"
+      ]
+    }
+  },
+  {
+    "name": "read-unknown",
+    "kind": "reconcile",
+    "receipts": [
+      {
+        "account": "100001",
+        "product": "100002",
+        "name": "track",
+        "authors": [
+          "sample_a"
+        ],
+        "created": 2000000000.0,
+        "plan": "200001",
+        "stage": "needs_confirmation",
+        "message": ""
+      }
+    ],
+    "tables": {},
+    "observed": {
+      "id": "200001",
+      "state": "unknown",
+      "control": true,
+      "same_roster": true,
+      "words": [
+        "已选主页视频：0 条",
+        "所选抖音号ID：sample_a"
+      ]
+    }
+  },
+  {
+    "name": "read-missing",
+    "kind": "reconcile",
+    "receipts": [
+      {
+        "account": "100001",
+        "product": "100002",
+        "name": "track",
+        "authors": [
+          "sample_a"
+        ],
+        "created": 2000000000.0,
+        "plan": "200001",
+        "stage": "needs_confirmation",
+        "message": ""
+      }
+    ],
+    "tables": {},
+    "observed": null
+  },
+  {
+    "name": "read-wrong-id",
+    "kind": "reconcile",
+    "receipts": [
+      {
+        "account": "100001",
+        "product": "100002",
+        "name": "track",
+        "authors": [
+          "sample_a"
+        ],
+        "created": 2000000000.0,
+        "plan": "200001",
+        "stage": "needs_confirmation",
+        "message": ""
+      }
+    ],
+    "tables": {},
+    "observed": {
+      "id": "200002",
+      "state": "active",
+      "control": true,
+      "same_roster": true,
+      "words": [
+        "已选主页视频：0 条",
+        "所选抖音号ID：sample_a"
+      ]
+    }
+  },
+  {
+    "name": "read-invalid-id",
+    "kind": "reconcile",
+    "receipts": [
+      {
+        "account": "100001",
+        "product": "100002",
+        "name": "track",
+        "authors": [
+          "sample_a"
+        ],
+        "created": 2000000000.0,
+        "plan": "200001",
+        "stage": "needs_confirmation",
+        "message": ""
+      }
+    ],
+    "tables": {},
+    "observed": {
+      "id": "bad",
+      "state": "active",
+      "control": true,
+      "same_roster": true,
+      "words": [
+        "已选主页视频：0 条",
+        "所选抖音号ID：sample_a"
+      ]
+    }
+  },
+  {
+    "name": "read-error",
+    "kind": "reconcile",
+    "receipts": [
+      {
+        "account": "100001",
+        "product": "100002",
+        "name": "track",
+        "authors": [
+          "sample_a"
+        ],
+        "created": 2000000000.0,
+        "plan": "200001",
+        "stage": "needs_confirmation",
+        "message": ""
+      }
+    ],
+    "tables": {},
+    "observed": {
+      "error": "synthetic read error"
+    }
+  },
+  {
+    "name": "confirm-normal",
+    "kind": "reconcile",
+    "receipts": [
+      {
+        "account": "100001",
+        "product": "100002",
+        "name": "track",
+        "authors": [
+          "sample_a"
+        ],
+        "created": 2000000000.0,
+        "plan": "200001",
+        "stage": "needs_confirmation",
+        "message": ""
+      }
+    ],
+    "tables": {},
+    "observed": {
+      "id": "200001",
+      "state": "active",
+      "control": true,
+      "same_roster": true,
+      "words": [
+        "已选主页视频：0 条",
+        "所选抖音号ID：sample_a"
+      ]
+    },
+    "after": {
+      "id": "200001",
+      "state": "paused",
+      "control": true,
+      "same_roster": true,
+      "words": [
+        "已选主页视频：0 条",
+        "所选抖音号ID：sample_a"
+      ]
+    },
+    "confirmed": {
+      "account_id": "100001",
+      "plan_id": "200001",
+      "plan_name": "track"
+    }
+  },
+  {
+    "name": "confirm-no-control",
+    "kind": "reconcile",
+    "receipts": [
+      {
+        "account": "100001",
+        "product": "100002",
+        "name": "track",
+        "authors": [
+          "sample_a"
+        ],
+        "created": 2000000000.0,
+        "plan": "200001",
+        "stage": "needs_confirmation",
+        "message": ""
+      }
+    ],
+    "tables": {},
+    "observed": {
+      "id": "200001",
+      "state": "active",
+      "control": false,
+      "same_roster": true,
+      "words": [
+        "已选主页视频：0 条",
+        "所选抖音号ID：sample_a"
+      ]
+    },
+    "after": {
+      "id": "200001",
+      "state": "paused",
+      "control": true,
+      "same_roster": true,
+      "words": [
+        "已选主页视频：0 条",
+        "所选抖音号ID：sample_a"
+      ]
+    },
+    "confirmed": {
+      "account_id": "100001",
+      "plan_id": "200001",
+      "plan_name": "track"
+    }
+  },
+  {
+    "name": "confirm-wrong-roster",
+    "kind": "reconcile",
+    "receipts": [
+      {
+        "account": "100001",
+        "product": "100002",
+        "name": "track",
+        "authors": [
+          "sample_a"
+        ],
+        "created": 2000000000.0,
+        "plan": "200001",
+        "stage": "needs_confirmation",
+        "message": ""
+      }
+    ],
+    "tables": {},
+    "observed": {
+      "id": "200001",
+      "state": "active",
+      "control": true,
+      "same_roster": false,
+      "words": [
+        "已选主页视频：0 条",
+        "所选抖音号ID：sample_a"
+      ]
+    },
+    "after": {
+      "id": "200001",
+      "state": "paused",
+      "control": true,
+      "same_roster": true,
+      "words": [
+        "已选主页视频：0 条",
+        "所选抖音号ID：sample_a"
+      ]
+    },
+    "confirmed": {
+      "account_id": "100001",
+      "plan_id": "200001",
+      "plan_name": "track"
+    }
+  },
+  {
+    "name": "confirm-nonzero",
+    "kind": "reconcile",
+    "receipts": [
+      {
+        "account": "100001",
+        "product": "100002",
+        "name": "track",
+        "authors": [
+          "sample_a"
+        ],
+        "created": 2000000000.0,
+        "plan": "200001",
+        "stage": "needs_confirmation",
+        "message": ""
+      }
+    ],
+    "tables": {},
+    "observed": {
+      "id": "200001",
+      "state": "active",
+      "control": true,
+      "same_roster": true,
+      "words": [
+        "已选主页视频：2 条"
+      ]
+    },
+    "after": {
+      "id": "200001",
+      "state": "paused",
+      "control": true,
+      "same_roster": true,
+      "words": [
+        "已选主页视频：0 条",
+        "所选抖音号ID：sample_a"
+      ]
+    },
+    "confirmed": {
+      "account_id": "100001",
+      "plan_id": "200001",
+      "plan_name": "track"
+    }
+  },
+  {
+    "name": "confirm-no-count",
+    "kind": "reconcile",
+    "receipts": [
+      {
+        "account": "100001",
+        "product": "100002",
+        "name": "track",
+        "authors": [
+          "sample_a"
+        ],
+        "created": 2000000000.0,
+        "plan": "200001",
+        "stage": "needs_confirmation",
+        "message": ""
+      }
+    ],
+    "tables": {},
+    "observed": {
+      "id": "200001",
+      "state": "active",
+      "control": true,
+      "same_roster": true,
+      "words": []
+    },
+    "after": {
+      "id": "200001",
+      "state": "paused",
+      "control": true,
+      "same_roster": true,
+      "words": [
+        "已选主页视频：0 条",
+        "所选抖音号ID：sample_a"
+      ]
+    },
+    "confirmed": {
+      "account_id": "100001",
+      "plan_id": "200001",
+      "plan_name": "track"
+    }
+  },
+  {
+    "name": "pause-error-18",
+    "kind": "reconcile",
+    "receipts": [
+      {
+        "account": "100001",
+        "product": "100002",
+        "name": "track",
+        "authors": [
+          "sample_a"
+        ],
+        "created": 2000000000.0,
+        "plan": "200001",
+        "stage": "needs_confirmation",
+        "message": ""
+      }
+    ],
+    "tables": {},
+    "observed": {
+      "id": "200001",
+      "state": "active",
+      "control": true,
+      "same_roster": true,
+      "words": [
+        "已选主页视频：0 条",
+        "所选抖音号ID：sample_a"
+      ]
+    },
+    "pause_error": "synthetic pause error",
+    "confirmed": {
+      "account_id": "100001",
+      "plan_id": "200001",
+      "plan_name": "track"
+    }
+  },
+  {
+    "name": "pause-error-19",
+    "kind": "reconcile",
+    "receipts": [
+      {
+        "account": "100001",
+        "product": "100002",
+        "name": "track",
+        "authors": [
+          "sample_a"
+        ],
+        "created": 2000000000.0,
+        "plan": "200001",
+        "stage": "needs_confirmation",
+        "message": ""
+      }
+    ],
+    "tables": {},
+    "observed": {
+      "id": "200001",
+      "state": "active",
+      "control": true,
+      "same_roster": true,
+      "words": [
+        "已选主页视频：0 条",
+        "所选抖音号ID：sample_a"
+      ]
+    },
+    "pause_error": "access_token=synthetic-only-token failed",
+    "confirmed": {
+      "account_id": "100001",
+      "plan_id": "200001",
+      "plan_name": "track"
+    }
+  },
+  {
+    "name": "restart-pause_requested",
+    "kind": "reconcile",
+    "receipts": [
+      {
+        "account": "100001",
+        "product": "100002",
+        "name": "track",
+        "authors": [
+          "sample_a"
+        ],
+        "created": 2000000000.0,
+        "plan": "200001",
+        "stage": "pause_requested",
+        "message": ""
+      }
+    ],
+    "tables": {},
+    "observed": {
+      "id": "200001",
+      "state": "active",
+      "control": true,
+      "same_roster": true,
+      "words": [
+        "已选主页视频：0 条",
+        "所选抖音号ID：sample_a"
+      ]
+    }
+  },
+  {
+    "name": "restart-paused",
+    "kind": "reconcile",
+    "receipts": [
+      {
+        "account": "100001",
+        "product": "100002",
+        "name": "track",
+        "authors": [
+          "sample_a"
+        ],
+        "created": 2000000000.0,
+        "plan": "200001",
+        "stage": "paused",
+        "message": ""
+      }
+    ],
+    "tables": {},
+    "observed": {
+      "id": "200001",
+      "state": "active",
+      "control": true,
+      "same_roster": true,
+      "words": [
+        "已选主页视频：0 条",
+        "所选抖音号ID：sample_a"
+      ]
+    }
+  },
+  {
+    "name": "confirmed-wrong-id",
+    "kind": "reconcile",
+    "receipts": [
+      {
+        "account": "100001",
+        "product": "100002",
+        "name": "track",
+        "authors": [
+          "sample_a"
+        ],
+        "created": 2000000000.0,
+        "plan": "200001",
+        "stage": "needs_confirmation",
+        "message": ""
+      }
+    ],
+    "tables": {},
+    "observed": {
+      "id": "200001",
+      "state": "active",
+      "control": true,
+      "same_roster": true,
+      "words": [
+        "已选主页视频：0 条",
+        "所选抖音号ID：sample_a"
+      ]
+    },
+    "confirmed": {
+      "account_id": "100001",
+      "plan_id": "200002",
+      "plan_name": "track"
+    }
+  },
+  {
+    "name": "only-name-miss",
+    "kind": "reconcile",
+    "receipts": [
+      {
+        "account": "100001",
+        "product": "100002",
+        "name": "track",
+        "authors": [
+          "sample_a"
+        ],
+        "created": 2000000000.0,
+        "plan": "200001",
+        "stage": "needs_confirmation",
+        "message": ""
+      }
+    ],
+    "tables": {},
+    "observed": {
+      "id": "200001",
+      "state": "active",
+      "control": true,
+      "same_roster": true,
+      "words": [
+        "已选主页视频：0 条",
+        "所选抖音号ID：sample_a"
+      ]
+    },
+    "only_name": "other"
+  },
+  {
+    "name": "plan-already-used",
+    "kind": "reconcile",
+    "receipts": [
+      {
+        "account": "100001",
+        "product": "100002",
+        "name": "track",
+        "authors": [
+          "sample_a"
+        ],
+        "created": 2000000000.0,
+        "plan": null,
+        "stage": "waiting",
+        "message": ""
+      },
+      {
+        "account": "100001",
+        "product": "100002",
+        "name": "other",
+        "authors": [
+          "sample_a"
+        ],
+        "created": 2000000000.0,
+        "plan": "200001",
+        "stage": "needs_confirmation",
+        "message": ""
+      }
+    ],
+    "tables": {},
+    "observed": {
+      "id": "200001",
+      "state": "active",
+      "control": true,
+      "same_roster": true,
+      "words": [
+        "已选主页视频：0 条",
+        "所选抖音号ID：sample_a"
+      ]
+    }
+  },
+  {
+    "name": "three-plan-conflict",
+    "kind": "reconcile",
+    "receipts": [
+      {
+        "account": "100001",
+        "product": "100002",
+        "name": "track",
+        "authors": [
+          "sample_a"
+        ],
+        "created": 2000000000.0,
+        "plan": "200001",
+        "stage": "needs_confirmation",
+        "message": ""
+      }
+    ],
+    "tables": {
+      "qc_workbench_plan_names": [
+        {
+          "tracking": "track",
+          "display": "named",
+          "submitted": 2000000000.0,
+          "official_id": "200002"
+        }
+      ]
+    },
+    "observed": {
+      "id": "200001",
+      "state": "active",
+      "control": true,
+      "same_roster": true,
+      "words": [
+        "已选主页视频：0 条",
+        "所选抖音号ID：sample_a"
+      ]
+    }
+  },
+  {
+    "name": "record-valid",
+    "kind": "record",
+    "receipts": [],
+    "tables": {},
+    "payload": {
+      "pause_when_empty": true,
+      "product_id": "100002",
+      "plan_name": "named",
+      "receipt_key": "fresh",
+      "account_ids": [
+        "sample_a"
+      ]
+    },
+    "verified": {
+      "staged": true,
+      "all_videos_verified": true,
+      "product_id": "100002",
+      "plan_name": "named",
+      "account_id": "100001",
+      "author_ids": [
+        "sample_a"
+      ],
+      "video_results": [
+        {
+          "account_id": "sample_a",
+          "count": 0,
+          "added": 0
+        }
+      ]
+    }
+  },
+  {
+    "name": "record-not-staged",
+    "kind": "record",
+    "receipts": [],
+    "tables": {},
+    "payload": {
+      "pause_when_empty": true,
+      "product_id": "100002",
+      "plan_name": "named",
+      "receipt_key": "fresh",
+      "account_ids": [
+        "sample_a"
+      ]
+    },
+    "verified": {
+      "staged": false,
+      "all_videos_verified": true,
+      "product_id": "100002",
+      "plan_name": "named",
+      "account_id": "100001",
+      "author_ids": [
+        "sample_a"
+      ],
+      "video_results": [
+        {
+          "account_id": "sample_a",
+          "count": 0,
+          "added": 0
+        }
+      ]
+    }
+  },
+  {
+    "name": "record-unverified",
+    "kind": "record",
+    "receipts": [],
+    "tables": {},
+    "payload": {
+      "pause_when_empty": true,
+      "product_id": "100002",
+      "plan_name": "named",
+      "receipt_key": "fresh",
+      "account_ids": [
+        "sample_a"
+      ]
+    },
+    "verified": {
+      "staged": true,
+      "all_videos_verified": false,
+      "product_id": "100002",
+      "plan_name": "named",
+      "account_id": "100001",
+      "author_ids": [
+        "sample_a"
+      ],
+      "video_results": [
+        {
+          "account_id": "sample_a",
+          "count": 0,
+          "added": 0
+        }
+      ]
+    }
+  },
+  {
+    "name": "record-wrong-product",
+    "kind": "record",
+    "receipts": [],
+    "tables": {},
+    "payload": {
+      "pause_when_empty": true,
+      "product_id": "100002",
+      "plan_name": "named",
+      "receipt_key": "fresh",
+      "account_ids": [
+        "sample_a"
+      ]
+    },
+    "verified": {
+      "staged": true,
+      "all_videos_verified": true,
+      "product_id": "100003",
+      "plan_name": "named",
+      "account_id": "100001",
+      "author_ids": [
+        "sample_a"
+      ],
+      "video_results": [
+        {
+          "account_id": "sample_a",
+          "count": 0,
+          "added": 0
+        }
+      ]
+    }
+  },
+  {
+    "name": "record-wrong-name",
+    "kind": "record",
+    "receipts": [],
+    "tables": {},
+    "payload": {
+      "pause_when_empty": true,
+      "product_id": "100002",
+      "plan_name": "named",
+      "receipt_key": "fresh",
+      "account_ids": [
+        "sample_a"
+      ]
+    },
+    "verified": {
+      "staged": true,
+      "all_videos_verified": true,
+      "product_id": "100002",
+      "plan_name": "other",
+      "account_id": "100001",
+      "author_ids": [
+        "sample_a"
+      ],
+      "video_results": [
+        {
+          "account_id": "sample_a",
+          "count": 0,
+          "added": 0
+        }
+      ]
+    }
+  },
+  {
+    "name": "record-bad-account",
+    "kind": "record",
+    "receipts": [],
+    "tables": {},
+    "payload": {
+      "pause_when_empty": true,
+      "product_id": "100002",
+      "plan_name": "named",
+      "receipt_key": "fresh",
+      "account_ids": [
+        "sample_a"
+      ]
+    },
+    "verified": {
+      "staged": true,
+      "all_videos_verified": true,
+      "product_id": "100002",
+      "plan_name": "named",
+      "account_id": "bad",
+      "author_ids": [
+        "sample_a"
+      ],
+      "video_results": [
+        {
+          "account_id": "sample_a",
+          "count": 0,
+          "added": 0
+        }
+      ]
+    }
+  },
+  {
+    "name": "record-video-count-32",
+    "kind": "record",
+    "receipts": [],
+    "tables": {},
+    "payload": {
+      "pause_when_empty": true,
+      "product_id": "100002",
+      "plan_name": "named",
+      "receipt_key": "fresh",
+      "account_ids": [
+        "sample_a"
+      ]
+    },
+    "verified": {
+      "staged": true,
+      "all_videos_verified": true,
+      "product_id": "100002",
+      "plan_name": "named",
+      "account_id": "100001",
+      "author_ids": [
+        "sample_a"
+      ],
+      "video_results": [
+        {
+          "account_id": "sample_a",
+          "count": true,
+          "added": 0
+        }
+      ]
+    }
+  },
+  {
+    "name": "record-video-count-33",
+    "kind": "record",
+    "receipts": [],
+    "tables": {},
+    "payload": {
+      "pause_when_empty": true,
+      "product_id": "100002",
+      "plan_name": "named",
+      "receipt_key": "fresh",
+      "account_ids": [
+        "sample_a"
+      ]
+    },
+    "verified": {
+      "staged": true,
+      "all_videos_verified": true,
+      "product_id": "100002",
+      "plan_name": "named",
+      "account_id": "100001",
+      "author_ids": [
+        "sample_a"
+      ],
+      "video_results": [
+        {
+          "account_id": "sample_a",
+          "count": null,
+          "added": 0
+        }
+      ]
+    }
+  },
+  {
+    "name": "record-video-count-34",
+    "kind": "record",
+    "receipts": [],
+    "tables": {},
+    "payload": {
+      "pause_when_empty": true,
+      "product_id": "100002",
+      "plan_name": "named",
+      "receipt_key": "fresh",
+      "account_ids": [
+        "sample_a"
+      ]
+    },
+    "verified": {
+      "staged": true,
+      "all_videos_verified": true,
+      "product_id": "100002",
+      "plan_name": "named",
+      "account_id": "100001",
+      "author_ids": [
+        "sample_a"
+      ],
+      "video_results": [
+        {
+          "account_id": "sample_a",
+          "count": 1,
+          "added": 0
+        }
+      ]
+    }
+  },
+  {
+    "name": "record-video-added-35",
+    "kind": "record",
+    "receipts": [],
+    "tables": {},
+    "payload": {
+      "pause_when_empty": true,
+      "product_id": "100002",
+      "plan_name": "named",
+      "receipt_key": "fresh",
+      "account_ids": [
+        "sample_a"
+      ]
+    },
+    "verified": {
+      "staged": true,
+      "all_videos_verified": true,
+      "product_id": "100002",
+      "plan_name": "named",
+      "account_id": "100001",
+      "author_ids": [
+        "sample_a"
+      ],
+      "video_results": [
+        {
+          "account_id": "sample_a",
+          "count": 0,
+          "added": 1
+        }
+      ]
+    }
+  },
+  {
+    "name": "record-video-selected_ids-36",
+    "kind": "record",
+    "receipts": [],
+    "tables": {},
+    "payload": {
+      "pause_when_empty": true,
+      "product_id": "100002",
+      "plan_name": "named",
+      "receipt_key": "fresh",
+      "account_ids": [
+        "sample_a"
+      ]
+    },
+    "verified": {
+      "staged": true,
+      "all_videos_verified": true,
+      "product_id": "100002",
+      "plan_name": "named",
+      "account_id": "100001",
+      "author_ids": [
+        "sample_a"
+      ],
+      "video_results": [
+        {
+          "account_id": "sample_a",
+          "count": 0,
+          "added": 0,
+          "selected_ids": [
+            "300001"
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "name": "record-video-video_ids-37",
+    "kind": "record",
+    "receipts": [],
+    "tables": {},
+    "payload": {
+      "pause_when_empty": true,
+      "product_id": "100002",
+      "plan_name": "named",
+      "receipt_key": "fresh",
+      "account_ids": [
+        "sample_a"
+      ]
+    },
+    "verified": {
+      "staged": true,
+      "all_videos_verified": true,
+      "product_id": "100002",
+      "plan_name": "named",
+      "account_id": "100001",
+      "author_ids": [
+        "sample_a"
+      ],
+      "video_results": [
+        {
+          "account_id": "sample_a",
+          "count": 0,
+          "added": 0,
+          "video_ids": [
+            "300001"
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "name": "record-video-account_id-38",
+    "kind": "record",
+    "receipts": [],
+    "tables": {},
+    "payload": {
+      "pause_when_empty": true,
+      "product_id": "100002",
+      "plan_name": "named",
+      "receipt_key": "fresh",
+      "account_ids": [
+        "sample_a"
+      ]
+    },
+    "verified": {
+      "staged": true,
+      "all_videos_verified": true,
+      "product_id": "100002",
+      "plan_name": "named",
+      "account_id": "100001",
+      "author_ids": [
+        "sample_a"
+      ],
+      "video_results": [
+        {
+          "account_id": "other",
+          "count": 0,
+          "added": 0
+        }
+      ]
+    }
+  },
+  {
+    "name": "record-disabled",
+    "kind": "record",
+    "receipts": [],
+    "tables": {},
+    "payload": {
+      "pause_when_empty": false,
+      "product_id": "100002",
+      "plan_name": "named",
+      "receipt_key": "fresh",
+      "account_ids": [
+        "sample_a"
+      ]
+    },
+    "verified": {
+      "staged": true,
+      "all_videos_verified": true,
+      "product_id": "100002",
+      "plan_name": "named",
+      "account_id": "100001",
+      "author_ids": [
+        "sample_a"
+      ],
+      "video_results": [
+        {
+          "account_id": "sample_a",
+          "count": 0,
+          "added": 0
+        }
+      ]
+    }
+  },
+  {
+    "name": "record-duplicate",
+    "kind": "record",
+    "receipts": [],
+    "tables": {},
+    "payload": {
+      "pause_when_empty": true,
+      "product_id": "100002",
+      "plan_name": "named",
+      "receipt_key": "fresh",
+      "account_ids": [
+        "sample_a",
+        "sample_a"
+      ]
+    },
+    "verified": {
+      "staged": true,
+      "all_videos_verified": true,
+      "product_id": "100002",
+      "plan_name": "named",
+      "account_id": "100001",
+      "author_ids": [
+        "sample_a"
+      ],
+      "video_results": [
+        {
+          "account_id": "sample_a",
+          "count": 0,
+          "added": 0
+        }
+      ]
+    }
+  },
+  {
+    "name": "loose-False",
+    "kind": "record",
+    "receipts": [
+      {
+        "account": "100001",
+        "product": "100002",
+        "name": "loose",
+        "authors": [
+          "sample_a"
+        ],
+        "created": 2000000000.0,
+        "plan": null,
+        "stage": "waiting",
+        "message": ""
+      }
+    ],
+    "tables": {
+      "qc_workbench_plan_names": [
+        {
+          "tracking": "loose",
+          "display": "named",
+          "submitted": null,
+          "official_id": null
+        }
+      ]
+    },
+    "payload": {
+      "pause_when_empty": true,
+      "product_id": "100002",
+      "plan_name": "named",
+      "receipt_key": "fresh",
+      "account_ids": [
+        "sample_a"
+      ]
+    },
+    "verified": {
+      "staged": true,
+      "all_videos_verified": true,
+      "product_id": "100002",
+      "plan_name": "named",
+      "account_id": "100001",
+      "author_ids": [
+        "sample_a"
+      ],
+      "video_results": [
+        {
+          "account_id": "sample_a",
+          "count": 0,
+          "added": 0
+        }
+      ]
+    }
+  },
+  {
+    "name": "loose-True",
+    "kind": "record_borrowed",
+    "receipts": [
+      {
+        "account": "100001",
+        "product": "100002",
+        "name": "loose",
+        "authors": [
+          "sample_a"
+        ],
+        "created": 2000000000.0,
+        "plan": null,
+        "stage": "waiting",
+        "message": ""
+      }
+    ],
+    "tables": {
+      "qc_workbench_plan_names": [
+        {
+          "tracking": "loose",
+          "display": "named",
+          "submitted": null,
+          "official_id": null
+        }
+      ]
+    },
+    "payload": {
+      "pause_when_empty": true,
+      "product_id": "100002",
+      "plan_name": "named",
+      "receipt_key": "fresh",
+      "account_ids": [
+        "sample_a"
+      ]
+    },
+    "verified": {
+      "staged": true,
+      "all_videos_verified": true,
+      "product_id": "100002",
+      "plan_name": "named",
+      "account_id": "100001",
+      "author_ids": [
+        "sample_a"
+      ],
+      "video_results": [
+        {
+          "account_id": "sample_a",
+          "count": 0,
+          "added": 0
+        }
+      ]
+    }
+  },
+  {
+    "name": "preflight-time-1999999999.999",
+    "kind": "preflight",
+    "receipts": [],
+    "tables": {},
+    "rec": {
+      "account": "100001",
+      "product": "100002",
+      "authors": [
+        "sample_a"
+      ],
+      "created": 2000000000.0,
+      "plan": null,
+      "named": true,
+      "preflight_zero": {
+        "account_id": "100001",
+        "product_id": "100002",
+        "account_ids": [
+          "sample_a"
+        ],
+        "source": "web_product_filter",
+        "complete": true,
+        "total": 0,
+        "checked_at": 1999999940.0
+      }
+    },
+    "now": 1999999999.999
+  },
+  {
+    "name": "preflight-time-2000000000.0",
+    "kind": "preflight",
+    "receipts": [],
+    "tables": {},
+    "rec": {
+      "account": "100001",
+      "product": "100002",
+      "authors": [
+        "sample_a"
+      ],
+      "created": 2000000000.0,
+      "plan": null,
+      "named": true,
+      "preflight_zero": {
+        "account_id": "100001",
+        "product_id": "100002",
+        "account_ids": [
+          "sample_a"
+        ],
+        "source": "web_product_filter",
+        "complete": true,
+        "total": 0,
+        "checked_at": 1999999940.0
+      }
+    },
+    "now": 2000000000.0
+  },
+  {
+    "name": "preflight-time-2000000300.0",
+    "kind": "preflight",
+    "receipts": [],
+    "tables": {},
+    "rec": {
+      "account": "100001",
+      "product": "100002",
+      "authors": [
+        "sample_a"
+      ],
+      "created": 2000000000.0,
+      "plan": null,
+      "named": true,
+      "preflight_zero": {
+        "account_id": "100001",
+        "product_id": "100002",
+        "account_ids": [
+          "sample_a"
+        ],
+        "source": "web_product_filter",
+        "complete": true,
+        "total": 0,
+        "checked_at": 1999999940.0
+      }
+    },
+    "now": 2000000300.0
+  },
+  {
+    "name": "preflight-time-2000000300.001",
+    "kind": "preflight",
+    "receipts": [],
+    "tables": {},
+    "rec": {
+      "account": "100001",
+      "product": "100002",
+      "authors": [
+        "sample_a"
+      ],
+      "created": 2000000000.0,
+      "plan": null,
+      "named": true,
+      "preflight_zero": {
+        "account_id": "100001",
+        "product_id": "100002",
+        "account_ids": [
+          "sample_a"
+        ],
+        "source": "web_product_filter",
+        "complete": true,
+        "total": 0,
+        "checked_at": 1999999940.0
+      }
+    },
+    "now": 2000000300.001
+  },
+  {
+    "name": "preflight-check-2000000000.001",
+    "kind": "preflight",
+    "receipts": [],
+    "tables": {},
+    "rec": {
+      "account": "100001",
+      "product": "100002",
+      "authors": [
+        "sample_a"
+      ],
+      "created": 2000000000.0,
+      "plan": null,
+      "named": true,
+      "preflight_zero": {
+        "account_id": "100001",
+        "product_id": "100002",
+        "account_ids": [
+          "sample_a"
+        ],
+        "source": "web_product_filter",
+        "complete": true,
+        "total": 0,
+        "checked_at": 2000000000.001
+      }
+    },
+    "now": 2000000000.0
+  },
+  {
+    "name": "preflight-check-1999999939.999",
+    "kind": "preflight",
+    "receipts": [],
+    "tables": {},
+    "rec": {
+      "account": "100001",
+      "product": "100002",
+      "authors": [
+        "sample_a"
+      ],
+      "created": 2000000000.0,
+      "plan": null,
+      "named": true,
+      "preflight_zero": {
+        "account_id": "100001",
+        "product_id": "100002",
+        "account_ids": [
+          "sample_a"
+        ],
+        "source": "web_product_filter",
+        "complete": true,
+        "total": 0,
+        "checked_at": 1999999939.999
+      }
+    },
+    "now": 2000000000.0
+  },
+  {
+    "name": "preflight-check-2000000000.0",
+    "kind": "preflight",
+    "receipts": [],
+    "tables": {},
+    "rec": {
+      "account": "100001",
+      "product": "100002",
+      "authors": [
+        "sample_a"
+      ],
+      "created": 2000000000.0,
+      "plan": null,
+      "named": true,
+      "preflight_zero": {
+        "account_id": "100001",
+        "product_id": "100002",
+        "account_ids": [
+          "sample_a"
+        ],
+        "source": "web_product_filter",
+        "complete": true,
+        "total": 0,
+        "checked_at": 2000000000.0
+      }
+    },
+    "now": 2000000000.0
+  },
+  {
+    "name": "preflight-check-1999999940.0",
+    "kind": "preflight",
+    "receipts": [],
+    "tables": {},
+    "rec": {
+      "account": "100001",
+      "product": "100002",
+      "authors": [
+        "sample_a"
+      ],
+      "created": 2000000000.0,
+      "plan": null,
+      "named": true,
+      "preflight_zero": {
+        "account_id": "100001",
+        "product_id": "100002",
+        "account_ids": [
+          "sample_a"
+        ],
+        "source": "web_product_filter",
+        "complete": true,
+        "total": 0,
+        "checked_at": 1999999940.0
+      }
+    },
+    "now": 2000000000.0
+  },
+  {
+    "name": "preflight-prior-51",
+    "kind": "preflight",
+    "receipts": [],
+    "tables": {},
+    "rec": {
+      "account": "100001",
+      "product": "100002",
+      "authors": [
+        "sample_a"
+      ],
+      "created": 2000000000.0,
+      "plan": null,
+      "named": true,
+      "preflight_zero": {
+        "account_id": "100001",
+        "product_id": "100002",
+        "account_ids": [
+          "sample_a"
+        ],
+        "source": "web_product_filter",
+        "complete": true,
+        "total": 1,
+        "checked_at": 1999999940.0,
+        "prior_plan_ids": [
+          "200001"
+        ]
+      }
+    },
+    "now": 2000000000.0,
+    "candidate": "200002",
+    "current": [
+      "200001",
+      "200002"
+    ]
+  },
+  {
+    "name": "preflight-prior-52",
+    "kind": "preflight",
+    "receipts": [],
+    "tables": {},
+    "rec": {
+      "account": "100001",
+      "product": "100002",
+      "authors": [
+        "sample_a"
+      ],
+      "created": 2000000000.0,
+      "plan": null,
+      "named": true,
+      "preflight_zero": {
+        "account_id": "100001",
+        "product_id": "100002",
+        "account_ids": [
+          "sample_a"
+        ],
+        "source": "web_product_filter",
+        "complete": true,
+        "total": 1,
+        "checked_at": 1999999940.0,
+        "prior_plan_ids": [
+          "200001"
+        ]
+      }
+    },
+    "now": 2000000000.0,
+    "candidate": "200002",
+    "current": [
+      "200001"
+    ]
+  },
+  {
+    "name": "preflight-prior-53",
+    "kind": "preflight",
+    "receipts": [],
+    "tables": {},
+    "rec": {
+      "account": "100001",
+      "product": "100002",
+      "authors": [
+        "sample_a"
+      ],
+      "created": 2000000000.0,
+      "plan": null,
+      "named": true,
+      "preflight_zero": {
+        "account_id": "100001",
+        "product_id": "100002",
+        "account_ids": [
+          "sample_a"
+        ],
+        "source": "web_product_filter",
+        "complete": true,
+        "total": 1,
+        "checked_at": 1999999940.0,
+        "prior_plan_ids": [
+          "200001"
+        ]
+      }
+    },
+    "now": 2000000000.0,
+    "candidate": "200002",
+    "current": [
+      "200002"
+    ]
+  },
+  {
+    "name": "preflight-prior-54",
+    "kind": "preflight",
+    "receipts": [],
+    "tables": {},
+    "rec": {
+      "account": "100001",
+      "product": "100002",
+      "authors": [
+        "sample_a"
+      ],
+      "created": 2000000000.0,
+      "plan": null,
+      "named": true,
+      "preflight_zero": {
+        "account_id": "100001",
+        "product_id": "100002",
+        "account_ids": [
+          "sample_a"
+        ],
+        "source": "web_product_filter",
+        "complete": true,
+        "total": 1,
+        "checked_at": 1999999940.0,
+        "prior_plan_ids": [
+          "200001"
+        ]
+      }
+    },
+    "now": 2000000000.0,
+    "candidate": "200002",
+    "current": [
+      "200001",
+      "200002",
+      "200003"
+    ]
+  },
+  {
+    "name": "new-bound",
+    "kind": "new_named",
+    "receipts": [],
+    "tables": {},
+    "rec": {
+      "account": "100001",
+      "product": "100002",
+      "authors": [
+        "sample_a"
+      ],
+      "created": 2000000000.0,
+      "plan": "200001",
+      "named": true,
+      "preflight_zero": {
+        "account_id": "100001",
+        "product_id": "100002",
+        "account_ids": [
+          "sample_a"
+        ],
+        "source": "web_product_filter",
+        "complete": true,
+        "total": 0,
+        "checked_at": 1999999940.0
+      }
+    },
+    "words": [],
+    "plan": "200001",
+    "now": 2000000000.0
+  },
+  {
+    "name": "new-bound-product-mismatch",
+    "kind": "new_named",
+    "receipts": [],
+    "tables": {},
+    "rec": {
+      "account": "100001",
+      "product": "100002",
+      "authors": [
+        "sample_a"
+      ],
+      "created": 2000000000.0,
+      "plan": "200001",
+      "named": true,
+      "preflight_zero": {
+        "account_id": "100001",
+        "product_id": "100002",
+        "account_ids": [
+          "sample_a"
+        ],
+        "source": "web_product_filter",
+        "complete": true,
+        "total": 0,
+        "checked_at": 1999999940.0
+      }
+    },
+    "words": [
+      "商品ID：100003"
+    ],
+    "plan": "200001",
+    "now": 2000000000.0
+  },
+  {
+    "name": "new-unnamed",
+    "kind": "new_named",
+    "receipts": [],
+    "tables": {},
+    "rec": {
+      "account": "100001",
+      "product": "100002",
+      "authors": [
+        "sample_a"
+      ],
+      "created": 2000000000.0,
+      "plan": null,
+      "named": false,
+      "preflight_zero": {
+        "account_id": "100001",
+        "product_id": "100002",
+        "account_ids": [
+          "sample_a"
+        ],
+        "source": "web_product_filter",
+        "complete": true,
+        "total": 0,
+        "checked_at": 1999999940.0
+      }
+    },
+    "words": [],
+    "plan": "200001",
+    "now": 2000000000.0
+  },
+  {
+    "name": "new-named-no-stamp",
+    "kind": "new_named",
+    "receipts": [],
+    "tables": {},
+    "rec": {
+      "account": "100001",
+      "product": "100002",
+      "authors": [
+        "sample_a"
+      ],
+      "created": 2000000000.0,
+      "plan": null,
+      "named": true,
+      "preflight_zero": {
+        "account_id": "100001",
+        "product_id": "100002",
+        "account_ids": [
+          "sample_a"
+        ],
+        "source": "web_product_filter",
+        "complete": true,
+        "total": 0,
+        "checked_at": 1999999940.0
+      }
+    },
+    "words": [
+      "商品ID：100002",
+      "所选抖音号ID：sample_a"
+    ],
+    "plan": "200001",
+    "now": 2000000000.0
+  },
+  {
+    "name": "cross-web-waitingNone",
+    "kind": "cross",
+    "receipts": [
+      {
+        "account": "100001",
+        "product": "100002",
+        "name": "loose",
+        "authors": [
+          "sample_a"
+        ],
+        "created": 2000000000.0,
+        "plan": null,
+        "stage": "waiting",
+        "message": ""
+      }
+    ],
+    "tables": {
+      "qc_workbench_plan_names": [
+        {
+          "tracking": "loose",
+          "display": "named",
+          "submitted": null,
+          "official_id": null
+        }
+      ]
+    },
+    "api": [
+      {
+        "account": "100001",
+        "product": "100002",
+        "name": "api",
+        "plan": null,
+        "stage": "pending",
+        "pause": 0
+      }
+    ]
+  },
+  {
+    "name": "cross-web-waiting2000000000.0",
+    "kind": "cross",
+    "receipts": [
+      {
+        "account": "100001",
+        "product": "100002",
+        "name": "loose",
+        "authors": [
+          "sample_a"
+        ],
+        "created": 2000000000.0,
+        "plan": null,
+        "stage": "waiting",
+        "message": ""
+      }
+    ],
+    "tables": {
+      "qc_workbench_plan_names": [
+        {
+          "tracking": "loose",
+          "display": "named",
+          "submitted": 2000000000.0,
+          "official_id": null
+        }
+      ]
+    },
+    "api": [
+      {
+        "account": "100001",
+        "product": "100002",
+        "name": "api",
+        "plan": null,
+        "stage": "pending",
+        "pause": 0
+      }
+    ]
+  },
+  {
+    "name": "cross-web-needs_confirmation2000000000.0",
+    "kind": "cross",
+    "receipts": [
+      {
+        "account": "100001",
+        "product": "100002",
+        "name": "loose",
+        "authors": [
+          "sample_a"
+        ],
+        "created": 2000000000.0,
+        "plan": "200001",
+        "stage": "needs_confirmation",
+        "message": ""
+      }
+    ],
+    "tables": {
+      "qc_workbench_plan_names": [
+        {
+          "tracking": "loose",
+          "display": "named",
+          "submitted": 2000000000.0,
+          "official_id": null
+        }
+      ]
+    },
+    "api": [
+      {
+        "account": "100001",
+        "product": "100002",
+        "name": "api",
+        "plan": null,
+        "stage": "pending",
+        "pause": 0
+      }
+    ]
+  },
+  {
+    "name": "cross-web-pause_requested2000000000.0",
+    "kind": "cross",
+    "receipts": [
+      {
+        "account": "100001",
+        "product": "100002",
+        "name": "loose",
+        "authors": [
+          "sample_a"
+        ],
+        "created": 2000000000.0,
+        "plan": "200001",
+        "stage": "pause_requested",
+        "message": ""
+      }
+    ],
+    "tables": {
+      "qc_workbench_plan_names": [
+        {
+          "tracking": "loose",
+          "display": "named",
+          "submitted": 2000000000.0,
+          "official_id": null
+        }
+      ]
+    },
+    "api": [
+      {
+        "account": "100001",
+        "product": "100002",
+        "name": "api",
+        "plan": null,
+        "stage": "pending",
+        "pause": 0
+      }
+    ]
+  },
+  {
+    "name": "cross-web-paused2000000000.0",
+    "kind": "cross",
+    "receipts": [
+      {
+        "account": "100001",
+        "product": "100002",
+        "name": "loose",
+        "authors": [
+          "sample_a"
+        ],
+        "created": 2000000000.0,
+        "plan": "200001",
+        "stage": "paused",
+        "message": ""
+      }
+    ],
+    "tables": {
+      "qc_workbench_plan_names": [
+        {
+          "tracking": "loose",
+          "display": "named",
+          "submitted": 2000000000.0,
+          "official_id": null
+        }
+      ]
+    },
+    "api": [
+      {
+        "account": "100001",
+        "product": "100002",
+        "name": "api",
+        "plan": null,
+        "stage": "pending",
+        "pause": 0
+      }
+    ]
+  },
+  {
+    "name": "cross-api-pending",
+    "kind": "cross",
+    "receipts": [],
+    "tables": {},
+    "api": [
+      {
+        "account": "100001",
+        "product": "100002",
+        "name": "api",
+        "plan": null,
+        "stage": "pending",
+        "pause": 0
+      }
+    ]
+  },
+  {
+    "name": "cross-api-unknown",
+    "kind": "cross",
+    "receipts": [],
+    "tables": {},
+    "api": [
+      {
+        "account": "100001",
+        "product": "100002",
+        "name": "api",
+        "plan": null,
+        "stage": "unknown",
+        "pause": 0
+      }
+    ]
+  },
+  {
+    "name": "cross-api-created",
+    "kind": "cross",
+    "receipts": [],
+    "tables": {},
+    "api": [
+      {
+        "account": "100001",
+        "product": "100002",
+        "name": "api",
+        "plan": "200002",
+        "stage": "created",
+        "pause": 0
+      }
+    ]
+  },
+  {
+    "name": "cross-api-paused",
+    "kind": "cross",
+    "receipts": [],
+    "tables": {},
+    "api": [
+      {
+        "account": "100001",
+        "product": "100002",
+        "name": "api",
+        "plan": "200002",
+        "stage": "paused",
+        "pause": 0
+      }
+    ]
+  }
+]

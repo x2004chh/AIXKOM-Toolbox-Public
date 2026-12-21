@@ -1,0 +1,6452 @@
+[
+  {
+    "name": "guidance-0",
+    "kind": "guidance",
+    "value": {
+      "item_id": "track",
+      "status": "ready",
+      "message": "",
+      "plan_id": ""
+    },
+    "state": {}
+  },
+  {
+    "name": "guidance-1",
+    "kind": "guidance",
+    "value": {
+      "item_id": "track",
+      "status": "ready",
+      "message": "本批暂停。请核对当前页面及账户后，重新读取。",
+      "plan_id": ""
+    },
+    "state": {}
+  },
+  {
+    "name": "guidance-2",
+    "kind": "guidance",
+    "value": {
+      "item_id": "track",
+      "status": "ready",
+      "message": "当前页未读全，将自动重试。视频库未读全。",
+      "plan_id": ""
+    },
+    "state": {}
+  },
+  {
+    "name": "guidance-3",
+    "kind": "guidance",
+    "value": {
+      "item_id": "track",
+      "status": "ready",
+      "message": "自动重试已达 3 轮，本款已跳过。请核对视频。",
+      "plan_id": ""
+    },
+    "state": {}
+  },
+  {
+    "name": "guidance-4",
+    "kind": "guidance",
+    "value": {
+      "item_id": "track",
+      "status": "ready",
+      "message": "连续 5 款未能读取共用的千川页面，本批暂停。页面加载超时",
+      "plan_id": ""
+    },
+    "state": {}
+  },
+  {
+    "name": "guidance-5",
+    "kind": "guidance",
+    "value": {
+      "item_id": "track",
+      "status": "ready",
+      "message": "千川：所选号尚未授权",
+      "plan_id": ""
+    },
+    "state": {}
+  },
+  {
+    "name": "guidance-6",
+    "kind": "guidance",
+    "value": {
+      "item_id": "track",
+      "status": "ready",
+      "message": "已按选择跳过本款的投放互斥确认。",
+      "plan_id": ""
+    },
+    "state": {}
+  },
+  {
+    "name": "guidance-7",
+    "kind": "guidance",
+    "value": {
+      "item_id": "track",
+      "status": "ready",
+      "message": "本商品已加入排除清单。",
+      "plan_id": ""
+    },
+    "state": {}
+  },
+  {
+    "name": "guidance-8",
+    "kind": "guidance",
+    "value": {
+      "item_id": "track",
+      "status": "ready",
+      "message": "未匹配到唯一计划。",
+      "plan_id": ""
+    },
+    "state": {}
+  },
+  {
+    "name": "guidance-9",
+    "kind": "guidance",
+    "value": {
+      "item_id": "track",
+      "status": "ready",
+      "message": "商品已有计划，先核对原计划。",
+      "plan_id": ""
+    },
+    "state": {}
+  },
+  {
+    "name": "guidance-10",
+    "kind": "guidance",
+    "value": {
+      "item_id": "track",
+      "status": "ready",
+      "message": "所选抖音号都已在计划中。",
+      "plan_id": ""
+    },
+    "state": {}
+  },
+  {
+    "name": "guidance-11",
+    "kind": "guidance",
+    "value": {
+      "item_id": "track",
+      "status": "ready",
+      "message": "视频列表有变化，请重读。",
+      "plan_id": ""
+    },
+    "state": {}
+  },
+  {
+    "name": "guidance-12",
+    "kind": "guidance",
+    "value": {
+      "item_id": "track",
+      "status": "ready",
+      "message": "预算或ROI未回显。",
+      "plan_id": ""
+    },
+    "state": {}
+  },
+  {
+    "name": "guidance-13",
+    "kind": "guidance",
+    "value": {
+      "item_id": "track",
+      "status": "ready",
+      "message": "没有素材，已核实零视频。",
+      "plan_id": ""
+    },
+    "state": {}
+  },
+  {
+    "name": "guidance-14",
+    "kind": "guidance",
+    "value": {
+      "item_id": "track",
+      "status": "needs_draft",
+      "message": "",
+      "plan_id": ""
+    },
+    "state": {}
+  },
+  {
+    "name": "guidance-15",
+    "kind": "guidance",
+    "value": {
+      "item_id": "track",
+      "status": "needs_draft",
+      "message": "本批暂停。请核对当前页面及账户后，重新读取。",
+      "plan_id": ""
+    },
+    "state": {}
+  },
+  {
+    "name": "guidance-16",
+    "kind": "guidance",
+    "value": {
+      "item_id": "track",
+      "status": "needs_draft",
+      "message": "当前页未读全，将自动重试。视频库未读全。",
+      "plan_id": ""
+    },
+    "state": {}
+  },
+  {
+    "name": "guidance-17",
+    "kind": "guidance",
+    "value": {
+      "item_id": "track",
+      "status": "needs_draft",
+      "message": "自动重试已达 3 轮，本款已跳过。请核对视频。",
+      "plan_id": ""
+    },
+    "state": {}
+  },
+  {
+    "name": "guidance-18",
+    "kind": "guidance",
+    "value": {
+      "item_id": "track",
+      "status": "needs_draft",
+      "message": "连续 5 款未能读取共用的千川页面，本批暂停。页面加载超时",
+      "plan_id": ""
+    },
+    "state": {}
+  },
+  {
+    "name": "guidance-19",
+    "kind": "guidance",
+    "value": {
+      "item_id": "track",
+      "status": "needs_draft",
+      "message": "千川：所选号尚未授权",
+      "plan_id": ""
+    },
+    "state": {}
+  },
+  {
+    "name": "guidance-20",
+    "kind": "guidance",
+    "value": {
+      "item_id": "track",
+      "status": "needs_draft",
+      "message": "已按选择跳过本款的投放互斥确认。",
+      "plan_id": ""
+    },
+    "state": {}
+  },
+  {
+    "name": "guidance-21",
+    "kind": "guidance",
+    "value": {
+      "item_id": "track",
+      "status": "needs_draft",
+      "message": "本商品已加入排除清单。",
+      "plan_id": ""
+    },
+    "state": {}
+  },
+  {
+    "name": "guidance-22",
+    "kind": "guidance",
+    "value": {
+      "item_id": "track",
+      "status": "needs_draft",
+      "message": "未匹配到唯一计划。",
+      "plan_id": ""
+    },
+    "state": {}
+  },
+  {
+    "name": "guidance-23",
+    "kind": "guidance",
+    "value": {
+      "item_id": "track",
+      "status": "needs_draft",
+      "message": "商品已有计划，先核对原计划。",
+      "plan_id": ""
+    },
+    "state": {}
+  },
+  {
+    "name": "guidance-24",
+    "kind": "guidance",
+    "value": {
+      "item_id": "track",
+      "status": "needs_draft",
+      "message": "所选抖音号都已在计划中。",
+      "plan_id": ""
+    },
+    "state": {}
+  },
+  {
+    "name": "guidance-25",
+    "kind": "guidance",
+    "value": {
+      "item_id": "track",
+      "status": "needs_draft",
+      "message": "视频列表有变化，请重读。",
+      "plan_id": ""
+    },
+    "state": {}
+  },
+  {
+    "name": "guidance-26",
+    "kind": "guidance",
+    "value": {
+      "item_id": "track",
+      "status": "needs_draft",
+      "message": "预算或ROI未回显。",
+      "plan_id": ""
+    },
+    "state": {}
+  },
+  {
+    "name": "guidance-27",
+    "kind": "guidance",
+    "value": {
+      "item_id": "track",
+      "status": "needs_draft",
+      "message": "没有素材，已核实零视频。",
+      "plan_id": ""
+    },
+    "state": {}
+  },
+  {
+    "name": "guidance-28",
+    "kind": "guidance",
+    "value": {
+      "item_id": "track",
+      "status": "product_failed",
+      "message": "",
+      "plan_id": ""
+    },
+    "state": {}
+  },
+  {
+    "name": "guidance-29",
+    "kind": "guidance",
+    "value": {
+      "item_id": "track",
+      "status": "product_failed",
+      "message": "本批暂停。请核对当前页面及账户后，重新读取。",
+      "plan_id": ""
+    },
+    "state": {}
+  },
+  {
+    "name": "guidance-30",
+    "kind": "guidance",
+    "value": {
+      "item_id": "track",
+      "status": "product_failed",
+      "message": "当前页未读全，将自动重试。视频库未读全。",
+      "plan_id": ""
+    },
+    "state": {}
+  },
+  {
+    "name": "guidance-31",
+    "kind": "guidance",
+    "value": {
+      "item_id": "track",
+      "status": "product_failed",
+      "message": "自动重试已达 3 轮，本款已跳过。请核对视频。",
+      "plan_id": ""
+    },
+    "state": {}
+  },
+  {
+    "name": "guidance-32",
+    "kind": "guidance",
+    "value": {
+      "item_id": "track",
+      "status": "product_failed",
+      "message": "连续 5 款未能读取共用的千川页面，本批暂停。页面加载超时",
+      "plan_id": ""
+    },
+    "state": {}
+  },
+  {
+    "name": "guidance-33",
+    "kind": "guidance",
+    "value": {
+      "item_id": "track",
+      "status": "product_failed",
+      "message": "千川：所选号尚未授权",
+      "plan_id": ""
+    },
+    "state": {}
+  },
+  {
+    "name": "guidance-34",
+    "kind": "guidance",
+    "value": {
+      "item_id": "track",
+      "status": "product_failed",
+      "message": "已按选择跳过本款的投放互斥确认。",
+      "plan_id": ""
+    },
+    "state": {}
+  },
+  {
+    "name": "guidance-35",
+    "kind": "guidance",
+    "value": {
+      "item_id": "track",
+      "status": "product_failed",
+      "message": "本商品已加入排除清单。",
+      "plan_id": ""
+    },
+    "state": {}
+  },
+  {
+    "name": "guidance-36",
+    "kind": "guidance",
+    "value": {
+      "item_id": "track",
+      "status": "product_failed",
+      "message": "未匹配到唯一计划。",
+      "plan_id": ""
+    },
+    "state": {}
+  },
+  {
+    "name": "guidance-37",
+    "kind": "guidance",
+    "value": {
+      "item_id": "track",
+      "status": "product_failed",
+      "message": "商品已有计划，先核对原计划。",
+      "plan_id": ""
+    },
+    "state": {}
+  },
+  {
+    "name": "guidance-38",
+    "kind": "guidance",
+    "value": {
+      "item_id": "track",
+      "status": "product_failed",
+      "message": "所选抖音号都已在计划中。",
+      "plan_id": ""
+    },
+    "state": {}
+  },
+  {
+    "name": "guidance-39",
+    "kind": "guidance",
+    "value": {
+      "item_id": "track",
+      "status": "product_failed",
+      "message": "视频列表有变化，请重读。",
+      "plan_id": ""
+    },
+    "state": {}
+  },
+  {
+    "name": "guidance-40",
+    "kind": "guidance",
+    "value": {
+      "item_id": "track",
+      "status": "product_failed",
+      "message": "预算或ROI未回显。",
+      "plan_id": ""
+    },
+    "state": {}
+  },
+  {
+    "name": "guidance-41",
+    "kind": "guidance",
+    "value": {
+      "item_id": "track",
+      "status": "product_failed",
+      "message": "没有素材，已核实零视频。",
+      "plan_id": ""
+    },
+    "state": {}
+  },
+  {
+    "name": "guidance-42",
+    "kind": "guidance",
+    "value": {
+      "item_id": "track",
+      "status": "skipped",
+      "message": "",
+      "plan_id": ""
+    },
+    "state": {}
+  },
+  {
+    "name": "guidance-43",
+    "kind": "guidance",
+    "value": {
+      "item_id": "track",
+      "status": "skipped",
+      "message": "本批暂停。请核对当前页面及账户后，重新读取。",
+      "plan_id": ""
+    },
+    "state": {}
+  },
+  {
+    "name": "guidance-44",
+    "kind": "guidance",
+    "value": {
+      "item_id": "track",
+      "status": "skipped",
+      "message": "当前页未读全，将自动重试。视频库未读全。",
+      "plan_id": ""
+    },
+    "state": {}
+  },
+  {
+    "name": "guidance-45",
+    "kind": "guidance",
+    "value": {
+      "item_id": "track",
+      "status": "skipped",
+      "message": "自动重试已达 3 轮，本款已跳过。请核对视频。",
+      "plan_id": ""
+    },
+    "state": {}
+  },
+  {
+    "name": "guidance-46",
+    "kind": "guidance",
+    "value": {
+      "item_id": "track",
+      "status": "skipped",
+      "message": "连续 5 款未能读取共用的千川页面，本批暂停。页面加载超时",
+      "plan_id": ""
+    },
+    "state": {}
+  },
+  {
+    "name": "guidance-47",
+    "kind": "guidance",
+    "value": {
+      "item_id": "track",
+      "status": "skipped",
+      "message": "千川：所选号尚未授权",
+      "plan_id": ""
+    },
+    "state": {}
+  },
+  {
+    "name": "guidance-48",
+    "kind": "guidance",
+    "value": {
+      "item_id": "track",
+      "status": "skipped",
+      "message": "已按选择跳过本款的投放互斥确认。",
+      "plan_id": ""
+    },
+    "state": {}
+  },
+  {
+    "name": "guidance-49",
+    "kind": "guidance",
+    "value": {
+      "item_id": "track",
+      "status": "skipped",
+      "message": "本商品已加入排除清单。",
+      "plan_id": ""
+    },
+    "state": {}
+  },
+  {
+    "name": "guidance-50",
+    "kind": "guidance",
+    "value": {
+      "item_id": "track",
+      "status": "skipped",
+      "message": "未匹配到唯一计划。",
+      "plan_id": ""
+    },
+    "state": {}
+  },
+  {
+    "name": "guidance-51",
+    "kind": "guidance",
+    "value": {
+      "item_id": "track",
+      "status": "skipped",
+      "message": "商品已有计划，先核对原计划。",
+      "plan_id": ""
+    },
+    "state": {}
+  },
+  {
+    "name": "guidance-52",
+    "kind": "guidance",
+    "value": {
+      "item_id": "track",
+      "status": "skipped",
+      "message": "所选抖音号都已在计划中。",
+      "plan_id": ""
+    },
+    "state": {}
+  },
+  {
+    "name": "guidance-53",
+    "kind": "guidance",
+    "value": {
+      "item_id": "track",
+      "status": "skipped",
+      "message": "视频列表有变化，请重读。",
+      "plan_id": ""
+    },
+    "state": {}
+  },
+  {
+    "name": "guidance-54",
+    "kind": "guidance",
+    "value": {
+      "item_id": "track",
+      "status": "skipped",
+      "message": "预算或ROI未回显。",
+      "plan_id": ""
+    },
+    "state": {}
+  },
+  {
+    "name": "guidance-55",
+    "kind": "guidance",
+    "value": {
+      "item_id": "track",
+      "status": "skipped",
+      "message": "没有素材，已核实零视频。",
+      "plan_id": ""
+    },
+    "state": {}
+  },
+  {
+    "name": "guidance-56",
+    "kind": "guidance",
+    "value": {
+      "item_id": "track",
+      "status": "delivery_conflict",
+      "message": "",
+      "plan_id": ""
+    },
+    "state": {}
+  },
+  {
+    "name": "guidance-57",
+    "kind": "guidance",
+    "value": {
+      "item_id": "track",
+      "status": "delivery_conflict",
+      "message": "本批暂停。请核对当前页面及账户后，重新读取。",
+      "plan_id": ""
+    },
+    "state": {}
+  },
+  {
+    "name": "guidance-58",
+    "kind": "guidance",
+    "value": {
+      "item_id": "track",
+      "status": "delivery_conflict",
+      "message": "当前页未读全，将自动重试。视频库未读全。",
+      "plan_id": ""
+    },
+    "state": {}
+  },
+  {
+    "name": "guidance-59",
+    "kind": "guidance",
+    "value": {
+      "item_id": "track",
+      "status": "delivery_conflict",
+      "message": "自动重试已达 3 轮，本款已跳过。请核对视频。",
+      "plan_id": ""
+    },
+    "state": {}
+  },
+  {
+    "name": "guidance-60",
+    "kind": "guidance",
+    "value": {
+      "item_id": "track",
+      "status": "delivery_conflict",
+      "message": "连续 5 款未能读取共用的千川页面，本批暂停。页面加载超时",
+      "plan_id": ""
+    },
+    "state": {}
+  },
+  {
+    "name": "guidance-61",
+    "kind": "guidance",
+    "value": {
+      "item_id": "track",
+      "status": "delivery_conflict",
+      "message": "千川：所选号尚未授权",
+      "plan_id": ""
+    },
+    "state": {}
+  },
+  {
+    "name": "guidance-62",
+    "kind": "guidance",
+    "value": {
+      "item_id": "track",
+      "status": "delivery_conflict",
+      "message": "已按选择跳过本款的投放互斥确认。",
+      "plan_id": ""
+    },
+    "state": {}
+  },
+  {
+    "name": "guidance-63",
+    "kind": "guidance",
+    "value": {
+      "item_id": "track",
+      "status": "delivery_conflict",
+      "message": "本商品已加入排除清单。",
+      "plan_id": ""
+    },
+    "state": {}
+  },
+  {
+    "name": "guidance-64",
+    "kind": "guidance",
+    "value": {
+      "item_id": "track",
+      "status": "delivery_conflict",
+      "message": "未匹配到唯一计划。",
+      "plan_id": ""
+    },
+    "state": {}
+  },
+  {
+    "name": "guidance-65",
+    "kind": "guidance",
+    "value": {
+      "item_id": "track",
+      "status": "delivery_conflict",
+      "message": "商品已有计划，先核对原计划。",
+      "plan_id": ""
+    },
+    "state": {}
+  },
+  {
+    "name": "guidance-66",
+    "kind": "guidance",
+    "value": {
+      "item_id": "track",
+      "status": "delivery_conflict",
+      "message": "所选抖音号都已在计划中。",
+      "plan_id": ""
+    },
+    "state": {}
+  },
+  {
+    "name": "guidance-67",
+    "kind": "guidance",
+    "value": {
+      "item_id": "track",
+      "status": "delivery_conflict",
+      "message": "视频列表有变化，请重读。",
+      "plan_id": ""
+    },
+    "state": {}
+  },
+  {
+    "name": "guidance-68",
+    "kind": "guidance",
+    "value": {
+      "item_id": "track",
+      "status": "delivery_conflict",
+      "message": "预算或ROI未回显。",
+      "plan_id": ""
+    },
+    "state": {}
+  },
+  {
+    "name": "guidance-69",
+    "kind": "guidance",
+    "value": {
+      "item_id": "track",
+      "status": "delivery_conflict",
+      "message": "没有素材，已核实零视频。",
+      "plan_id": ""
+    },
+    "state": {}
+  },
+  {
+    "name": "guidance-70",
+    "kind": "guidance",
+    "value": {
+      "item_id": "track",
+      "status": "sending",
+      "message": "",
+      "plan_id": ""
+    },
+    "state": {}
+  },
+  {
+    "name": "guidance-71",
+    "kind": "guidance",
+    "value": {
+      "item_id": "track",
+      "status": "sending",
+      "message": "本批暂停。请核对当前页面及账户后，重新读取。",
+      "plan_id": ""
+    },
+    "state": {}
+  },
+  {
+    "name": "guidance-72",
+    "kind": "guidance",
+    "value": {
+      "item_id": "track",
+      "status": "sending",
+      "message": "当前页未读全，将自动重试。视频库未读全。",
+      "plan_id": ""
+    },
+    "state": {}
+  },
+  {
+    "name": "guidance-73",
+    "kind": "guidance",
+    "value": {
+      "item_id": "track",
+      "status": "sending",
+      "message": "自动重试已达 3 轮，本款已跳过。请核对视频。",
+      "plan_id": ""
+    },
+    "state": {}
+  },
+  {
+    "name": "guidance-74",
+    "kind": "guidance",
+    "value": {
+      "item_id": "track",
+      "status": "sending",
+      "message": "连续 5 款未能读取共用的千川页面，本批暂停。页面加载超时",
+      "plan_id": ""
+    },
+    "state": {}
+  },
+  {
+    "name": "guidance-75",
+    "kind": "guidance",
+    "value": {
+      "item_id": "track",
+      "status": "sending",
+      "message": "千川：所选号尚未授权",
+      "plan_id": ""
+    },
+    "state": {}
+  },
+  {
+    "name": "guidance-76",
+    "kind": "guidance",
+    "value": {
+      "item_id": "track",
+      "status": "sending",
+      "message": "已按选择跳过本款的投放互斥确认。",
+      "plan_id": ""
+    },
+    "state": {}
+  },
+  {
+    "name": "guidance-77",
+    "kind": "guidance",
+    "value": {
+      "item_id": "track",
+      "status": "sending",
+      "message": "本商品已加入排除清单。",
+      "plan_id": ""
+    },
+    "state": {}
+  },
+  {
+    "name": "guidance-78",
+    "kind": "guidance",
+    "value": {
+      "item_id": "track",
+      "status": "sending",
+      "message": "未匹配到唯一计划。",
+      "plan_id": ""
+    },
+    "state": {}
+  },
+  {
+    "name": "guidance-79",
+    "kind": "guidance",
+    "value": {
+      "item_id": "track",
+      "status": "sending",
+      "message": "商品已有计划，先核对原计划。",
+      "plan_id": ""
+    },
+    "state": {}
+  },
+  {
+    "name": "guidance-80",
+    "kind": "guidance",
+    "value": {
+      "item_id": "track",
+      "status": "sending",
+      "message": "所选抖音号都已在计划中。",
+      "plan_id": ""
+    },
+    "state": {}
+  },
+  {
+    "name": "guidance-81",
+    "kind": "guidance",
+    "value": {
+      "item_id": "track",
+      "status": "sending",
+      "message": "视频列表有变化，请重读。",
+      "plan_id": ""
+    },
+    "state": {}
+  },
+  {
+    "name": "guidance-82",
+    "kind": "guidance",
+    "value": {
+      "item_id": "track",
+      "status": "sending",
+      "message": "预算或ROI未回显。",
+      "plan_id": ""
+    },
+    "state": {}
+  },
+  {
+    "name": "guidance-83",
+    "kind": "guidance",
+    "value": {
+      "item_id": "track",
+      "status": "sending",
+      "message": "没有素材，已核实零视频。",
+      "plan_id": ""
+    },
+    "state": {}
+  },
+  {
+    "name": "guidance-84",
+    "kind": "guidance",
+    "value": {
+      "item_id": "track",
+      "status": "submitted",
+      "message": "",
+      "plan_id": ""
+    },
+    "state": {}
+  },
+  {
+    "name": "guidance-85",
+    "kind": "guidance",
+    "value": {
+      "item_id": "track",
+      "status": "submitted",
+      "message": "本批暂停。请核对当前页面及账户后，重新读取。",
+      "plan_id": ""
+    },
+    "state": {}
+  },
+  {
+    "name": "guidance-86",
+    "kind": "guidance",
+    "value": {
+      "item_id": "track",
+      "status": "submitted",
+      "message": "当前页未读全，将自动重试。视频库未读全。",
+      "plan_id": ""
+    },
+    "state": {}
+  },
+  {
+    "name": "guidance-87",
+    "kind": "guidance",
+    "value": {
+      "item_id": "track",
+      "status": "submitted",
+      "message": "自动重试已达 3 轮，本款已跳过。请核对视频。",
+      "plan_id": ""
+    },
+    "state": {}
+  },
+  {
+    "name": "guidance-88",
+    "kind": "guidance",
+    "value": {
+      "item_id": "track",
+      "status": "submitted",
+      "message": "连续 5 款未能读取共用的千川页面，本批暂停。页面加载超时",
+      "plan_id": ""
+    },
+    "state": {}
+  },
+  {
+    "name": "guidance-89",
+    "kind": "guidance",
+    "value": {
+      "item_id": "track",
+      "status": "submitted",
+      "message": "千川：所选号尚未授权",
+      "plan_id": ""
+    },
+    "state": {}
+  },
+  {
+    "name": "guidance-90",
+    "kind": "guidance",
+    "value": {
+      "item_id": "track",
+      "status": "submitted",
+      "message": "已按选择跳过本款的投放互斥确认。",
+      "plan_id": ""
+    },
+    "state": {}
+  },
+  {
+    "name": "guidance-91",
+    "kind": "guidance",
+    "value": {
+      "item_id": "track",
+      "status": "submitted",
+      "message": "本商品已加入排除清单。",
+      "plan_id": ""
+    },
+    "state": {}
+  },
+  {
+    "name": "guidance-92",
+    "kind": "guidance",
+    "value": {
+      "item_id": "track",
+      "status": "submitted",
+      "message": "未匹配到唯一计划。",
+      "plan_id": ""
+    },
+    "state": {}
+  },
+  {
+    "name": "guidance-93",
+    "kind": "guidance",
+    "value": {
+      "item_id": "track",
+      "status": "submitted",
+      "message": "商品已有计划，先核对原计划。",
+      "plan_id": ""
+    },
+    "state": {}
+  },
+  {
+    "name": "guidance-94",
+    "kind": "guidance",
+    "value": {
+      "item_id": "track",
+      "status": "submitted",
+      "message": "所选抖音号都已在计划中。",
+      "plan_id": ""
+    },
+    "state": {}
+  },
+  {
+    "name": "guidance-95",
+    "kind": "guidance",
+    "value": {
+      "item_id": "track",
+      "status": "submitted",
+      "message": "视频列表有变化，请重读。",
+      "plan_id": ""
+    },
+    "state": {}
+  },
+  {
+    "name": "guidance-96",
+    "kind": "guidance",
+    "value": {
+      "item_id": "track",
+      "status": "submitted",
+      "message": "预算或ROI未回显。",
+      "plan_id": ""
+    },
+    "state": {}
+  },
+  {
+    "name": "guidance-97",
+    "kind": "guidance",
+    "value": {
+      "item_id": "track",
+      "status": "submitted",
+      "message": "没有素材，已核实零视频。",
+      "plan_id": ""
+    },
+    "state": {}
+  },
+  {
+    "name": "guidance-98",
+    "kind": "guidance",
+    "value": {
+      "item_id": "track",
+      "status": "unknown",
+      "message": "",
+      "plan_id": ""
+    },
+    "state": {}
+  },
+  {
+    "name": "guidance-99",
+    "kind": "guidance",
+    "value": {
+      "item_id": "track",
+      "status": "unknown",
+      "message": "本批暂停。请核对当前页面及账户后，重新读取。",
+      "plan_id": ""
+    },
+    "state": {}
+  },
+  {
+    "name": "guidance-100",
+    "kind": "guidance",
+    "value": {
+      "item_id": "track",
+      "status": "unknown",
+      "message": "当前页未读全，将自动重试。视频库未读全。",
+      "plan_id": ""
+    },
+    "state": {}
+  },
+  {
+    "name": "guidance-101",
+    "kind": "guidance",
+    "value": {
+      "item_id": "track",
+      "status": "unknown",
+      "message": "自动重试已达 3 轮，本款已跳过。请核对视频。",
+      "plan_id": ""
+    },
+    "state": {}
+  },
+  {
+    "name": "guidance-102",
+    "kind": "guidance",
+    "value": {
+      "item_id": "track",
+      "status": "unknown",
+      "message": "连续 5 款未能读取共用的千川页面，本批暂停。页面加载超时",
+      "plan_id": ""
+    },
+    "state": {}
+  },
+  {
+    "name": "guidance-103",
+    "kind": "guidance",
+    "value": {
+      "item_id": "track",
+      "status": "unknown",
+      "message": "千川：所选号尚未授权",
+      "plan_id": ""
+    },
+    "state": {}
+  },
+  {
+    "name": "guidance-104",
+    "kind": "guidance",
+    "value": {
+      "item_id": "track",
+      "status": "unknown",
+      "message": "已按选择跳过本款的投放互斥确认。",
+      "plan_id": ""
+    },
+    "state": {}
+  },
+  {
+    "name": "guidance-105",
+    "kind": "guidance",
+    "value": {
+      "item_id": "track",
+      "status": "unknown",
+      "message": "本商品已加入排除清单。",
+      "plan_id": ""
+    },
+    "state": {}
+  },
+  {
+    "name": "guidance-106",
+    "kind": "guidance",
+    "value": {
+      "item_id": "track",
+      "status": "unknown",
+      "message": "未匹配到唯一计划。",
+      "plan_id": ""
+    },
+    "state": {}
+  },
+  {
+    "name": "guidance-107",
+    "kind": "guidance",
+    "value": {
+      "item_id": "track",
+      "status": "unknown",
+      "message": "商品已有计划，先核对原计划。",
+      "plan_id": ""
+    },
+    "state": {}
+  },
+  {
+    "name": "guidance-108",
+    "kind": "guidance",
+    "value": {
+      "item_id": "track",
+      "status": "unknown",
+      "message": "所选抖音号都已在计划中。",
+      "plan_id": ""
+    },
+    "state": {}
+  },
+  {
+    "name": "guidance-109",
+    "kind": "guidance",
+    "value": {
+      "item_id": "track",
+      "status": "unknown",
+      "message": "视频列表有变化，请重读。",
+      "plan_id": ""
+    },
+    "state": {}
+  },
+  {
+    "name": "guidance-110",
+    "kind": "guidance",
+    "value": {
+      "item_id": "track",
+      "status": "unknown",
+      "message": "预算或ROI未回显。",
+      "plan_id": ""
+    },
+    "state": {}
+  },
+  {
+    "name": "guidance-111",
+    "kind": "guidance",
+    "value": {
+      "item_id": "track",
+      "status": "unknown",
+      "message": "没有素材，已核实零视频。",
+      "plan_id": ""
+    },
+    "state": {}
+  },
+  {
+    "name": "guidance-112",
+    "kind": "guidance",
+    "value": {
+      "item_id": "track",
+      "status": "published_pause_pending",
+      "message": "",
+      "plan_id": ""
+    },
+    "state": {}
+  },
+  {
+    "name": "guidance-113",
+    "kind": "guidance",
+    "value": {
+      "item_id": "track",
+      "status": "published_pause_pending",
+      "message": "本批暂停。请核对当前页面及账户后，重新读取。",
+      "plan_id": ""
+    },
+    "state": {}
+  },
+  {
+    "name": "guidance-114",
+    "kind": "guidance",
+    "value": {
+      "item_id": "track",
+      "status": "published_pause_pending",
+      "message": "当前页未读全，将自动重试。视频库未读全。",
+      "plan_id": ""
+    },
+    "state": {}
+  },
+  {
+    "name": "guidance-115",
+    "kind": "guidance",
+    "value": {
+      "item_id": "track",
+      "status": "published_pause_pending",
+      "message": "自动重试已达 3 轮，本款已跳过。请核对视频。",
+      "plan_id": ""
+    },
+    "state": {}
+  },
+  {
+    "name": "guidance-116",
+    "kind": "guidance",
+    "value": {
+      "item_id": "track",
+      "status": "published_pause_pending",
+      "message": "连续 5 款未能读取共用的千川页面，本批暂停。页面加载超时",
+      "plan_id": ""
+    },
+    "state": {}
+  },
+  {
+    "name": "guidance-117",
+    "kind": "guidance",
+    "value": {
+      "item_id": "track",
+      "status": "published_pause_pending",
+      "message": "千川：所选号尚未授权",
+      "plan_id": ""
+    },
+    "state": {}
+  },
+  {
+    "name": "guidance-118",
+    "kind": "guidance",
+    "value": {
+      "item_id": "track",
+      "status": "published_pause_pending",
+      "message": "已按选择跳过本款的投放互斥确认。",
+      "plan_id": ""
+    },
+    "state": {}
+  },
+  {
+    "name": "guidance-119",
+    "kind": "guidance",
+    "value": {
+      "item_id": "track",
+      "status": "published_pause_pending",
+      "message": "本商品已加入排除清单。",
+      "plan_id": ""
+    },
+    "state": {}
+  },
+  {
+    "name": "guidance-120",
+    "kind": "guidance",
+    "value": {
+      "item_id": "track",
+      "status": "published_pause_pending",
+      "message": "未匹配到唯一计划。",
+      "plan_id": ""
+    },
+    "state": {}
+  },
+  {
+    "name": "guidance-121",
+    "kind": "guidance",
+    "value": {
+      "item_id": "track",
+      "status": "published_pause_pending",
+      "message": "商品已有计划，先核对原计划。",
+      "plan_id": ""
+    },
+    "state": {}
+  },
+  {
+    "name": "guidance-122",
+    "kind": "guidance",
+    "value": {
+      "item_id": "track",
+      "status": "published_pause_pending",
+      "message": "所选抖音号都已在计划中。",
+      "plan_id": ""
+    },
+    "state": {}
+  },
+  {
+    "name": "guidance-123",
+    "kind": "guidance",
+    "value": {
+      "item_id": "track",
+      "status": "published_pause_pending",
+      "message": "视频列表有变化，请重读。",
+      "plan_id": ""
+    },
+    "state": {}
+  },
+  {
+    "name": "guidance-124",
+    "kind": "guidance",
+    "value": {
+      "item_id": "track",
+      "status": "published_pause_pending",
+      "message": "预算或ROI未回显。",
+      "plan_id": ""
+    },
+    "state": {}
+  },
+  {
+    "name": "guidance-125",
+    "kind": "guidance",
+    "value": {
+      "item_id": "track",
+      "status": "published_pause_pending",
+      "message": "没有素材，已核实零视频。",
+      "plan_id": ""
+    },
+    "state": {}
+  },
+  {
+    "name": "guidance-126",
+    "kind": "guidance",
+    "value": {
+      "item_id": "track",
+      "status": "published",
+      "message": "",
+      "plan_id": "200001"
+    },
+    "state": {}
+  },
+  {
+    "name": "guidance-127",
+    "kind": "guidance",
+    "value": {
+      "item_id": "track",
+      "status": "published",
+      "message": "本批暂停。请核对当前页面及账户后，重新读取。",
+      "plan_id": "200001"
+    },
+    "state": {}
+  },
+  {
+    "name": "guidance-128",
+    "kind": "guidance",
+    "value": {
+      "item_id": "track",
+      "status": "published",
+      "message": "当前页未读全，将自动重试。视频库未读全。",
+      "plan_id": "200001"
+    },
+    "state": {}
+  },
+  {
+    "name": "guidance-129",
+    "kind": "guidance",
+    "value": {
+      "item_id": "track",
+      "status": "published",
+      "message": "自动重试已达 3 轮，本款已跳过。请核对视频。",
+      "plan_id": "200001"
+    },
+    "state": {}
+  },
+  {
+    "name": "guidance-130",
+    "kind": "guidance",
+    "value": {
+      "item_id": "track",
+      "status": "published",
+      "message": "连续 5 款未能读取共用的千川页面，本批暂停。页面加载超时",
+      "plan_id": "200001"
+    },
+    "state": {}
+  },
+  {
+    "name": "guidance-131",
+    "kind": "guidance",
+    "value": {
+      "item_id": "track",
+      "status": "published",
+      "message": "千川：所选号尚未授权",
+      "plan_id": "200001"
+    },
+    "state": {}
+  },
+  {
+    "name": "guidance-132",
+    "kind": "guidance",
+    "value": {
+      "item_id": "track",
+      "status": "published",
+      "message": "已按选择跳过本款的投放互斥确认。",
+      "plan_id": "200001"
+    },
+    "state": {}
+  },
+  {
+    "name": "guidance-133",
+    "kind": "guidance",
+    "value": {
+      "item_id": "track",
+      "status": "published",
+      "message": "本商品已加入排除清单。",
+      "plan_id": "200001"
+    },
+    "state": {}
+  },
+  {
+    "name": "guidance-134",
+    "kind": "guidance",
+    "value": {
+      "item_id": "track",
+      "status": "published",
+      "message": "未匹配到唯一计划。",
+      "plan_id": "200001"
+    },
+    "state": {}
+  },
+  {
+    "name": "guidance-135",
+    "kind": "guidance",
+    "value": {
+      "item_id": "track",
+      "status": "published",
+      "message": "商品已有计划，先核对原计划。",
+      "plan_id": "200001"
+    },
+    "state": {}
+  },
+  {
+    "name": "guidance-136",
+    "kind": "guidance",
+    "value": {
+      "item_id": "track",
+      "status": "published",
+      "message": "所选抖音号都已在计划中。",
+      "plan_id": "200001"
+    },
+    "state": {}
+  },
+  {
+    "name": "guidance-137",
+    "kind": "guidance",
+    "value": {
+      "item_id": "track",
+      "status": "published",
+      "message": "视频列表有变化，请重读。",
+      "plan_id": "200001"
+    },
+    "state": {}
+  },
+  {
+    "name": "guidance-138",
+    "kind": "guidance",
+    "value": {
+      "item_id": "track",
+      "status": "published",
+      "message": "预算或ROI未回显。",
+      "plan_id": "200001"
+    },
+    "state": {}
+  },
+  {
+    "name": "guidance-139",
+    "kind": "guidance",
+    "value": {
+      "item_id": "track",
+      "status": "published",
+      "message": "没有素材，已核实零视频。",
+      "plan_id": "200001"
+    },
+    "state": {}
+  },
+  {
+    "name": "guidance-140",
+    "kind": "guidance",
+    "value": {
+      "item_id": "track",
+      "status": "paused",
+      "message": "",
+      "plan_id": "200001"
+    },
+    "state": {}
+  },
+  {
+    "name": "guidance-141",
+    "kind": "guidance",
+    "value": {
+      "item_id": "track",
+      "status": "paused",
+      "message": "本批暂停。请核对当前页面及账户后，重新读取。",
+      "plan_id": "200001"
+    },
+    "state": {}
+  },
+  {
+    "name": "guidance-142",
+    "kind": "guidance",
+    "value": {
+      "item_id": "track",
+      "status": "paused",
+      "message": "当前页未读全，将自动重试。视频库未读全。",
+      "plan_id": "200001"
+    },
+    "state": {}
+  },
+  {
+    "name": "guidance-143",
+    "kind": "guidance",
+    "value": {
+      "item_id": "track",
+      "status": "paused",
+      "message": "自动重试已达 3 轮，本款已跳过。请核对视频。",
+      "plan_id": "200001"
+    },
+    "state": {}
+  },
+  {
+    "name": "guidance-144",
+    "kind": "guidance",
+    "value": {
+      "item_id": "track",
+      "status": "paused",
+      "message": "连续 5 款未能读取共用的千川页面，本批暂停。页面加载超时",
+      "plan_id": "200001"
+    },
+    "state": {}
+  },
+  {
+    "name": "guidance-145",
+    "kind": "guidance",
+    "value": {
+      "item_id": "track",
+      "status": "paused",
+      "message": "千川：所选号尚未授权",
+      "plan_id": "200001"
+    },
+    "state": {}
+  },
+  {
+    "name": "guidance-146",
+    "kind": "guidance",
+    "value": {
+      "item_id": "track",
+      "status": "paused",
+      "message": "已按选择跳过本款的投放互斥确认。",
+      "plan_id": "200001"
+    },
+    "state": {}
+  },
+  {
+    "name": "guidance-147",
+    "kind": "guidance",
+    "value": {
+      "item_id": "track",
+      "status": "paused",
+      "message": "本商品已加入排除清单。",
+      "plan_id": "200001"
+    },
+    "state": {}
+  },
+  {
+    "name": "guidance-148",
+    "kind": "guidance",
+    "value": {
+      "item_id": "track",
+      "status": "paused",
+      "message": "未匹配到唯一计划。",
+      "plan_id": "200001"
+    },
+    "state": {}
+  },
+  {
+    "name": "guidance-149",
+    "kind": "guidance",
+    "value": {
+      "item_id": "track",
+      "status": "paused",
+      "message": "商品已有计划，先核对原计划。",
+      "plan_id": "200001"
+    },
+    "state": {}
+  },
+  {
+    "name": "guidance-150",
+    "kind": "guidance",
+    "value": {
+      "item_id": "track",
+      "status": "paused",
+      "message": "所选抖音号都已在计划中。",
+      "plan_id": "200001"
+    },
+    "state": {}
+  },
+  {
+    "name": "guidance-151",
+    "kind": "guidance",
+    "value": {
+      "item_id": "track",
+      "status": "paused",
+      "message": "视频列表有变化，请重读。",
+      "plan_id": "200001"
+    },
+    "state": {}
+  },
+  {
+    "name": "guidance-152",
+    "kind": "guidance",
+    "value": {
+      "item_id": "track",
+      "status": "paused",
+      "message": "预算或ROI未回显。",
+      "plan_id": "200001"
+    },
+    "state": {}
+  },
+  {
+    "name": "guidance-153",
+    "kind": "guidance",
+    "value": {
+      "item_id": "track",
+      "status": "paused",
+      "message": "没有素材，已核实零视频。",
+      "plan_id": "200001"
+    },
+    "state": {}
+  },
+  {
+    "name": "guidance-154",
+    "kind": "guidance",
+    "value": {
+      "item_id": "track",
+      "status": "product_unavailable",
+      "message": "",
+      "plan_id": ""
+    },
+    "state": {}
+  },
+  {
+    "name": "guidance-155",
+    "kind": "guidance",
+    "value": {
+      "item_id": "track",
+      "status": "product_unavailable",
+      "message": "本批暂停。请核对当前页面及账户后，重新读取。",
+      "plan_id": ""
+    },
+    "state": {}
+  },
+  {
+    "name": "guidance-156",
+    "kind": "guidance",
+    "value": {
+      "item_id": "track",
+      "status": "product_unavailable",
+      "message": "当前页未读全，将自动重试。视频库未读全。",
+      "plan_id": ""
+    },
+    "state": {}
+  },
+  {
+    "name": "guidance-157",
+    "kind": "guidance",
+    "value": {
+      "item_id": "track",
+      "status": "product_unavailable",
+      "message": "自动重试已达 3 轮，本款已跳过。请核对视频。",
+      "plan_id": ""
+    },
+    "state": {}
+  },
+  {
+    "name": "guidance-158",
+    "kind": "guidance",
+    "value": {
+      "item_id": "track",
+      "status": "product_unavailable",
+      "message": "连续 5 款未能读取共用的千川页面，本批暂停。页面加载超时",
+      "plan_id": ""
+    },
+    "state": {}
+  },
+  {
+    "name": "guidance-159",
+    "kind": "guidance",
+    "value": {
+      "item_id": "track",
+      "status": "product_unavailable",
+      "message": "千川：所选号尚未授权",
+      "plan_id": ""
+    },
+    "state": {}
+  },
+  {
+    "name": "guidance-160",
+    "kind": "guidance",
+    "value": {
+      "item_id": "track",
+      "status": "product_unavailable",
+      "message": "已按选择跳过本款的投放互斥确认。",
+      "plan_id": ""
+    },
+    "state": {}
+  },
+  {
+    "name": "guidance-161",
+    "kind": "guidance",
+    "value": {
+      "item_id": "track",
+      "status": "product_unavailable",
+      "message": "本商品已加入排除清单。",
+      "plan_id": ""
+    },
+    "state": {}
+  },
+  {
+    "name": "guidance-162",
+    "kind": "guidance",
+    "value": {
+      "item_id": "track",
+      "status": "product_unavailable",
+      "message": "未匹配到唯一计划。",
+      "plan_id": ""
+    },
+    "state": {}
+  },
+  {
+    "name": "guidance-163",
+    "kind": "guidance",
+    "value": {
+      "item_id": "track",
+      "status": "product_unavailable",
+      "message": "商品已有计划，先核对原计划。",
+      "plan_id": ""
+    },
+    "state": {}
+  },
+  {
+    "name": "guidance-164",
+    "kind": "guidance",
+    "value": {
+      "item_id": "track",
+      "status": "product_unavailable",
+      "message": "所选抖音号都已在计划中。",
+      "plan_id": ""
+    },
+    "state": {}
+  },
+  {
+    "name": "guidance-165",
+    "kind": "guidance",
+    "value": {
+      "item_id": "track",
+      "status": "product_unavailable",
+      "message": "视频列表有变化，请重读。",
+      "plan_id": ""
+    },
+    "state": {}
+  },
+  {
+    "name": "guidance-166",
+    "kind": "guidance",
+    "value": {
+      "item_id": "track",
+      "status": "product_unavailable",
+      "message": "预算或ROI未回显。",
+      "plan_id": ""
+    },
+    "state": {}
+  },
+  {
+    "name": "guidance-167",
+    "kind": "guidance",
+    "value": {
+      "item_id": "track",
+      "status": "product_unavailable",
+      "message": "没有素材，已核实零视频。",
+      "plan_id": ""
+    },
+    "state": {}
+  },
+  {
+    "name": "guidance-168",
+    "kind": "guidance",
+    "value": {
+      "item_id": "track",
+      "status": "product_no_match",
+      "message": "",
+      "plan_id": ""
+    },
+    "state": {}
+  },
+  {
+    "name": "guidance-169",
+    "kind": "guidance",
+    "value": {
+      "item_id": "track",
+      "status": "product_no_match",
+      "message": "本批暂停。请核对当前页面及账户后，重新读取。",
+      "plan_id": ""
+    },
+    "state": {}
+  },
+  {
+    "name": "guidance-170",
+    "kind": "guidance",
+    "value": {
+      "item_id": "track",
+      "status": "product_no_match",
+      "message": "当前页未读全，将自动重试。视频库未读全。",
+      "plan_id": ""
+    },
+    "state": {}
+  },
+  {
+    "name": "guidance-171",
+    "kind": "guidance",
+    "value": {
+      "item_id": "track",
+      "status": "product_no_match",
+      "message": "自动重试已达 3 轮，本款已跳过。请核对视频。",
+      "plan_id": ""
+    },
+    "state": {}
+  },
+  {
+    "name": "guidance-172",
+    "kind": "guidance",
+    "value": {
+      "item_id": "track",
+      "status": "product_no_match",
+      "message": "连续 5 款未能读取共用的千川页面，本批暂停。页面加载超时",
+      "plan_id": ""
+    },
+    "state": {}
+  },
+  {
+    "name": "guidance-173",
+    "kind": "guidance",
+    "value": {
+      "item_id": "track",
+      "status": "product_no_match",
+      "message": "千川：所选号尚未授权",
+      "plan_id": ""
+    },
+    "state": {}
+  },
+  {
+    "name": "guidance-174",
+    "kind": "guidance",
+    "value": {
+      "item_id": "track",
+      "status": "product_no_match",
+      "message": "已按选择跳过本款的投放互斥确认。",
+      "plan_id": ""
+    },
+    "state": {}
+  },
+  {
+    "name": "guidance-175",
+    "kind": "guidance",
+    "value": {
+      "item_id": "track",
+      "status": "product_no_match",
+      "message": "本商品已加入排除清单。",
+      "plan_id": ""
+    },
+    "state": {}
+  },
+  {
+    "name": "guidance-176",
+    "kind": "guidance",
+    "value": {
+      "item_id": "track",
+      "status": "product_no_match",
+      "message": "未匹配到唯一计划。",
+      "plan_id": ""
+    },
+    "state": {}
+  },
+  {
+    "name": "guidance-177",
+    "kind": "guidance",
+    "value": {
+      "item_id": "track",
+      "status": "product_no_match",
+      "message": "商品已有计划，先核对原计划。",
+      "plan_id": ""
+    },
+    "state": {}
+  },
+  {
+    "name": "guidance-178",
+    "kind": "guidance",
+    "value": {
+      "item_id": "track",
+      "status": "product_no_match",
+      "message": "所选抖音号都已在计划中。",
+      "plan_id": ""
+    },
+    "state": {}
+  },
+  {
+    "name": "guidance-179",
+    "kind": "guidance",
+    "value": {
+      "item_id": "track",
+      "status": "product_no_match",
+      "message": "视频列表有变化，请重读。",
+      "plan_id": ""
+    },
+    "state": {}
+  },
+  {
+    "name": "guidance-180",
+    "kind": "guidance",
+    "value": {
+      "item_id": "track",
+      "status": "product_no_match",
+      "message": "预算或ROI未回显。",
+      "plan_id": ""
+    },
+    "state": {}
+  },
+  {
+    "name": "guidance-181",
+    "kind": "guidance",
+    "value": {
+      "item_id": "track",
+      "status": "product_no_match",
+      "message": "没有素材，已核实零视频。",
+      "plan_id": ""
+    },
+    "state": {}
+  },
+  {
+    "name": "guidance-182",
+    "kind": "guidance",
+    "value": {
+      "item_id": "track",
+      "status": "",
+      "message": "",
+      "plan_id": ""
+    },
+    "state": {}
+  },
+  {
+    "name": "guidance-183",
+    "kind": "guidance",
+    "value": {
+      "item_id": "track",
+      "status": "",
+      "message": "本批暂停。请核对当前页面及账户后，重新读取。",
+      "plan_id": ""
+    },
+    "state": {}
+  },
+  {
+    "name": "guidance-184",
+    "kind": "guidance",
+    "value": {
+      "item_id": "track",
+      "status": "",
+      "message": "当前页未读全，将自动重试。视频库未读全。",
+      "plan_id": ""
+    },
+    "state": {}
+  },
+  {
+    "name": "guidance-185",
+    "kind": "guidance",
+    "value": {
+      "item_id": "track",
+      "status": "",
+      "message": "自动重试已达 3 轮，本款已跳过。请核对视频。",
+      "plan_id": ""
+    },
+    "state": {}
+  },
+  {
+    "name": "guidance-186",
+    "kind": "guidance",
+    "value": {
+      "item_id": "track",
+      "status": "",
+      "message": "连续 5 款未能读取共用的千川页面，本批暂停。页面加载超时",
+      "plan_id": ""
+    },
+    "state": {}
+  },
+  {
+    "name": "guidance-187",
+    "kind": "guidance",
+    "value": {
+      "item_id": "track",
+      "status": "",
+      "message": "千川：所选号尚未授权",
+      "plan_id": ""
+    },
+    "state": {}
+  },
+  {
+    "name": "guidance-188",
+    "kind": "guidance",
+    "value": {
+      "item_id": "track",
+      "status": "",
+      "message": "已按选择跳过本款的投放互斥确认。",
+      "plan_id": ""
+    },
+    "state": {}
+  },
+  {
+    "name": "guidance-189",
+    "kind": "guidance",
+    "value": {
+      "item_id": "track",
+      "status": "",
+      "message": "本商品已加入排除清单。",
+      "plan_id": ""
+    },
+    "state": {}
+  },
+  {
+    "name": "guidance-190",
+    "kind": "guidance",
+    "value": {
+      "item_id": "track",
+      "status": "",
+      "message": "未匹配到唯一计划。",
+      "plan_id": ""
+    },
+    "state": {}
+  },
+  {
+    "name": "guidance-191",
+    "kind": "guidance",
+    "value": {
+      "item_id": "track",
+      "status": "",
+      "message": "商品已有计划，先核对原计划。",
+      "plan_id": ""
+    },
+    "state": {}
+  },
+  {
+    "name": "guidance-192",
+    "kind": "guidance",
+    "value": {
+      "item_id": "track",
+      "status": "",
+      "message": "所选抖音号都已在计划中。",
+      "plan_id": ""
+    },
+    "state": {}
+  },
+  {
+    "name": "guidance-193",
+    "kind": "guidance",
+    "value": {
+      "item_id": "track",
+      "status": "",
+      "message": "视频列表有变化，请重读。",
+      "plan_id": ""
+    },
+    "state": {}
+  },
+  {
+    "name": "guidance-194",
+    "kind": "guidance",
+    "value": {
+      "item_id": "track",
+      "status": "",
+      "message": "预算或ROI未回显。",
+      "plan_id": ""
+    },
+    "state": {}
+  },
+  {
+    "name": "guidance-195",
+    "kind": "guidance",
+    "value": {
+      "item_id": "track",
+      "status": "",
+      "message": "没有素材，已核实零视频。",
+      "plan_id": ""
+    },
+    "state": {}
+  },
+  {
+    "name": "guidance-196",
+    "kind": "guidance",
+    "value": {
+      "item_id": "track",
+      "status": "needs_draft",
+      "message": "合成提示。",
+      "diagnostic": {
+        "code": "login_required",
+        "reported_code": "login_required",
+        "reason": "合成提示。",
+        "evidence_level": "structured"
+      }
+    },
+    "state": {}
+  },
+  {
+    "name": "guidance-197",
+    "kind": "guidance",
+    "value": {
+      "item_id": "track",
+      "status": "product_failed",
+      "message": "合成提示。",
+      "diagnostic": {
+        "code": "login_required",
+        "reported_code": "login_required",
+        "reason": "合成提示。",
+        "evidence_level": "structured"
+      }
+    },
+    "state": {}
+  },
+  {
+    "name": "guidance-198",
+    "kind": "guidance",
+    "value": {
+      "item_id": "track",
+      "status": "submitted",
+      "message": "合成提示。",
+      "diagnostic": {
+        "code": "login_required",
+        "reported_code": "login_required",
+        "reason": "合成提示。",
+        "evidence_level": "structured"
+      }
+    },
+    "state": {}
+  },
+  {
+    "name": "guidance-199",
+    "kind": "guidance",
+    "value": {
+      "item_id": "track",
+      "status": "needs_draft",
+      "message": "合成提示。",
+      "diagnostic": {
+        "code": "login_verification",
+        "reported_code": "login_verification",
+        "reason": "合成提示。",
+        "evidence_level": "structured"
+      }
+    },
+    "state": {}
+  },
+  {
+    "name": "guidance-200",
+    "kind": "guidance",
+    "value": {
+      "item_id": "track",
+      "status": "product_failed",
+      "message": "合成提示。",
+      "diagnostic": {
+        "code": "login_verification",
+        "reported_code": "login_verification",
+        "reason": "合成提示。",
+        "evidence_level": "structured"
+      }
+    },
+    "state": {}
+  },
+  {
+    "name": "guidance-201",
+    "kind": "guidance",
+    "value": {
+      "item_id": "track",
+      "status": "submitted",
+      "message": "合成提示。",
+      "diagnostic": {
+        "code": "login_verification",
+        "reported_code": "login_verification",
+        "reason": "合成提示。",
+        "evidence_level": "structured"
+      }
+    },
+    "state": {}
+  },
+  {
+    "name": "guidance-202",
+    "kind": "guidance",
+    "value": {
+      "item_id": "track",
+      "status": "needs_draft",
+      "message": "合成提示。",
+      "diagnostic": {
+        "code": "account_mismatch",
+        "reported_code": "account_mismatch",
+        "reason": "合成提示。",
+        "evidence_level": "structured"
+      }
+    },
+    "state": {}
+  },
+  {
+    "name": "guidance-203",
+    "kind": "guidance",
+    "value": {
+      "item_id": "track",
+      "status": "product_failed",
+      "message": "合成提示。",
+      "diagnostic": {
+        "code": "account_mismatch",
+        "reported_code": "account_mismatch",
+        "reason": "合成提示。",
+        "evidence_level": "structured"
+      }
+    },
+    "state": {}
+  },
+  {
+    "name": "guidance-204",
+    "kind": "guidance",
+    "value": {
+      "item_id": "track",
+      "status": "submitted",
+      "message": "合成提示。",
+      "diagnostic": {
+        "code": "account_mismatch",
+        "reported_code": "account_mismatch",
+        "reason": "合成提示。",
+        "evidence_level": "structured"
+      }
+    },
+    "state": {}
+  },
+  {
+    "name": "guidance-205",
+    "kind": "guidance",
+    "value": {
+      "item_id": "track",
+      "status": "needs_draft",
+      "message": "合成提示。",
+      "diagnostic": {
+        "code": "account_selection",
+        "reported_code": "account_selection",
+        "reason": "合成提示。",
+        "evidence_level": "structured"
+      }
+    },
+    "state": {}
+  },
+  {
+    "name": "guidance-206",
+    "kind": "guidance",
+    "value": {
+      "item_id": "track",
+      "status": "product_failed",
+      "message": "合成提示。",
+      "diagnostic": {
+        "code": "account_selection",
+        "reported_code": "account_selection",
+        "reason": "合成提示。",
+        "evidence_level": "structured"
+      }
+    },
+    "state": {}
+  },
+  {
+    "name": "guidance-207",
+    "kind": "guidance",
+    "value": {
+      "item_id": "track",
+      "status": "submitted",
+      "message": "合成提示。",
+      "diagnostic": {
+        "code": "account_selection",
+        "reported_code": "account_selection",
+        "reason": "合成提示。",
+        "evidence_level": "structured"
+      }
+    },
+    "state": {}
+  },
+  {
+    "name": "guidance-208",
+    "kind": "guidance",
+    "value": {
+      "item_id": "track",
+      "status": "needs_draft",
+      "message": "合成提示。",
+      "diagnostic": {
+        "code": "shop_selection",
+        "reported_code": "shop_selection",
+        "reason": "合成提示。",
+        "evidence_level": "structured"
+      }
+    },
+    "state": {}
+  },
+  {
+    "name": "guidance-209",
+    "kind": "guidance",
+    "value": {
+      "item_id": "track",
+      "status": "product_failed",
+      "message": "合成提示。",
+      "diagnostic": {
+        "code": "shop_selection",
+        "reported_code": "shop_selection",
+        "reason": "合成提示。",
+        "evidence_level": "structured"
+      }
+    },
+    "state": {}
+  },
+  {
+    "name": "guidance-210",
+    "kind": "guidance",
+    "value": {
+      "item_id": "track",
+      "status": "submitted",
+      "message": "合成提示。",
+      "diagnostic": {
+        "code": "shop_selection",
+        "reported_code": "shop_selection",
+        "reason": "合成提示。",
+        "evidence_level": "structured"
+      }
+    },
+    "state": {}
+  },
+  {
+    "name": "guidance-211",
+    "kind": "guidance",
+    "value": {
+      "item_id": "track",
+      "status": "needs_draft",
+      "message": "合成提示。",
+      "diagnostic": {
+        "code": "permission_required",
+        "reported_code": "permission_required",
+        "reason": "合成提示。",
+        "evidence_level": "structured"
+      }
+    },
+    "state": {}
+  },
+  {
+    "name": "guidance-212",
+    "kind": "guidance",
+    "value": {
+      "item_id": "track",
+      "status": "product_failed",
+      "message": "合成提示。",
+      "diagnostic": {
+        "code": "permission_required",
+        "reported_code": "permission_required",
+        "reason": "合成提示。",
+        "evidence_level": "structured"
+      }
+    },
+    "state": {}
+  },
+  {
+    "name": "guidance-213",
+    "kind": "guidance",
+    "value": {
+      "item_id": "track",
+      "status": "submitted",
+      "message": "合成提示。",
+      "diagnostic": {
+        "code": "permission_required",
+        "reported_code": "permission_required",
+        "reason": "合成提示。",
+        "evidence_level": "structured"
+      }
+    },
+    "state": {}
+  },
+  {
+    "name": "guidance-214",
+    "kind": "guidance",
+    "value": {
+      "item_id": "track",
+      "status": "needs_draft",
+      "message": "合成提示。",
+      "diagnostic": {
+        "code": "browser_closed",
+        "reported_code": "browser_closed",
+        "reason": "合成提示。",
+        "evidence_level": "structured"
+      }
+    },
+    "state": {}
+  },
+  {
+    "name": "guidance-215",
+    "kind": "guidance",
+    "value": {
+      "item_id": "track",
+      "status": "product_failed",
+      "message": "合成提示。",
+      "diagnostic": {
+        "code": "browser_closed",
+        "reported_code": "browser_closed",
+        "reason": "合成提示。",
+        "evidence_level": "structured"
+      }
+    },
+    "state": {}
+  },
+  {
+    "name": "guidance-216",
+    "kind": "guidance",
+    "value": {
+      "item_id": "track",
+      "status": "submitted",
+      "message": "合成提示。",
+      "diagnostic": {
+        "code": "browser_closed",
+        "reported_code": "browser_closed",
+        "reason": "合成提示。",
+        "evidence_level": "structured"
+      }
+    },
+    "state": {}
+  },
+  {
+    "name": "guidance-217",
+    "kind": "guidance",
+    "value": {
+      "item_id": "track",
+      "status": "needs_draft",
+      "message": "合成提示。",
+      "diagnostic": {
+        "code": "session_busy",
+        "reported_code": "session_busy",
+        "reason": "合成提示。",
+        "evidence_level": "structured"
+      }
+    },
+    "state": {}
+  },
+  {
+    "name": "guidance-218",
+    "kind": "guidance",
+    "value": {
+      "item_id": "track",
+      "status": "product_failed",
+      "message": "合成提示。",
+      "diagnostic": {
+        "code": "session_busy",
+        "reported_code": "session_busy",
+        "reason": "合成提示。",
+        "evidence_level": "structured"
+      }
+    },
+    "state": {}
+  },
+  {
+    "name": "guidance-219",
+    "kind": "guidance",
+    "value": {
+      "item_id": "track",
+      "status": "submitted",
+      "message": "合成提示。",
+      "diagnostic": {
+        "code": "session_busy",
+        "reported_code": "session_busy",
+        "reason": "合成提示。",
+        "evidence_level": "structured"
+      }
+    },
+    "state": {}
+  },
+  {
+    "name": "guidance-220",
+    "kind": "guidance",
+    "value": {
+      "item_id": "track",
+      "status": "needs_draft",
+      "message": "合成提示。",
+      "diagnostic": {
+        "code": "picker_service_error",
+        "reported_code": "picker_service_error",
+        "reason": "合成提示。",
+        "evidence_level": "structured"
+      }
+    },
+    "state": {}
+  },
+  {
+    "name": "guidance-221",
+    "kind": "guidance",
+    "value": {
+      "item_id": "track",
+      "status": "product_failed",
+      "message": "合成提示。",
+      "diagnostic": {
+        "code": "picker_service_error",
+        "reported_code": "picker_service_error",
+        "reason": "合成提示。",
+        "evidence_level": "structured"
+      }
+    },
+    "state": {}
+  },
+  {
+    "name": "guidance-222",
+    "kind": "guidance",
+    "value": {
+      "item_id": "track",
+      "status": "submitted",
+      "message": "合成提示。",
+      "diagnostic": {
+        "code": "picker_service_error",
+        "reported_code": "picker_service_error",
+        "reason": "合成提示。",
+        "evidence_level": "structured"
+      }
+    },
+    "state": {}
+  },
+  {
+    "name": "guidance-223",
+    "kind": "guidance",
+    "value": {
+      "item_id": "track",
+      "status": "needs_draft",
+      "message": "合成提示。",
+      "diagnostic": {
+        "code": "material_scope_unverified",
+        "reported_code": "material_scope_unverified",
+        "reason": "合成提示。",
+        "evidence_level": "structured"
+      }
+    },
+    "state": {}
+  },
+  {
+    "name": "guidance-224",
+    "kind": "guidance",
+    "value": {
+      "item_id": "track",
+      "status": "product_failed",
+      "message": "合成提示。",
+      "diagnostic": {
+        "code": "material_scope_unverified",
+        "reported_code": "material_scope_unverified",
+        "reason": "合成提示。",
+        "evidence_level": "structured"
+      }
+    },
+    "state": {}
+  },
+  {
+    "name": "guidance-225",
+    "kind": "guidance",
+    "value": {
+      "item_id": "track",
+      "status": "submitted",
+      "message": "合成提示。",
+      "diagnostic": {
+        "code": "material_scope_unverified",
+        "reported_code": "material_scope_unverified",
+        "reason": "合成提示。",
+        "evidence_level": "structured"
+      }
+    },
+    "state": {}
+  },
+  {
+    "name": "guidance-226",
+    "kind": "guidance",
+    "value": {
+      "item_id": "track",
+      "status": "needs_draft",
+      "message": "合成提示。",
+      "diagnostic": {
+        "code": "draft_identity_mismatch",
+        "reported_code": "draft_identity_mismatch",
+        "reason": "合成提示。",
+        "evidence_level": "structured"
+      }
+    },
+    "state": {}
+  },
+  {
+    "name": "guidance-227",
+    "kind": "guidance",
+    "value": {
+      "item_id": "track",
+      "status": "product_failed",
+      "message": "合成提示。",
+      "diagnostic": {
+        "code": "draft_identity_mismatch",
+        "reported_code": "draft_identity_mismatch",
+        "reason": "合成提示。",
+        "evidence_level": "structured"
+      }
+    },
+    "state": {}
+  },
+  {
+    "name": "guidance-228",
+    "kind": "guidance",
+    "value": {
+      "item_id": "track",
+      "status": "submitted",
+      "message": "合成提示。",
+      "diagnostic": {
+        "code": "draft_identity_mismatch",
+        "reported_code": "draft_identity_mismatch",
+        "reason": "合成提示。",
+        "evidence_level": "structured"
+      }
+    },
+    "state": {}
+  },
+  {
+    "name": "guidance-229",
+    "kind": "guidance",
+    "value": {
+      "item_id": "track",
+      "status": "needs_draft",
+      "message": "合成提示。",
+      "diagnostic": {
+        "code": "author_picker_unverified",
+        "reported_code": "author_picker_unverified",
+        "reason": "合成提示。",
+        "evidence_level": "structured"
+      }
+    },
+    "state": {}
+  },
+  {
+    "name": "guidance-230",
+    "kind": "guidance",
+    "value": {
+      "item_id": "track",
+      "status": "product_failed",
+      "message": "合成提示。",
+      "diagnostic": {
+        "code": "author_picker_unverified",
+        "reported_code": "author_picker_unverified",
+        "reason": "合成提示。",
+        "evidence_level": "structured"
+      }
+    },
+    "state": {}
+  },
+  {
+    "name": "guidance-231",
+    "kind": "guidance",
+    "value": {
+      "item_id": "track",
+      "status": "submitted",
+      "message": "合成提示。",
+      "diagnostic": {
+        "code": "author_picker_unverified",
+        "reported_code": "author_picker_unverified",
+        "reason": "合成提示。",
+        "evidence_level": "structured"
+      }
+    },
+    "state": {}
+  },
+  {
+    "name": "guidance-232",
+    "kind": "guidance",
+    "value": {
+      "item_id": "track",
+      "status": "needs_draft",
+      "message": "合成提示。",
+      "diagnostic": {
+        "code": "product_search_unverified",
+        "reported_code": "product_search_unverified",
+        "reason": "合成提示。",
+        "evidence_level": "structured"
+      }
+    },
+    "state": {}
+  },
+  {
+    "name": "guidance-233",
+    "kind": "guidance",
+    "value": {
+      "item_id": "track",
+      "status": "product_failed",
+      "message": "合成提示。",
+      "diagnostic": {
+        "code": "product_search_unverified",
+        "reported_code": "product_search_unverified",
+        "reason": "合成提示。",
+        "evidence_level": "structured"
+      }
+    },
+    "state": {}
+  },
+  {
+    "name": "guidance-234",
+    "kind": "guidance",
+    "value": {
+      "item_id": "track",
+      "status": "submitted",
+      "message": "合成提示。",
+      "diagnostic": {
+        "code": "product_search_unverified",
+        "reported_code": "product_search_unverified",
+        "reason": "合成提示。",
+        "evidence_level": "structured"
+      }
+    },
+    "state": {}
+  },
+  {
+    "name": "guidance-235",
+    "kind": "guidance",
+    "value": {
+      "item_id": "track",
+      "status": "needs_draft",
+      "message": "合成提示。",
+      "diagnostic": {
+        "code": "material_read_unverified",
+        "reported_code": "material_read_unverified",
+        "reason": "合成提示。",
+        "evidence_level": "structured"
+      }
+    },
+    "state": {}
+  },
+  {
+    "name": "guidance-236",
+    "kind": "guidance",
+    "value": {
+      "item_id": "track",
+      "status": "product_failed",
+      "message": "合成提示。",
+      "diagnostic": {
+        "code": "material_read_unverified",
+        "reported_code": "material_read_unverified",
+        "reason": "合成提示。",
+        "evidence_level": "structured"
+      }
+    },
+    "state": {}
+  },
+  {
+    "name": "guidance-237",
+    "kind": "guidance",
+    "value": {
+      "item_id": "track",
+      "status": "submitted",
+      "message": "合成提示。",
+      "diagnostic": {
+        "code": "material_read_unverified",
+        "reported_code": "material_read_unverified",
+        "reason": "合成提示。",
+        "evidence_level": "structured"
+      }
+    },
+    "state": {}
+  },
+  {
+    "name": "guidance-238",
+    "kind": "guidance",
+    "value": {
+      "item_id": "track",
+      "status": "needs_draft",
+      "message": "合成提示。",
+      "diagnostic": {
+        "code": "draft_read_unverified",
+        "reported_code": "draft_read_unverified",
+        "reason": "合成提示。",
+        "evidence_level": "structured"
+      }
+    },
+    "state": {}
+  },
+  {
+    "name": "guidance-239",
+    "kind": "guidance",
+    "value": {
+      "item_id": "track",
+      "status": "product_failed",
+      "message": "合成提示。",
+      "diagnostic": {
+        "code": "draft_read_unverified",
+        "reported_code": "draft_read_unverified",
+        "reason": "合成提示。",
+        "evidence_level": "structured"
+      }
+    },
+    "state": {}
+  },
+  {
+    "name": "guidance-240",
+    "kind": "guidance",
+    "value": {
+      "item_id": "track",
+      "status": "submitted",
+      "message": "合成提示。",
+      "diagnostic": {
+        "code": "draft_read_unverified",
+        "reported_code": "draft_read_unverified",
+        "reason": "合成提示。",
+        "evidence_level": "structured"
+      }
+    },
+    "state": {}
+  },
+  {
+    "name": "guidance-241",
+    "kind": "guidance",
+    "value": {
+      "item_id": "track",
+      "status": "needs_draft",
+      "message": "合成提示。",
+      "diagnostic": {
+        "code": "browser_timeout",
+        "reported_code": "browser_timeout",
+        "reason": "合成提示。",
+        "evidence_level": "structured"
+      }
+    },
+    "state": {}
+  },
+  {
+    "name": "guidance-242",
+    "kind": "guidance",
+    "value": {
+      "item_id": "track",
+      "status": "product_failed",
+      "message": "合成提示。",
+      "diagnostic": {
+        "code": "browser_timeout",
+        "reported_code": "browser_timeout",
+        "reason": "合成提示。",
+        "evidence_level": "structured"
+      }
+    },
+    "state": {}
+  },
+  {
+    "name": "guidance-243",
+    "kind": "guidance",
+    "value": {
+      "item_id": "track",
+      "status": "submitted",
+      "message": "合成提示。",
+      "diagnostic": {
+        "code": "browser_timeout",
+        "reported_code": "browser_timeout",
+        "reason": "合成提示。",
+        "evidence_level": "structured"
+      }
+    },
+    "state": {}
+  },
+  {
+    "name": "guidance-244",
+    "kind": "guidance",
+    "value": {
+      "item_id": "track",
+      "status": "needs_draft",
+      "message": "合成提示。",
+      "diagnostic": {
+        "code": "navigation_timeout",
+        "reported_code": "navigation_timeout",
+        "reason": "合成提示。",
+        "evidence_level": "structured"
+      }
+    },
+    "state": {}
+  },
+  {
+    "name": "guidance-245",
+    "kind": "guidance",
+    "value": {
+      "item_id": "track",
+      "status": "product_failed",
+      "message": "合成提示。",
+      "diagnostic": {
+        "code": "navigation_timeout",
+        "reported_code": "navigation_timeout",
+        "reason": "合成提示。",
+        "evidence_level": "structured"
+      }
+    },
+    "state": {}
+  },
+  {
+    "name": "guidance-246",
+    "kind": "guidance",
+    "value": {
+      "item_id": "track",
+      "status": "submitted",
+      "message": "合成提示。",
+      "diagnostic": {
+        "code": "navigation_timeout",
+        "reported_code": "navigation_timeout",
+        "reason": "合成提示。",
+        "evidence_level": "structured"
+      }
+    },
+    "state": {}
+  },
+  {
+    "name": "guidance-247",
+    "kind": "guidance",
+    "value": {
+      "item_id": "track",
+      "status": "needs_draft",
+      "message": "合成提示。",
+      "diagnostic": {
+        "code": "navigation_failed",
+        "reported_code": "navigation_failed",
+        "reason": "合成提示。",
+        "evidence_level": "structured"
+      }
+    },
+    "state": {}
+  },
+  {
+    "name": "guidance-248",
+    "kind": "guidance",
+    "value": {
+      "item_id": "track",
+      "status": "product_failed",
+      "message": "合成提示。",
+      "diagnostic": {
+        "code": "navigation_failed",
+        "reported_code": "navigation_failed",
+        "reason": "合成提示。",
+        "evidence_level": "structured"
+      }
+    },
+    "state": {}
+  },
+  {
+    "name": "guidance-249",
+    "kind": "guidance",
+    "value": {
+      "item_id": "track",
+      "status": "submitted",
+      "message": "合成提示。",
+      "diagnostic": {
+        "code": "navigation_failed",
+        "reported_code": "navigation_failed",
+        "reason": "合成提示。",
+        "evidence_level": "structured"
+      }
+    },
+    "state": {}
+  },
+  {
+    "name": "guidance-250",
+    "kind": "guidance",
+    "value": {
+      "item_id": "track",
+      "status": "needs_draft",
+      "message": "合成提示。",
+      "diagnostic": {
+        "code": "page_loading",
+        "reported_code": "page_loading",
+        "reason": "合成提示。",
+        "evidence_level": "structured"
+      }
+    },
+    "state": {}
+  },
+  {
+    "name": "guidance-251",
+    "kind": "guidance",
+    "value": {
+      "item_id": "track",
+      "status": "product_failed",
+      "message": "合成提示。",
+      "diagnostic": {
+        "code": "page_loading",
+        "reported_code": "page_loading",
+        "reason": "合成提示。",
+        "evidence_level": "structured"
+      }
+    },
+    "state": {}
+  },
+  {
+    "name": "guidance-252",
+    "kind": "guidance",
+    "value": {
+      "item_id": "track",
+      "status": "submitted",
+      "message": "合成提示。",
+      "diagnostic": {
+        "code": "page_loading",
+        "reported_code": "page_loading",
+        "reason": "合成提示。",
+        "evidence_level": "structured"
+      }
+    },
+    "state": {}
+  },
+  {
+    "name": "guidance-253",
+    "kind": "guidance",
+    "value": {
+      "item_id": "track",
+      "status": "needs_draft",
+      "message": "合成提示。",
+      "diagnostic": {
+        "code": "connection",
+        "reported_code": "connection",
+        "reason": "合成提示。",
+        "evidence_level": "structured"
+      }
+    },
+    "state": {}
+  },
+  {
+    "name": "guidance-254",
+    "kind": "guidance",
+    "value": {
+      "item_id": "track",
+      "status": "product_failed",
+      "message": "合成提示。",
+      "diagnostic": {
+        "code": "connection",
+        "reported_code": "connection",
+        "reason": "合成提示。",
+        "evidence_level": "structured"
+      }
+    },
+    "state": {}
+  },
+  {
+    "name": "guidance-255",
+    "kind": "guidance",
+    "value": {
+      "item_id": "track",
+      "status": "submitted",
+      "message": "合成提示。",
+      "diagnostic": {
+        "code": "connection",
+        "reported_code": "connection",
+        "reason": "合成提示。",
+        "evidence_level": "structured"
+      }
+    },
+    "state": {}
+  },
+  {
+    "name": "guidance-256",
+    "kind": "guidance",
+    "value": {
+      "item_id": "track",
+      "status": "needs_draft",
+      "message": "合成提示。",
+      "diagnostic": {
+        "code": "incomplete_read",
+        "reported_code": "incomplete_read",
+        "reason": "合成提示。",
+        "evidence_level": "structured"
+      }
+    },
+    "state": {}
+  },
+  {
+    "name": "guidance-257",
+    "kind": "guidance",
+    "value": {
+      "item_id": "track",
+      "status": "product_failed",
+      "message": "合成提示。",
+      "diagnostic": {
+        "code": "incomplete_read",
+        "reported_code": "incomplete_read",
+        "reason": "合成提示。",
+        "evidence_level": "structured"
+      }
+    },
+    "state": {}
+  },
+  {
+    "name": "guidance-258",
+    "kind": "guidance",
+    "value": {
+      "item_id": "track",
+      "status": "submitted",
+      "message": "合成提示。",
+      "diagnostic": {
+        "code": "incomplete_read",
+        "reported_code": "incomplete_read",
+        "reason": "合成提示。",
+        "evidence_level": "structured"
+      }
+    },
+    "state": {}
+  },
+  {
+    "name": "guidance-259",
+    "kind": "guidance",
+    "value": {
+      "item_id": "track",
+      "status": "submitted",
+      "message": "",
+      "attempt_run": {
+        "run_id": "run-a",
+        "item_ids": [
+          "track"
+        ],
+        "scope": "conflicts",
+        "accept_delivery_conflicts": true
+      },
+      "last_attempt": {
+        "run_id": "run-a",
+        "item_id": "track",
+        "submission_events": [
+          {
+            "code": "primary_dispatched"
+          },
+          {
+            "code": "primary_dispatched"
+          }
+        ]
+      }
+    },
+    "state": {}
+  },
+  {
+    "name": "guidance-260",
+    "kind": "guidance",
+    "value": {
+      "item_id": "track",
+      "status": "delivery_conflict",
+      "message": "",
+      "attempt_run": {
+        "run_id": "run-a",
+        "item_ids": [
+          "track"
+        ],
+        "scope": "conflicts",
+        "accept_delivery_conflicts": true
+      },
+      "last_attempt": {
+        "run_id": "run-a",
+        "item_id": "track",
+        "submission_events": [
+          {
+            "code": "primary_dispatched"
+          },
+          {
+            "code": "primary_dispatched"
+          }
+        ]
+      }
+    },
+    "state": {}
+  },
+  {
+    "name": "guidance-261",
+    "kind": "guidance",
+    "value": {
+      "item_id": "track",
+      "status": "product_failed",
+      "message": "",
+      "attempt_run": {
+        "run_id": "run-a",
+        "item_ids": [
+          "track"
+        ],
+        "scope": "conflicts",
+        "accept_delivery_conflicts": true
+      },
+      "last_attempt": {
+        "run_id": "run-a",
+        "item_id": "track",
+        "submission_events": [
+          {
+            "code": "primary_dispatched"
+          },
+          {
+            "code": "primary_dispatched"
+          }
+        ]
+      }
+    },
+    "state": {}
+  },
+  {
+    "name": "guidance-262",
+    "kind": "guidance",
+    "value": {
+      "item_id": "track",
+      "status": "submitted",
+      "message": "",
+      "attempt_run": {
+        "run_id": "run-a",
+        "item_ids": [
+          "track"
+        ],
+        "scope": "conflicts",
+        "accept_delivery_conflicts": true
+      },
+      "last_attempt": {
+        "run_id": "run-a",
+        "item_id": "track",
+        "submission_events": [
+          {
+            "code": "primary_dispatched"
+          },
+          {
+            "code": "conflict_detected"
+          }
+        ]
+      }
+    },
+    "state": {}
+  },
+  {
+    "name": "guidance-263",
+    "kind": "guidance",
+    "value": {
+      "item_id": "track",
+      "status": "delivery_conflict",
+      "message": "",
+      "attempt_run": {
+        "run_id": "run-a",
+        "item_ids": [
+          "track"
+        ],
+        "scope": "conflicts",
+        "accept_delivery_conflicts": true
+      },
+      "last_attempt": {
+        "run_id": "run-a",
+        "item_id": "track",
+        "submission_events": [
+          {
+            "code": "primary_dispatched"
+          },
+          {
+            "code": "conflict_detected"
+          }
+        ]
+      }
+    },
+    "state": {}
+  },
+  {
+    "name": "guidance-264",
+    "kind": "guidance",
+    "value": {
+      "item_id": "track",
+      "status": "product_failed",
+      "message": "",
+      "attempt_run": {
+        "run_id": "run-a",
+        "item_ids": [
+          "track"
+        ],
+        "scope": "conflicts",
+        "accept_delivery_conflicts": true
+      },
+      "last_attempt": {
+        "run_id": "run-a",
+        "item_id": "track",
+        "submission_events": [
+          {
+            "code": "primary_dispatched"
+          },
+          {
+            "code": "conflict_detected"
+          }
+        ]
+      }
+    },
+    "state": {}
+  },
+  {
+    "name": "guidance-265",
+    "kind": "guidance",
+    "value": {
+      "item_id": "track",
+      "status": "submitted",
+      "message": "",
+      "attempt_run": {
+        "run_id": "run-a",
+        "item_ids": [
+          "track"
+        ],
+        "scope": "conflicts",
+        "accept_delivery_conflicts": true
+      },
+      "last_attempt": {
+        "run_id": "run-a",
+        "item_id": "track",
+        "submission_events": [
+          {
+            "code": "primary_dispatched"
+          },
+          {
+            "code": "conflict_confirmed"
+          }
+        ]
+      }
+    },
+    "state": {}
+  },
+  {
+    "name": "guidance-266",
+    "kind": "guidance",
+    "value": {
+      "item_id": "track",
+      "status": "delivery_conflict",
+      "message": "",
+      "attempt_run": {
+        "run_id": "run-a",
+        "item_ids": [
+          "track"
+        ],
+        "scope": "conflicts",
+        "accept_delivery_conflicts": true
+      },
+      "last_attempt": {
+        "run_id": "run-a",
+        "item_id": "track",
+        "submission_events": [
+          {
+            "code": "primary_dispatched"
+          },
+          {
+            "code": "conflict_confirmed"
+          }
+        ]
+      }
+    },
+    "state": {}
+  },
+  {
+    "name": "guidance-267",
+    "kind": "guidance",
+    "value": {
+      "item_id": "track",
+      "status": "product_failed",
+      "message": "",
+      "attempt_run": {
+        "run_id": "run-a",
+        "item_ids": [
+          "track"
+        ],
+        "scope": "conflicts",
+        "accept_delivery_conflicts": true
+      },
+      "last_attempt": {
+        "run_id": "run-a",
+        "item_id": "track",
+        "submission_events": [
+          {
+            "code": "primary_dispatched"
+          },
+          {
+            "code": "conflict_confirmed"
+          }
+        ]
+      }
+    },
+    "state": {}
+  },
+  {
+    "name": "guidance-268",
+    "kind": "guidance",
+    "value": {
+      "item_id": "track",
+      "status": "submitted",
+      "message": "",
+      "attempt_run": {
+        "run_id": "run-a",
+        "item_ids": [
+          "track"
+        ],
+        "scope": "conflicts",
+        "accept_delivery_conflicts": true
+      },
+      "last_attempt": {
+        "run_id": "run-a",
+        "item_id": "track",
+        "submission_events": [
+          {
+            "code": "primary_dispatched"
+          },
+          {
+            "code": "conflict_cancelled"
+          }
+        ]
+      }
+    },
+    "state": {}
+  },
+  {
+    "name": "guidance-269",
+    "kind": "guidance",
+    "value": {
+      "item_id": "track",
+      "status": "delivery_conflict",
+      "message": "",
+      "attempt_run": {
+        "run_id": "run-a",
+        "item_ids": [
+          "track"
+        ],
+        "scope": "conflicts",
+        "accept_delivery_conflicts": true
+      },
+      "last_attempt": {
+        "run_id": "run-a",
+        "item_id": "track",
+        "submission_events": [
+          {
+            "code": "primary_dispatched"
+          },
+          {
+            "code": "conflict_cancelled"
+          }
+        ]
+      }
+    },
+    "state": {}
+  },
+  {
+    "name": "guidance-270",
+    "kind": "guidance",
+    "value": {
+      "item_id": "track",
+      "status": "product_failed",
+      "message": "",
+      "attempt_run": {
+        "run_id": "run-a",
+        "item_ids": [
+          "track"
+        ],
+        "scope": "conflicts",
+        "accept_delivery_conflicts": true
+      },
+      "last_attempt": {
+        "run_id": "run-a",
+        "item_id": "track",
+        "submission_events": [
+          {
+            "code": "primary_dispatched"
+          },
+          {
+            "code": "conflict_cancelled"
+          }
+        ]
+      }
+    },
+    "state": {}
+  },
+  {
+    "name": "guidance-271",
+    "kind": "guidance",
+    "value": {
+      "item_id": "track",
+      "status": "submitted",
+      "message": "",
+      "attempt_run": {
+        "run_id": "run-a",
+        "item_ids": [
+          "track"
+        ],
+        "scope": "conflicts",
+        "accept_delivery_conflicts": true
+      },
+      "last_attempt": {
+        "run_id": "run-a",
+        "item_id": "track",
+        "submission_events": [
+          {
+            "code": "primary_dispatched"
+          },
+          {
+            "code": "confirmation_unverified"
+          }
+        ]
+      }
+    },
+    "state": {}
+  },
+  {
+    "name": "guidance-272",
+    "kind": "guidance",
+    "value": {
+      "item_id": "track",
+      "status": "delivery_conflict",
+      "message": "",
+      "attempt_run": {
+        "run_id": "run-a",
+        "item_ids": [
+          "track"
+        ],
+        "scope": "conflicts",
+        "accept_delivery_conflicts": true
+      },
+      "last_attempt": {
+        "run_id": "run-a",
+        "item_id": "track",
+        "submission_events": [
+          {
+            "code": "primary_dispatched"
+          },
+          {
+            "code": "confirmation_unverified"
+          }
+        ]
+      }
+    },
+    "state": {}
+  },
+  {
+    "name": "guidance-273",
+    "kind": "guidance",
+    "value": {
+      "item_id": "track",
+      "status": "product_failed",
+      "message": "",
+      "attempt_run": {
+        "run_id": "run-a",
+        "item_ids": [
+          "track"
+        ],
+        "scope": "conflicts",
+        "accept_delivery_conflicts": true
+      },
+      "last_attempt": {
+        "run_id": "run-a",
+        "item_id": "track",
+        "submission_events": [
+          {
+            "code": "primary_dispatched"
+          },
+          {
+            "code": "confirmation_unverified"
+          }
+        ]
+      }
+    },
+    "state": {}
+  },
+  {
+    "name": "guidance-274",
+    "kind": "guidance",
+    "value": {
+      "item_id": "track",
+      "status": "submitted",
+      "message": "",
+      "attempt_run": {
+        "run_id": "run-a",
+        "item_ids": [
+          "track"
+        ],
+        "scope": "conflicts",
+        "accept_delivery_conflicts": true
+      },
+      "last_attempt": {
+        "run_id": "run-a",
+        "item_id": "track",
+        "submission_events": [
+          {
+            "code": "primary_dispatched"
+          },
+          {
+            "code": "receipt_timeout"
+          }
+        ]
+      }
+    },
+    "state": {}
+  },
+  {
+    "name": "guidance-275",
+    "kind": "guidance",
+    "value": {
+      "item_id": "track",
+      "status": "delivery_conflict",
+      "message": "",
+      "attempt_run": {
+        "run_id": "run-a",
+        "item_ids": [
+          "track"
+        ],
+        "scope": "conflicts",
+        "accept_delivery_conflicts": true
+      },
+      "last_attempt": {
+        "run_id": "run-a",
+        "item_id": "track",
+        "submission_events": [
+          {
+            "code": "primary_dispatched"
+          },
+          {
+            "code": "receipt_timeout"
+          }
+        ]
+      }
+    },
+    "state": {}
+  },
+  {
+    "name": "guidance-276",
+    "kind": "guidance",
+    "value": {
+      "item_id": "track",
+      "status": "product_failed",
+      "message": "",
+      "attempt_run": {
+        "run_id": "run-a",
+        "item_ids": [
+          "track"
+        ],
+        "scope": "conflicts",
+        "accept_delivery_conflicts": true
+      },
+      "last_attempt": {
+        "run_id": "run-a",
+        "item_id": "track",
+        "submission_events": [
+          {
+            "code": "primary_dispatched"
+          },
+          {
+            "code": "receipt_timeout"
+          }
+        ]
+      }
+    },
+    "state": {}
+  },
+  {
+    "name": "guidance-277",
+    "kind": "guidance",
+    "value": {
+      "item_id": "track",
+      "status": "submitted",
+      "message": "",
+      "attempt_run": {
+        "run_id": "run-a",
+        "item_ids": [
+          "track"
+        ],
+        "scope": "conflicts",
+        "accept_delivery_conflicts": true
+      },
+      "last_attempt": {
+        "run_id": "run-a",
+        "item_id": "track",
+        "submission_events": [
+          {
+            "code": "primary_dispatched"
+          },
+          {
+            "code": "receipt_navigation"
+          }
+        ]
+      }
+    },
+    "state": {}
+  },
+  {
+    "name": "guidance-278",
+    "kind": "guidance",
+    "value": {
+      "item_id": "track",
+      "status": "delivery_conflict",
+      "message": "",
+      "attempt_run": {
+        "run_id": "run-a",
+        "item_ids": [
+          "track"
+        ],
+        "scope": "conflicts",
+        "accept_delivery_conflicts": true
+      },
+      "last_attempt": {
+        "run_id": "run-a",
+        "item_id": "track",
+        "submission_events": [
+          {
+            "code": "primary_dispatched"
+          },
+          {
+            "code": "receipt_navigation"
+          }
+        ]
+      }
+    },
+    "state": {}
+  },
+  {
+    "name": "guidance-279",
+    "kind": "guidance",
+    "value": {
+      "item_id": "track",
+      "status": "product_failed",
+      "message": "",
+      "attempt_run": {
+        "run_id": "run-a",
+        "item_ids": [
+          "track"
+        ],
+        "scope": "conflicts",
+        "accept_delivery_conflicts": true
+      },
+      "last_attempt": {
+        "run_id": "run-a",
+        "item_id": "track",
+        "submission_events": [
+          {
+            "code": "primary_dispatched"
+          },
+          {
+            "code": "receipt_navigation"
+          }
+        ]
+      }
+    },
+    "state": {}
+  },
+  {
+    "name": "guidance-280",
+    "kind": "guidance",
+    "value": {
+      "item_id": "track",
+      "status": "submitted",
+      "message": "",
+      "attempt_run": {
+        "run_id": "run-a",
+        "item_ids": [
+          "track"
+        ],
+        "scope": "conflicts",
+        "accept_delivery_conflicts": true
+      },
+      "last_attempt": {
+        "run_id": "run-a",
+        "item_id": "track",
+        "submission_events": [
+          {
+            "code": "primary_dispatched"
+          },
+          {
+            "code": "receipt_multiple"
+          }
+        ]
+      }
+    },
+    "state": {}
+  },
+  {
+    "name": "guidance-281",
+    "kind": "guidance",
+    "value": {
+      "item_id": "track",
+      "status": "delivery_conflict",
+      "message": "",
+      "attempt_run": {
+        "run_id": "run-a",
+        "item_ids": [
+          "track"
+        ],
+        "scope": "conflicts",
+        "accept_delivery_conflicts": true
+      },
+      "last_attempt": {
+        "run_id": "run-a",
+        "item_id": "track",
+        "submission_events": [
+          {
+            "code": "primary_dispatched"
+          },
+          {
+            "code": "receipt_multiple"
+          }
+        ]
+      }
+    },
+    "state": {}
+  },
+  {
+    "name": "guidance-282",
+    "kind": "guidance",
+    "value": {
+      "item_id": "track",
+      "status": "product_failed",
+      "message": "",
+      "attempt_run": {
+        "run_id": "run-a",
+        "item_ids": [
+          "track"
+        ],
+        "scope": "conflicts",
+        "accept_delivery_conflicts": true
+      },
+      "last_attempt": {
+        "run_id": "run-a",
+        "item_id": "track",
+        "submission_events": [
+          {
+            "code": "primary_dispatched"
+          },
+          {
+            "code": "receipt_multiple"
+          }
+        ]
+      }
+    },
+    "state": {}
+  },
+  {
+    "name": "guidance-283",
+    "kind": "guidance",
+    "value": {
+      "item_id": "track",
+      "status": "submitted",
+      "message": "",
+      "attempt_run": {
+        "run_id": "run-a",
+        "item_ids": [
+          "track"
+        ],
+        "scope": "conflicts",
+        "accept_delivery_conflicts": true
+      },
+      "last_attempt": {
+        "run_id": "run-a",
+        "item_id": "track",
+        "submission_events": [
+          {
+            "code": "primary_dispatched"
+          },
+          {
+            "code": "receipt_verified"
+          }
+        ]
+      }
+    },
+    "state": {}
+  },
+  {
+    "name": "guidance-284",
+    "kind": "guidance",
+    "value": {
+      "item_id": "track",
+      "status": "delivery_conflict",
+      "message": "",
+      "attempt_run": {
+        "run_id": "run-a",
+        "item_ids": [
+          "track"
+        ],
+        "scope": "conflicts",
+        "accept_delivery_conflicts": true
+      },
+      "last_attempt": {
+        "run_id": "run-a",
+        "item_id": "track",
+        "submission_events": [
+          {
+            "code": "primary_dispatched"
+          },
+          {
+            "code": "receipt_verified"
+          }
+        ]
+      }
+    },
+    "state": {}
+  },
+  {
+    "name": "guidance-285",
+    "kind": "guidance",
+    "value": {
+      "item_id": "track",
+      "status": "product_failed",
+      "message": "",
+      "attempt_run": {
+        "run_id": "run-a",
+        "item_ids": [
+          "track"
+        ],
+        "scope": "conflicts",
+        "accept_delivery_conflicts": true
+      },
+      "last_attempt": {
+        "run_id": "run-a",
+        "item_id": "track",
+        "submission_events": [
+          {
+            "code": "primary_dispatched"
+          },
+          {
+            "code": "receipt_verified"
+          }
+        ]
+      }
+    },
+    "state": {}
+  },
+  {
+    "name": "guidance-286",
+    "kind": "guidance",
+    "value": {
+      "item_id": "track",
+      "status": "needs_draft",
+      "message": "",
+      "blocked_by_receipt": true
+    },
+    "state": {}
+  },
+  {
+    "name": "guidance-287",
+    "kind": "guidance",
+    "value": {
+      "item_id": "track",
+      "status": "needs_draft",
+      "message": "",
+      "merchant_excluded": true
+    },
+    "state": {}
+  },
+  {
+    "name": "guidance-288",
+    "kind": "guidance",
+    "value": {
+      "item_id": "track",
+      "status": "needs_draft",
+      "message": "",
+      "recheck_kind": true
+    },
+    "state": {}
+  },
+  {
+    "name": "guidance-289",
+    "kind": "guidance",
+    "value": {
+      "item_id": "track",
+      "status": "needs_draft",
+      "message": "",
+      "previously_attempted": true
+    },
+    "state": {}
+  },
+  {
+    "name": "guidance-290",
+    "kind": "guidance",
+    "value": {
+      "item_id": "track",
+      "status": "ready",
+      "message": "本批暂停。合成错误"
+    },
+    "state": {
+      "user_paused": true
+    }
+  },
+  {
+    "name": "guidance-291",
+    "kind": "guidance",
+    "value": {
+      "item_id": "track",
+      "status": "needs_draft",
+      "message": "本批暂停。合成错误"
+    },
+    "state": {
+      "user_paused": true
+    }
+  },
+  {
+    "name": "guidance-292",
+    "kind": "guidance",
+    "value": {
+      "item_id": "track",
+      "status": "product_failed",
+      "message": "本批暂停。合成错误"
+    },
+    "state": {
+      "user_paused": true
+    }
+  },
+  {
+    "name": "guidance-293",
+    "kind": "guidance",
+    "value": {
+      "item_id": "track",
+      "status": "ready",
+      "message": "本批暂停。合成错误"
+    },
+    "state": {
+      "stop_reason": "merchant_pause",
+      "archived": true
+    }
+  },
+  {
+    "name": "guidance-294",
+    "kind": "guidance",
+    "value": {
+      "item_id": "track",
+      "status": "needs_draft",
+      "message": "本批暂停。合成错误"
+    },
+    "state": {
+      "stop_reason": "merchant_pause",
+      "archived": true
+    }
+  },
+  {
+    "name": "guidance-295",
+    "kind": "guidance",
+    "value": {
+      "item_id": "track",
+      "status": "product_failed",
+      "message": "本批暂停。合成错误"
+    },
+    "state": {
+      "stop_reason": "merchant_pause",
+      "archived": true
+    }
+  },
+  {
+    "name": "guidance-296",
+    "kind": "guidance",
+    "value": {
+      "item_id": "track",
+      "status": "ready",
+      "message": "本批暂停。合成错误"
+    },
+    "state": {
+      "activity": {
+        "phase": "running_elsewhere"
+      }
+    }
+  },
+  {
+    "name": "guidance-297",
+    "kind": "guidance",
+    "value": {
+      "item_id": "track",
+      "status": "needs_draft",
+      "message": "本批暂停。合成错误"
+    },
+    "state": {
+      "activity": {
+        "phase": "running_elsewhere"
+      }
+    }
+  },
+  {
+    "name": "guidance-298",
+    "kind": "guidance",
+    "value": {
+      "item_id": "track",
+      "status": "product_failed",
+      "message": "本批暂停。合成错误"
+    },
+    "state": {
+      "activity": {
+        "phase": "running_elsewhere"
+      }
+    }
+  },
+  {
+    "name": "guidance-299",
+    "kind": "guidance",
+    "value": {
+      "item_id": "track",
+      "status": "ready",
+      "message": "本批暂停。合成错误"
+    },
+    "state": {
+      "last_stop_item_id": "track"
+    }
+  },
+  {
+    "name": "guidance-300",
+    "kind": "guidance",
+    "value": {
+      "item_id": "track",
+      "status": "needs_draft",
+      "message": "本批暂停。合成错误"
+    },
+    "state": {
+      "last_stop_item_id": "track"
+    }
+  },
+  {
+    "name": "guidance-301",
+    "kind": "guidance",
+    "value": {
+      "item_id": "track",
+      "status": "product_failed",
+      "message": "本批暂停。合成错误"
+    },
+    "state": {
+      "last_stop_item_id": "track"
+    }
+  },
+  {
+    "name": "uuid-302",
+    "kind": "uuid",
+    "value": ""
+  },
+  {
+    "name": "uuid-303",
+    "kind": "uuid",
+    "value": "plain"
+  },
+  {
+    "name": "uuid-304",
+    "kind": "uuid",
+    "value": "中文😀"
+  },
+  {
+    "name": "uuid-305",
+    "kind": "uuid",
+    "value": "seed:100002:[\"sample_a\"]"
+  },
+  {
+    "name": "uuid-306",
+    "kind": "uuid",
+    "value": "xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx"
+  },
+  {
+    "name": "uuid-307",
+    "kind": "uuid",
+    "value": "xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx"
+  },
+  {
+    "name": "uuid-308",
+    "kind": "uuid",
+    "value": "xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx"
+  },
+  {
+    "name": "uuid-309",
+    "kind": "uuid",
+    "value": "xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx"
+  },
+  {
+    "name": "uuid-310",
+    "kind": "uuid",
+    "value": "xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx"
+  },
+  {
+    "name": "uuid-311",
+    "kind": "uuid",
+    "value": "xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx"
+  },
+  {
+    "name": "uuid-312",
+    "kind": "uuid",
+    "value": "xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx"
+  },
+  {
+    "name": "uuid-313",
+    "kind": "uuid",
+    "value": "xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx"
+  },
+  {
+    "name": "uuid-314",
+    "kind": "uuid",
+    "value": "xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx"
+  },
+  {
+    "name": "uuid-315",
+    "kind": "uuid",
+    "value": "xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx"
+  },
+  {
+    "name": "uuid-316",
+    "kind": "uuid",
+    "value": "xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx"
+  },
+  {
+    "name": "uuid-317",
+    "kind": "uuid",
+    "value": "xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx"
+  },
+  {
+    "name": "uuid-318",
+    "kind": "uuid",
+    "value": "xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx"
+  },
+  {
+    "name": "uuid-319",
+    "kind": "uuid",
+    "value": "xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx"
+  },
+  {
+    "name": "uuid-320",
+    "kind": "uuid",
+    "value": "xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx"
+  },
+  {
+    "name": "uuid-321",
+    "kind": "uuid",
+    "value": "xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx"
+  },
+  {
+    "name": "uuid-322",
+    "kind": "uuid",
+    "value": "xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx"
+  },
+  {
+    "name": "uuid-323",
+    "kind": "uuid",
+    "value": "xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx"
+  },
+  {
+    "name": "uuid-324",
+    "kind": "uuid",
+    "value": "xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx"
+  },
+  {
+    "name": "uuid-325",
+    "kind": "uuid",
+    "value": "xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx"
+  },
+  {
+    "name": "uuid-326",
+    "kind": "uuid",
+    "value": "xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx"
+  },
+  {
+    "name": "uuid-327",
+    "kind": "uuid",
+    "value": "xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx"
+  },
+  {
+    "name": "uuid-328",
+    "kind": "uuid",
+    "value": "xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx"
+  },
+  {
+    "name": "uuid-329",
+    "kind": "uuid",
+    "value": "xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx"
+  },
+  {
+    "name": "uuid-330",
+    "kind": "uuid",
+    "value": "xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx"
+  },
+  {
+    "name": "uuid-331",
+    "kind": "uuid",
+    "value": "xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx"
+  },
+  {
+    "name": "uuid-332",
+    "kind": "uuid",
+    "value": "xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx"
+  },
+  {
+    "name": "uuid-333",
+    "kind": "uuid",
+    "value": "xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx"
+  },
+  {
+    "name": "uuid-334",
+    "kind": "uuid",
+    "value": "xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx"
+  },
+  {
+    "name": "uuid-335",
+    "kind": "uuid",
+    "value": "xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx"
+  },
+  {
+    "name": "uuid-336",
+    "kind": "uuid",
+    "value": "xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx"
+  },
+  {
+    "name": "uuid-337",
+    "kind": "uuid",
+    "value": "xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx"
+  },
+  {
+    "name": "uuid-338",
+    "kind": "uuid",
+    "value": "xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx"
+  },
+  {
+    "name": "uuid-339",
+    "kind": "uuid",
+    "value": "xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx"
+  },
+  {
+    "name": "uuid-340",
+    "kind": "uuid",
+    "value": "xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx"
+  },
+  {
+    "name": "uuid-341",
+    "kind": "uuid",
+    "value": "xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx"
+  },
+  {
+    "name": "uuid-342",
+    "kind": "uuid",
+    "value": "xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx"
+  },
+  {
+    "name": "uuid-343",
+    "kind": "uuid",
+    "value": "xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx"
+  },
+  {
+    "name": "uuid-344",
+    "kind": "uuid",
+    "value": "xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx"
+  },
+  {
+    "name": "uuid-345",
+    "kind": "uuid",
+    "value": "xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx"
+  },
+  {
+    "name": "uuid-346",
+    "kind": "uuid",
+    "value": "xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx"
+  },
+  {
+    "name": "uuid-347",
+    "kind": "uuid",
+    "value": "xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx"
+  },
+  {
+    "name": "uuid-348",
+    "kind": "uuid",
+    "value": "xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx"
+  },
+  {
+    "name": "uuid-349",
+    "kind": "uuid",
+    "value": "xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx"
+  },
+  {
+    "name": "uuid-350",
+    "kind": "uuid",
+    "value": "xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx"
+  },
+  {
+    "name": "uuid-351",
+    "kind": "uuid",
+    "value": "xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx"
+  },
+  {
+    "name": "uuid-352",
+    "kind": "uuid",
+    "value": "xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx"
+  },
+  {
+    "name": "uuid-353",
+    "kind": "uuid",
+    "value": "xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx"
+  },
+  {
+    "name": "uuid-354",
+    "kind": "uuid",
+    "value": "xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx"
+  },
+  {
+    "name": "uuid-355",
+    "kind": "uuid",
+    "value": "xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx"
+  },
+  {
+    "name": "uuid-356",
+    "kind": "uuid",
+    "value": "xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx"
+  },
+  {
+    "name": "uuid-357",
+    "kind": "uuid",
+    "value": "xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx"
+  },
+  {
+    "name": "uuid-358",
+    "kind": "uuid",
+    "value": "xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx"
+  },
+  {
+    "name": "uuid-359",
+    "kind": "uuid",
+    "value": "xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx"
+  },
+  {
+    "name": "uuid-360",
+    "kind": "uuid",
+    "value": "xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx"
+  },
+  {
+    "name": "uuid-361",
+    "kind": "uuid",
+    "value": "xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx"
+  },
+  {
+    "name": "uuid-362",
+    "kind": "uuid",
+    "value": "xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx"
+  },
+  {
+    "name": "uuid-363",
+    "kind": "uuid",
+    "value": "xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx"
+  },
+  {
+    "name": "uuid-364",
+    "kind": "uuid",
+    "value": "xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx"
+  },
+  {
+    "name": "uuid-365",
+    "kind": "uuid",
+    "value": "xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx"
+  },
+  {
+    "name": "uuid-366",
+    "kind": "uuid",
+    "value": "xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx"
+  },
+  {
+    "name": "uuid-367",
+    "kind": "uuid",
+    "value": "xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx"
+  },
+  {
+    "name": "uuid-368",
+    "kind": "uuid",
+    "value": "xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx"
+  },
+  {
+    "name": "uuid-369",
+    "kind": "uuid",
+    "value": "xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx"
+  },
+  {
+    "name": "uuid-370",
+    "kind": "uuid",
+    "value": "xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx"
+  },
+  {
+    "name": "uuid-371",
+    "kind": "uuid",
+    "value": "xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx"
+  },
+  {
+    "name": "uuid-372",
+    "kind": "uuid",
+    "value": "xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx"
+  },
+  {
+    "name": "uuid-373",
+    "kind": "uuid",
+    "value": "xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx"
+  },
+  {
+    "name": "uuid-374",
+    "kind": "uuid",
+    "value": "xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx"
+  },
+  {
+    "name": "uuid-375",
+    "kind": "uuid",
+    "value": "xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx"
+  },
+  {
+    "name": "uuid-376",
+    "kind": "uuid",
+    "value": "xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx"
+  },
+  {
+    "name": "uuid-377",
+    "kind": "uuid",
+    "value": "xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx"
+  },
+  {
+    "name": "uuid-378",
+    "kind": "uuid",
+    "value": "xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx"
+  },
+  {
+    "name": "uuid-379",
+    "kind": "uuid",
+    "value": "xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx"
+  },
+  {
+    "name": "uuid-380",
+    "kind": "uuid",
+    "value": "xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx"
+  },
+  {
+    "name": "uuid-381",
+    "kind": "uuid",
+    "value": "xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx"
+  },
+  {
+    "name": "uuid-382",
+    "kind": "uuid",
+    "value": "xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx"
+  },
+  {
+    "name": "uuid-383",
+    "kind": "uuid",
+    "value": "xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx"
+  },
+  {
+    "name": "uuid-384",
+    "kind": "uuid",
+    "value": "xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx"
+  },
+  {
+    "name": "uuid-385",
+    "kind": "uuid",
+    "value": "xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx"
+  },
+  {
+    "name": "uuid-386",
+    "kind": "uuid",
+    "value": "xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx"
+  },
+  {
+    "name": "uuid-387",
+    "kind": "uuid",
+    "value": "xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx"
+  },
+  {
+    "name": "uuid-388",
+    "kind": "uuid",
+    "value": "xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx"
+  },
+  {
+    "name": "uuid-389",
+    "kind": "uuid",
+    "value": "xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx"
+  },
+  {
+    "name": "uuid-390",
+    "kind": "uuid",
+    "value": "xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx"
+  },
+  {
+    "name": "uuid-391",
+    "kind": "uuid",
+    "value": "xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx"
+  },
+  {
+    "name": "uuid-392",
+    "kind": "uuid",
+    "value": "xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx"
+  },
+  {
+    "name": "uuid-393",
+    "kind": "uuid",
+    "value": "xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx"
+  },
+  {
+    "name": "uuid-394",
+    "kind": "uuid",
+    "value": "xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx"
+  },
+  {
+    "name": "uuid-395",
+    "kind": "uuid",
+    "value": "xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx"
+  },
+  {
+    "name": "uuid-396",
+    "kind": "uuid",
+    "value": "xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx"
+  },
+  {
+    "name": "uuid-397",
+    "kind": "uuid",
+    "value": "xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx"
+  },
+  {
+    "name": "uuid-398",
+    "kind": "uuid",
+    "value": "xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx"
+  },
+  {
+    "name": "uuid-399",
+    "kind": "uuid",
+    "value": "xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx"
+  },
+  {
+    "name": "uuid-400",
+    "kind": "uuid",
+    "value": "xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx"
+  },
+  {
+    "name": "roster-401",
+    "kind": "roster",
+    "value": {
+      "account_id": "100001",
+      "product_id": "100002",
+      "roster_complete": true,
+      "accounts": [
+        {
+          "id": "sample_a",
+          "eligible": true,
+          "mall": true
+        }
+      ],
+      "selection_ready": true
+    },
+    "handles": [
+      "sample_a"
+    ]
+  },
+  {
+    "name": "roster-402",
+    "kind": "roster",
+    "value": {
+      "account_id": "100003",
+      "product_id": "100002",
+      "roster_complete": true,
+      "accounts": [
+        {
+          "id": "sample_a",
+          "eligible": true,
+          "mall": true
+        }
+      ],
+      "selection_ready": true
+    },
+    "handles": [
+      "sample_a"
+    ]
+  },
+  {
+    "name": "roster-403",
+    "kind": "roster",
+    "value": {
+      "account_id": "",
+      "product_id": "100002",
+      "roster_complete": true,
+      "accounts": [
+        {
+          "id": "sample_a",
+          "eligible": true,
+          "mall": true
+        }
+      ],
+      "selection_ready": true
+    },
+    "handles": [
+      "sample_a"
+    ]
+  },
+  {
+    "name": "roster-404",
+    "kind": "roster",
+    "value": {
+      "account_id": "100001",
+      "product_id": "100002",
+      "roster_complete": true,
+      "accounts": [
+        {
+          "id": "sample_a",
+          "eligible": true,
+          "mall": true
+        }
+      ],
+      "selection_ready": true
+    },
+    "handles": [
+      "sample_a"
+    ]
+  },
+  {
+    "name": "roster-405",
+    "kind": "roster",
+    "value": {
+      "account_id": "100001",
+      "product_id": "100003",
+      "roster_complete": true,
+      "accounts": [
+        {
+          "id": "sample_a",
+          "eligible": true,
+          "mall": true
+        }
+      ],
+      "selection_ready": true
+    },
+    "handles": [
+      "sample_a"
+    ]
+  },
+  {
+    "name": "roster-406",
+    "kind": "roster",
+    "value": {
+      "account_id": "100001",
+      "product_id": "100002",
+      "roster_complete": true,
+      "accounts": [
+        {
+          "id": "sample_a",
+          "eligible": true,
+          "mall": true
+        }
+      ],
+      "selection_ready": true
+    },
+    "handles": [
+      "sample_a"
+    ]
+  },
+  {
+    "name": "roster-407",
+    "kind": "roster",
+    "value": {
+      "account_id": "100001",
+      "product_id": "100002",
+      "roster_complete": false,
+      "accounts": [
+        {
+          "id": "sample_a",
+          "eligible": true,
+          "mall": true
+        }
+      ],
+      "selection_ready": true
+    },
+    "handles": [
+      "sample_a"
+    ]
+  },
+  {
+    "name": "roster-408",
+    "kind": "roster",
+    "value": {
+      "account_id": "100001",
+      "product_id": "100002",
+      "roster_complete": 1,
+      "accounts": [
+        {
+          "id": "sample_a",
+          "eligible": true,
+          "mall": true
+        }
+      ],
+      "selection_ready": true
+    },
+    "handles": [
+      "sample_a"
+    ]
+  },
+  {
+    "name": "roster-409",
+    "kind": "roster",
+    "value": {
+      "account_id": "100001",
+      "product_id": "100002",
+      "roster_complete": null,
+      "accounts": [
+        {
+          "id": "sample_a",
+          "eligible": true,
+          "mall": true
+        }
+      ],
+      "selection_ready": true
+    },
+    "handles": [
+      "sample_a"
+    ]
+  },
+  {
+    "name": "roster-410",
+    "kind": "roster",
+    "value": {
+      "account_id": "100001",
+      "product_id": "100002",
+      "roster_complete": true,
+      "accounts": [
+        {
+          "id": "sample_a",
+          "eligible": true,
+          "mall": true
+        }
+      ],
+      "selection_ready": true
+    },
+    "handles": [
+      "sample_a"
+    ]
+  },
+  {
+    "name": "roster-411",
+    "kind": "roster",
+    "value": {
+      "account_id": "100001",
+      "product_id": "100002",
+      "roster_complete": true,
+      "accounts": [
+        {
+          "id": "sample_a",
+          "eligible": true,
+          "mall": true
+        }
+      ],
+      "selection_ready": false
+    },
+    "handles": [
+      "sample_a"
+    ]
+  },
+  {
+    "name": "roster-412",
+    "kind": "roster",
+    "value": {
+      "account_id": "100001",
+      "product_id": "100002",
+      "roster_complete": true,
+      "accounts": [
+        {
+          "id": "sample_a",
+          "eligible": true,
+          "mall": true
+        }
+      ],
+      "selection_ready": 1
+    },
+    "handles": [
+      "sample_a"
+    ]
+  },
+  {
+    "name": "roster-413",
+    "kind": "roster",
+    "value": {
+      "account_id": "100001",
+      "product_id": "100002",
+      "roster_complete": true,
+      "accounts": [
+        {
+          "id": "sample_a",
+          "eligible": true,
+          "mall": true
+        }
+      ],
+      "selection_ready": null
+    },
+    "handles": [
+      "sample_a"
+    ]
+  },
+  {
+    "name": "roster-414",
+    "kind": "roster",
+    "value": {
+      "account_id": "100001",
+      "product_id": "100002",
+      "roster_complete": true,
+      "accounts": [
+        {
+          "id": "sample_a",
+          "eligible": true,
+          "mall": true
+        }
+      ],
+      "selection_ready": true,
+      "requires_mall": true
+    },
+    "handles": [
+      "sample_a"
+    ]
+  },
+  {
+    "name": "roster-415",
+    "kind": "roster",
+    "value": {
+      "account_id": "100001",
+      "product_id": "100002",
+      "roster_complete": true,
+      "accounts": [
+        {
+          "id": "sample_a",
+          "eligible": true,
+          "mall": true
+        }
+      ],
+      "selection_ready": true,
+      "requires_mall": false
+    },
+    "handles": [
+      "sample_a"
+    ]
+  },
+  {
+    "name": "roster-416",
+    "kind": "roster",
+    "value": {
+      "account_id": "100001",
+      "product_id": "100002",
+      "roster_complete": true,
+      "accounts": [
+        {
+          "id": "sample_a",
+          "eligible": true,
+          "mall": true
+        }
+      ],
+      "selection_ready": true,
+      "requires_mall": 1
+    },
+    "handles": [
+      "sample_a"
+    ]
+  },
+  {
+    "name": "roster-417",
+    "kind": "roster",
+    "value": {
+      "account_id": "100001",
+      "product_id": "100002",
+      "roster_complete": true,
+      "accounts": [],
+      "selection_ready": true
+    },
+    "handles": [
+      "sample_a"
+    ]
+  },
+  {
+    "name": "roster-418",
+    "kind": "roster",
+    "value": {
+      "account_id": "100001",
+      "product_id": "100002",
+      "roster_complete": true,
+      "accounts": [
+        {
+          "id": "SAMPLE_A",
+          "eligible": true
+        }
+      ],
+      "selection_ready": true
+    },
+    "handles": [
+      "sample_a"
+    ]
+  },
+  {
+    "name": "roster-419",
+    "kind": "roster",
+    "value": {
+      "account_id": "100001",
+      "product_id": "100002",
+      "roster_complete": true,
+      "accounts": [
+        {
+          "id": "sample_a",
+          "eligible": false,
+          "reason": "不支持"
+        }
+      ],
+      "selection_ready": true
+    },
+    "handles": [
+      "sample_a"
+    ]
+  },
+  {
+    "name": "roster-420",
+    "kind": "roster",
+    "value": {
+      "account_id": "100001",
+      "product_id": "100002",
+      "roster_complete": true,
+      "accounts": [
+        {
+          "id": "sample_a",
+          "eligible": 1
+        }
+      ],
+      "selection_ready": true
+    },
+    "handles": [
+      "sample_a"
+    ]
+  },
+  {
+    "name": "roster-421",
+    "kind": "roster",
+    "value": {
+      "account_id": "100001",
+      "product_id": "100002",
+      "roster_complete": true,
+      "accounts": [
+        {
+          "id": "sample_a",
+          "eligible": true,
+          "mall": true
+        },
+        {
+          "id": "sample_a",
+          "eligible": true,
+          "mall": true
+        }
+      ],
+      "selection_ready": true
+    },
+    "handles": [
+      "sample_a"
+    ]
+  },
+  {
+    "name": "roster-422",
+    "kind": "roster",
+    "value": {
+      "account_id": "100001",
+      "product_id": "100002",
+      "roster_complete": true,
+      "accounts": [
+        {
+          "id": "ß",
+          "eligible": true
+        }
+      ],
+      "selection_ready": true
+    },
+    "handles": [
+      "SS"
+    ]
+  },
+  {
+    "name": "roster-423",
+    "kind": "roster",
+    "value": {
+      "account_id": "100001",
+      "product_id": "100002",
+      "roster_complete": true,
+      "accounts": [
+        {
+          "id": "ẞ",
+          "eligible": true
+        }
+      ],
+      "selection_ready": true
+    },
+    "handles": [
+      "ss"
+    ]
+  },
+  {
+    "name": "roster-424",
+    "kind": "roster",
+    "value": {
+      "account_id": "100001",
+      "product_id": "100002",
+      "roster_complete": true,
+      "accounts": [
+        {
+          "id": "Σ",
+          "eligible": true
+        }
+      ],
+      "selection_ready": true
+    },
+    "handles": [
+      "ς"
+    ]
+  },
+  {
+    "name": "roster-425",
+    "kind": "roster",
+    "value": {
+      "account_id": "100001",
+      "product_id": "100002",
+      "roster_complete": true,
+      "accounts": [
+        {
+          "id": "Ᲊ",
+          "eligible": true
+        }
+      ],
+      "selection_ready": true
+    },
+    "handles": [
+      "ᲊ"
+    ]
+  },
+  {
+    "name": "roster-426",
+    "kind": "roster",
+    "value": {
+      "account_id": "100001",
+      "product_id": "100002",
+      "roster_complete": true,
+      "accounts": [
+        {
+          "id": "sample_a",
+          "eligible": true
+        }
+      ],
+      "selection_ready": true,
+      "source": "legacy_batch",
+      "legacy_origin": "official_selection",
+      "evidence_scope": "selection",
+      "evidence_at": 1999913600.0,
+      "expires_at": 2000086400.0,
+      "evidence_handles": [
+        "sample_a"
+      ]
+    },
+    "handles": [
+      "sample_a"
+    ]
+  },
+  {
+    "name": "roster-427",
+    "kind": "roster",
+    "value": {
+      "account_id": "100001",
+      "product_id": "100002",
+      "roster_complete": true,
+      "accounts": [
+        {
+          "id": "sample_a",
+          "eligible": true
+        }
+      ],
+      "selection_ready": true,
+      "source": "legacy_batch",
+      "legacy_origin": "official_selection",
+      "evidence_scope": "selection",
+      "evidence_at": 1999913601.0,
+      "expires_at": 2000086400.0,
+      "evidence_handles": [
+        "sample_a"
+      ]
+    },
+    "handles": [
+      "sample_a"
+    ]
+  },
+  {
+    "name": "roster-428",
+    "kind": "roster",
+    "value": {
+      "account_id": "100001",
+      "product_id": "100002",
+      "roster_complete": true,
+      "accounts": [
+        {
+          "id": "sample_a",
+          "eligible": true
+        }
+      ],
+      "selection_ready": true,
+      "source": "legacy_batch",
+      "legacy_origin": "official_selection",
+      "evidence_scope": "selection",
+      "evidence_at": 2000000000.0,
+      "expires_at": 2000086400.0,
+      "evidence_handles": [
+        "sample_a"
+      ]
+    },
+    "handles": [
+      "sample_a"
+    ]
+  },
+  {
+    "name": "roster-429",
+    "kind": "roster",
+    "value": {
+      "account_id": "100001",
+      "product_id": "100002",
+      "roster_complete": true,
+      "accounts": [
+        {
+          "id": "sample_a",
+          "eligible": true
+        }
+      ],
+      "selection_ready": true,
+      "source": "legacy_batch",
+      "legacy_origin": "official_selection",
+      "evidence_scope": "selection",
+      "evidence_at": 2000000001.0,
+      "expires_at": 2000086400.0,
+      "evidence_handles": [
+        "sample_a"
+      ]
+    },
+    "handles": [
+      "sample_a"
+    ]
+  },
+  {
+    "name": "roster-430",
+    "kind": "roster",
+    "value": {
+      "account_id": "100001",
+      "product_id": "100002",
+      "roster_complete": true,
+      "accounts": [
+        {
+          "id": "sample_a",
+          "eligible": null
+        }
+      ],
+      "selection_ready": true,
+      "source": "legacy_batch",
+      "legacy_origin": "saved_selection",
+      "evidence_scope": "selection",
+      "evidence_at": 1999913600.0,
+      "expires_at": 2000086400.0,
+      "evidence_handles": [
+        "sample_a"
+      ]
+    },
+    "handles": [
+      "sample_a"
+    ]
+  },
+  {
+    "name": "roster-431",
+    "kind": "roster",
+    "value": {
+      "account_id": "100001",
+      "product_id": "100002",
+      "roster_complete": true,
+      "accounts": [
+        {
+          "id": "sample_a",
+          "eligible": null
+        }
+      ],
+      "selection_ready": true,
+      "source": "legacy_batch",
+      "legacy_origin": "saved_selection",
+      "evidence_scope": "selection",
+      "evidence_at": 1999913601.0,
+      "expires_at": 2000086400.0,
+      "evidence_handles": [
+        "sample_a"
+      ]
+    },
+    "handles": [
+      "sample_a"
+    ]
+  },
+  {
+    "name": "roster-432",
+    "kind": "roster",
+    "value": {
+      "account_id": "100001",
+      "product_id": "100002",
+      "roster_complete": true,
+      "accounts": [
+        {
+          "id": "sample_a",
+          "eligible": null
+        }
+      ],
+      "selection_ready": true,
+      "source": "legacy_batch",
+      "legacy_origin": "saved_selection",
+      "evidence_scope": "selection",
+      "evidence_at": 2000000000.0,
+      "expires_at": 2000086400.0,
+      "evidence_handles": [
+        "sample_a"
+      ]
+    },
+    "handles": [
+      "sample_a"
+    ]
+  },
+  {
+    "name": "roster-433",
+    "kind": "roster",
+    "value": {
+      "account_id": "100001",
+      "product_id": "100002",
+      "roster_complete": true,
+      "accounts": [
+        {
+          "id": "sample_a",
+          "eligible": null
+        }
+      ],
+      "selection_ready": true,
+      "source": "legacy_batch",
+      "legacy_origin": "saved_selection",
+      "evidence_scope": "selection",
+      "evidence_at": 2000000001.0,
+      "expires_at": 2000086400.0,
+      "evidence_handles": [
+        "sample_a"
+      ]
+    },
+    "handles": [
+      "sample_a"
+    ]
+  },
+  {
+    "name": "roster-434",
+    "kind": "roster",
+    "value": {
+      "account_id": "100001",
+      "product_id": "100002",
+      "roster_complete": true,
+      "accounts": [
+        {
+          "id": "sample_a",
+          "eligible": null
+        }
+      ],
+      "selection_ready": true,
+      "source": "legacy_batch",
+      "legacy_origin": "other",
+      "evidence_scope": "selection",
+      "evidence_at": 1999913600.0,
+      "expires_at": 2000086400.0,
+      "evidence_handles": [
+        "sample_a"
+      ]
+    },
+    "handles": [
+      "sample_a"
+    ]
+  },
+  {
+    "name": "roster-435",
+    "kind": "roster",
+    "value": {
+      "account_id": "100001",
+      "product_id": "100002",
+      "roster_complete": true,
+      "accounts": [
+        {
+          "id": "sample_a",
+          "eligible": null
+        }
+      ],
+      "selection_ready": true,
+      "source": "legacy_batch",
+      "legacy_origin": "other",
+      "evidence_scope": "selection",
+      "evidence_at": 1999913601.0,
+      "expires_at": 2000086400.0,
+      "evidence_handles": [
+        "sample_a"
+      ]
+    },
+    "handles": [
+      "sample_a"
+    ]
+  },
+  {
+    "name": "roster-436",
+    "kind": "roster",
+    "value": {
+      "account_id": "100001",
+      "product_id": "100002",
+      "roster_complete": true,
+      "accounts": [
+        {
+          "id": "sample_a",
+          "eligible": null
+        }
+      ],
+      "selection_ready": true,
+      "source": "legacy_batch",
+      "legacy_origin": "other",
+      "evidence_scope": "selection",
+      "evidence_at": 2000000000.0,
+      "expires_at": 2000086400.0,
+      "evidence_handles": [
+        "sample_a"
+      ]
+    },
+    "handles": [
+      "sample_a"
+    ]
+  },
+  {
+    "name": "roster-437",
+    "kind": "roster",
+    "value": {
+      "account_id": "100001",
+      "product_id": "100002",
+      "roster_complete": true,
+      "accounts": [
+        {
+          "id": "sample_a",
+          "eligible": null
+        }
+      ],
+      "selection_ready": true,
+      "source": "legacy_batch",
+      "legacy_origin": "other",
+      "evidence_scope": "selection",
+      "evidence_at": 2000000001.0,
+      "expires_at": 2000086400.0,
+      "evidence_handles": [
+        "sample_a"
+      ]
+    },
+    "handles": [
+      "sample_a"
+    ]
+  },
+  {
+    "name": "requested-438",
+    "kind": "requested",
+    "value": [
+      {
+        "item_id": "a",
+        "product_id": "100002"
+      },
+      {
+        "item_id": "b",
+        "product_id": "100003"
+      }
+    ],
+    "products": null,
+    "items": null
+  },
+  {
+    "name": "requested-439",
+    "kind": "requested",
+    "value": [
+      {
+        "item_id": "a",
+        "product_id": "100002"
+      },
+      {
+        "item_id": "b",
+        "product_id": "100003"
+      }
+    ],
+    "products": [
+      "100002"
+    ],
+    "items": null
+  },
+  {
+    "name": "requested-440",
+    "kind": "requested",
+    "value": [
+      {
+        "item_id": "a",
+        "product_id": "100002"
+      },
+      {
+        "item_id": "b",
+        "product_id": "100003"
+      }
+    ],
+    "products": [
+      "100002",
+      "100002"
+    ],
+    "items": null
+  },
+  {
+    "name": "requested-441",
+    "kind": "requested",
+    "value": [
+      {
+        "item_id": "a",
+        "product_id": "100002"
+      },
+      {
+        "item_id": "b",
+        "product_id": "100003"
+      }
+    ],
+    "products": null,
+    "items": [
+      "a"
+    ]
+  },
+  {
+    "name": "requested-442",
+    "kind": "requested",
+    "value": [
+      {
+        "item_id": "a",
+        "product_id": "100002"
+      },
+      {
+        "item_id": "b",
+        "product_id": "100003"
+      }
+    ],
+    "products": null,
+    "items": [
+      "a",
+      "a"
+    ]
+  },
+  {
+    "name": "requested-443",
+    "kind": "requested",
+    "value": [
+      {
+        "item_id": "a",
+        "product_id": "100002"
+      },
+      {
+        "item_id": "b",
+        "product_id": "100003"
+      }
+    ],
+    "products": null,
+    "items": [
+      "missing"
+    ]
+  },
+  {
+    "name": "requested-444",
+    "kind": "requested",
+    "value": [
+      {
+        "item_id": "a",
+        "product_id": "100002"
+      },
+      {
+        "item_id": "b",
+        "product_id": "100003"
+      }
+    ],
+    "products": [
+      "100003"
+    ],
+    "items": [
+      "a"
+    ]
+  },
+  {
+    "name": "remaining-445",
+    "kind": "remaining",
+    "value": [
+      {
+        "item_id": "0",
+        "status": "ready",
+        "has_submission_evidence": false,
+        "merchant_excluded": false
+      },
+      {
+        "item_id": "1",
+        "status": "needs_draft",
+        "has_submission_evidence": false,
+        "merchant_excluded": false
+      },
+      {
+        "item_id": "2",
+        "status": "product_failed",
+        "has_submission_evidence": false,
+        "merchant_excluded": false
+      },
+      {
+        "item_id": "3",
+        "status": "skipped",
+        "has_submission_evidence": false,
+        "merchant_excluded": false
+      },
+      {
+        "item_id": "4",
+        "status": "delivery_conflict",
+        "has_submission_evidence": false,
+        "merchant_excluded": false
+      },
+      {
+        "item_id": "5",
+        "status": "sending",
+        "has_submission_evidence": false,
+        "merchant_excluded": false
+      },
+      {
+        "item_id": "6",
+        "status": "submitted",
+        "has_submission_evidence": false,
+        "merchant_excluded": false
+      },
+      {
+        "item_id": "7",
+        "status": "unknown",
+        "has_submission_evidence": false,
+        "merchant_excluded": false
+      },
+      {
+        "item_id": "8",
+        "status": "published_pause_pending",
+        "has_submission_evidence": false,
+        "merchant_excluded": false
+      },
+      {
+        "item_id": "9",
+        "status": "published",
+        "has_submission_evidence": false,
+        "merchant_excluded": false
+      },
+      {
+        "item_id": "10",
+        "status": "paused",
+        "has_submission_evidence": false,
+        "merchant_excluded": false
+      },
+      {
+        "item_id": "11",
+        "status": "product_unavailable",
+        "has_submission_evidence": false,
+        "merchant_excluded": false
+      },
+      {
+        "item_id": "12",
+        "status": "product_no_match",
+        "has_submission_evidence": false,
+        "merchant_excluded": false
+      },
+      {
+        "item_id": "13",
+        "status": "",
+        "has_submission_evidence": false,
+        "merchant_excluded": false
+      }
+    ],
+    "include": false
+  },
+  {
+    "name": "remaining-446",
+    "kind": "remaining",
+    "value": [
+      {
+        "item_id": "0",
+        "status": "ready",
+        "has_submission_evidence": false,
+        "merchant_excluded": false
+      },
+      {
+        "item_id": "1",
+        "status": "needs_draft",
+        "has_submission_evidence": false,
+        "merchant_excluded": false
+      },
+      {
+        "item_id": "2",
+        "status": "product_failed",
+        "has_submission_evidence": false,
+        "merchant_excluded": false
+      },
+      {
+        "item_id": "3",
+        "status": "skipped",
+        "has_submission_evidence": false,
+        "merchant_excluded": false
+      },
+      {
+        "item_id": "4",
+        "status": "delivery_conflict",
+        "has_submission_evidence": false,
+        "merchant_excluded": false
+      },
+      {
+        "item_id": "5",
+        "status": "sending",
+        "has_submission_evidence": false,
+        "merchant_excluded": false
+      },
+      {
+        "item_id": "6",
+        "status": "submitted",
+        "has_submission_evidence": false,
+        "merchant_excluded": false
+      },
+      {
+        "item_id": "7",
+        "status": "unknown",
+        "has_submission_evidence": false,
+        "merchant_excluded": false
+      },
+      {
+        "item_id": "8",
+        "status": "published_pause_pending",
+        "has_submission_evidence": false,
+        "merchant_excluded": false
+      },
+      {
+        "item_id": "9",
+        "status": "published",
+        "has_submission_evidence": false,
+        "merchant_excluded": false
+      },
+      {
+        "item_id": "10",
+        "status": "paused",
+        "has_submission_evidence": false,
+        "merchant_excluded": false
+      },
+      {
+        "item_id": "11",
+        "status": "product_unavailable",
+        "has_submission_evidence": false,
+        "merchant_excluded": false
+      },
+      {
+        "item_id": "12",
+        "status": "product_no_match",
+        "has_submission_evidence": false,
+        "merchant_excluded": false
+      },
+      {
+        "item_id": "13",
+        "status": "",
+        "has_submission_evidence": false,
+        "merchant_excluded": false
+      }
+    ],
+    "include": true
+  },
+  {
+    "name": "wait-447",
+    "kind": "wait",
+    "value": {
+      "activity": {
+        "phase": "submitting",
+        "product_id": "100002",
+        "item_id": "track",
+        "updated_at": 1999999995.0,
+        "started_at": 1999999980.0
+      },
+      "rows": []
+    }
+  },
+  {
+    "name": "wait-448",
+    "kind": "wait",
+    "value": {
+      "activity": {
+        "phase": "opening_videos",
+        "product_id": "100002",
+        "item_id": "track",
+        "updated_at": 1999999995.0,
+        "started_at": 1999999980.0
+      },
+      "rows": []
+    }
+  },
+  {
+    "name": "wait-449",
+    "kind": "wait",
+    "value": {
+      "activity": {
+        "phase": "checking_plans",
+        "product_id": "100002",
+        "item_id": "track",
+        "updated_at": 1999999995.0,
+        "started_at": 1999999980.0
+      },
+      "rows": []
+    }
+  },
+  {
+    "name": "wait-450",
+    "kind": "wait",
+    "value": {
+      "activity": {
+        "phase": "idle",
+        "product_id": "100002",
+        "item_id": "track",
+        "updated_at": 1999999995.0,
+        "started_at": 1999999980.0
+      },
+      "rows": []
+    }
+  },
+  {
+    "name": "guidance-451",
+    "kind": "guidance",
+    "value": {
+      "item_id": "track",
+      "status": "needs_draft",
+      "raw_message": "",
+      "message": "",
+      "diagnostic": {
+        "reason": "English only"
+      }
+    },
+    "state": {}
+  },
+  {
+    "name": "guidance-452",
+    "kind": "guidance",
+    "value": {
+      "item_id": "track",
+      "status": "needs_draft",
+      "raw_message": "",
+      "message": "",
+      "diagnostic": {
+        "reason": "[链接]"
+      }
+    },
+    "state": {}
+  },
+  {
+    "name": "guidance-453",
+    "kind": "guidance",
+    "value": {
+      "item_id": "track",
+      "status": "needs_draft",
+      "raw_message": "",
+      "message": "",
+      "diagnostic": {
+        "reason": null
+      }
+    },
+    "state": {}
+  },
+  {
+    "name": "guidance-454",
+    "kind": "guidance",
+    "value": {
+      "item_id": "track",
+      "status": "needs_draft",
+      "raw_message": "",
+      "message": "",
+      "diagnostic": {
+        "reason": ""
+      }
+    },
+    "state": {}
+  },
+  {
+    "name": "guidance-455",
+    "kind": "guidance",
+    "value": {
+      "item_id": "track",
+      "status": "needs_draft",
+      "raw_message": "",
+      "message": "",
+      "diagnostic": {
+        "reason": false
+      }
+    },
+    "state": {}
+  },
+  {
+    "name": "guidance-456",
+    "kind": "guidance",
+    "value": {
+      "item_id": "track",
+      "status": "needs_draft",
+      "raw_message": "",
+      "message": "",
+      "diagnostic": {
+        "reason": 0
+      }
+    },
+    "state": {}
+  },
+  {
+    "name": "guidance-457",
+    "kind": "guidance",
+    "value": {
+      "item_id": "track",
+      "status": "needs_draft",
+      "raw_message": "",
+      "message": "",
+      "diagnostic": {
+        "reason": 12
+      }
+    },
+    "state": {}
+  },
+  {
+    "name": "guidance-458",
+    "kind": "guidance",
+    "value": {
+      "item_id": "track",
+      "status": "needs_draft",
+      "raw_message": "",
+      "message": "",
+      "diagnostic": {
+        "reason": true
+      }
+    },
+    "state": {}
+  },
+  {
+    "name": "guidance-459",
+    "kind": "guidance",
+    "value": {
+      "item_id": "track",
+      "status": "needs_draft",
+      "raw_message": "",
+      "message": "",
+      "diagnostic": {
+        "reason": [
+          "中文"
+        ]
+      }
+    },
+    "state": {}
+  },
+  {
+    "name": "guidance-460",
+    "kind": "guidance",
+    "value": {
+      "item_id": "track",
+      "status": "needs_draft",
+      "raw_message": "",
+      "message": "",
+      "diagnostic": {
+        "reason": {
+          "提示": "中文"
+        }
+      }
+    },
+    "state": {}
+  },
+  {
+    "name": "guidance-461",
+    "kind": "guidance",
+    "value": {
+      "item_id": "track",
+      "status": "needs_draft",
+      "raw_message": "",
+      "message": "",
+      "diagnostic": {
+        "reason": [
+          "英文",
+          null,
+          true
+        ]
+      }
+    },
+    "state": {}
+  },
+  {
+    "name": "guidance-462",
+    "kind": "guidance",
+    "value": {
+      "item_id": "track",
+      "status": "needs_draft",
+      "raw_message": "当前步骤未取得可核实的结果。",
+      "message": "当前步骤未取得可核实的结果。",
+      "diagnostic": {
+        "reason": "English only"
+      }
+    },
+    "state": {}
+  },
+  {
+    "name": "guidance-463",
+    "kind": "guidance",
+    "value": {
+      "item_id": "track",
+      "status": "needs_draft",
+      "raw_message": "当前步骤未取得可核实的结果。",
+      "message": "当前步骤未取得可核实的结果。",
+      "diagnostic": {
+        "reason": "[链接]"
+      }
+    },
+    "state": {}
+  },
+  {
+    "name": "guidance-464",
+    "kind": "guidance",
+    "value": {
+      "item_id": "track",
+      "status": "needs_draft",
+      "raw_message": "当前步骤未取得可核实的结果。",
+      "message": "当前步骤未取得可核实的结果。",
+      "diagnostic": {
+        "reason": null
+      }
+    },
+    "state": {}
+  },
+  {
+    "name": "guidance-465",
+    "kind": "guidance",
+    "value": {
+      "item_id": "track",
+      "status": "needs_draft",
+      "raw_message": "当前步骤未取得可核实的结果。",
+      "message": "当前步骤未取得可核实的结果。",
+      "diagnostic": {
+        "reason": ""
+      }
+    },
+    "state": {}
+  },
+  {
+    "name": "guidance-466",
+    "kind": "guidance",
+    "value": {
+      "item_id": "track",
+      "status": "needs_draft",
+      "raw_message": "当前步骤未取得可核实的结果。",
+      "message": "当前步骤未取得可核实的结果。",
+      "diagnostic": {
+        "reason": false
+      }
+    },
+    "state": {}
+  },
+  {
+    "name": "guidance-467",
+    "kind": "guidance",
+    "value": {
+      "item_id": "track",
+      "status": "needs_draft",
+      "raw_message": "当前步骤未取得可核实的结果。",
+      "message": "当前步骤未取得可核实的结果。",
+      "diagnostic": {
+        "reason": 0
+      }
+    },
+    "state": {}
+  },
+  {
+    "name": "guidance-468",
+    "kind": "guidance",
+    "value": {
+      "item_id": "track",
+      "status": "needs_draft",
+      "raw_message": "当前步骤未取得可核实的结果。",
+      "message": "当前步骤未取得可核实的结果。",
+      "diagnostic": {
+        "reason": 12
+      }
+    },
+    "state": {}
+  },
+  {
+    "name": "guidance-469",
+    "kind": "guidance",
+    "value": {
+      "item_id": "track",
+      "status": "needs_draft",
+      "raw_message": "当前步骤未取得可核实的结果。",
+      "message": "当前步骤未取得可核实的结果。",
+      "diagnostic": {
+        "reason": true
+      }
+    },
+    "state": {}
+  },
+  {
+    "name": "guidance-470",
+    "kind": "guidance",
+    "value": {
+      "item_id": "track",
+      "status": "needs_draft",
+      "raw_message": "当前步骤未取得可核实的结果。",
+      "message": "当前步骤未取得可核实的结果。",
+      "diagnostic": {
+        "reason": [
+          "中文"
+        ]
+      }
+    },
+    "state": {}
+  },
+  {
+    "name": "guidance-471",
+    "kind": "guidance",
+    "value": {
+      "item_id": "track",
+      "status": "needs_draft",
+      "raw_message": "当前步骤未取得可核实的结果。",
+      "message": "当前步骤未取得可核实的结果。",
+      "diagnostic": {
+        "reason": {
+          "提示": "中文"
+        }
+      }
+    },
+    "state": {}
+  },
+  {
+    "name": "guidance-472",
+    "kind": "guidance",
+    "value": {
+      "item_id": "track",
+      "status": "needs_draft",
+      "raw_message": "当前步骤未取得可核实的结果。",
+      "message": "当前步骤未取得可核实的结果。",
+      "diagnostic": {
+        "reason": [
+          "英文",
+          null,
+          true
+        ]
+      }
+    },
+    "state": {}
+  },
+  {
+    "name": "guidance-473",
+    "kind": "guidance",
+    "value": {
+      "item_id": "track",
+      "status": "needs_draft",
+      "raw_message": null,
+      "message": null,
+      "diagnostic": {
+        "reason": "English only"
+      }
+    },
+    "state": {}
+  },
+  {
+    "name": "guidance-474",
+    "kind": "guidance",
+    "value": {
+      "item_id": "track",
+      "status": "needs_draft",
+      "raw_message": null,
+      "message": null,
+      "diagnostic": {
+        "reason": "[链接]"
+      }
+    },
+    "state": {}
+  },
+  {
+    "name": "guidance-475",
+    "kind": "guidance",
+    "value": {
+      "item_id": "track",
+      "status": "needs_draft",
+      "raw_message": null,
+      "message": null,
+      "diagnostic": {
+        "reason": null
+      }
+    },
+    "state": {}
+  },
+  {
+    "name": "guidance-476",
+    "kind": "guidance",
+    "value": {
+      "item_id": "track",
+      "status": "needs_draft",
+      "raw_message": null,
+      "message": null,
+      "diagnostic": {
+        "reason": ""
+      }
+    },
+    "state": {}
+  },
+  {
+    "name": "guidance-477",
+    "kind": "guidance",
+    "value": {
+      "item_id": "track",
+      "status": "needs_draft",
+      "raw_message": null,
+      "message": null,
+      "diagnostic": {
+        "reason": false
+      }
+    },
+    "state": {}
+  },
+  {
+    "name": "guidance-478",
+    "kind": "guidance",
+    "value": {
+      "item_id": "track",
+      "status": "needs_draft",
+      "raw_message": null,
+      "message": null,
+      "diagnostic": {
+        "reason": 0
+      }
+    },
+    "state": {}
+  },
+  {
+    "name": "guidance-479",
+    "kind": "guidance",
+    "value": {
+      "item_id": "track",
+      "status": "needs_draft",
+      "raw_message": null,
+      "message": null,
+      "diagnostic": {
+        "reason": 12
+      }
+    },
+    "state": {}
+  },
+  {
+    "name": "guidance-480",
+    "kind": "guidance",
+    "value": {
+      "item_id": "track",
+      "status": "needs_draft",
+      "raw_message": null,
+      "message": null,
+      "diagnostic": {
+        "reason": true
+      }
+    },
+    "state": {}
+  },
+  {
+    "name": "guidance-481",
+    "kind": "guidance",
+    "value": {
+      "item_id": "track",
+      "status": "needs_draft",
+      "raw_message": null,
+      "message": null,
+      "diagnostic": {
+        "reason": [
+          "中文"
+        ]
+      }
+    },
+    "state": {}
+  },
+  {
+    "name": "guidance-482",
+    "kind": "guidance",
+    "value": {
+      "item_id": "track",
+      "status": "needs_draft",
+      "raw_message": null,
+      "message": null,
+      "diagnostic": {
+        "reason": {
+          "提示": "中文"
+        }
+      }
+    },
+    "state": {}
+  },
+  {
+    "name": "guidance-483",
+    "kind": "guidance",
+    "value": {
+      "item_id": "track",
+      "status": "needs_draft",
+      "raw_message": null,
+      "message": null,
+      "diagnostic": {
+        "reason": [
+          "英文",
+          null,
+          true
+        ]
+      }
+    },
+    "state": {}
+  },
+  {
+    "name": "guidance-484",
+    "kind": "guidance",
+    "value": {
+      "item_id": "track",
+      "status": "needs_draft",
+      "diagnostic": {}
+    },
+    "state": {}
+  },
+  {
+    "name": "guidance-485",
+    "kind": "guidance",
+    "value": {
+      "item_id": "track",
+      "status": "needs_draft",
+      "raw_message": null,
+      "message": "",
+      "diagnostic": {
+        "reason": "English only"
+      }
+    },
+    "state": {}
+  },
+  {
+    "name": "guidance-486",
+    "kind": "guidance",
+    "value": {
+      "item_id": "track",
+      "status": "needs_draft",
+      "raw_message": false,
+      "message": "",
+      "diagnostic": {
+        "reason": "English only"
+      }
+    },
+    "state": {}
+  },
+  {
+    "name": "guidance-487",
+    "kind": "guidance",
+    "value": {
+      "item_id": "track",
+      "status": "needs_draft",
+      "raw_message": 0,
+      "message": "",
+      "diagnostic": {
+        "reason": "English only"
+      }
+    },
+    "state": {}
+  },
+  {
+    "name": "guidance-488",
+    "kind": "guidance",
+    "value": {
+      "item_id": "track",
+      "status": "needs_draft",
+      "raw_message": 12,
+      "message": "",
+      "diagnostic": {
+        "reason": "English only"
+      }
+    },
+    "state": {}
+  },
+  {
+    "name": "guidance-489",
+    "kind": "guidance",
+    "value": {
+      "item_id": "track",
+      "status": "needs_draft",
+      "raw_message": true,
+      "message": "",
+      "diagnostic": {
+        "reason": "English only"
+      }
+    },
+    "state": {}
+  },
+  {
+    "name": "guidance-490",
+    "kind": "guidance",
+    "value": {
+      "item_id": "track",
+      "status": "needs_draft",
+      "raw_message": [
+        "中文"
+      ],
+      "message": "",
+      "diagnostic": {
+        "reason": "English only"
+      }
+    },
+    "state": {}
+  },
+  {
+    "name": "guidance-491",
+    "kind": "guidance",
+    "value": {
+      "item_id": "track",
+      "status": "needs_draft",
+      "raw_message": {
+        "提示": "中文"
+      },
+      "message": "",
+      "diagnostic": {
+        "reason": "English only"
+      }
+    },
+    "state": {}
+  }
+]

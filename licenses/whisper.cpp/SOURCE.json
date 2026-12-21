@@ -1,0 +1,148 @@
+{
+  "component": "whisper.cpp（含 ggml）CPU 构建子集",
+  "vendored_path": "crates/liveclip-asr-worker/native/whisper.cpp",
+  "origin_archive": "whisper-rs-sys-0.15.0.crate",
+  "origin_archive_sha256": "6986c0fe081241d391f09b9a071fbcbb59720c3563628c3c829057cf69f2a56f",
+  "whisper_cpp_version": "1.8.3",
+  "ggml_version": "0.9.5",
+  "manifest": "crates/liveclip-asr-worker/native/MANIFEST.sha256",
+  "manifest_sha256": "EF7263A9FB715DFE2AC868E4C539F873D1505C0E0CE498CFF6298A505224D4D8",
+  "manifest_files": 110,
+  "manifest_mismatches": [],
+  "license_files_in_subset": [
+    "whisper.cpp/LICENSE"
+  ],
+  "copied": [
+    {
+      "name": "LICENSE",
+      "from": "crates/liveclip-asr-worker/native/whisper.cpp/LICENSE",
+      "bytes": 1078,
+      "sha256": "e562a2ddfaf8280537795ac5ecd34e3012b6582a147ef69ba6a6a5c08c84757d",
+      "manifest_sha256": "e562a2ddfaf8280537795ac5ecd34e3012b6582a147ef69ba6a6a5c08c84757d"
+    },
+    {
+      "name": "EMBEDDED-NOTICES.txt",
+      "generated": true,
+      "sha256": "22d77a755d42883a7ee6a5a30b96a2cbad1107677d15eba91c8b94c7f2b1db10"
+    }
+  ],
+  "license": "MIT",
+  "detected": [
+    "MIT",
+    "MIT-0"
+  ],
+  "ggml_separate_license_present": false,
+  "embedded_notices": [
+    {
+      "file": "whisper.cpp/cmake/FindFFmpeg.cmake",
+      "line": 28,
+      "text": "# Copyright (c) 2006, Matthias Kretz, <kretz@kde.org>"
+    },
+    {
+      "file": "whisper.cpp/cmake/FindFFmpeg.cmake",
+      "line": 29,
+      "text": "# Copyright (c) 2008, Alexander Neundorf, <neundorf@kde.org>"
+    },
+    {
+      "file": "whisper.cpp/cmake/FindFFmpeg.cmake",
+      "line": 30,
+      "text": "# Copyright (c) 2011, Michael Jansen, <kde@michael-jansen.biz>"
+    },
+    {
+      "file": "whisper.cpp/ggml/include/ggml-cann.h",
+      "line": 2,
+      "text": "* Copyright (c) 2023-2024 The ggml authors"
+    },
+    {
+      "file": "whisper.cpp/ggml/include/ggml-cann.h",
+      "line": 4,
+      "text": "* Permission is hereby granted, free of charge, to any person obtaining a copy"
+    },
+    {
+      "file": "whisper.cpp/ggml/include/ggml-cann.h",
+      "line": 11,
+      "text": "* The above copyright notice and this permission notice shall be included in"
+    },
+    {
+      "file": "whisper.cpp/ggml/include/ggml-cann.h",
+      "line": 17,
+      "text": "* AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER"
+    },
+    {
+      "file": "whisper.cpp/ggml/include/ggml-sycl.h",
+      "line": 3,
+      "text": "//  Copyright (C) 2024 Intel Corporation"
+    },
+    {
+      "file": "whisper.cpp/ggml/include/ggml-sycl.h",
+      "line": 4,
+      "text": "//  SPDX-License-Identifier: MIT"
+    },
+    {
+      "file": "whisper.cpp/ggml/src/ggml-cpu/kleidiai/kernels.cpp",
+      "line": 1,
+      "text": "// SPDX-FileCopyrightText: Copyright 2025 Arm Limited and/or its affiliates <open-source-office@arm.com>"
+    },
+    {
+      "file": "whisper.cpp/ggml/src/ggml-cpu/kleidiai/kernels.cpp",
+      "line": 2,
+      "text": "// SPDX-License-Identifier: MIT"
+    },
+    {
+      "file": "whisper.cpp/ggml/src/ggml-cpu/kleidiai/kernels.h",
+      "line": 1,
+      "text": "// SPDX-FileCopyrightText: Copyright 2025 Arm Limited and/or its affiliates <open-source-office@arm.com>"
+    },
+    {
+      "file": "whisper.cpp/ggml/src/ggml-cpu/kleidiai/kernels.h",
+      "line": 2,
+      "text": "// SPDX-License-Identifier: MIT"
+    },
+    {
+      "file": "whisper.cpp/ggml/src/ggml-cpu/kleidiai/kleidiai.cpp",
+      "line": 1,
+      "text": "// SPDX-FileCopyrightText: Copyright 2025 Arm Limited and/or its affiliates <open-source-office@arm.com>"
+    },
+    {
+      "file": "whisper.cpp/ggml/src/ggml-cpu/kleidiai/kleidiai.cpp",
+      "line": 2,
+      "text": "// SPDX-License-Identifier: MIT"
+    },
+    {
+      "file": "whisper.cpp/ggml/src/ggml-cpu/kleidiai/kleidiai.h",
+      "line": 1,
+      "text": "// SPDX-FileCopyrightText: Copyright 2025 Arm Limited and/or its affiliates <open-source-office@arm.com>"
+    },
+    {
+      "file": "whisper.cpp/ggml/src/ggml-cpu/kleidiai/kleidiai.h",
+      "line": 2,
+      "text": "// SPDX-License-Identifier: MIT"
+    },
+    {
+      "file": "whisper.cpp/ggml/src/ggml-cpu/llamafile/sgemm.cpp",
+      "line": 1,
+      "text": "// Copyright 2024 Mozilla Foundation"
+    },
+    {
+      "file": "whisper.cpp/ggml/src/ggml-cpu/llamafile/sgemm.cpp",
+      "line": 3,
+      "text": "// Permission is hereby granted, free of charge, to any person obtaining"
+    },
+    {
+      "file": "whisper.cpp/ggml/src/ggml-cpu/llamafile/sgemm.cpp",
+      "line": 11,
+      "text": "// The above copyright notice and this permission notice shall be"
+    },
+    {
+      "file": "whisper.cpp/ggml/src/ggml-cpu/llamafile/sgemm.cpp",
+      "line": 17,
+      "text": "// NONINFRINGEMENT. IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS"
+    },
+    {
+      "file": "whisper.cpp/ggml/src/ggml-cpu/ops.cpp",
+      "line": 5531,
+      "text": "// MIT licensed. Copyright (c) 2023 Jeffrey Quesnelle and Bowen Peng."
+    }
+  ],
+  "not_in_registry_cache": "本机 registry src/cache 中没有 whisper-rs-sys；源码只来自仓内 vendored 子集"
+}

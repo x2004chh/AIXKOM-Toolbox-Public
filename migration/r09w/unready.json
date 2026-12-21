@@ -1,0 +1,40 @@
+{
+  "read_doudian_workbench": {
+    "ok": false,
+    "code": "busy",
+    "error": "请先在工具箱完成抖店专用登录。",
+    "diagnostic": {
+      "code": "login_required",
+      "kind": "catalog",
+      "stage": "读取在售商品",
+      "product_id": "",
+      "plan_id": "",
+      "reason": "请先在工具箱完成抖店专用登录。",
+      "recovery": "在工具箱的抖店专用窗口完成官方登录，再验证目标店铺的商品管理。",
+      "retryable": true,
+      "next_action": "check_workbench",
+      "write_state": "none",
+      "reported_code": "login_required",
+      "evidence_level": "structured"
+    }
+  },
+  "qianchuan_batch_accounts": {
+    "ok": false,
+    "code": "busy",
+    "error": "请先在工具箱完成千川专用登录。",
+    "diagnostic": {
+      "code": "login_required",
+      "kind": "qianchuan",
+      "stage": "读取本款可选抖音号",
+      "product_id": "",
+      "plan_id": "",
+      "reason": "请先在工具箱完成千川专用登录。",
+      "recovery": "在工具箱的千川专用窗口完成官方登录，再验证目标广告账户的乘方商品页。",
+      "retryable": true,
+      "next_action": "check_workbench",
+      "write_state": "none",
+      "reported_code": "login_required",
+      "evidence_level": "structured"
+    }
+  }
+}

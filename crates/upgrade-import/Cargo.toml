@@ -1,0 +1,21 @@
+[package]
+name = "aixkom-upgrade-import"
+version = "0.1.0"
+edition.workspace = true
+rust-version.workspace = true
+
+[dependencies]
+aixkom-store = { path = "../store" }
+aixkom-legacy-import = { path = "../legacy-import" }
+serde.workspace = true
+serde_json.workspace = true
+sha2 = "0.11"
+
+[target.'cfg(windows)'.dependencies]
+windows-sys = { version = "0.61", features = ["Win32_Foundation", "Win32_Security", "Win32_System_Threading", "Win32_System_IO", "Win32_Storage_FileSystem"] }
+
+[dev-dependencies]
+tempfile = "3"
+
+[lints]
+workspace = true

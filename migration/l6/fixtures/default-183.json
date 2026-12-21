@@ -1,0 +1,64 @@
+{
+  "id": "aixkom-fashion",
+  "name": "AIXKOM 服装讲解",
+  "version": 1,
+  "rules": {
+    "products": [
+      "西装",
+      "西裤",
+      "牛仔裤",
+      "夹克",
+      "衬衫",
+      "卫衣",
+      "针织衫",
+      "鞋"
+    ],
+    "product_aliases": {
+      "西装": [
+        "西服"
+      ],
+      "西裤": [
+        "西装裤"
+      ],
+      "针织衫": [
+        "毛衣"
+      ]
+    },
+    "excluded_products": [],
+    "keep_keywords": [
+      "面料",
+      "版型",
+      "上身",
+      "尺码",
+      "身高",
+      "体重",
+      "垂感",
+      "搭配",
+      "价格"
+    ],
+    "drop_keywords": [
+      "点关注",
+      "抽奖",
+      "福袋"
+    ],
+    "hard_reject_keywords": [
+      "无关闲聊"
+    ],
+    "regex_filter_patterns": [],
+    "hard_reject_patterns": [],
+    "ai_prompt_constraints": [
+      "优先保留真实上身展示、版型面料和尺码建议。",
+      "同一片段中的商品与价格必须对应，不以翻车、争吵或高声催单作为推荐依据。"
+    ],
+    "clip_constraints": {
+      "min_clip_seconds": 10,
+      "max_clip_seconds": 90,
+      "optimal_clip_seconds": 35,
+      "target_min_clip_seconds": 20,
+      "target_max_clip_seconds": 55,
+      "max_gap_seconds": 3,
+      "min_sentence_count": 2,
+      "prefer_complete_product_explanation": true
+    }
+  }
+}

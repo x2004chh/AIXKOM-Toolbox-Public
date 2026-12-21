@@ -1,0 +1,79 @@
+[
+  {
+    "name": "upgrade_import_status",
+    "params": [],
+    "required_args": 0,
+    "domain": "upgrade_import",
+    "status": "migrated",
+    "owner_task": "R18",
+    "source": "Rust R18 (not AppApi)"
+  },
+  {
+    "name": "upgrade_import_prepare",
+    "params": [],
+    "required_args": 0,
+    "domain": "upgrade_import",
+    "status": "migrated",
+    "owner_task": "R18",
+    "source": "Rust R18 (not AppApi)"
+  },
+  {
+    "name": "upgrade_import_categories",
+    "params": [],
+    "required_args": 0,
+    "domain": "upgrade_import",
+    "status": "migrated",
+    "owner_task": "R18",
+    "source": "Rust R18 (not AppApi)"
+  },
+  {
+    "name": "upgrade_import_list",
+    "params": [
+      "category"
+    ],
+    "required_args": 1,
+    "domain": "upgrade_import",
+    "status": "migrated",
+    "owner_task": "R18",
+    "source": "Rust R18 (not AppApi)"
+  },
+  {
+    "name": "upgrade_import_apply",
+    "params": [
+      "category",
+      "selected_ids"
+    ],
+    "required_args": 2,
+    "domain": "upgrade_import",
+    "status": "migrated",
+    "owner_task": "R18",
+    "source": "Rust R18 (not AppApi)"
+  },
+  {
+    "name": "upgrade_import_defer",
+    "params": [],
+    "required_args": 0,
+    "domain": "upgrade_import",
+    "status": "migrated",
+    "owner_task": "R18",
+    "source": "Rust R18 (not AppApi)"
+  },
+  {
+    "name": "upgrade_import_decline",
+    "params": [],
+    "required_args": 0,
+    "domain": "upgrade_import",
+    "status": "migrated",
+    "owner_task": "R18",
+    "source": "Rust R18 (not AppApi)"
+  },
+  {
+    "name": "upgrade_import_reopen",
+    "params": [],
+    "required_args": 0,
+    "domain": "upgrade_import",
+    "status": "migrated",
+    "owner_task": "R18",
+    "source": "Rust R18 (not AppApi)"
+  }
+]

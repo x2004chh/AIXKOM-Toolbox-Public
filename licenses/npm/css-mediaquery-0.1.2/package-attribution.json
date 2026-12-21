@@ -1,0 +1,14 @@
+{
+  "name": "css-mediaquery",
+  "version": "0.1.2",
+  "license": "BSD",
+  "author": "Eric Ferraiuolo <eferraiuolo@gmail.com>",
+  "contributors": [
+    "Tilo Mitra <tilomitra@gmail.com>"
+  ],
+  "homepage": "https://github.com/ericf/css-mediaquery",
+  "repository": {
+    "type": "git",
+    "url": "git://github.com/ericf/css-mediaquery.git"
+  }
+}

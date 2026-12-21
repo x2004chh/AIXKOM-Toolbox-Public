@@ -1,0 +1,33 @@
+[package]
+name = "aixkom-qianchuan-http"
+version = "0.1.0"
+edition.workspace = true
+rust-version.workspace = true
+
+[features]
+test-doubles = []
+
+[dependencies]
+aixkom-contracts = { path = "../contracts" }
+serde_json.workspace = true
+reqwest = { version = "0.12", default-features = false, features = ["blocking","rustls-tls","system-proxy"] }
+url = "2"
+aixkom-store = { path = "../store" }
+qianchuan-domain = { path = "../qianchuan-domain" }
+aixkom-qianchuan-library = { path = "../qianchuan-library" }
+aixkom-doudian = { path = "../doudian" }
+chrono = "0.4"
+httpdate = "1"
+regex = "1"
+rusqlite = { version = "=0.37.0", features = ["bundled"] }
+uuid = { version = "=1.29.3", features = ["v4"] }
+
+[target.'cfg(windows)'.dependencies]
+windows-sys = { version = "=0.61.2", features = ["Win32_Foundation", "Win32_Networking_WinSock", "Win32_Security_Cryptography", "Win32_System_Memory", "Win32_System_Registry", "Win32_UI_Shell", "Win32_UI_WindowsAndMessaging"] }
+
+[lints]
+workspace = true
+
+[dev-dependencies]
+aixkom-uid = { path = "../uid" }
+tempfile = "3"

@@ -1,0 +1,85 @@
+[
+  {
+    "text": "",
+    "maximum": 1,
+    "expected": []
+  },
+  {
+    "text": "",
+    "maximum": 2,
+    "expected": []
+  },
+  {
+    "text": "  a\t b\n c  ",
+    "maximum": 1,
+    "expected": [
+      "a b c"
+    ]
+  },
+  {
+    "text": "  a\t b\n c  ",
+    "maximum": 2,
+    "expected": [
+      "a b c"
+    ]
+  },
+  {
+    "text": "中文与 English 123 混排\u001c尾部",
+    "maximum": 1,
+    "expected": [
+      "中文与 English 123 混排 尾部"
+    ]
+  },
+  {
+    "text": "中文与 English 123 混排\u001c尾部",
+    "maximum": 2,
+    "expected": [
+      "中文与 English 123 混排 尾部"
+    ]
+  },
+  {
+    "text": "中文🙂文字中文🙂文字中文🙂文字中文🙂文字中文🙂文字中文🙂文字中文🙂文字中文🙂文字中文🙂文字中文🙂文字中文🙂文字中文🙂文字中文🙂文字中文🙂文字中文🙂文字中文🙂文字中文🙂文字中文🙂文字中文🙂文字中文🙂文字中文🙂文字中文🙂文字中文🙂文字中文🙂文字中文🙂文字中文🙂文字中文🙂文字中文🙂文字中文🙂文字中文🙂文字中文🙂文字中文🙂文字中文🙂文字中文🙂文字中文🙂文字中文🙂文字中文🙂文字中文🙂文字中文🙂文字中文🙂文字中文🙂文字中文🙂文字中文🙂文字中文🙂文字中文🙂文字中文🙂文字中文🙂文字中文🙂文字中文🙂文字中文🙂文字",
+    "maximum": 1,
+    "expected": [
+      "中文🙂文字中文🙂文字中文🙂文字中文🙂文字中文🙂文…"
+    ]
+  },
+  {
+    "text": "中文🙂文字中文🙂文字中文🙂文字中文🙂文字中文🙂文字中文🙂文字中文🙂文字中文🙂文字中文🙂文字中文🙂文字中文🙂文字中文🙂文字中文🙂文字中文🙂文字中文🙂文字中文🙂文字中文🙂文字中文🙂文字中文🙂文字中文🙂文字中文🙂文字中文🙂文字中文🙂文字中文🙂文字中文🙂文字中文🙂文字中文🙂文字中文🙂文字中文🙂文字中文🙂文字中文🙂文字中文🙂文字中文🙂文字中文🙂文字中文🙂文字中文🙂文字中文🙂文字中文🙂文字中文🙂文字中文🙂文字中文🙂文字中文🙂文字中文🙂文字中文🙂文字中文🙂文字中文🙂文字中文🙂文字中文🙂文字中文🙂文字中文🙂文字",
+    "maximum": 2,
+    "expected": [
+      "中文🙂文字中文🙂文字中文🙂文字中文🙂文字中文🙂文字",
+      "中文🙂文字中文🙂文字中文🙂文字中文🙂文字中文🙂文…"
+    ]
+  },
+  {
+    "text": "Abc Def 123 Abc Def 123 Abc Def 123 Abc Def 123 Abc Def 123 Abc Def 123 Abc Def 123 Abc Def 123 Abc Def 123 Abc Def 123 Abc Def 123 Abc Def 123 Abc Def 123 Abc Def 123 Abc Def 123 Abc Def 123 Abc Def 123 Abc Def 123 Abc Def 123 Abc Def 123 Abc Def 123 Abc Def 123 Abc Def 123 Abc Def 123 Abc Def 123 Abc Def 123 Abc Def 123 Abc Def 123 Abc Def 123 Abc Def 123 Abc Def 123 Abc Def 123 Abc Def 123 Abc Def 123 Abc Def 123 Abc Def 123 Abc Def 123 Abc Def 123 Abc Def 123 Abc Def 123 Abc Def 123 Abc Def 123 Abc Def 123 Abc Def 123 Abc Def 123 Abc Def 123 Abc Def 123 Abc Def 123 Abc Def 123 Abc Def 123 Abc Def 123 Abc Def 123 Abc Def 123 Abc Def 123 Abc Def 123 Abc Def 123 Abc Def 123 Abc Def 123 Abc Def 123 Abc Def 123 Abc Def 123 Abc Def 123 Abc Def 123 Abc Def 123 Abc Def 123 Abc Def 123 Abc Def 123 Abc Def 123 Abc Def 123 Abc Def 123 ",
+    "maximum": 1,
+    "expected": [
+      "Abc Def 123 Abc Def 123 Abc Def 123 Abc Def 1…"
+    ]
+  },
+  {
+    "text": "Abc Def 123 Abc Def 123 Abc Def 123 Abc Def 123 Abc Def 123 Abc Def 123 Abc Def 123 Abc Def 123 Abc Def 123 Abc Def 123 Abc Def 123 Abc Def 123 Abc Def 123 Abc Def 123 Abc Def 123 Abc Def 123 Abc Def 123 Abc Def 123 Abc Def 123 Abc Def 123 Abc Def 123 Abc Def 123 Abc Def 123 Abc Def 123 Abc Def 123 Abc Def 123 Abc Def 123 Abc Def 123 Abc Def 123 Abc Def 123 Abc Def 123 Abc Def 123 Abc Def 123 Abc Def 123 Abc Def 123 Abc Def 123 Abc Def 123 Abc Def 123 Abc Def 123 Abc Def 123 Abc Def 123 Abc Def 123 Abc Def 123 Abc Def 123 Abc Def 123 Abc Def 123 Abc Def 123 Abc Def 123 Abc Def 123 Abc Def 123 Abc Def 123 Abc Def 123 Abc Def 123 Abc Def 123 Abc Def 123 Abc Def 123 Abc Def 123 Abc Def 123 Abc Def 123 Abc Def 123 Abc Def 123 Abc Def 123 Abc Def 123 Abc Def 123 Abc Def 123 Abc Def 123 Abc Def 123 Abc Def 123 Abc Def 123 Abc Def 123 ",
+    "maximum": 2,
+    "expected": [
+      "Abc Def 123 Abc Def 123 Abc Def 123 Abc Def 123",
+      " Abc Def 123 Abc Def 123 Abc Def 123 Abc Def …"
+    ]
+  },
+  {
+    "text": "中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中",
+    "maximum": 1,
+    "expected": [
+      "中中中中中中中中中中中中中中中中中中中中中中中中…"
+    ]
+  },
+  {
+    "text": "中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中中",
+    "maximum": 2,
+    "expected": [
+      "中中中中中中中中中中中中中中中中中中中中中中中中中",
+      "中中中中中中中中中中中中中中中中中中中中中中中中…"
+    ]
+  }
+]

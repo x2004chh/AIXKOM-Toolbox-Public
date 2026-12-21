@@ -1,0 +1,617 @@
+[
+  {
+    "name": "api_success",
+    "expected": {
+      "replies": [
+        {
+          "api_preview": {
+            "preview_id": "$ticket",
+            "rows": [
+              {
+                "id": "100005",
+                "name": "fixture-plan",
+                "action": "change",
+                "reason": "可修改",
+                "old": 2.0
+              }
+            ]
+          }
+        },
+        {
+          "web_preview": {
+            "preview_id": "$ticket",
+            "rows": [
+              {
+                "id": "100005",
+                "target": "3.00",
+                "old": "2.00",
+                "last_changed": 200.0,
+                "unlock_at": 3800.0,
+                "action": "change",
+                "reason": "当前日志和本地记录均允许修改",
+                "account_id": "100001"
+              }
+            ]
+          }
+        },
+        {
+          "web_during_api": {
+            "rows": [
+              {
+                "id": "100005",
+                "status": "skipped",
+                "message": "距上次改值不足 1 小时，还需 60 分钟"
+              }
+            ]
+          }
+        },
+        {
+          "api_apply": {
+            "rows": [
+              {
+                "id": "100005",
+                "name": "fixture-plan",
+                "status": "updated",
+                "message": "已修改，60 分钟后可再改"
+              }
+            ]
+          }
+        }
+      ],
+      "tables": {
+        "qc_workbench_roi": [
+          {
+            "plan": "100005",
+            "changed": 100.0
+          }
+        ],
+        "qc_roi": [
+          {
+            "account": "100001",
+            "plan": "100005",
+            "changed": 2000000000.0,
+            "seen": 3.0
+          }
+        ],
+        "qc_workbench_roi_tickets": [
+          {
+            "ticket": "$ticket",
+            "account": "100001",
+            "plan": "100005",
+            "before_value": "2.00",
+            "target": "3.00",
+            "state": "skipped",
+            "message": "距上次改值不足 1 小时，还需 60 分钟"
+          }
+        ]
+      },
+      "api_writes": [
+        {
+          "update_roi2_infos": [
+            {
+              "ad_id": 100005,
+              "roi2_goal": 3.0,
+              "deep_external_action": "AD_CONVERT_TYPE_LIVE_PURE_PAY_ROI"
+            }
+          ],
+          "advertiser_id": 100001
+        }
+      ],
+      "web_submissions": [],
+      "notices": []
+    }
+  },
+  {
+    "name": "api_rejected",
+    "expected": {
+      "replies": [
+        {
+          "api_preview": {
+            "preview_id": "$ticket",
+            "rows": [
+              {
+                "id": "100005",
+                "name": "fixture-plan",
+                "action": "change",
+                "reason": "可修改",
+                "old": 2.0
+              }
+            ]
+          }
+        },
+        {
+          "web_preview": {
+            "preview_id": "$ticket",
+            "rows": [
+              {
+                "id": "100005",
+                "target": "3.00",
+                "old": "2.00",
+                "last_changed": 200.0,
+                "unlock_at": 3800.0,
+                "action": "change",
+                "reason": "当前日志和本地记录均允许修改",
+                "account_id": "100001"
+              }
+            ]
+          }
+        },
+        {
+          "web_during_api": {
+            "rows": [
+              {
+                "id": "100005",
+                "status": "skipped",
+                "message": "距上次改值不足 1 小时，还需 60 分钟"
+              }
+            ]
+          }
+        },
+        {
+          "api_apply": {
+            "rows": [
+              {
+                "id": "100005",
+                "name": "fixture-plan",
+                "status": "failed",
+                "message": "synthetic rejection"
+              }
+            ]
+          }
+        }
+      ],
+      "tables": {
+        "qc_workbench_roi": [
+          {
+            "plan": "100005",
+            "changed": 100.0
+          }
+        ],
+        "qc_roi": [
+          {
+            "account": "100001",
+            "plan": "100005",
+            "changed": 0.0,
+            "seen": 2.0
+          }
+        ],
+        "qc_workbench_roi_tickets": [
+          {
+            "ticket": "$ticket",
+            "account": "100001",
+            "plan": "100005",
+            "before_value": "2.00",
+            "target": "3.00",
+            "state": "skipped",
+            "message": "距上次改值不足 1 小时，还需 60 分钟"
+          }
+        ]
+      },
+      "api_writes": [
+        {
+          "update_roi2_infos": [
+            {
+              "ad_id": 100005,
+              "roi2_goal": 3.0,
+              "deep_external_action": "AD_CONVERT_TYPE_LIVE_PURE_PAY_ROI"
+            }
+          ],
+          "advertiser_id": 100001
+        }
+      ],
+      "web_submissions": [],
+      "notices": []
+    }
+  },
+  {
+    "name": "api_unknown",
+    "expected": {
+      "replies": [
+        {
+          "api_preview": {
+            "preview_id": "$ticket",
+            "rows": [
+              {
+                "id": "100005",
+                "name": "fixture-plan",
+                "action": "change",
+                "reason": "可修改",
+                "old": 2.0
+              }
+            ]
+          }
+        },
+        {
+          "web_preview": {
+            "preview_id": "$ticket",
+            "rows": [
+              {
+                "id": "100005",
+                "target": "3.00",
+                "old": "2.00",
+                "last_changed": 200.0,
+                "unlock_at": 3800.0,
+                "action": "change",
+                "reason": "当前日志和本地记录均允许修改",
+                "account_id": "100001"
+              }
+            ]
+          }
+        },
+        {
+          "web_during_api": {
+            "rows": [
+              {
+                "id": "100005",
+                "status": "skipped",
+                "message": "距上次改值不足 1 小时，还需 60 分钟"
+              }
+            ]
+          }
+        },
+        {
+          "api_apply": {
+            "rows": [
+              {
+                "id": "100005",
+                "name": "fixture-plan",
+                "status": "unknown",
+                "message": "平台回执待核实，一小时内保留锁定。平台暂未明确返回 ROI 调整结果，请刷新核对。"
+              }
+            ]
+          }
+        }
+      ],
+      "tables": {
+        "qc_workbench_roi": [
+          {
+            "plan": "100005",
+            "changed": 100.0
+          }
+        ],
+        "qc_roi": [
+          {
+            "account": "100001",
+            "plan": "100005",
+            "changed": 2000000000.0,
+            "seen": 2.0
+          }
+        ],
+        "qc_workbench_roi_tickets": [
+          {
+            "ticket": "$ticket",
+            "account": "100001",
+            "plan": "100005",
+            "before_value": "2.00",
+            "target": "3.00",
+            "state": "skipped",
+            "message": "距上次改值不足 1 小时，还需 60 分钟"
+          }
+        ]
+      },
+      "api_writes": [
+        {
+          "update_roi2_infos": [
+            {
+              "ad_id": 100005,
+              "roi2_goal": 3.0,
+              "deep_external_action": "AD_CONVERT_TYPE_LIVE_PURE_PAY_ROI"
+            }
+          ],
+          "advertiser_id": 100001
+        }
+      ],
+      "web_submissions": [],
+      "notices": []
+    }
+  },
+  {
+    "name": "web_not_submitted",
+    "expected": {
+      "replies": [
+        {
+          "api_preview": {
+            "preview_id": "$ticket",
+            "rows": [
+              {
+                "id": "100005",
+                "name": "fixture-plan",
+                "action": "change",
+                "reason": "可修改",
+                "old": 2.0
+              }
+            ]
+          }
+        },
+        {
+          "web_preview": {
+            "preview_id": "$ticket",
+            "rows": [
+              {
+                "id": "100005",
+                "target": "3.00",
+                "old": "2.00",
+                "last_changed": 200.0,
+                "unlock_at": 3800.0,
+                "action": "change",
+                "reason": "当前日志和本地记录均允许修改",
+                "account_id": "100001"
+              }
+            ]
+          }
+        },
+        {
+          "api_during_web": {
+            "rows": [
+              {
+                "id": "100005",
+                "name": "fixture-plan",
+                "status": "skipped",
+                "message": "距离上次修改不足一小时，还需 60 分钟"
+              }
+            ]
+          }
+        },
+        {
+          "web_apply": {
+            "rows": [
+              {
+                "id": "100005",
+                "status": "skipped",
+                "message": "synthetic pre-submit failure"
+              }
+            ]
+          }
+        }
+      ],
+      "tables": {
+        "qc_workbench_roi": [
+          {
+            "plan": "100005",
+            "changed": 100.0
+          }
+        ],
+        "qc_roi": [
+          {
+            "account": "100001",
+            "plan": "100005",
+            "changed": 200.0,
+            "seen": 2.0
+          }
+        ],
+        "qc_workbench_roi_tickets": [
+          {
+            "ticket": "$ticket",
+            "account": "100001",
+            "plan": "100005",
+            "before_value": "2.00",
+            "target": "3.00",
+            "state": "skipped",
+            "message": "synthetic pre-submit failure"
+          }
+        ]
+      },
+      "api_writes": [],
+      "web_submissions": [
+        [
+          "100001",
+          "100005",
+          "2.00",
+          "3.00"
+        ]
+      ],
+      "notices": []
+    }
+  },
+  {
+    "name": "web_unknown",
+    "expected": {
+      "replies": [
+        {
+          "api_preview": {
+            "preview_id": "$ticket",
+            "rows": [
+              {
+                "id": "100005",
+                "name": "fixture-plan",
+                "action": "change",
+                "reason": "可修改",
+                "old": 2.0
+              }
+            ]
+          }
+        },
+        {
+          "web_preview": {
+            "preview_id": "$ticket",
+            "rows": [
+              {
+                "id": "100005",
+                "target": "3.00",
+                "old": "2.00",
+                "last_changed": 200.0,
+                "unlock_at": 3800.0,
+                "action": "change",
+                "reason": "当前日志和本地记录均允许修改",
+                "account_id": "100001"
+              }
+            ]
+          }
+        },
+        {
+          "api_during_web": {
+            "rows": [
+              {
+                "id": "100005",
+                "name": "fixture-plan",
+                "status": "skipped",
+                "message": "距离上次修改不足一小时，还需 60 分钟"
+              }
+            ]
+          }
+        },
+        {
+          "web_apply": {
+            "rows": [
+              {
+                "id": "100005",
+                "status": "unknown",
+                "message": "平台回执待核实，保留一小时锁定。",
+                "diagnostic": {
+                  "code": "roi_unconfirmed",
+                  "kind": "qianchuan",
+                  "stage": "核对计划 ROI",
+                  "product_id": "",
+                  "plan_id": "100005",
+                  "reason": "平台回执待核实，保留一小时锁定。",
+                  "recovery": "核对这条计划当前 ROI 和官方操作日志，再刷新回执。",
+                  "retryable": false,
+                  "next_action": "reconcile",
+                  "write_state": "unknown",
+                  "reported_code": "",
+                  "evidence_level": "recorded"
+                }
+              }
+            ]
+          }
+        }
+      ],
+      "tables": {
+        "qc_workbench_roi": [
+          {
+            "plan": "100005",
+            "changed": 2000000000.0
+          }
+        ],
+        "qc_roi": [
+          {
+            "account": "100001",
+            "plan": "100005",
+            "changed": 2000000000.0,
+            "seen": 2.0
+          }
+        ],
+        "qc_workbench_roi_tickets": [
+          {
+            "ticket": "$ticket",
+            "account": "100001",
+            "plan": "100005",
+            "before_value": "2.00",
+            "target": "3.00",
+            "state": "unknown",
+            "message": "平台回执待核实，保留一小时锁定。"
+          }
+        ]
+      },
+      "api_writes": [],
+      "web_submissions": [
+        [
+          "100001",
+          "100005",
+          "2.00",
+          "3.00"
+        ]
+      ],
+      "notices": []
+    }
+  },
+  {
+    "name": "manual",
+    "expected": {
+      "replies": [
+        {
+          "api_preview": {
+            "preview_id": "$ticket",
+            "rows": [
+              {
+                "id": "100005",
+                "name": "fixture-plan",
+                "action": "change",
+                "reason": "可修改",
+                "old": 2.0
+              }
+            ]
+          }
+        },
+        {
+          "web_preview": {
+            "preview_id": "$ticket",
+            "rows": [
+              {
+                "id": "100005",
+                "target": "3.00",
+                "old": "2.00",
+                "last_changed": 200.0,
+                "unlock_at": 3800.0,
+                "action": "change",
+                "reason": "当前日志和本地记录均允许修改",
+                "account_id": "100001"
+              }
+            ]
+          }
+        },
+        {
+          "manual": {
+            "plan_id": "100005",
+            "changed_at": 2000000000.0,
+            "unlock_at": 2000003600.0,
+            "remaining_seconds": 3600
+          }
+        },
+        {
+          "web_apply": {
+            "rows": [
+              {
+                "id": "100005",
+                "status": "skipped",
+                "message": "距上次改值不足 1 小时，还需 60 分钟"
+              }
+            ]
+          }
+        },
+        {
+          "api_apply": {
+            "rows": [
+              {
+                "id": "100005",
+                "name": "fixture-plan",
+                "status": "skipped",
+                "message": "距离上次修改不足一小时，还需 60 分钟"
+              }
+            ]
+          }
+        }
+      ],
+      "tables": {
+        "qc_workbench_roi": [
+          {
+            "plan": "100005",
+            "changed": 2000000000.0
+          }
+        ],
+        "qc_roi": [
+          {
+            "account": "100001",
+            "plan": "100005",
+            "changed": 2000000000.0,
+            "seen": 2.0
+          }
+        ],
+        "qc_workbench_roi_tickets": [
+          {
+            "ticket": "$ticket",
+            "account": "100001",
+            "plan": "100005",
+            "before_value": "2.00",
+            "target": "3.00",
+            "state": "skipped",
+            "message": "距上次改值不足 1 小时，还需 60 分钟"
+          }
+        ]
+      },
+      "api_writes": [],
+      "web_submissions": [],
+      "notices": []
+    }
+  }
+]

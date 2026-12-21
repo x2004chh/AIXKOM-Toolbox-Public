@@ -1,0 +1,28 @@
+[package]
+name = "tauri-plugin-aixkom-assets"
+version = "0.1.0"
+edition.workspace = true
+rust-version.workspace = true
+links = "tauri-plugin-aixkom-assets"
+
+[features]
+test-doubles = ["dep:serde_json"]
+
+[dependencies]
+serde_json = { workspace = true, optional = true }
+aixkom-assets-core = { path = "../assets-core" }
+http = "1"
+raw-window-handle = "0.6"
+rfd = { version = "0.16", default-features = false }
+arboard = { version = "3", default-features = false }
+uuid = { version = "1", features = ["v4"] }
+windows-sys = { version = "0.61", features = ["Win32_UI_Shell", "Win32_UI_WindowsAndMessaging"] }
+
+[build-dependencies]
+tauri-plugin = { version = "2", features = ["build"] }
+
+[dev-dependencies]
+tempfile = "3"
+
+[lints]
+workspace = true

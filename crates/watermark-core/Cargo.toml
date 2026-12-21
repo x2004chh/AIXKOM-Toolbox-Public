@@ -1,0 +1,17 @@
+[package]
+name = "aixkom-watermark-core"
+version = "0.1.0"
+edition.workspace = true
+rust-version.workspace = true
+publish = false
+
+[lints]
+workspace = true
+
+[dependencies]
+# Error::Image retains image::ImageError without enabling image format support.
+image = { version = "0.25.9", default-features = false }
+serde.workspace = true
+sha2 = "0.10"
+thiserror = "2"
+unicode-casefold = "0.2"

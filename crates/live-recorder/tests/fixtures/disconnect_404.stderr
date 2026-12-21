@@ -1,0 +1,4 @@
+[http @ 000001aa04cb6a80] Error reading HTTP response: End of file
+[in#0 @ 000001aa04c50740] Error opening input: End of file
+Error opening input file http://127.0.0.1:40400/index.m3u8.
+Error opening input files: End of file

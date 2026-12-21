@@ -1,0 +1,5 @@
+[
+  {"name":"fixture_zeta","params":["input"],"required_args":1,"domain":"fixture","status":"migrated","owner_task":"L10a"},
+  {"name":"fixture_alpha","params":[],"required_args":0,"domain":"fixture","status":"transitional","owner_task":"L10a","blocked_on":["L10b"]},
+  {"name":"fixture_planned","params":[],"required_args":0,"domain":"fixture","status":"not_migrated","owner_task":"L10a"}
+]

@@ -1,0 +1,6363 @@
+{
+  "ok": true,
+  "total": 16,
+  "kind": "original-protocol-AST-and-synthetic-Host",
+  "cases": [
+    {
+      "name": "no_response_unknown",
+      "ok": true,
+      "original": {
+        "name": "no_response_unknown",
+        "reply": {
+          "ok": true,
+          "plan": null
+        },
+        "events": [
+          "primary_dispatched",
+          "confirmation_unverified"
+        ],
+        "calls": [
+          {
+            "op": "publish",
+            "exact": {},
+            "attempt": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+            "allowed": false
+          },
+          {
+            "op": "draft_success"
+          },
+          {
+            "op": "delivery_probe",
+            "attempt": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+          },
+          {
+            "op": "draft_success"
+          },
+          {
+            "op": "delivery_probe",
+            "attempt": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+          },
+          {
+            "op": "draft_success"
+          },
+          {
+            "op": "delivery_probe",
+            "attempt": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+          },
+          {
+            "op": "draft_success"
+          },
+          {
+            "op": "delivery_probe",
+            "attempt": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+          },
+          {
+            "op": "draft_success"
+          },
+          {
+            "op": "delivery_probe",
+            "attempt": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+          },
+          {
+            "op": "draft_success"
+          },
+          {
+            "op": "delivery_probe",
+            "attempt": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+          },
+          {
+            "op": "draft_success"
+          },
+          {
+            "op": "delivery_probe",
+            "attempt": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+          },
+          {
+            "op": "draft_success"
+          },
+          {
+            "op": "delivery_probe",
+            "attempt": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+          },
+          {
+            "op": "draft_success"
+          },
+          {
+            "op": "delivery_probe",
+            "attempt": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+          },
+          {
+            "op": "draft_success"
+          },
+          {
+            "op": "delivery_probe",
+            "attempt": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+          },
+          {
+            "op": "draft_success"
+          },
+          {
+            "op": "delivery_probe",
+            "attempt": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+          },
+          {
+            "op": "draft_success"
+          },
+          {
+            "op": "delivery_probe",
+            "attempt": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+          },
+          {
+            "op": "draft_success"
+          },
+          {
+            "op": "delivery_probe",
+            "attempt": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+          },
+          {
+            "op": "draft_success"
+          },
+          {
+            "op": "delivery_probe",
+            "attempt": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+          },
+          {
+            "op": "draft_success"
+          },
+          {
+            "op": "delivery_probe",
+            "attempt": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+          },
+          {
+            "op": "draft_success"
+          },
+          {
+            "op": "delivery_probe",
+            "attempt": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+          },
+          {
+            "op": "draft_success"
+          },
+          {
+            "op": "delivery_probe",
+            "attempt": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+          },
+          {
+            "op": "draft_success"
+          },
+          {
+            "op": "delivery_probe",
+            "attempt": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+          },
+          {
+            "op": "draft_success"
+          },
+          {
+            "op": "delivery_probe",
+            "attempt": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+          },
+          {
+            "op": "draft_success"
+          },
+          {
+            "op": "delivery_probe",
+            "attempt": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+          },
+          {
+            "op": "draft_success"
+          },
+          {
+            "op": "delivery_probe",
+            "attempt": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+          },
+          {
+            "op": "draft_success"
+          },
+          {
+            "op": "delivery_probe",
+            "attempt": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+          },
+          {
+            "op": "draft_success"
+          },
+          {
+            "op": "delivery_probe",
+            "attempt": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+          },
+          {
+            "op": "draft_success"
+          },
+          {
+            "op": "delivery_probe",
+            "attempt": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+          },
+          {
+            "op": "draft_success"
+          },
+          {
+            "op": "delivery_probe",
+            "attempt": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+          },
+          {
+            "op": "draft_success"
+          },
+          {
+            "op": "delivery_probe",
+            "attempt": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+          },
+          {
+            "op": "draft_success"
+          },
+          {
+            "op": "delivery_probe",
+            "attempt": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+          },
+          {
+            "op": "draft_success"
+          },
+          {
+            "op": "delivery_probe",
+            "attempt": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+          },
+          {
+            "op": "draft_success"
+          },
+          {
+            "op": "delivery_probe",
+            "attempt": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+          },
+          {
+            "op": "draft_success"
+          },
+          {
+            "op": "delivery_probe",
+            "attempt": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+          },
+          {
+            "op": "draft_success"
+          },
+          {
+            "op": "delivery_probe",
+            "attempt": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+          },
+          {
+            "op": "draft_success"
+          },
+          {
+            "op": "delivery_probe",
+            "attempt": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+          },
+          {
+            "op": "draft_success"
+          },
+          {
+            "op": "delivery_probe",
+            "attempt": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+          },
+          {
+            "op": "draft_success"
+          },
+          {
+            "op": "delivery_probe",
+            "attempt": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+          },
+          {
+            "op": "draft_success"
+          },
+          {
+            "op": "delivery_probe",
+            "attempt": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+          },
+          {
+            "op": "draft_success"
+          },
+          {
+            "op": "delivery_probe",
+            "attempt": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+          },
+          {
+            "op": "draft_success"
+          },
+          {
+            "op": "delivery_probe",
+            "attempt": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+          },
+          {
+            "op": "draft_success"
+          },
+          {
+            "op": "delivery_probe",
+            "attempt": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+          },
+          {
+            "op": "draft_success"
+          },
+          {
+            "op": "delivery_probe",
+            "attempt": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+          },
+          {
+            "op": "draft_success"
+          },
+          {
+            "op": "delivery_probe",
+            "attempt": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+          },
+          {
+            "op": "draft_success"
+          },
+          {
+            "op": "delivery_probe",
+            "attempt": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+          },
+          {
+            "op": "draft_success"
+          },
+          {
+            "op": "delivery_probe",
+            "attempt": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+          }
+        ]
+      },
+      "rust": {
+        "name": "no_response_unknown",
+        "reply": {
+          "ok": true,
+          "plan": null
+        },
+        "events": [
+          "primary_dispatched",
+          "confirmation_unverified"
+        ],
+        "calls": [
+          {
+            "op": "publish",
+            "allowed": false,
+            "attempt": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+            "exact": {}
+          },
+          {
+            "op": "draft_success"
+          },
+          {
+            "op": "delivery_probe",
+            "attempt": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+          },
+          {
+            "op": "draft_success"
+          },
+          {
+            "op": "delivery_probe",
+            "attempt": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+          },
+          {
+            "op": "draft_success"
+          },
+          {
+            "op": "delivery_probe",
+            "attempt": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+          },
+          {
+            "op": "draft_success"
+          },
+          {
+            "op": "delivery_probe",
+            "attempt": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+          },
+          {
+            "op": "draft_success"
+          },
+          {
+            "op": "delivery_probe",
+            "attempt": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+          },
+          {
+            "op": "draft_success"
+          },
+          {
+            "op": "delivery_probe",
+            "attempt": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+          },
+          {
+            "op": "draft_success"
+          },
+          {
+            "op": "delivery_probe",
+            "attempt": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+          },
+          {
+            "op": "draft_success"
+          },
+          {
+            "op": "delivery_probe",
+            "attempt": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+          },
+          {
+            "op": "draft_success"
+          },
+          {
+            "op": "delivery_probe",
+            "attempt": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+          },
+          {
+            "op": "draft_success"
+          },
+          {
+            "op": "delivery_probe",
+            "attempt": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+          },
+          {
+            "op": "draft_success"
+          },
+          {
+            "op": "delivery_probe",
+            "attempt": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+          },
+          {
+            "op": "draft_success"
+          },
+          {
+            "op": "delivery_probe",
+            "attempt": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+          },
+          {
+            "op": "draft_success"
+          },
+          {
+            "op": "delivery_probe",
+            "attempt": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+          },
+          {
+            "op": "draft_success"
+          },
+          {
+            "op": "delivery_probe",
+            "attempt": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+          },
+          {
+            "op": "draft_success"
+          },
+          {
+            "op": "delivery_probe",
+            "attempt": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+          },
+          {
+            "op": "draft_success"
+          },
+          {
+            "op": "delivery_probe",
+            "attempt": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+          },
+          {
+            "op": "draft_success"
+          },
+          {
+            "op": "delivery_probe",
+            "attempt": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+          },
+          {
+            "op": "draft_success"
+          },
+          {
+            "op": "delivery_probe",
+            "attempt": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+          },
+          {
+            "op": "draft_success"
+          },
+          {
+            "op": "delivery_probe",
+            "attempt": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+          },
+          {
+            "op": "draft_success"
+          },
+          {
+            "op": "delivery_probe",
+            "attempt": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+          },
+          {
+            "op": "draft_success"
+          },
+          {
+            "op": "delivery_probe",
+            "attempt": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+          },
+          {
+            "op": "draft_success"
+          },
+          {
+            "op": "delivery_probe",
+            "attempt": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+          },
+          {
+            "op": "draft_success"
+          },
+          {
+            "op": "delivery_probe",
+            "attempt": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+          },
+          {
+            "op": "draft_success"
+          },
+          {
+            "op": "delivery_probe",
+            "attempt": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+          },
+          {
+            "op": "draft_success"
+          },
+          {
+            "op": "delivery_probe",
+            "attempt": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+          },
+          {
+            "op": "draft_success"
+          },
+          {
+            "op": "delivery_probe",
+            "attempt": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+          },
+          {
+            "op": "draft_success"
+          },
+          {
+            "op": "delivery_probe",
+            "attempt": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+          },
+          {
+            "op": "draft_success"
+          },
+          {
+            "op": "delivery_probe",
+            "attempt": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+          },
+          {
+            "op": "draft_success"
+          },
+          {
+            "op": "delivery_probe",
+            "attempt": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+          },
+          {
+            "op": "draft_success"
+          },
+          {
+            "op": "delivery_probe",
+            "attempt": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+          },
+          {
+            "op": "draft_success"
+          },
+          {
+            "op": "delivery_probe",
+            "attempt": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+          },
+          {
+            "op": "draft_success"
+          },
+          {
+            "op": "delivery_probe",
+            "attempt": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+          },
+          {
+            "op": "draft_success"
+          },
+          {
+            "op": "delivery_probe",
+            "attempt": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+          },
+          {
+            "op": "draft_success"
+          },
+          {
+            "op": "delivery_probe",
+            "attempt": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+          },
+          {
+            "op": "draft_success"
+          },
+          {
+            "op": "delivery_probe",
+            "attempt": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+          },
+          {
+            "op": "draft_success"
+          },
+          {
+            "op": "delivery_probe",
+            "attempt": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+          },
+          {
+            "op": "draft_success"
+          },
+          {
+            "op": "delivery_probe",
+            "attempt": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+          },
+          {
+            "op": "draft_success"
+          },
+          {
+            "op": "delivery_probe",
+            "attempt": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+          },
+          {
+            "op": "draft_success"
+          },
+          {
+            "op": "delivery_probe",
+            "attempt": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+          },
+          {
+            "op": "draft_success"
+          },
+          {
+            "op": "delivery_probe",
+            "attempt": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+          },
+          {
+            "op": "draft_success"
+          },
+          {
+            "op": "delivery_probe",
+            "attempt": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+          },
+          {
+            "op": "draft_success"
+          },
+          {
+            "op": "delivery_probe",
+            "attempt": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+          }
+        ]
+      }
+    },
+    {
+      "name": "unique_success",
+      "ok": true,
+      "original": {
+        "name": "unique_success",
+        "reply": {
+          "ok": true,
+          "plan": "300001"
+        },
+        "events": [
+          "primary_dispatched",
+          "receipt_verified"
+        ],
+        "calls": [
+          {
+            "op": "publish",
+            "exact": {},
+            "attempt": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+            "allowed": false
+          },
+          {
+            "op": "draft_success"
+          }
+        ]
+      },
+      "rust": {
+        "name": "unique_success",
+        "reply": {
+          "ok": true,
+          "plan": "300001"
+        },
+        "events": [
+          "primary_dispatched",
+          "receipt_verified"
+        ],
+        "calls": [
+          {
+            "op": "publish",
+            "allowed": false,
+            "attempt": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+            "exact": {}
+          },
+          {
+            "op": "draft_success"
+          }
+        ]
+      }
+    },
+    {
+      "name": "old_success_not_reused",
+      "ok": true,
+      "original": {
+        "name": "old_success_not_reused",
+        "reply": {
+          "ok": true,
+          "plan": null
+        },
+        "events": [
+          "primary_dispatched",
+          "confirmation_unverified"
+        ],
+        "calls": [
+          {
+            "op": "publish",
+            "exact": {},
+            "attempt": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+            "allowed": false
+          },
+          {
+            "op": "draft_success"
+          },
+          {
+            "op": "delivery_probe",
+            "attempt": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+          },
+          {
+            "op": "draft_success"
+          },
+          {
+            "op": "delivery_probe",
+            "attempt": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+          },
+          {
+            "op": "draft_success"
+          },
+          {
+            "op": "delivery_probe",
+            "attempt": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+          },
+          {
+            "op": "draft_success"
+          },
+          {
+            "op": "delivery_probe",
+            "attempt": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+          },
+          {
+            "op": "draft_success"
+          },
+          {
+            "op": "delivery_probe",
+            "attempt": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+          },
+          {
+            "op": "draft_success"
+          },
+          {
+            "op": "delivery_probe",
+            "attempt": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+          },
+          {
+            "op": "draft_success"
+          },
+          {
+            "op": "delivery_probe",
+            "attempt": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+          },
+          {
+            "op": "draft_success"
+          },
+          {
+            "op": "delivery_probe",
+            "attempt": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+          },
+          {
+            "op": "draft_success"
+          },
+          {
+            "op": "delivery_probe",
+            "attempt": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+          },
+          {
+            "op": "draft_success"
+          },
+          {
+            "op": "delivery_probe",
+            "attempt": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+          },
+          {
+            "op": "draft_success"
+          },
+          {
+            "op": "delivery_probe",
+            "attempt": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+          },
+          {
+            "op": "draft_success"
+          },
+          {
+            "op": "delivery_probe",
+            "attempt": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+          },
+          {
+            "op": "draft_success"
+          },
+          {
+            "op": "delivery_probe",
+            "attempt": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+          },
+          {
+            "op": "draft_success"
+          },
+          {
+            "op": "delivery_probe",
+            "attempt": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+          },
+          {
+            "op": "draft_success"
+          },
+          {
+            "op": "delivery_probe",
+            "attempt": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+          },
+          {
+            "op": "draft_success"
+          },
+          {
+            "op": "delivery_probe",
+            "attempt": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+          },
+          {
+            "op": "draft_success"
+          },
+          {
+            "op": "delivery_probe",
+            "attempt": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+          },
+          {
+            "op": "draft_success"
+          },
+          {
+            "op": "delivery_probe",
+            "attempt": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+          },
+          {
+            "op": "draft_success"
+          },
+          {
+            "op": "delivery_probe",
+            "attempt": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+          },
+          {
+            "op": "draft_success"
+          },
+          {
+            "op": "delivery_probe",
+            "attempt": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+          },
+          {
+            "op": "draft_success"
+          },
+          {
+            "op": "delivery_probe",
+            "attempt": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+          },
+          {
+            "op": "draft_success"
+          },
+          {
+            "op": "delivery_probe",
+            "attempt": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+          },
+          {
+            "op": "draft_success"
+          },
+          {
+            "op": "delivery_probe",
+            "attempt": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+          },
+          {
+            "op": "draft_success"
+          },
+          {
+            "op": "delivery_probe",
+            "attempt": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+          },
+          {
+            "op": "draft_success"
+          },
+          {
+            "op": "delivery_probe",
+            "attempt": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+          },
+          {
+            "op": "draft_success"
+          },
+          {
+            "op": "delivery_probe",
+            "attempt": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+          },
+          {
+            "op": "draft_success"
+          },
+          {
+            "op": "delivery_probe",
+            "attempt": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+          },
+          {
+            "op": "draft_success"
+          },
+          {
+            "op": "delivery_probe",
+            "attempt": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+          },
+          {
+            "op": "draft_success"
+          },
+          {
+            "op": "delivery_probe",
+            "attempt": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+          },
+          {
+            "op": "draft_success"
+          },
+          {
+            "op": "delivery_probe",
+            "attempt": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+          },
+          {
+            "op": "draft_success"
+          },
+          {
+            "op": "delivery_probe",
+            "attempt": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+          },
+          {
+            "op": "draft_success"
+          },
+          {
+            "op": "delivery_probe",
+            "attempt": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+          },
+          {
+            "op": "draft_success"
+          },
+          {
+            "op": "delivery_probe",
+            "attempt": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+          },
+          {
+            "op": "draft_success"
+          },
+          {
+            "op": "delivery_probe",
+            "attempt": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+          },
+          {
+            "op": "draft_success"
+          },
+          {
+            "op": "delivery_probe",
+            "attempt": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+          },
+          {
+            "op": "draft_success"
+          },
+          {
+            "op": "delivery_probe",
+            "attempt": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+          },
+          {
+            "op": "draft_success"
+          },
+          {
+            "op": "delivery_probe",
+            "attempt": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+          },
+          {
+            "op": "draft_success"
+          },
+          {
+            "op": "delivery_probe",
+            "attempt": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+          },
+          {
+            "op": "draft_success"
+          },
+          {
+            "op": "delivery_probe",
+            "attempt": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+          },
+          {
+            "op": "draft_success"
+          },
+          {
+            "op": "delivery_probe",
+            "attempt": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+          },
+          {
+            "op": "draft_success"
+          },
+          {
+            "op": "delivery_probe",
+            "attempt": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+          },
+          {
+            "op": "draft_success"
+          },
+          {
+            "op": "delivery_probe",
+            "attempt": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+          }
+        ]
+      },
+      "rust": {
+        "name": "old_success_not_reused",
+        "reply": {
+          "ok": true,
+          "plan": null
+        },
+        "events": [
+          "primary_dispatched",
+          "confirmation_unverified"
+        ],
+        "calls": [
+          {
+            "op": "publish",
+            "allowed": false,
+            "attempt": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+            "exact": {}
+          },
+          {
+            "op": "draft_success"
+          },
+          {
+            "op": "delivery_probe",
+            "attempt": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+          },
+          {
+            "op": "draft_success"
+          },
+          {
+            "op": "delivery_probe",
+            "attempt": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+          },
+          {
+            "op": "draft_success"
+          },
+          {
+            "op": "delivery_probe",
+            "attempt": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+          },
+          {
+            "op": "draft_success"
+          },
+          {
+            "op": "delivery_probe",
+            "attempt": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+          },
+          {
+            "op": "draft_success"
+          },
+          {
+            "op": "delivery_probe",
+            "attempt": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+          },
+          {
+            "op": "draft_success"
+          },
+          {
+            "op": "delivery_probe",
+            "attempt": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+          },
+          {
+            "op": "draft_success"
+          },
+          {
+            "op": "delivery_probe",
+            "attempt": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+          },
+          {
+            "op": "draft_success"
+          },
+          {
+            "op": "delivery_probe",
+            "attempt": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+          },
+          {
+            "op": "draft_success"
+          },
+          {
+            "op": "delivery_probe",
+            "attempt": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+          },
+          {
+            "op": "draft_success"
+          },
+          {
+            "op": "delivery_probe",
+            "attempt": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+          },
+          {
+            "op": "draft_success"
+          },
+          {
+            "op": "delivery_probe",
+            "attempt": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+          },
+          {
+            "op": "draft_success"
+          },
+          {
+            "op": "delivery_probe",
+            "attempt": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+          },
+          {
+            "op": "draft_success"
+          },
+          {
+            "op": "delivery_probe",
+            "attempt": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+          },
+          {
+            "op": "draft_success"
+          },
+          {
+            "op": "delivery_probe",
+            "attempt": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+          },
+          {
+            "op": "draft_success"
+          },
+          {
+            "op": "delivery_probe",
+            "attempt": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+          },
+          {
+            "op": "draft_success"
+          },
+          {
+            "op": "delivery_probe",
+            "attempt": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+          },
+          {
+            "op": "draft_success"
+          },
+          {
+            "op": "delivery_probe",
+            "attempt": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+          },
+          {
+            "op": "draft_success"
+          },
+          {
+            "op": "delivery_probe",
+            "attempt": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+          },
+          {
+            "op": "draft_success"
+          },
+          {
+            "op": "delivery_probe",
+            "attempt": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+          },
+          {
+            "op": "draft_success"
+          },
+          {
+            "op": "delivery_probe",
+            "attempt": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+          },
+          {
+            "op": "draft_success"
+          },
+          {
+            "op": "delivery_probe",
+            "attempt": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+          },
+          {
+            "op": "draft_success"
+          },
+          {
+            "op": "delivery_probe",
+            "attempt": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+          },
+          {
+            "op": "draft_success"
+          },
+          {
+            "op": "delivery_probe",
+            "attempt": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+          },
+          {
+            "op": "draft_success"
+          },
+          {
+            "op": "delivery_probe",
+            "attempt": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+          },
+          {
+            "op": "draft_success"
+          },
+          {
+            "op": "delivery_probe",
+            "attempt": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+          },
+          {
+            "op": "draft_success"
+          },
+          {
+            "op": "delivery_probe",
+            "attempt": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+          },
+          {
+            "op": "draft_success"
+          },
+          {
+            "op": "delivery_probe",
+            "attempt": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+          },
+          {
+            "op": "draft_success"
+          },
+          {
+            "op": "delivery_probe",
+            "attempt": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+          },
+          {
+            "op": "draft_success"
+          },
+          {
+            "op": "delivery_probe",
+            "attempt": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+          },
+          {
+            "op": "draft_success"
+          },
+          {
+            "op": "delivery_probe",
+            "attempt": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+          },
+          {
+            "op": "draft_success"
+          },
+          {
+            "op": "delivery_probe",
+            "attempt": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+          },
+          {
+            "op": "draft_success"
+          },
+          {
+            "op": "delivery_probe",
+            "attempt": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+          },
+          {
+            "op": "draft_success"
+          },
+          {
+            "op": "delivery_probe",
+            "attempt": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+          },
+          {
+            "op": "draft_success"
+          },
+          {
+            "op": "delivery_probe",
+            "attempt": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+          },
+          {
+            "op": "draft_success"
+          },
+          {
+            "op": "delivery_probe",
+            "attempt": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+          },
+          {
+            "op": "draft_success"
+          },
+          {
+            "op": "delivery_probe",
+            "attempt": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+          },
+          {
+            "op": "draft_success"
+          },
+          {
+            "op": "delivery_probe",
+            "attempt": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+          },
+          {
+            "op": "draft_success"
+          },
+          {
+            "op": "delivery_probe",
+            "attempt": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+          },
+          {
+            "op": "draft_success"
+          },
+          {
+            "op": "delivery_probe",
+            "attempt": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+          },
+          {
+            "op": "draft_success"
+          },
+          {
+            "op": "delivery_probe",
+            "attempt": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+          },
+          {
+            "op": "draft_success"
+          },
+          {
+            "op": "delivery_probe",
+            "attempt": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+          },
+          {
+            "op": "draft_success"
+          },
+          {
+            "op": "delivery_probe",
+            "attempt": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+          }
+        ]
+      }
+    },
+    {
+      "name": "multiple_success_unknown",
+      "ok": true,
+      "original": {
+        "name": "multiple_success_unknown",
+        "reply": {
+          "ok": true,
+          "plan": null
+        },
+        "events": [
+          "primary_dispatched",
+          "receipt_multiple"
+        ],
+        "calls": [
+          {
+            "op": "publish",
+            "exact": {},
+            "attempt": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+            "allowed": false
+          },
+          {
+            "op": "draft_success"
+          }
+        ]
+      },
+      "rust": {
+        "name": "multiple_success_unknown",
+        "reply": {
+          "ok": true,
+          "plan": null
+        },
+        "events": [
+          "primary_dispatched",
+          "receipt_multiple"
+        ],
+        "calls": [
+          {
+            "op": "publish",
+            "allowed": false,
+            "attempt": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+            "exact": {}
+          },
+          {
+            "op": "draft_success"
+          }
+        ]
+      }
+    },
+    {
+      "name": "wrong_name",
+      "ok": true,
+      "original": {
+        "name": "wrong_name",
+        "reply": {
+          "ok": true,
+          "plan": null
+        },
+        "events": [
+          "primary_dispatched",
+          "confirmation_unverified"
+        ],
+        "calls": [
+          {
+            "op": "publish",
+            "exact": {},
+            "attempt": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+            "allowed": false
+          },
+          {
+            "op": "draft_success"
+          },
+          {
+            "op": "delivery_probe",
+            "attempt": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+          },
+          {
+            "op": "draft_success"
+          },
+          {
+            "op": "delivery_probe",
+            "attempt": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+          },
+          {
+            "op": "draft_success"
+          },
+          {
+            "op": "delivery_probe",
+            "attempt": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+          },
+          {
+            "op": "draft_success"
+          },
+          {
+            "op": "delivery_probe",
+            "attempt": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+          },
+          {
+            "op": "draft_success"
+          },
+          {
+            "op": "delivery_probe",
+            "attempt": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+          },
+          {
+            "op": "draft_success"
+          },
+          {
+            "op": "delivery_probe",
+            "attempt": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+          },
+          {
+            "op": "draft_success"
+          },
+          {
+            "op": "delivery_probe",
+            "attempt": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+          },
+          {
+            "op": "draft_success"
+          },
+          {
+            "op": "delivery_probe",
+            "attempt": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+          },
+          {
+            "op": "draft_success"
+          },
+          {
+            "op": "delivery_probe",
+            "attempt": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+          },
+          {
+            "op": "draft_success"
+          },
+          {
+            "op": "delivery_probe",
+            "attempt": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+          },
+          {
+            "op": "draft_success"
+          },
+          {
+            "op": "delivery_probe",
+            "attempt": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+          },
+          {
+            "op": "draft_success"
+          },
+          {
+            "op": "delivery_probe",
+            "attempt": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+          },
+          {
+            "op": "draft_success"
+          },
+          {
+            "op": "delivery_probe",
+            "attempt": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+          },
+          {
+            "op": "draft_success"
+          },
+          {
+            "op": "delivery_probe",
+            "attempt": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+          },
+          {
+            "op": "draft_success"
+          },
+          {
+            "op": "delivery_probe",
+            "attempt": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+          },
+          {
+            "op": "draft_success"
+          },
+          {
+            "op": "delivery_probe",
+            "attempt": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+          },
+          {
+            "op": "draft_success"
+          },
+          {
+            "op": "delivery_probe",
+            "attempt": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+          },
+          {
+            "op": "draft_success"
+          },
+          {
+            "op": "delivery_probe",
+            "attempt": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+          },
+          {
+            "op": "draft_success"
+          },
+          {
+            "op": "delivery_probe",
+            "attempt": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+          },
+          {
+            "op": "draft_success"
+          },
+          {
+            "op": "delivery_probe",
+            "attempt": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+          },
+          {
+            "op": "draft_success"
+          },
+          {
+            "op": "delivery_probe",
+            "attempt": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+          },
+          {
+            "op": "draft_success"
+          },
+          {
+            "op": "delivery_probe",
+            "attempt": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+          },
+          {
+            "op": "draft_success"
+          },
+          {
+            "op": "delivery_probe",
+            "attempt": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+          },
+          {
+            "op": "draft_success"
+          },
+          {
+            "op": "delivery_probe",
+            "attempt": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+          },
+          {
+            "op": "draft_success"
+          },
+          {
+            "op": "delivery_probe",
+            "attempt": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+          },
+          {
+            "op": "draft_success"
+          },
+          {
+            "op": "delivery_probe",
+            "attempt": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+          },
+          {
+            "op": "draft_success"
+          },
+          {
+            "op": "delivery_probe",
+            "attempt": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+          },
+          {
+            "op": "draft_success"
+          },
+          {
+            "op": "delivery_probe",
+            "attempt": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+          },
+          {
+            "op": "draft_success"
+          },
+          {
+            "op": "delivery_probe",
+            "attempt": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+          },
+          {
+            "op": "draft_success"
+          },
+          {
+            "op": "delivery_probe",
+            "attempt": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+          },
+          {
+            "op": "draft_success"
+          },
+          {
+            "op": "delivery_probe",
+            "attempt": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+          },
+          {
+            "op": "draft_success"
+          },
+          {
+            "op": "delivery_probe",
+            "attempt": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+          },
+          {
+            "op": "draft_success"
+          },
+          {
+            "op": "delivery_probe",
+            "attempt": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+          },
+          {
+            "op": "draft_success"
+          },
+          {
+            "op": "delivery_probe",
+            "attempt": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+          },
+          {
+            "op": "draft_success"
+          },
+          {
+            "op": "delivery_probe",
+            "attempt": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+          },
+          {
+            "op": "draft_success"
+          },
+          {
+            "op": "delivery_probe",
+            "attempt": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+          },
+          {
+            "op": "draft_success"
+          },
+          {
+            "op": "delivery_probe",
+            "attempt": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+          },
+          {
+            "op": "draft_success"
+          },
+          {
+            "op": "delivery_probe",
+            "attempt": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+          },
+          {
+            "op": "draft_success"
+          },
+          {
+            "op": "delivery_probe",
+            "attempt": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+          },
+          {
+            "op": "draft_success"
+          },
+          {
+            "op": "delivery_probe",
+            "attempt": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+          },
+          {
+            "op": "draft_success"
+          },
+          {
+            "op": "delivery_probe",
+            "attempt": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+          },
+          {
+            "op": "draft_success"
+          },
+          {
+            "op": "delivery_probe",
+            "attempt": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+          }
+        ]
+      },
+      "rust": {
+        "name": "wrong_name",
+        "reply": {
+          "ok": true,
+          "plan": null
+        },
+        "events": [
+          "primary_dispatched",
+          "confirmation_unverified"
+        ],
+        "calls": [
+          {
+            "op": "publish",
+            "allowed": false,
+            "attempt": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+            "exact": {}
+          },
+          {
+            "op": "draft_success"
+          },
+          {
+            "op": "delivery_probe",
+            "attempt": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+          },
+          {
+            "op": "draft_success"
+          },
+          {
+            "op": "delivery_probe",
+            "attempt": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+          },
+          {
+            "op": "draft_success"
+          },
+          {
+            "op": "delivery_probe",
+            "attempt": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+          },
+          {
+            "op": "draft_success"
+          },
+          {
+            "op": "delivery_probe",
+            "attempt": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+          },
+          {
+            "op": "draft_success"
+          },
+          {
+            "op": "delivery_probe",
+            "attempt": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+          },
+          {
+            "op": "draft_success"
+          },
+          {
+            "op": "delivery_probe",
+            "attempt": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+          },
+          {
+            "op": "draft_success"
+          },
+          {
+            "op": "delivery_probe",
+            "attempt": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+          },
+          {
+            "op": "draft_success"
+          },
+          {
+            "op": "delivery_probe",
+            "attempt": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+          },
+          {
+            "op": "draft_success"
+          },
+          {
+            "op": "delivery_probe",
+            "attempt": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+          },
+          {
+            "op": "draft_success"
+          },
+          {
+            "op": "delivery_probe",
+            "attempt": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+          },
+          {
+            "op": "draft_success"
+          },
+          {
+            "op": "delivery_probe",
+            "attempt": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+          },
+          {
+            "op": "draft_success"
+          },
+          {
+            "op": "delivery_probe",
+            "attempt": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+          },
+          {
+            "op": "draft_success"
+          },
+          {
+            "op": "delivery_probe",
+            "attempt": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+          },
+          {
+            "op": "draft_success"
+          },
+          {
+            "op": "delivery_probe",
+            "attempt": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+          },
+          {
+            "op": "draft_success"
+          },
+          {
+            "op": "delivery_probe",
+            "attempt": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+          },
+          {
+            "op": "draft_success"
+          },
+          {
+            "op": "delivery_probe",
+            "attempt": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+          },
+          {
+            "op": "draft_success"
+          },
+          {
+            "op": "delivery_probe",
+            "attempt": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+          },
+          {
+            "op": "draft_success"
+          },
+          {
+            "op": "delivery_probe",
+            "attempt": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+          },
+          {
+            "op": "draft_success"
+          },
+          {
+            "op": "delivery_probe",
+            "attempt": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+          },
+          {
+            "op": "draft_success"
+          },
+          {
+            "op": "delivery_probe",
+            "attempt": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+          },
+          {
+            "op": "draft_success"
+          },
+          {
+            "op": "delivery_probe",
+            "attempt": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+          },
+          {
+            "op": "draft_success"
+          },
+          {
+            "op": "delivery_probe",
+            "attempt": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+          },
+          {
+            "op": "draft_success"
+          },
+          {
+            "op": "delivery_probe",
+            "attempt": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+          },
+          {
+            "op": "draft_success"
+          },
+          {
+            "op": "delivery_probe",
+            "attempt": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+          },
+          {
+            "op": "draft_success"
+          },
+          {
+            "op": "delivery_probe",
+            "attempt": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+          },
+          {
+            "op": "draft_success"
+          },
+          {
+            "op": "delivery_probe",
+            "attempt": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+          },
+          {
+            "op": "draft_success"
+          },
+          {
+            "op": "delivery_probe",
+            "attempt": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+          },
+          {
+            "op": "draft_success"
+          },
+          {
+            "op": "delivery_probe",
+            "attempt": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+          },
+          {
+            "op": "draft_success"
+          },
+          {
+            "op": "delivery_probe",
+            "attempt": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+          },
+          {
+            "op": "draft_success"
+          },
+          {
+            "op": "delivery_probe",
+            "attempt": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+          },
+          {
+            "op": "draft_success"
+          },
+          {
+            "op": "delivery_probe",
+            "attempt": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+          },
+          {
+            "op": "draft_success"
+          },
+          {
+            "op": "delivery_probe",
+            "attempt": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+          },
+          {
+            "op": "draft_success"
+          },
+          {
+            "op": "delivery_probe",
+            "attempt": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+          },
+          {
+            "op": "draft_success"
+          },
+          {
+            "op": "delivery_probe",
+            "attempt": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+          },
+          {
+            "op": "draft_success"
+          },
+          {
+            "op": "delivery_probe",
+            "attempt": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+          },
+          {
+            "op": "draft_success"
+          },
+          {
+            "op": "delivery_probe",
+            "attempt": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+          },
+          {
+            "op": "draft_success"
+          },
+          {
+            "op": "delivery_probe",
+            "attempt": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+          },
+          {
+            "op": "draft_success"
+          },
+          {
+            "op": "delivery_probe",
+            "attempt": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+          },
+          {
+            "op": "draft_success"
+          },
+          {
+            "op": "delivery_probe",
+            "attempt": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+          },
+          {
+            "op": "draft_success"
+          },
+          {
+            "op": "delivery_probe",
+            "attempt": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+          },
+          {
+            "op": "draft_success"
+          },
+          {
+            "op": "delivery_probe",
+            "attempt": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+          },
+          {
+            "op": "draft_success"
+          },
+          {
+            "op": "delivery_probe",
+            "attempt": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+          }
+        ]
+      }
+    },
+    {
+      "name": "wrong_product",
+      "ok": true,
+      "original": {
+        "name": "wrong_product",
+        "reply": {
+          "ok": true,
+          "plan": null
+        },
+        "events": [
+          "primary_dispatched",
+          "confirmation_unverified"
+        ],
+        "calls": [
+          {
+            "op": "publish",
+            "exact": {},
+            "attempt": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+            "allowed": false
+          },
+          {
+            "op": "draft_success"
+          },
+          {
+            "op": "delivery_probe",
+            "attempt": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+          },
+          {
+            "op": "draft_success"
+          },
+          {
+            "op": "delivery_probe",
+            "attempt": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+          },
+          {
+            "op": "draft_success"
+          },
+          {
+            "op": "delivery_probe",
+            "attempt": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+          },
+          {
+            "op": "draft_success"
+          },
+          {
+            "op": "delivery_probe",
+            "attempt": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+          },
+          {
+            "op": "draft_success"
+          },
+          {
+            "op": "delivery_probe",
+            "attempt": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+          },
+          {
+            "op": "draft_success"
+          },
+          {
+            "op": "delivery_probe",
+            "attempt": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+          },
+          {
+            "op": "draft_success"
+          },
+          {
+            "op": "delivery_probe",
+            "attempt": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+          },
+          {
+            "op": "draft_success"
+          },
+          {
+            "op": "delivery_probe",
+            "attempt": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+          },
+          {
+            "op": "draft_success"
+          },
+          {
+            "op": "delivery_probe",
+            "attempt": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+          },
+          {
+            "op": "draft_success"
+          },
+          {
+            "op": "delivery_probe",
+            "attempt": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+          },
+          {
+            "op": "draft_success"
+          },
+          {
+            "op": "delivery_probe",
+            "attempt": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+          },
+          {
+            "op": "draft_success"
+          },
+          {
+            "op": "delivery_probe",
+            "attempt": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+          },
+          {
+            "op": "draft_success"
+          },
+          {
+            "op": "delivery_probe",
+            "attempt": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+          },
+          {
+            "op": "draft_success"
+          },
+          {
+            "op": "delivery_probe",
+            "attempt": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+          },
+          {
+            "op": "draft_success"
+          },
+          {
+            "op": "delivery_probe",
+            "attempt": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+          },
+          {
+            "op": "draft_success"
+          },
+          {
+            "op": "delivery_probe",
+            "attempt": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+          },
+          {
+            "op": "draft_success"
+          },
+          {
+            "op": "delivery_probe",
+            "attempt": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+          },
+          {
+            "op": "draft_success"
+          },
+          {
+            "op": "delivery_probe",
+            "attempt": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+          },
+          {
+            "op": "draft_success"
+          },
+          {
+            "op": "delivery_probe",
+            "attempt": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+          },
+          {
+            "op": "draft_success"
+          },
+          {
+            "op": "delivery_probe",
+            "attempt": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+          },
+          {
+            "op": "draft_success"
+          },
+          {
+            "op": "delivery_probe",
+            "attempt": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+          },
+          {
+            "op": "draft_success"
+          },
+          {
+            "op": "delivery_probe",
+            "attempt": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+          },
+          {
+            "op": "draft_success"
+          },
+          {
+            "op": "delivery_probe",
+            "attempt": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+          },
+          {
+            "op": "draft_success"
+          },
+          {
+            "op": "delivery_probe",
+            "attempt": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+          },
+          {
+            "op": "draft_success"
+          },
+          {
+            "op": "delivery_probe",
+            "attempt": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+          },
+          {
+            "op": "draft_success"
+          },
+          {
+            "op": "delivery_probe",
+            "attempt": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+          },
+          {
+            "op": "draft_success"
+          },
+          {
+            "op": "delivery_probe",
+            "attempt": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+          },
+          {
+            "op": "draft_success"
+          },
+          {
+            "op": "delivery_probe",
+            "attempt": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+          },
+          {
+            "op": "draft_success"
+          },
+          {
+            "op": "delivery_probe",
+            "attempt": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+          },
+          {
+            "op": "draft_success"
+          },
+          {
+            "op": "delivery_probe",
+            "attempt": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+          },
+          {
+            "op": "draft_success"
+          },
+          {
+            "op": "delivery_probe",
+            "attempt": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+          },
+          {
+            "op": "draft_success"
+          },
+          {
+            "op": "delivery_probe",
+            "attempt": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+          },
+          {
+            "op": "draft_success"
+          },
+          {
+            "op": "delivery_probe",
+            "attempt": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+          },
+          {
+            "op": "draft_success"
+          },
+          {
+            "op": "delivery_probe",
+            "attempt": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+          },
+          {
+            "op": "draft_success"
+          },
+          {
+            "op": "delivery_probe",
+            "attempt": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+          },
+          {
+            "op": "draft_success"
+          },
+          {
+            "op": "delivery_probe",
+            "attempt": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+          },
+          {
+            "op": "draft_success"
+          },
+          {
+            "op": "delivery_probe",
+            "attempt": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+          },
+          {
+            "op": "draft_success"
+          },
+          {
+            "op": "delivery_probe",
+            "attempt": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+          },
+          {
+            "op": "draft_success"
+          },
+          {
+            "op": "delivery_probe",
+            "attempt": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+          },
+          {
+            "op": "draft_success"
+          },
+          {
+            "op": "delivery_probe",
+            "attempt": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+          },
+          {
+            "op": "draft_success"
+          },
+          {
+            "op": "delivery_probe",
+            "attempt": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+          },
+          {
+            "op": "draft_success"
+          },
+          {
+            "op": "delivery_probe",
+            "attempt": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+          }
+        ]
+      },
+      "rust": {
+        "name": "wrong_product",
+        "reply": {
+          "ok": true,
+          "plan": null
+        },
+        "events": [
+          "primary_dispatched",
+          "confirmation_unverified"
+        ],
+        "calls": [
+          {
+            "op": "publish",
+            "allowed": false,
+            "attempt": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+            "exact": {}
+          },
+          {
+            "op": "draft_success"
+          },
+          {
+            "op": "delivery_probe",
+            "attempt": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+          },
+          {
+            "op": "draft_success"
+          },
+          {
+            "op": "delivery_probe",
+            "attempt": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+          },
+          {
+            "op": "draft_success"
+          },
+          {
+            "op": "delivery_probe",
+            "attempt": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+          },
+          {
+            "op": "draft_success"
+          },
+          {
+            "op": "delivery_probe",
+            "attempt": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+          },
+          {
+            "op": "draft_success"
+          },
+          {
+            "op": "delivery_probe",
+            "attempt": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+          },
+          {
+            "op": "draft_success"
+          },
+          {
+            "op": "delivery_probe",
+            "attempt": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+          },
+          {
+            "op": "draft_success"
+          },
+          {
+            "op": "delivery_probe",
+            "attempt": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+          },
+          {
+            "op": "draft_success"
+          },
+          {
+            "op": "delivery_probe",
+            "attempt": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+          },
+          {
+            "op": "draft_success"
+          },
+          {
+            "op": "delivery_probe",
+            "attempt": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+          },
+          {
+            "op": "draft_success"
+          },
+          {
+            "op": "delivery_probe",
+            "attempt": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+          },
+          {
+            "op": "draft_success"
+          },
+          {
+            "op": "delivery_probe",
+            "attempt": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+          },
+          {
+            "op": "draft_success"
+          },
+          {
+            "op": "delivery_probe",
+            "attempt": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+          },
+          {
+            "op": "draft_success"
+          },
+          {
+            "op": "delivery_probe",
+            "attempt": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+          },
+          {
+            "op": "draft_success"
+          },
+          {
+            "op": "delivery_probe",
+            "attempt": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+          },
+          {
+            "op": "draft_success"
+          },
+          {
+            "op": "delivery_probe",
+            "attempt": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+          },
+          {
+            "op": "draft_success"
+          },
+          {
+            "op": "delivery_probe",
+            "attempt": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+          },
+          {
+            "op": "draft_success"
+          },
+          {
+            "op": "delivery_probe",
+            "attempt": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+          },
+          {
+            "op": "draft_success"
+          },
+          {
+            "op": "delivery_probe",
+            "attempt": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+          },
+          {
+            "op": "draft_success"
+          },
+          {
+            "op": "delivery_probe",
+            "attempt": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+          },
+          {
+            "op": "draft_success"
+          },
+          {
+            "op": "delivery_probe",
+            "attempt": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+          },
+          {
+            "op": "draft_success"
+          },
+          {
+            "op": "delivery_probe",
+            "attempt": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+          },
+          {
+            "op": "draft_success"
+          },
+          {
+            "op": "delivery_probe",
+            "attempt": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+          },
+          {
+            "op": "draft_success"
+          },
+          {
+            "op": "delivery_probe",
+            "attempt": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+          },
+          {
+            "op": "draft_success"
+          },
+          {
+            "op": "delivery_probe",
+            "attempt": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+          },
+          {
+            "op": "draft_success"
+          },
+          {
+            "op": "delivery_probe",
+            "attempt": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+          },
+          {
+            "op": "draft_success"
+          },
+          {
+            "op": "delivery_probe",
+            "attempt": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+          },
+          {
+            "op": "draft_success"
+          },
+          {
+            "op": "delivery_probe",
+            "attempt": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+          },
+          {
+            "op": "draft_success"
+          },
+          {
+            "op": "delivery_probe",
+            "attempt": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+          },
+          {
+            "op": "draft_success"
+          },
+          {
+            "op": "delivery_probe",
+            "attempt": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+          },
+          {
+            "op": "draft_success"
+          },
+          {
+            "op": "delivery_probe",
+            "attempt": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+          },
+          {
+            "op": "draft_success"
+          },
+          {
+            "op": "delivery_probe",
+            "attempt": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+          },
+          {
+            "op": "draft_success"
+          },
+          {
+            "op": "delivery_probe",
+            "attempt": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+          },
+          {
+            "op": "draft_success"
+          },
+          {
+            "op": "delivery_probe",
+            "attempt": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+          },
+          {
+            "op": "draft_success"
+          },
+          {
+            "op": "delivery_probe",
+            "attempt": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+          },
+          {
+            "op": "draft_success"
+          },
+          {
+            "op": "delivery_probe",
+            "attempt": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+          },
+          {
+            "op": "draft_success"
+          },
+          {
+            "op": "delivery_probe",
+            "attempt": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+          },
+          {
+            "op": "draft_success"
+          },
+          {
+            "op": "delivery_probe",
+            "attempt": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+          },
+          {
+            "op": "draft_success"
+          },
+          {
+            "op": "delivery_probe",
+            "attempt": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+          },
+          {
+            "op": "draft_success"
+          },
+          {
+            "op": "delivery_probe",
+            "attempt": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+          },
+          {
+            "op": "draft_success"
+          },
+          {
+            "op": "delivery_probe",
+            "attempt": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+          },
+          {
+            "op": "draft_success"
+          },
+          {
+            "op": "delivery_probe",
+            "attempt": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+          },
+          {
+            "op": "draft_success"
+          },
+          {
+            "op": "delivery_probe",
+            "attempt": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+          }
+        ]
+      }
+    },
+    {
+      "name": "unlabelled_id",
+      "ok": true,
+      "original": {
+        "name": "unlabelled_id",
+        "reply": {
+          "ok": true,
+          "plan": null
+        },
+        "events": [
+          "primary_dispatched",
+          "confirmation_unverified"
+        ],
+        "calls": [
+          {
+            "op": "publish",
+            "exact": {},
+            "attempt": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+            "allowed": false
+          },
+          {
+            "op": "draft_success"
+          },
+          {
+            "op": "delivery_probe",
+            "attempt": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+          },
+          {
+            "op": "draft_success"
+          },
+          {
+            "op": "delivery_probe",
+            "attempt": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+          },
+          {
+            "op": "draft_success"
+          },
+          {
+            "op": "delivery_probe",
+            "attempt": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+          },
+          {
+            "op": "draft_success"
+          },
+          {
+            "op": "delivery_probe",
+            "attempt": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+          },
+          {
+            "op": "draft_success"
+          },
+          {
+            "op": "delivery_probe",
+            "attempt": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+          },
+          {
+            "op": "draft_success"
+          },
+          {
+            "op": "delivery_probe",
+            "attempt": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+          },
+          {
+            "op": "draft_success"
+          },
+          {
+            "op": "delivery_probe",
+            "attempt": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+          },
+          {
+            "op": "draft_success"
+          },
+          {
+            "op": "delivery_probe",
+            "attempt": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+          },
+          {
+            "op": "draft_success"
+          },
+          {
+            "op": "delivery_probe",
+            "attempt": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+          },
+          {
+            "op": "draft_success"
+          },
+          {
+            "op": "delivery_probe",
+            "attempt": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+          },
+          {
+            "op": "draft_success"
+          },
+          {
+            "op": "delivery_probe",
+            "attempt": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+          },
+          {
+            "op": "draft_success"
+          },
+          {
+            "op": "delivery_probe",
+            "attempt": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+          },
+          {
+            "op": "draft_success"
+          },
+          {
+            "op": "delivery_probe",
+            "attempt": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+          },
+          {
+            "op": "draft_success"
+          },
+          {
+            "op": "delivery_probe",
+            "attempt": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+          },
+          {
+            "op": "draft_success"
+          },
+          {
+            "op": "delivery_probe",
+            "attempt": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+          },
+          {
+            "op": "draft_success"
+          },
+          {
+            "op": "delivery_probe",
+            "attempt": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+          },
+          {
+            "op": "draft_success"
+          },
+          {
+            "op": "delivery_probe",
+            "attempt": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+          },
+          {
+            "op": "draft_success"
+          },
+          {
+            "op": "delivery_probe",
+            "attempt": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+          },
+          {
+            "op": "draft_success"
+          },
+          {
+            "op": "delivery_probe",
+            "attempt": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+          },
+          {
+            "op": "draft_success"
+          },
+          {
+            "op": "delivery_probe",
+            "attempt": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+          },
+          {
+            "op": "draft_success"
+          },
+          {
+            "op": "delivery_probe",
+            "attempt": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+          },
+          {
+            "op": "draft_success"
+          },
+          {
+            "op": "delivery_probe",
+            "attempt": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+          },
+          {
+            "op": "draft_success"
+          },
+          {
+            "op": "delivery_probe",
+            "attempt": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+          },
+          {
+            "op": "draft_success"
+          },
+          {
+            "op": "delivery_probe",
+            "attempt": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+          },
+          {
+            "op": "draft_success"
+          },
+          {
+            "op": "delivery_probe",
+            "attempt": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+          },
+          {
+            "op": "draft_success"
+          },
+          {
+            "op": "delivery_probe",
+            "attempt": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+          },
+          {
+            "op": "draft_success"
+          },
+          {
+            "op": "delivery_probe",
+            "attempt": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+          },
+          {
+            "op": "draft_success"
+          },
+          {
+            "op": "delivery_probe",
+            "attempt": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+          },
+          {
+            "op": "draft_success"
+          },
+          {
+            "op": "delivery_probe",
+            "attempt": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+          },
+          {
+            "op": "draft_success"
+          },
+          {
+            "op": "delivery_probe",
+            "attempt": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+          },
+          {
+            "op": "draft_success"
+          },
+          {
+            "op": "delivery_probe",
+            "attempt": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+          },
+          {
+            "op": "draft_success"
+          },
+          {
+            "op": "delivery_probe",
+            "attempt": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+          },
+          {
+            "op": "draft_success"
+          },
+          {
+            "op": "delivery_probe",
+            "attempt": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+          },
+          {
+            "op": "draft_success"
+          },
+          {
+            "op": "delivery_probe",
+            "attempt": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+          },
+          {
+            "op": "draft_success"
+          },
+          {
+            "op": "delivery_probe",
+            "attempt": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+          },
+          {
+            "op": "draft_success"
+          },
+          {
+            "op": "delivery_probe",
+            "attempt": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+          },
+          {
+            "op": "draft_success"
+          },
+          {
+            "op": "delivery_probe",
+            "attempt": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+          },
+          {
+            "op": "draft_success"
+          },
+          {
+            "op": "delivery_probe",
+            "attempt": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+          },
+          {
+            "op": "draft_success"
+          },
+          {
+            "op": "delivery_probe",
+            "attempt": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+          },
+          {
+            "op": "draft_success"
+          },
+          {
+            "op": "delivery_probe",
+            "attempt": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+          },
+          {
+            "op": "draft_success"
+          },
+          {
+            "op": "delivery_probe",
+            "attempt": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+          },
+          {
+            "op": "draft_success"
+          },
+          {
+            "op": "delivery_probe",
+            "attempt": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+          }
+        ]
+      },
+      "rust": {
+        "name": "unlabelled_id",
+        "reply": {
+          "ok": true,
+          "plan": null
+        },
+        "events": [
+          "primary_dispatched",
+          "confirmation_unverified"
+        ],
+        "calls": [
+          {
+            "op": "publish",
+            "allowed": false,
+            "attempt": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+            "exact": {}
+          },
+          {
+            "op": "draft_success"
+          },
+          {
+            "op": "delivery_probe",
+            "attempt": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+          },
+          {
+            "op": "draft_success"
+          },
+          {
+            "op": "delivery_probe",
+            "attempt": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+          },
+          {
+            "op": "draft_success"
+          },
+          {
+            "op": "delivery_probe",
+            "attempt": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+          },
+          {
+            "op": "draft_success"
+          },
+          {
+            "op": "delivery_probe",
+            "attempt": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+          },
+          {
+            "op": "draft_success"
+          },
+          {
+            "op": "delivery_probe",
+            "attempt": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+          },
+          {
+            "op": "draft_success"
+          },
+          {
+            "op": "delivery_probe",
+            "attempt": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+          },
+          {
+            "op": "draft_success"
+          },
+          {
+            "op": "delivery_probe",
+            "attempt": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+          },
+          {
+            "op": "draft_success"
+          },
+          {
+            "op": "delivery_probe",
+            "attempt": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+          },
+          {
+            "op": "draft_success"
+          },
+          {
+            "op": "delivery_probe",
+            "attempt": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+          },
+          {
+            "op": "draft_success"
+          },
+          {
+            "op": "delivery_probe",
+            "attempt": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+          },
+          {
+            "op": "draft_success"
+          },
+          {
+            "op": "delivery_probe",
+            "attempt": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+          },
+          {
+            "op": "draft_success"
+          },
+          {
+            "op": "delivery_probe",
+            "attempt": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+          },
+          {
+            "op": "draft_success"
+          },
+          {
+            "op": "delivery_probe",
+            "attempt": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+          },
+          {
+            "op": "draft_success"
+          },
+          {
+            "op": "delivery_probe",
+            "attempt": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+          },
+          {
+            "op": "draft_success"
+          },
+          {
+            "op": "delivery_probe",
+            "attempt": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+          },
+          {
+            "op": "draft_success"
+          },
+          {
+            "op": "delivery_probe",
+            "attempt": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+          },
+          {
+            "op": "draft_success"
+          },
+          {
+            "op": "delivery_probe",
+            "attempt": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+          },
+          {
+            "op": "draft_success"
+          },
+          {
+            "op": "delivery_probe",
+            "attempt": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+          },
+          {
+            "op": "draft_success"
+          },
+          {
+            "op": "delivery_probe",
+            "attempt": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+          },
+          {
+            "op": "draft_success"
+          },
+          {
+            "op": "delivery_probe",
+            "attempt": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+          },
+          {
+            "op": "draft_success"
+          },
+          {
+            "op": "delivery_probe",
+            "attempt": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+          },
+          {
+            "op": "draft_success"
+          },
+          {
+            "op": "delivery_probe",
+            "attempt": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+          },
+          {
+            "op": "draft_success"
+          },
+          {
+            "op": "delivery_probe",
+            "attempt": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+          },
+          {
+            "op": "draft_success"
+          },
+          {
+            "op": "delivery_probe",
+            "attempt": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+          },
+          {
+            "op": "draft_success"
+          },
+          {
+            "op": "delivery_probe",
+            "attempt": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+          },
+          {
+            "op": "draft_success"
+          },
+          {
+            "op": "delivery_probe",
+            "attempt": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+          },
+          {
+            "op": "draft_success"
+          },
+          {
+            "op": "delivery_probe",
+            "attempt": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+          },
+          {
+            "op": "draft_success"
+          },
+          {
+            "op": "delivery_probe",
+            "attempt": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+          },
+          {
+            "op": "draft_success"
+          },
+          {
+            "op": "delivery_probe",
+            "attempt": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+          },
+          {
+            "op": "draft_success"
+          },
+          {
+            "op": "delivery_probe",
+            "attempt": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+          },
+          {
+            "op": "draft_success"
+          },
+          {
+            "op": "delivery_probe",
+            "attempt": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+          },
+          {
+            "op": "draft_success"
+          },
+          {
+            "op": "delivery_probe",
+            "attempt": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+          },
+          {
+            "op": "draft_success"
+          },
+          {
+            "op": "delivery_probe",
+            "attempt": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+          },
+          {
+            "op": "draft_success"
+          },
+          {
+            "op": "delivery_probe",
+            "attempt": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+          },
+          {
+            "op": "draft_success"
+          },
+          {
+            "op": "delivery_probe",
+            "attempt": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+          },
+          {
+            "op": "draft_success"
+          },
+          {
+            "op": "delivery_probe",
+            "attempt": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+          },
+          {
+            "op": "draft_success"
+          },
+          {
+            "op": "delivery_probe",
+            "attempt": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+          },
+          {
+            "op": "draft_success"
+          },
+          {
+            "op": "delivery_probe",
+            "attempt": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+          },
+          {
+            "op": "draft_success"
+          },
+          {
+            "op": "delivery_probe",
+            "attempt": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+          },
+          {
+            "op": "draft_success"
+          },
+          {
+            "op": "delivery_probe",
+            "attempt": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+          },
+          {
+            "op": "draft_success"
+          },
+          {
+            "op": "delivery_probe",
+            "attempt": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+          },
+          {
+            "op": "draft_success"
+          },
+          {
+            "op": "delivery_probe",
+            "attempt": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+          }
+        ]
+      }
+    },
+    {
+      "name": "no_success_heading",
+      "ok": true,
+      "original": {
+        "name": "no_success_heading",
+        "reply": {
+          "ok": true,
+          "plan": null
+        },
+        "events": [
+          "primary_dispatched",
+          "confirmation_unverified"
+        ],
+        "calls": [
+          {
+            "op": "publish",
+            "exact": {},
+            "attempt": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+            "allowed": false
+          },
+          {
+            "op": "draft_success"
+          },
+          {
+            "op": "delivery_probe",
+            "attempt": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+          },
+          {
+            "op": "draft_success"
+          },
+          {
+            "op": "delivery_probe",
+            "attempt": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+          },
+          {
+            "op": "draft_success"
+          },
+          {
+            "op": "delivery_probe",
+            "attempt": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+          },
+          {
+            "op": "draft_success"
+          },
+          {
+            "op": "delivery_probe",
+            "attempt": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+          },
+          {
+            "op": "draft_success"
+          },
+          {
+            "op": "delivery_probe",
+            "attempt": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+          },
+          {
+            "op": "draft_success"
+          },
+          {
+            "op": "delivery_probe",
+            "attempt": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+          },
+          {
+            "op": "draft_success"
+          },
+          {
+            "op": "delivery_probe",
+            "attempt": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+          },
+          {
+            "op": "draft_success"
+          },
+          {
+            "op": "delivery_probe",
+            "attempt": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+          },
+          {
+            "op": "draft_success"
+          },
+          {
+            "op": "delivery_probe",
+            "attempt": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+          },
+          {
+            "op": "draft_success"
+          },
+          {
+            "op": "delivery_probe",
+            "attempt": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+          },
+          {
+            "op": "draft_success"
+          },
+          {
+            "op": "delivery_probe",
+            "attempt": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+          },
+          {
+            "op": "draft_success"
+          },
+          {
+            "op": "delivery_probe",
+            "attempt": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+          },
+          {
+            "op": "draft_success"
+          },
+          {
+            "op": "delivery_probe",
+            "attempt": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+          },
+          {
+            "op": "draft_success"
+          },
+          {
+            "op": "delivery_probe",
+            "attempt": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+          },
+          {
+            "op": "draft_success"
+          },
+          {
+            "op": "delivery_probe",
+            "attempt": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+          },
+          {
+            "op": "draft_success"
+          },
+          {
+            "op": "delivery_probe",
+            "attempt": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+          },
+          {
+            "op": "draft_success"
+          },
+          {
+            "op": "delivery_probe",
+            "attempt": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+          },
+          {
+            "op": "draft_success"
+          },
+          {
+            "op": "delivery_probe",
+            "attempt": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+          },
+          {
+            "op": "draft_success"
+          },
+          {
+            "op": "delivery_probe",
+            "attempt": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+          },
+          {
+            "op": "draft_success"
+          },
+          {
+            "op": "delivery_probe",
+            "attempt": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+          },
+          {
+            "op": "draft_success"
+          },
+          {
+            "op": "delivery_probe",
+            "attempt": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+          },
+          {
+            "op": "draft_success"
+          },
+          {
+            "op": "delivery_probe",
+            "attempt": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+          },
+          {
+            "op": "draft_success"
+          },
+          {
+            "op": "delivery_probe",
+            "attempt": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+          },
+          {
+            "op": "draft_success"
+          },
+          {
+            "op": "delivery_probe",
+            "attempt": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+          },
+          {
+            "op": "draft_success"
+          },
+          {
+            "op": "delivery_probe",
+            "attempt": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+          },
+          {
+            "op": "draft_success"
+          },
+          {
+            "op": "delivery_probe",
+            "attempt": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+          },
+          {
+            "op": "draft_success"
+          },
+          {
+            "op": "delivery_probe",
+            "attempt": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+          },
+          {
+            "op": "draft_success"
+          },
+          {
+            "op": "delivery_probe",
+            "attempt": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+          },
+          {
+            "op": "draft_success"
+          },
+          {
+            "op": "delivery_probe",
+            "attempt": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+          },
+          {
+            "op": "draft_success"
+          },
+          {
+            "op": "delivery_probe",
+            "attempt": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+          },
+          {
+            "op": "draft_success"
+          },
+          {
+            "op": "delivery_probe",
+            "attempt": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+          },
+          {
+            "op": "draft_success"
+          },
+          {
+            "op": "delivery_probe",
+            "attempt": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+          },
+          {
+            "op": "draft_success"
+          },
+          {
+            "op": "delivery_probe",
+            "attempt": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+          },
+          {
+            "op": "draft_success"
+          },
+          {
+            "op": "delivery_probe",
+            "attempt": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+          },
+          {
+            "op": "draft_success"
+          },
+          {
+            "op": "delivery_probe",
+            "attempt": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+          },
+          {
+            "op": "draft_success"
+          },
+          {
+            "op": "delivery_probe",
+            "attempt": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+          },
+          {
+            "op": "draft_success"
+          },
+          {
+            "op": "delivery_probe",
+            "attempt": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+          },
+          {
+            "op": "draft_success"
+          },
+          {
+            "op": "delivery_probe",
+            "attempt": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+          },
+          {
+            "op": "draft_success"
+          },
+          {
+            "op": "delivery_probe",
+            "attempt": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+          },
+          {
+            "op": "draft_success"
+          },
+          {
+            "op": "delivery_probe",
+            "attempt": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+          },
+          {
+            "op": "draft_success"
+          },
+          {
+            "op": "delivery_probe",
+            "attempt": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+          },
+          {
+            "op": "draft_success"
+          },
+          {
+            "op": "delivery_probe",
+            "attempt": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+          }
+        ]
+      },
+      "rust": {
+        "name": "no_success_heading",
+        "reply": {
+          "ok": true,
+          "plan": null
+        },
+        "events": [
+          "primary_dispatched",
+          "confirmation_unverified"
+        ],
+        "calls": [
+          {
+            "op": "publish",
+            "allowed": false,
+            "attempt": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+            "exact": {}
+          },
+          {
+            "op": "draft_success"
+          },
+          {
+            "op": "delivery_probe",
+            "attempt": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+          },
+          {
+            "op": "draft_success"
+          },
+          {
+            "op": "delivery_probe",
+            "attempt": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+          },
+          {
+            "op": "draft_success"
+          },
+          {
+            "op": "delivery_probe",
+            "attempt": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+          },
+          {
+            "op": "draft_success"
+          },
+          {
+            "op": "delivery_probe",
+            "attempt": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+          },
+          {
+            "op": "draft_success"
+          },
+          {
+            "op": "delivery_probe",
+            "attempt": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+          },
+          {
+            "op": "draft_success"
+          },
+          {
+            "op": "delivery_probe",
+            "attempt": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+          },
+          {
+            "op": "draft_success"
+          },
+          {
+            "op": "delivery_probe",
+            "attempt": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+          },
+          {
+            "op": "draft_success"
+          },
+          {
+            "op": "delivery_probe",
+            "attempt": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+          },
+          {
+            "op": "draft_success"
+          },
+          {
+            "op": "delivery_probe",
+            "attempt": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+          },
+          {
+            "op": "draft_success"
+          },
+          {
+            "op": "delivery_probe",
+            "attempt": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+          },
+          {
+            "op": "draft_success"
+          },
+          {
+            "op": "delivery_probe",
+            "attempt": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+          },
+          {
+            "op": "draft_success"
+          },
+          {
+            "op": "delivery_probe",
+            "attempt": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+          },
+          {
+            "op": "draft_success"
+          },
+          {
+            "op": "delivery_probe",
+            "attempt": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+          },
+          {
+            "op": "draft_success"
+          },
+          {
+            "op": "delivery_probe",
+            "attempt": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+          },
+          {
+            "op": "draft_success"
+          },
+          {
+            "op": "delivery_probe",
+            "attempt": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+          },
+          {
+            "op": "draft_success"
+          },
+          {
+            "op": "delivery_probe",
+            "attempt": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+          },
+          {
+            "op": "draft_success"
+          },
+          {
+            "op": "delivery_probe",
+            "attempt": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+          },
+          {
+            "op": "draft_success"
+          },
+          {
+            "op": "delivery_probe",
+            "attempt": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+          },
+          {
+            "op": "draft_success"
+          },
+          {
+            "op": "delivery_probe",
+            "attempt": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+          },
+          {
+            "op": "draft_success"
+          },
+          {
+            "op": "delivery_probe",
+            "attempt": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+          },
+          {
+            "op": "draft_success"
+          },
+          {
+            "op": "delivery_probe",
+            "attempt": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+          },
+          {
+            "op": "draft_success"
+          },
+          {
+            "op": "delivery_probe",
+            "attempt": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+          },
+          {
+            "op": "draft_success"
+          },
+          {
+            "op": "delivery_probe",
+            "attempt": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+          },
+          {
+            "op": "draft_success"
+          },
+          {
+            "op": "delivery_probe",
+            "attempt": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+          },
+          {
+            "op": "draft_success"
+          },
+          {
+            "op": "delivery_probe",
+            "attempt": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+          },
+          {
+            "op": "draft_success"
+          },
+          {
+            "op": "delivery_probe",
+            "attempt": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+          },
+          {
+            "op": "draft_success"
+          },
+          {
+            "op": "delivery_probe",
+            "attempt": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+          },
+          {
+            "op": "draft_success"
+          },
+          {
+            "op": "delivery_probe",
+            "attempt": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+          },
+          {
+            "op": "draft_success"
+          },
+          {
+            "op": "delivery_probe",
+            "attempt": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+          },
+          {
+            "op": "draft_success"
+          },
+          {
+            "op": "delivery_probe",
+            "attempt": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+          },
+          {
+            "op": "draft_success"
+          },
+          {
+            "op": "delivery_probe",
+            "attempt": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+          },
+          {
+            "op": "draft_success"
+          },
+          {
+            "op": "delivery_probe",
+            "attempt": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+          },
+          {
+            "op": "draft_success"
+          },
+          {
+            "op": "delivery_probe",
+            "attempt": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+          },
+          {
+            "op": "draft_success"
+          },
+          {
+            "op": "delivery_probe",
+            "attempt": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+          },
+          {
+            "op": "draft_success"
+          },
+          {
+            "op": "delivery_probe",
+            "attempt": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+          },
+          {
+            "op": "draft_success"
+          },
+          {
+            "op": "delivery_probe",
+            "attempt": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+          },
+          {
+            "op": "draft_success"
+          },
+          {
+            "op": "delivery_probe",
+            "attempt": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+          },
+          {
+            "op": "draft_success"
+          },
+          {
+            "op": "delivery_probe",
+            "attempt": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+          },
+          {
+            "op": "draft_success"
+          },
+          {
+            "op": "delivery_probe",
+            "attempt": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+          },
+          {
+            "op": "draft_success"
+          },
+          {
+            "op": "delivery_probe",
+            "attempt": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+          },
+          {
+            "op": "draft_success"
+          },
+          {
+            "op": "delivery_probe",
+            "attempt": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+          },
+          {
+            "op": "draft_success"
+          },
+          {
+            "op": "delivery_probe",
+            "attempt": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+          }
+        ]
+      }
+    },
+    {
+      "name": "conflict_cancelled_stable",
+      "ok": true,
+      "original": {
+        "name": "conflict_cancelled_stable",
+        "reply": {
+          "ok": false,
+          "error": "千川提示发布可能删除互斥的全域计划，并终止不可恢复的小店随心推订单。已取消本次确认并回读原草稿。",
+          "not_submitted": true
+        },
+        "events": [
+          "primary_dispatched",
+          "conflict_detected",
+          "conflict_cancelled"
+        ],
+        "calls": [
+          {
+            "op": "publish",
+            "exact": {},
+            "attempt": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+            "allowed": false
+          },
+          {
+            "op": "draft_success"
+          },
+          {
+            "op": "delivery_probe",
+            "attempt": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+          },
+          {
+            "op": "delivery_cancel",
+            "attempt": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+            "allowed": false
+          },
+          {
+            "op": "draft_success"
+          },
+          {
+            "op": "delivery_cancelled",
+            "attempt": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+          },
+          {
+            "op": "draft_success"
+          },
+          {
+            "op": "delivery_cancelled",
+            "attempt": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+          },
+          {
+            "op": "draft_success"
+          },
+          {
+            "op": "delivery_cancelled",
+            "attempt": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+          },
+          {
+            "op": "draft_success"
+          }
+        ]
+      },
+      "rust": {
+        "name": "conflict_cancelled_stable",
+        "reply": {
+          "ok": false,
+          "error": "千川提示发布可能删除互斥的全域计划，并终止不可恢复的小店随心推订单。已取消本次确认并回读原草稿。",
+          "not_submitted": true
+        },
+        "events": [
+          "primary_dispatched",
+          "conflict_detected",
+          "conflict_cancelled"
+        ],
+        "calls": [
+          {
+            "op": "publish",
+            "allowed": false,
+            "attempt": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+            "exact": {}
+          },
+          {
+            "op": "draft_success"
+          },
+          {
+            "op": "delivery_probe",
+            "attempt": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+          },
+          {
+            "op": "delivery_cancel",
+            "allowed": false,
+            "attempt": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+          },
+          {
+            "op": "draft_success"
+          },
+          {
+            "op": "delivery_cancelled",
+            "attempt": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+          },
+          {
+            "op": "draft_success"
+          },
+          {
+            "op": "delivery_cancelled",
+            "attempt": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+          },
+          {
+            "op": "draft_success"
+          },
+          {
+            "op": "delivery_cancelled",
+            "attempt": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+          },
+          {
+            "op": "draft_success"
+          }
+        ]
+      }
+    },
+    {
+      "name": "conflict_cancelled_unverified",
+      "ok": true,
+      "original": {
+        "name": "conflict_cancelled_unverified",
+        "reply": {
+          "ok": true,
+          "plan": null
+        },
+        "events": [
+          "primary_dispatched",
+          "conflict_detected",
+          "confirmation_unverified"
+        ],
+        "calls": [
+          {
+            "op": "publish",
+            "exact": {},
+            "attempt": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+            "allowed": false
+          },
+          {
+            "op": "draft_success"
+          },
+          {
+            "op": "delivery_probe",
+            "attempt": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+          },
+          {
+            "op": "delivery_cancel",
+            "attempt": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+            "allowed": false
+          },
+          {
+            "op": "draft_success"
+          },
+          {
+            "op": "delivery_cancelled",
+            "attempt": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+          },
+          {
+            "op": "draft_success"
+          },
+          {
+            "op": "delivery_cancelled",
+            "attempt": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+          },
+          {
+            "op": "draft_success"
+          },
+          {
+            "op": "delivery_cancelled",
+            "attempt": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+          },
+          {
+            "op": "draft_success"
+          },
+          {
+            "op": "delivery_cancelled",
+            "attempt": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+          },
+          {
+            "op": "draft_success"
+          },
+          {
+            "op": "delivery_cancelled",
+            "attempt": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+          },
+          {
+            "op": "draft_success"
+          },
+          {
+            "op": "delivery_cancelled",
+            "attempt": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+          },
+          {
+            "op": "draft_success"
+          },
+          {
+            "op": "delivery_cancelled",
+            "attempt": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+          },
+          {
+            "op": "draft_success"
+          },
+          {
+            "op": "delivery_cancelled",
+            "attempt": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+          },
+          {
+            "op": "draft_success"
+          },
+          {
+            "op": "delivery_cancelled",
+            "attempt": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+          },
+          {
+            "op": "draft_success"
+          },
+          {
+            "op": "delivery_cancelled",
+            "attempt": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+          },
+          {
+            "op": "draft_success"
+          },
+          {
+            "op": "delivery_cancelled",
+            "attempt": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+          },
+          {
+            "op": "draft_success"
+          },
+          {
+            "op": "delivery_cancelled",
+            "attempt": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+          },
+          {
+            "op": "draft_success"
+          },
+          {
+            "op": "delivery_cancelled",
+            "attempt": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+          },
+          {
+            "op": "draft_success"
+          },
+          {
+            "op": "delivery_cancelled",
+            "attempt": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+          },
+          {
+            "op": "draft_success"
+          },
+          {
+            "op": "delivery_cancelled",
+            "attempt": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+          },
+          {
+            "op": "draft_success"
+          },
+          {
+            "op": "delivery_cancelled",
+            "attempt": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+          },
+          {
+            "op": "draft_success"
+          },
+          {
+            "op": "delivery_cancelled",
+            "attempt": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+          },
+          {
+            "op": "draft_success"
+          },
+          {
+            "op": "delivery_cancelled",
+            "attempt": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+          },
+          {
+            "op": "draft_success"
+          },
+          {
+            "op": "delivery_cancelled",
+            "attempt": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+          },
+          {
+            "op": "draft_success"
+          },
+          {
+            "op": "delivery_cancelled",
+            "attempt": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+          },
+          {
+            "op": "draft_success"
+          },
+          {
+            "op": "delivery_cancelled",
+            "attempt": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+          },
+          {
+            "op": "draft_success"
+          },
+          {
+            "op": "delivery_cancelled",
+            "attempt": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+          },
+          {
+            "op": "draft_success"
+          },
+          {
+            "op": "delivery_cancelled",
+            "attempt": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+          },
+          {
+            "op": "draft_success"
+          },
+          {
+            "op": "delivery_cancelled",
+            "attempt": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+          },
+          {
+            "op": "draft_success"
+          },
+          {
+            "op": "delivery_cancelled",
+            "attempt": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+          },
+          {
+            "op": "draft_success"
+          },
+          {
+            "op": "delivery_cancelled",
+            "attempt": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+          },
+          {
+            "op": "draft_success"
+          },
+          {
+            "op": "delivery_cancelled",
+            "attempt": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+          },
+          {
+            "op": "draft_success"
+          },
+          {
+            "op": "delivery_cancelled",
+            "attempt": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+          },
+          {
+            "op": "draft_success"
+          },
+          {
+            "op": "delivery_cancelled",
+            "attempt": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+          },
+          {
+            "op": "draft_success"
+          },
+          {
+            "op": "delivery_cancelled",
+            "attempt": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+          },
+          {
+            "op": "draft_success"
+          },
+          {
+            "op": "delivery_cancelled",
+            "attempt": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+          },
+          {
+            "op": "draft_success"
+          },
+          {
+            "op": "delivery_cancelled",
+            "attempt": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+          },
+          {
+            "op": "draft_success"
+          },
+          {
+            "op": "delivery_cancelled",
+            "attempt": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+          },
+          {
+            "op": "draft_success"
+          },
+          {
+            "op": "delivery_cancelled",
+            "attempt": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+          },
+          {
+            "op": "draft_success"
+          },
+          {
+            "op": "delivery_cancelled",
+            "attempt": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+          },
+          {
+            "op": "draft_success"
+          },
+          {
+            "op": "delivery_cancelled",
+            "attempt": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+          },
+          {
+            "op": "draft_success"
+          },
+          {
+            "op": "delivery_cancelled",
+            "attempt": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+          },
+          {
+            "op": "draft_success"
+          },
+          {
+            "op": "delivery_cancelled",
+            "attempt": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+          },
+          {
+            "op": "draft_success"
+          },
+          {
+            "op": "delivery_cancelled",
+            "attempt": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+          },
+          {
+            "op": "draft_success"
+          },
+          {
+            "op": "delivery_cancelled",
+            "attempt": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+          },
+          {
+            "op": "draft_success"
+          },
+          {
+            "op": "delivery_cancelled",
+            "attempt": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+          }
+        ]
+      },
+      "rust": {
+        "name": "conflict_cancelled_unverified",
+        "reply": {
+          "ok": true,
+          "plan": null
+        },
+        "events": [
+          "primary_dispatched",
+          "conflict_detected",
+          "confirmation_unverified"
+        ],
+        "calls": [
+          {
+            "op": "publish",
+            "allowed": false,
+            "attempt": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+            "exact": {}
+          },
+          {
+            "op": "draft_success"
+          },
+          {
+            "op": "delivery_probe",
+            "attempt": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+          },
+          {
+            "op": "delivery_cancel",
+            "allowed": false,
+            "attempt": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+          },
+          {
+            "op": "draft_success"
+          },
+          {
+            "op": "delivery_cancelled",
+            "attempt": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+          },
+          {
+            "op": "draft_success"
+          },
+          {
+            "op": "delivery_cancelled",
+            "attempt": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+          },
+          {
+            "op": "draft_success"
+          },
+          {
+            "op": "delivery_cancelled",
+            "attempt": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+          },
+          {
+            "op": "draft_success"
+          },
+          {
+            "op": "delivery_cancelled",
+            "attempt": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+          },
+          {
+            "op": "draft_success"
+          },
+          {
+            "op": "delivery_cancelled",
+            "attempt": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+          },
+          {
+            "op": "draft_success"
+          },
+          {
+            "op": "delivery_cancelled",
+            "attempt": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+          },
+          {
+            "op": "draft_success"
+          },
+          {
+            "op": "delivery_cancelled",
+            "attempt": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+          },
+          {
+            "op": "draft_success"
+          },
+          {
+            "op": "delivery_cancelled",
+            "attempt": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+          },
+          {
+            "op": "draft_success"
+          },
+          {
+            "op": "delivery_cancelled",
+            "attempt": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+          },
+          {
+            "op": "draft_success"
+          },
+          {
+            "op": "delivery_cancelled",
+            "attempt": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+          },
+          {
+            "op": "draft_success"
+          },
+          {
+            "op": "delivery_cancelled",
+            "attempt": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+          },
+          {
+            "op": "draft_success"
+          },
+          {
+            "op": "delivery_cancelled",
+            "attempt": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+          },
+          {
+            "op": "draft_success"
+          },
+          {
+            "op": "delivery_cancelled",
+            "attempt": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+          },
+          {
+            "op": "draft_success"
+          },
+          {
+            "op": "delivery_cancelled",
+            "attempt": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+          },
+          {
+            "op": "draft_success"
+          },
+          {
+            "op": "delivery_cancelled",
+            "attempt": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+          },
+          {
+            "op": "draft_success"
+          },
+          {
+            "op": "delivery_cancelled",
+            "attempt": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+          },
+          {
+            "op": "draft_success"
+          },
+          {
+            "op": "delivery_cancelled",
+            "attempt": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+          },
+          {
+            "op": "draft_success"
+          },
+          {
+            "op": "delivery_cancelled",
+            "attempt": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+          },
+          {
+            "op": "draft_success"
+          },
+          {
+            "op": "delivery_cancelled",
+            "attempt": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+          },
+          {
+            "op": "draft_success"
+          },
+          {
+            "op": "delivery_cancelled",
+            "attempt": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+          },
+          {
+            "op": "draft_success"
+          },
+          {
+            "op": "delivery_cancelled",
+            "attempt": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+          },
+          {
+            "op": "draft_success"
+          },
+          {
+            "op": "delivery_cancelled",
+            "attempt": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+          },
+          {
+            "op": "draft_success"
+          },
+          {
+            "op": "delivery_cancelled",
+            "attempt": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+          },
+          {
+            "op": "draft_success"
+          },
+          {
+            "op": "delivery_cancelled",
+            "attempt": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+          },
+          {
+            "op": "draft_success"
+          },
+          {
+            "op": "delivery_cancelled",
+            "attempt": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+          },
+          {
+            "op": "draft_success"
+          },
+          {
+            "op": "delivery_cancelled",
+            "attempt": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+          },
+          {
+            "op": "draft_success"
+          },
+          {
+            "op": "delivery_cancelled",
+            "attempt": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+          },
+          {
+            "op": "draft_success"
+          },
+          {
+            "op": "delivery_cancelled",
+            "attempt": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+          },
+          {
+            "op": "draft_success"
+          },
+          {
+            "op": "delivery_cancelled",
+            "attempt": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+          },
+          {
+            "op": "draft_success"
+          },
+          {
+            "op": "delivery_cancelled",
+            "attempt": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+          },
+          {
+            "op": "draft_success"
+          },
+          {
+            "op": "delivery_cancelled",
+            "attempt": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+          },
+          {
+            "op": "draft_success"
+          },
+          {
+            "op": "delivery_cancelled",
+            "attempt": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+          },
+          {
+            "op": "draft_success"
+          },
+          {
+            "op": "delivery_cancelled",
+            "attempt": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+          },
+          {
+            "op": "draft_success"
+          },
+          {
+            "op": "delivery_cancelled",
+            "attempt": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+          },
+          {
+            "op": "draft_success"
+          },
+          {
+            "op": "delivery_cancelled",
+            "attempt": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+          },
+          {
+            "op": "draft_success"
+          },
+          {
+            "op": "delivery_cancelled",
+            "attempt": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+          },
+          {
+            "op": "draft_success"
+          },
+          {
+            "op": "delivery_cancelled",
+            "attempt": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+          },
+          {
+            "op": "draft_success"
+          },
+          {
+            "op": "delivery_cancelled",
+            "attempt": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+          },
+          {
+            "op": "draft_success"
+          },
+          {
+            "op": "delivery_cancelled",
+            "attempt": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+          },
+          {
+            "op": "draft_success"
+          },
+          {
+            "op": "delivery_cancelled",
+            "attempt": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+          },
+          {
+            "op": "draft_success"
+          },
+          {
+            "op": "delivery_cancelled",
+            "attempt": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+          }
+        ]
+      }
+    },
+    {
+      "name": "conflict_allowed",
+      "ok": true,
+      "original": {
+        "name": "conflict_allowed",
+        "reply": {
+          "ok": true,
+          "plan": null
+        },
+        "events": [
+          "primary_dispatched",
+          "conflict_detected",
+          "conflict_confirmed",
+          "receipt_timeout"
+        ],
+        "calls": [
+          {
+            "op": "publish",
+            "exact": {},
+            "attempt": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+            "allowed": true
+          },
+          {
+            "op": "draft_success"
+          },
+          {
+            "op": "delivery_probe",
+            "attempt": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+          },
+          {
+            "op": "delivery_confirm",
+            "attempt": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+            "allowed": true
+          },
+          {
+            "op": "draft_success"
+          },
+          {
+            "op": "draft_success"
+          },
+          {
+            "op": "draft_success"
+          },
+          {
+            "op": "draft_success"
+          },
+          {
+            "op": "draft_success"
+          },
+          {
+            "op": "draft_success"
+          },
+          {
+            "op": "draft_success"
+          },
+          {
+            "op": "draft_success"
+          },
+          {
+            "op": "draft_success"
+          },
+          {
+            "op": "draft_success"
+          },
+          {
+            "op": "draft_success"
+          },
+          {
+            "op": "draft_success"
+          },
+          {
+            "op": "draft_success"
+          },
+          {
+            "op": "draft_success"
+          },
+          {
+            "op": "draft_success"
+          },
+          {
+            "op": "draft_success"
+          },
+          {
+            "op": "draft_success"
+          },
+          {
+            "op": "draft_success"
+          },
+          {
+            "op": "draft_success"
+          },
+          {
+            "op": "draft_success"
+          },
+          {
+            "op": "draft_success"
+          },
+          {
+            "op": "draft_success"
+          },
+          {
+            "op": "draft_success"
+          },
+          {
+            "op": "draft_success"
+          },
+          {
+            "op": "draft_success"
+          },
+          {
+            "op": "draft_success"
+          },
+          {
+            "op": "draft_success"
+          },
+          {
+            "op": "draft_success"
+          },
+          {
+            "op": "draft_success"
+          },
+          {
+            "op": "draft_success"
+          },
+          {
+            "op": "draft_success"
+          },
+          {
+            "op": "draft_success"
+          },
+          {
+            "op": "draft_success"
+          },
+          {
+            "op": "draft_success"
+          },
+          {
+            "op": "draft_success"
+          },
+          {
+            "op": "draft_success"
+          },
+          {
+            "op": "draft_success"
+          },
+          {
+            "op": "draft_success"
+          },
+          {
+            "op": "draft_success"
+          },
+          {
+            "op": "draft_success"
+          },
+          {
+            "op": "draft_success"
+          }
+        ]
+      },
+      "rust": {
+        "name": "conflict_allowed",
+        "reply": {
+          "ok": true,
+          "plan": null
+        },
+        "events": [
+          "primary_dispatched",
+          "conflict_detected",
+          "conflict_confirmed",
+          "receipt_timeout"
+        ],
+        "calls": [
+          {
+            "op": "publish",
+            "allowed": true,
+            "attempt": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+            "exact": {}
+          },
+          {
+            "op": "draft_success"
+          },
+          {
+            "op": "delivery_probe",
+            "attempt": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+          },
+          {
+            "op": "delivery_confirm",
+            "allowed": true,
+            "attempt": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+          },
+          {
+            "op": "draft_success"
+          },
+          {
+            "op": "draft_success"
+          },
+          {
+            "op": "draft_success"
+          },
+          {
+            "op": "draft_success"
+          },
+          {
+            "op": "draft_success"
+          },
+          {
+            "op": "draft_success"
+          },
+          {
+            "op": "draft_success"
+          },
+          {
+            "op": "draft_success"
+          },
+          {
+            "op": "draft_success"
+          },
+          {
+            "op": "draft_success"
+          },
+          {
+            "op": "draft_success"
+          },
+          {
+            "op": "draft_success"
+          },
+          {
+            "op": "draft_success"
+          },
+          {
+            "op": "draft_success"
+          },
+          {
+            "op": "draft_success"
+          },
+          {
+            "op": "draft_success"
+          },
+          {
+            "op": "draft_success"
+          },
+          {
+            "op": "draft_success"
+          },
+          {
+            "op": "draft_success"
+          },
+          {
+            "op": "draft_success"
+          },
+          {
+            "op": "draft_success"
+          },
+          {
+            "op": "draft_success"
+          },
+          {
+            "op": "draft_success"
+          },
+          {
+            "op": "draft_success"
+          },
+          {
+            "op": "draft_success"
+          },
+          {
+            "op": "draft_success"
+          },
+          {
+            "op": "draft_success"
+          },
+          {
+            "op": "draft_success"
+          },
+          {
+            "op": "draft_success"
+          },
+          {
+            "op": "draft_success"
+          },
+          {
+            "op": "draft_success"
+          },
+          {
+            "op": "draft_success"
+          },
+          {
+            "op": "draft_success"
+          },
+          {
+            "op": "draft_success"
+          },
+          {
+            "op": "draft_success"
+          },
+          {
+            "op": "draft_success"
+          },
+          {
+            "op": "draft_success"
+          },
+          {
+            "op": "draft_success"
+          },
+          {
+            "op": "draft_success"
+          },
+          {
+            "op": "draft_success"
+          },
+          {
+            "op": "draft_success"
+          }
+        ]
+      }
+    },
+    {
+      "name": "confirmation_response_lost",
+      "ok": true,
+      "original": {
+        "name": "confirmation_response_lost",
+        "reply": {
+          "ok": true,
+          "plan": null
+        },
+        "events": [
+          "primary_dispatched",
+          "conflict_detected",
+          "confirmation_unverified"
+        ],
+        "calls": [
+          {
+            "op": "publish",
+            "exact": {},
+            "attempt": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+            "allowed": false
+          },
+          {
+            "op": "draft_success"
+          },
+          {
+            "op": "delivery_probe",
+            "attempt": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+          },
+          {
+            "op": "delivery_cancel",
+            "attempt": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+            "allowed": false
+          }
+        ]
+      },
+      "rust": {
+        "name": "confirmation_response_lost",
+        "reply": {
+          "ok": true,
+          "plan": null
+        },
+        "events": [
+          "primary_dispatched",
+          "conflict_detected",
+          "confirmation_unverified"
+        ],
+        "calls": [
+          {
+            "op": "publish",
+            "allowed": false,
+            "attempt": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+            "exact": {}
+          },
+          {
+            "op": "draft_success"
+          },
+          {
+            "op": "delivery_probe",
+            "attempt": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+          },
+          {
+            "op": "delivery_cancel",
+            "allowed": false,
+            "attempt": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+          }
+        ]
+      }
+    },
+    {
+      "name": "publish_no_issue",
+      "ok": true,
+      "original": {
+        "name": "publish_no_issue",
+        "reply": {
+          "ok": false,
+          "error": "专用草稿未能回读发布响应。",
+          "not_submitted": false
+        },
+        "events": [],
+        "calls": [
+          {
+            "op": "publish",
+            "exact": {},
+            "attempt": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+            "allowed": false
+          }
+        ]
+      },
+      "rust": {
+        "name": "publish_no_issue",
+        "reply": {
+          "ok": false,
+          "error": "专用草稿未能回读发布响应。",
+          "not_submitted": false
+        },
+        "events": [],
+        "calls": [
+          {
+            "op": "publish",
+            "allowed": false,
+            "attempt": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+            "exact": {}
+          }
+        ]
+      }
+    },
+    {
+      "name": "publish_result_error",
+      "ok": true,
+      "original": {
+        "name": "publish_result_error",
+        "reply": {
+          "ok": false,
+          "error": "synthetic lost result",
+          "not_submitted": false
+        },
+        "events": [],
+        "calls": [
+          {
+            "op": "publish",
+            "exact": {},
+            "attempt": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+            "allowed": false
+          }
+        ]
+      },
+      "rust": {
+        "name": "publish_result_error",
+        "reply": {
+          "ok": false,
+          "error": "synthetic lost result",
+          "not_submitted": false
+        },
+        "events": [],
+        "calls": [
+          {
+            "op": "publish",
+            "allowed": false,
+            "attempt": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+            "exact": {}
+          }
+        ]
+      }
+    },
+    {
+      "name": "probe_error_remains_unknown",
+      "ok": true,
+      "original": {
+        "name": "probe_error_remains_unknown",
+        "reply": {
+          "ok": true,
+          "plan": null
+        },
+        "events": [
+          "primary_dispatched",
+          "confirmation_unverified"
+        ],
+        "calls": [
+          {
+            "op": "publish",
+            "exact": {},
+            "attempt": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+            "allowed": false
+          },
+          {
+            "op": "draft_success"
+          },
+          {
+            "op": "delivery_probe",
+            "attempt": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+          },
+          {
+            "op": "draft_success"
+          },
+          {
+            "op": "delivery_probe",
+            "attempt": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+          },
+          {
+            "op": "draft_success"
+          },
+          {
+            "op": "delivery_probe",
+            "attempt": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+          },
+          {
+            "op": "draft_success"
+          },
+          {
+            "op": "delivery_probe",
+            "attempt": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+          },
+          {
+            "op": "draft_success"
+          },
+          {
+            "op": "delivery_probe",
+            "attempt": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+          },
+          {
+            "op": "draft_success"
+          },
+          {
+            "op": "delivery_probe",
+            "attempt": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+          },
+          {
+            "op": "draft_success"
+          },
+          {
+            "op": "delivery_probe",
+            "attempt": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+          },
+          {
+            "op": "draft_success"
+          },
+          {
+            "op": "delivery_probe",
+            "attempt": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+          },
+          {
+            "op": "draft_success"
+          },
+          {
+            "op": "delivery_probe",
+            "attempt": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+          },
+          {
+            "op": "draft_success"
+          },
+          {
+            "op": "delivery_probe",
+            "attempt": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+          },
+          {
+            "op": "draft_success"
+          },
+          {
+            "op": "delivery_probe",
+            "attempt": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+          },
+          {
+            "op": "draft_success"
+          },
+          {
+            "op": "delivery_probe",
+            "attempt": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+          },
+          {
+            "op": "draft_success"
+          },
+          {
+            "op": "delivery_probe",
+            "attempt": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+          },
+          {
+            "op": "draft_success"
+          },
+          {
+            "op": "delivery_probe",
+            "attempt": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+          },
+          {
+            "op": "draft_success"
+          },
+          {
+            "op": "delivery_probe",
+            "attempt": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+          },
+          {
+            "op": "draft_success"
+          },
+          {
+            "op": "delivery_probe",
+            "attempt": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+          },
+          {
+            "op": "draft_success"
+          },
+          {
+            "op": "delivery_probe",
+            "attempt": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+          },
+          {
+            "op": "draft_success"
+          },
+          {
+            "op": "delivery_probe",
+            "attempt": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+          },
+          {
+            "op": "draft_success"
+          },
+          {
+            "op": "delivery_probe",
+            "attempt": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+          },
+          {
+            "op": "draft_success"
+          },
+          {
+            "op": "delivery_probe",
+            "attempt": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+          },
+          {
+            "op": "draft_success"
+          },
+          {
+            "op": "delivery_probe",
+            "attempt": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+          },
+          {
+            "op": "draft_success"
+          },
+          {
+            "op": "delivery_probe",
+            "attempt": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+          },
+          {
+            "op": "draft_success"
+          },
+          {
+            "op": "delivery_probe",
+            "attempt": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+          },
+          {
+            "op": "draft_success"
+          },
+          {
+            "op": "delivery_probe",
+            "attempt": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+          },
+          {
+            "op": "draft_success"
+          },
+          {
+            "op": "delivery_probe",
+            "attempt": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+          },
+          {
+            "op": "draft_success"
+          },
+          {
+            "op": "delivery_probe",
+            "attempt": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+          },
+          {
+            "op": "draft_success"
+          },
+          {
+            "op": "delivery_probe",
+            "attempt": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+          },
+          {
+            "op": "draft_success"
+          },
+          {
+            "op": "delivery_probe",
+            "attempt": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+          },
+          {
+            "op": "draft_success"
+          },
+          {
+            "op": "delivery_probe",
+            "attempt": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+          },
+          {
+            "op": "draft_success"
+          },
+          {
+            "op": "delivery_probe",
+            "attempt": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+          },
+          {
+            "op": "draft_success"
+          },
+          {
+            "op": "delivery_probe",
+            "attempt": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+          },
+          {
+            "op": "draft_success"
+          },
+          {
+            "op": "delivery_probe",
+            "attempt": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+          },
+          {
+            "op": "draft_success"
+          },
+          {
+            "op": "delivery_probe",
+            "attempt": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+          },
+          {
+            "op": "draft_success"
+          },
+          {
+            "op": "delivery_probe",
+            "attempt": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+          },
+          {
+            "op": "draft_success"
+          },
+          {
+            "op": "delivery_probe",
+            "attempt": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+          },
+          {
+            "op": "draft_success"
+          },
+          {
+            "op": "delivery_probe",
+            "attempt": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+          },
+          {
+            "op": "draft_success"
+          },
+          {
+            "op": "delivery_probe",
+            "attempt": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+          },
+          {
+            "op": "draft_success"
+          },
+          {
+            "op": "delivery_probe",
+            "attempt": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+          },
+          {
+            "op": "draft_success"
+          },
+          {
+            "op": "delivery_probe",
+            "attempt": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+          },
+          {
+            "op": "draft_success"
+          },
+          {
+            "op": "delivery_probe",
+            "attempt": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+          },
+          {
+            "op": "draft_success"
+          },
+          {
+            "op": "delivery_probe",
+            "attempt": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+          },
+          {
+            "op": "draft_success"
+          },
+          {
+            "op": "delivery_probe",
+            "attempt": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+          }
+        ]
+      },
+      "rust": {
+        "name": "probe_error_remains_unknown",
+        "reply": {
+          "ok": true,
+          "plan": null
+        },
+        "events": [
+          "primary_dispatched",
+          "confirmation_unverified"
+        ],
+        "calls": [
+          {
+            "op": "publish",
+            "allowed": false,
+            "attempt": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+            "exact": {}
+          },
+          {
+            "op": "draft_success"
+          },
+          {
+            "op": "delivery_probe",
+            "attempt": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+          },
+          {
+            "op": "draft_success"
+          },
+          {
+            "op": "delivery_probe",
+            "attempt": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+          },
+          {
+            "op": "draft_success"
+          },
+          {
+            "op": "delivery_probe",
+            "attempt": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+          },
+          {
+            "op": "draft_success"
+          },
+          {
+            "op": "delivery_probe",
+            "attempt": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+          },
+          {
+            "op": "draft_success"
+          },
+          {
+            "op": "delivery_probe",
+            "attempt": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+          },
+          {
+            "op": "draft_success"
+          },
+          {
+            "op": "delivery_probe",
+            "attempt": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+          },
+          {
+            "op": "draft_success"
+          },
+          {
+            "op": "delivery_probe",
+            "attempt": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+          },
+          {
+            "op": "draft_success"
+          },
+          {
+            "op": "delivery_probe",
+            "attempt": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+          },
+          {
+            "op": "draft_success"
+          },
+          {
+            "op": "delivery_probe",
+            "attempt": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+          },
+          {
+            "op": "draft_success"
+          },
+          {
+            "op": "delivery_probe",
+            "attempt": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+          },
+          {
+            "op": "draft_success"
+          },
+          {
+            "op": "delivery_probe",
+            "attempt": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+          },
+          {
+            "op": "draft_success"
+          },
+          {
+            "op": "delivery_probe",
+            "attempt": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+          },
+          {
+            "op": "draft_success"
+          },
+          {
+            "op": "delivery_probe",
+            "attempt": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+          },
+          {
+            "op": "draft_success"
+          },
+          {
+            "op": "delivery_probe",
+            "attempt": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+          },
+          {
+            "op": "draft_success"
+          },
+          {
+            "op": "delivery_probe",
+            "attempt": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+          },
+          {
+            "op": "draft_success"
+          },
+          {
+            "op": "delivery_probe",
+            "attempt": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+          },
+          {
+            "op": "draft_success"
+          },
+          {
+            "op": "delivery_probe",
+            "attempt": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+          },
+          {
+            "op": "draft_success"
+          },
+          {
+            "op": "delivery_probe",
+            "attempt": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+          },
+          {
+            "op": "draft_success"
+          },
+          {
+            "op": "delivery_probe",
+            "attempt": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+          },
+          {
+            "op": "draft_success"
+          },
+          {
+            "op": "delivery_probe",
+            "attempt": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+          },
+          {
+            "op": "draft_success"
+          },
+          {
+            "op": "delivery_probe",
+            "attempt": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+          },
+          {
+            "op": "draft_success"
+          },
+          {
+            "op": "delivery_probe",
+            "attempt": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+          },
+          {
+            "op": "draft_success"
+          },
+          {
+            "op": "delivery_probe",
+            "attempt": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+          },
+          {
+            "op": "draft_success"
+          },
+          {
+            "op": "delivery_probe",
+            "attempt": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+          },
+          {
+            "op": "draft_success"
+          },
+          {
+            "op": "delivery_probe",
+            "attempt": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+          },
+          {
+            "op": "draft_success"
+          },
+          {
+            "op": "delivery_probe",
+            "attempt": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+          },
+          {
+            "op": "draft_success"
+          },
+          {
+            "op": "delivery_probe",
+            "attempt": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+          },
+          {
+            "op": "draft_success"
+          },
+          {
+            "op": "delivery_probe",
+            "attempt": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+          },
+          {
+            "op": "draft_success"
+          },
+          {
+            "op": "delivery_probe",
+            "attempt": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+          },
+          {
+            "op": "draft_success"
+          },
+          {
+            "op": "delivery_probe",
+            "attempt": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+          },
+          {
+            "op": "draft_success"
+          },
+          {
+            "op": "delivery_probe",
+            "attempt": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+          },
+          {
+            "op": "draft_success"
+          },
+          {
+            "op": "delivery_probe",
+            "attempt": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+          },
+          {
+            "op": "draft_success"
+          },
+          {
+            "op": "delivery_probe",
+            "attempt": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+          },
+          {
+            "op": "draft_success"
+          },
+          {
+            "op": "delivery_probe",
+            "attempt": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+          },
+          {
+            "op": "draft_success"
+          },
+          {
+            "op": "delivery_probe",
+            "attempt": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+          },
+          {
+            "op": "draft_success"
+          },
+          {
+            "op": "delivery_probe",
+            "attempt": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+          },
+          {
+            "op": "draft_success"
+          },
+          {
+            "op": "delivery_probe",
+            "attempt": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+          },
+          {
+            "op": "draft_success"
+          },
+          {
+            "op": "delivery_probe",
+            "attempt": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+          },
+          {
+            "op": "draft_success"
+          },
+          {
+            "op": "delivery_probe",
+            "attempt": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+          },
+          {
+            "op": "draft_success"
+          },
+          {
+            "op": "delivery_probe",
+            "attempt": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+          },
+          {
+            "op": "draft_success"
+          },
+          {
+            "op": "delivery_probe",
+            "attempt": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+          },
+          {
+            "op": "draft_success"
+          },
+          {
+            "op": "delivery_probe",
+            "attempt": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+          }
+        ]
+      }
+    },
+    {
+      "name": "success_duplicate_labels",
+      "ok": true,
+      "original": {
+        "name": "success_duplicate_labels",
+        "reply": {
+          "ok": true,
+          "plan": null
+        },
+        "events": [
+          "primary_dispatched",
+          "confirmation_unverified"
+        ],
+        "calls": [
+          {
+            "op": "publish",
+            "exact": {},
+            "attempt": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+            "allowed": false
+          },
+          {
+            "op": "draft_success"
+          },
+          {
+            "op": "delivery_probe",
+            "attempt": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+          },
+          {
+            "op": "draft_success"
+          },
+          {
+            "op": "delivery_probe",
+            "attempt": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+          },
+          {
+            "op": "draft_success"
+          },
+          {
+            "op": "delivery_probe",
+            "attempt": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+          },
+          {
+            "op": "draft_success"
+          },
+          {
+            "op": "delivery_probe",
+            "attempt": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+          },
+          {
+            "op": "draft_success"
+          },
+          {
+            "op": "delivery_probe",
+            "attempt": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+          },
+          {
+            "op": "draft_success"
+          },
+          {
+            "op": "delivery_probe",
+            "attempt": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+          },
+          {
+            "op": "draft_success"
+          },
+          {
+            "op": "delivery_probe",
+            "attempt": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+          },
+          {
+            "op": "draft_success"
+          },
+          {
+            "op": "delivery_probe",
+            "attempt": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+          },
+          {
+            "op": "draft_success"
+          },
+          {
+            "op": "delivery_probe",
+            "attempt": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+          },
+          {
+            "op": "draft_success"
+          },
+          {
+            "op": "delivery_probe",
+            "attempt": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+          },
+          {
+            "op": "draft_success"
+          },
+          {
+            "op": "delivery_probe",
+            "attempt": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+          },
+          {
+            "op": "draft_success"
+          },
+          {
+            "op": "delivery_probe",
+            "attempt": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+          },
+          {
+            "op": "draft_success"
+          },
+          {
+            "op": "delivery_probe",
+            "attempt": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+          },
+          {
+            "op": "draft_success"
+          },
+          {
+            "op": "delivery_probe",
+            "attempt": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+          },
+          {
+            "op": "draft_success"
+          },
+          {
+            "op": "delivery_probe",
+            "attempt": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+          },
+          {
+            "op": "draft_success"
+          },
+          {
+            "op": "delivery_probe",
+            "attempt": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+          },
+          {
+            "op": "draft_success"
+          },
+          {
+            "op": "delivery_probe",
+            "attempt": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+          },
+          {
+            "op": "draft_success"
+          },
+          {
+            "op": "delivery_probe",
+            "attempt": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+          },
+          {
+            "op": "draft_success"
+          },
+          {
+            "op": "delivery_probe",
+            "attempt": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+          },
+          {
+            "op": "draft_success"
+          },
+          {
+            "op": "delivery_probe",
+            "attempt": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+          },
+          {
+            "op": "draft_success"
+          },
+          {
+            "op": "delivery_probe",
+            "attempt": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+          },
+          {
+            "op": "draft_success"
+          },
+          {
+            "op": "delivery_probe",
+            "attempt": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+          },
+          {
+            "op": "draft_success"
+          },
+          {
+            "op": "delivery_probe",
+            "attempt": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+          },
+          {
+            "op": "draft_success"
+          },
+          {
+            "op": "delivery_probe",
+            "attempt": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+          },
+          {
+            "op": "draft_success"
+          },
+          {
+            "op": "delivery_probe",
+            "attempt": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+          },
+          {
+            "op": "draft_success"
+          },
+          {
+            "op": "delivery_probe",
+            "attempt": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+          },
+          {
+            "op": "draft_success"
+          },
+          {
+            "op": "delivery_probe",
+            "attempt": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+          },
+          {
+            "op": "draft_success"
+          },
+          {
+            "op": "delivery_probe",
+            "attempt": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+          },
+          {
+            "op": "draft_success"
+          },
+          {
+            "op": "delivery_probe",
+            "attempt": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+          },
+          {
+            "op": "draft_success"
+          },
+          {
+            "op": "delivery_probe",
+            "attempt": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+          },
+          {
+            "op": "draft_success"
+          },
+          {
+            "op": "delivery_probe",
+            "attempt": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+          },
+          {
+            "op": "draft_success"
+          },
+          {
+            "op": "delivery_probe",
+            "attempt": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+          },
+          {
+            "op": "draft_success"
+          },
+          {
+            "op": "delivery_probe",
+            "attempt": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+          },
+          {
+            "op": "draft_success"
+          },
+          {
+            "op": "delivery_probe",
+            "attempt": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+          },
+          {
+            "op": "draft_success"
+          },
+          {
+            "op": "delivery_probe",
+            "attempt": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+          },
+          {
+            "op": "draft_success"
+          },
+          {
+            "op": "delivery_probe",
+            "attempt": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+          },
+          {
+            "op": "draft_success"
+          },
+          {
+            "op": "delivery_probe",
+            "attempt": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+          },
+          {
+            "op": "draft_success"
+          },
+          {
+            "op": "delivery_probe",
+            "attempt": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+          },
+          {
+            "op": "draft_success"
+          },
+          {
+            "op": "delivery_probe",
+            "attempt": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+          },
+          {
+            "op": "draft_success"
+          },
+          {
+            "op": "delivery_probe",
+            "attempt": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+          },
+          {
+            "op": "draft_success"
+          },
+          {
+            "op": "delivery_probe",
+            "attempt": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+          },
+          {
+            "op": "draft_success"
+          },
+          {
+            "op": "delivery_probe",
+            "attempt": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+          }
+        ]
+      },
+      "rust": {
+        "name": "success_duplicate_labels",
+        "reply": {
+          "ok": true,
+          "plan": null
+        },
+        "events": [
+          "primary_dispatched",
+          "confirmation_unverified"
+        ],
+        "calls": [
+          {
+            "op": "publish",
+            "allowed": false,
+            "attempt": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+            "exact": {}
+          },
+          {
+            "op": "draft_success"
+          },
+          {
+            "op": "delivery_probe",
+            "attempt": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+          },
+          {
+            "op": "draft_success"
+          },
+          {
+            "op": "delivery_probe",
+            "attempt": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+          },
+          {
+            "op": "draft_success"
+          },
+          {
+            "op": "delivery_probe",
+            "attempt": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+          },
+          {
+            "op": "draft_success"
+          },
+          {
+            "op": "delivery_probe",
+            "attempt": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+          },
+          {
+            "op": "draft_success"
+          },
+          {
+            "op": "delivery_probe",
+            "attempt": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+          },
+          {
+            "op": "draft_success"
+          },
+          {
+            "op": "delivery_probe",
+            "attempt": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+          },
+          {
+            "op": "draft_success"
+          },
+          {
+            "op": "delivery_probe",
+            "attempt": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+          },
+          {
+            "op": "draft_success"
+          },
+          {
+            "op": "delivery_probe",
+            "attempt": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+          },
+          {
+            "op": "draft_success"
+          },
+          {
+            "op": "delivery_probe",
+            "attempt": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+          },
+          {
+            "op": "draft_success"
+          },
+          {
+            "op": "delivery_probe",
+            "attempt": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+          },
+          {
+            "op": "draft_success"
+          },
+          {
+            "op": "delivery_probe",
+            "attempt": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+          },
+          {
+            "op": "draft_success"
+          },
+          {
+            "op": "delivery_probe",
+            "attempt": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+          },
+          {
+            "op": "draft_success"
+          },
+          {
+            "op": "delivery_probe",
+            "attempt": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+          },
+          {
+            "op": "draft_success"
+          },
+          {
+            "op": "delivery_probe",
+            "attempt": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+          },
+          {
+            "op": "draft_success"
+          },
+          {
+            "op": "delivery_probe",
+            "attempt": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+          },
+          {
+            "op": "draft_success"
+          },
+          {
+            "op": "delivery_probe",
+            "attempt": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+          },
+          {
+            "op": "draft_success"
+          },
+          {
+            "op": "delivery_probe",
+            "attempt": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+          },
+          {
+            "op": "draft_success"
+          },
+          {
+            "op": "delivery_probe",
+            "attempt": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+          },
+          {
+            "op": "draft_success"
+          },
+          {
+            "op": "delivery_probe",
+            "attempt": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+          },
+          {
+            "op": "draft_success"
+          },
+          {
+            "op": "delivery_probe",
+            "attempt": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+          },
+          {
+            "op": "draft_success"
+          },
+          {
+            "op": "delivery_probe",
+            "attempt": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+          },
+          {
+            "op": "draft_success"
+          },
+          {
+            "op": "delivery_probe",
+            "attempt": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+          },
+          {
+            "op": "draft_success"
+          },
+          {
+            "op": "delivery_probe",
+            "attempt": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+          },
+          {
+            "op": "draft_success"
+          },
+          {
+            "op": "delivery_probe",
+            "attempt": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+          },
+          {
+            "op": "draft_success"
+          },
+          {
+            "op": "delivery_probe",
+            "attempt": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+          },
+          {
+            "op": "draft_success"
+          },
+          {
+            "op": "delivery_probe",
+            "attempt": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+          },
+          {
+            "op": "draft_success"
+          },
+          {
+            "op": "delivery_probe",
+            "attempt": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+          },
+          {
+            "op": "draft_success"
+          },
+          {
+            "op": "delivery_probe",
+            "attempt": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+          },
+          {
+            "op": "draft_success"
+          },
+          {
+            "op": "delivery_probe",
+            "attempt": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+          },
+          {
+            "op": "draft_success"
+          },
+          {
+            "op": "delivery_probe",
+            "attempt": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+          },
+          {
+            "op": "draft_success"
+          },
+          {
+            "op": "delivery_probe",
+            "attempt": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+          },
+          {
+            "op": "draft_success"
+          },
+          {
+            "op": "delivery_probe",
+            "attempt": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+          },
+          {
+            "op": "draft_success"
+          },
+          {
+            "op": "delivery_probe",
+            "attempt": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+          },
+          {
+            "op": "draft_success"
+          },
+          {
+            "op": "delivery_probe",
+            "attempt": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+          },
+          {
+            "op": "draft_success"
+          },
+          {
+            "op": "delivery_probe",
+            "attempt": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+          },
+          {
+            "op": "draft_success"
+          },
+          {
+            "op": "delivery_probe",
+            "attempt": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+          },
+          {
+            "op": "draft_success"
+          },
+          {
+            "op": "delivery_probe",
+            "attempt": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+          },
+          {
+            "op": "draft_success"
+          },
+          {
+            "op": "delivery_probe",
+            "attempt": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+          },
+          {
+            "op": "draft_success"
+          },
+          {
+            "op": "delivery_probe",
+            "attempt": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+          },
+          {
+            "op": "draft_success"
+          },
+          {
+            "op": "delivery_probe",
+            "attempt": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+          },
+          {
+            "op": "draft_success"
+          },
+          {
+            "op": "delivery_probe",
+            "attempt": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+          },
+          {
+            "op": "draft_success"
+          },
+          {
+            "op": "delivery_probe",
+            "attempt": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+          }
+        ]
+      }
+    }
+  ]
+}

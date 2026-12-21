@@ -1,0 +1,16 @@
+.qc-lookup .qc-choose-products {margin-top:0;}
+.qc-choose-products .qc-finding-source {margin:6px 0 18px;color:var(--qc-soft);font-size:12px;overflow-wrap:anywhere;}
+.qc-choose-products .qc-finding-action {display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:12px;margin:16px 0;padding:13px 15px;border:1px solid var(--qc-line);border-radius:9px;background:var(--input);}
+.qc-choose-products .qc-finding-action small,.qc-choose-products .qc-finding-outcome strong {display:block;}
+.qc-choose-products .qc-finding-check {width:40px;text-align:center;vertical-align:middle;}
+.qc-finding-check input {cursor:pointer;}
+.qc-finding-check input:disabled {cursor:default;}
+.qc-choose-products .qc-finding-outcome strong {white-space:nowrap;font-size:13px;}
+.qc-finding-outcome small+strong {margin-top:5px;}
+.qc-finding-evidence details {margin-top:3px;font-size:12px;color:var(--qc-soft);}
+.qc-finding-evidence summary {width:fit-content;cursor:pointer;}
+.qc-lookup .qc-finding-action .qc-controls {margin:0 0 0 auto;}
+.qc-choose-products td .qc-finding-exclude {display:block;white-space:nowrap;margin-top:3px;}
+.qc-choose-products .qc-finding-recheck {display:flex;flex-wrap:wrap;gap:8px;margin:0 0 12px;}
+.qc-lookup .qc-step-title h3 {font-size:14px;margin:0;}
+.qc-lookup .qc-review .qc-continue {margin-top:8px;}

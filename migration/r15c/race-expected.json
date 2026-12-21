@@ -1,0 +1,44 @@
+{
+  "replies": [
+    {
+      "rows": [
+        {
+          "id": "100003",
+          "status": "unknown",
+          "message": "该次提交可能已送达，请核实平台回执，避免重复提交。",
+          "diagnostic": {
+            "code": "roi_unconfirmed",
+            "kind": "qianchuan",
+            "stage": "核对计划 ROI",
+            "product_id": "",
+            "plan_id": "100003",
+            "reason": "该次提交可能已送达，请核实平台回执，避免重复提交。",
+            "recovery": "核对这条计划当前 ROI 和官方操作日志，再刷新回执。",
+            "retryable": false,
+            "next_action": "reconcile",
+            "write_state": "unknown",
+            "reported_code": "",
+            "evidence_level": "recorded"
+          }
+        }
+      ]
+    },
+    {
+      "rows": [
+        {
+          "id": "100003",
+          "status": "updated",
+          "message": "已核实平台 ROI 改值成功。"
+        }
+      ]
+    }
+  ],
+  "submissions": [
+    [
+      "100001",
+      "100003",
+      "1.00",
+      "2.00"
+    ]
+  ]
+}

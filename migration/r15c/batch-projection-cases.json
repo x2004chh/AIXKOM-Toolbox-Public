@@ -1,0 +1,454 @@
+[
+  {
+    "name": "ordered",
+    "raw": {
+      "product_id": "100001",
+      "account_id": "100001",
+      "accounts_complete": true,
+      "roster_complete": true,
+      "accounts": [
+        {
+          "id": "zeta",
+          "eligible": true,
+          "selected": true
+        },
+        {
+          "id": "Alpha",
+          "eligible": false
+        }
+      ]
+    },
+    "expected": {
+      "ok": true,
+      "data": {
+        "product_id": "100001",
+        "name": "",
+        "status": "complete",
+        "account_id": "100001",
+        "accounts_complete": true,
+        "roster_complete": true,
+        "accounts": [
+          {
+            "id": "zeta",
+            "name": "zeta",
+            "eligible": true,
+            "mall": false,
+            "selected": true,
+            "reason": "",
+            "issue": ""
+          },
+          {
+            "id": "Alpha",
+            "name": "Alpha",
+            "eligible": false,
+            "mall": false,
+            "selected": false,
+            "reason": "官方显示该号在本款不可选。",
+            "issue": ""
+          }
+        ],
+        "message": "已核对本款完整候选列表。",
+        "source": "web",
+        "requires_mall": false
+      }
+    }
+  },
+  {
+    "name": "duplicate",
+    "raw": {
+      "product_id": "100001",
+      "account_id": "100001",
+      "accounts_complete": true,
+      "roster_complete": true,
+      "accounts": [
+        {
+          "id": "zeta",
+          "eligible": true,
+          "selected": true
+        },
+        {
+          "id": "Alpha",
+          "eligible": false
+        },
+        {
+          "id": "ZETA",
+          "eligible": true
+        }
+      ]
+    },
+    "expected": {
+      "ok": true,
+      "data": {
+        "product_id": "100001",
+        "name": "",
+        "status": "partial",
+        "account_id": "100001",
+        "accounts_complete": false,
+        "roster_complete": true,
+        "accounts": [
+          {
+            "id": "zeta",
+            "name": "zeta",
+            "eligible": null,
+            "mall": null,
+            "selected": false,
+            "reason": "同一公开抖音号出现多条候选记录，账号身份不唯一。",
+            "issue": "duplicate"
+          },
+          {
+            "id": "Alpha",
+            "name": "Alpha",
+            "eligible": false,
+            "mall": false,
+            "selected": false,
+            "reason": "官方显示该号在本款不可选。",
+            "issue": ""
+          }
+        ],
+        "message": "ZETA · 同一公开抖音号出现多条候选记录，账号身份不唯一。",
+        "source": "web",
+        "requires_mall": false
+      }
+    }
+  },
+  {
+    "name": "invalid_handle",
+    "raw": {
+      "product_id": "100001",
+      "account_id": "100001",
+      "accounts_complete": true,
+      "roster_complete": true,
+      "accounts": [
+        {
+          "id": "zeta",
+          "eligible": true,
+          "selected": true
+        },
+        {
+          "id": "Alpha",
+          "eligible": false
+        },
+        {
+          "id": "bad handle",
+          "eligible": true
+        }
+      ]
+    },
+    "expected": {
+      "ok": true,
+      "data": {
+        "product_id": "100001",
+        "name": "",
+        "status": "partial",
+        "account_id": "100001",
+        "accounts_complete": false,
+        "roster_complete": false,
+        "accounts": [
+          {
+            "id": "zeta",
+            "name": "zeta",
+            "eligible": true,
+            "mall": false,
+            "selected": true,
+            "reason": "",
+            "issue": ""
+          },
+          {
+            "id": "Alpha",
+            "name": "Alpha",
+            "eligible": false,
+            "mall": false,
+            "selected": false,
+            "reason": "官方显示该号在本款不可选。",
+            "issue": ""
+          }
+        ],
+        "message": "有候选号缺少完整抖音号。",
+        "source": "web",
+        "requires_mall": false
+      }
+    }
+  },
+  {
+    "name": "unknown",
+    "raw": {
+      "product_id": "100001",
+      "account_id": "100001",
+      "accounts_complete": true,
+      "roster_complete": true,
+      "accounts": [
+        {
+          "id": "zeta",
+          "eligible": null,
+          "selected": true,
+          "reason": "synthetic unverified"
+        },
+        {
+          "id": "Alpha",
+          "eligible": false
+        }
+      ]
+    },
+    "expected": {
+      "ok": true,
+      "data": {
+        "product_id": "100001",
+        "name": "",
+        "status": "partial",
+        "account_id": "100001",
+        "accounts_complete": false,
+        "roster_complete": true,
+        "accounts": [
+          {
+            "id": "zeta",
+            "name": "zeta",
+            "eligible": null,
+            "mall": false,
+            "selected": true,
+            "reason": "synthetic unverified",
+            "issue": ""
+          },
+          {
+            "id": "Alpha",
+            "name": "Alpha",
+            "eligible": false,
+            "mall": false,
+            "selected": false,
+            "reason": "官方显示该号在本款不可选。",
+            "issue": ""
+          }
+        ],
+        "message": "zeta · synthetic unverified",
+        "source": "web",
+        "requires_mall": false
+      }
+    }
+  },
+  {
+    "name": "authorization",
+    "raw": {
+      "product_id": "100001",
+      "account_id": "100001",
+      "accounts_complete": true,
+      "roster_complete": true,
+      "accounts": [
+        {
+          "id": "zeta",
+          "eligible": true,
+          "selected": true,
+          "authorization_status": "requires_authorization",
+          "issue": "synthetic",
+          "mall": true,
+          "name": "synthetic name"
+        },
+        {
+          "id": "Alpha",
+          "eligible": false
+        }
+      ]
+    },
+    "expected": {
+      "ok": true,
+      "data": {
+        "product_id": "100001",
+        "name": "",
+        "status": "complete",
+        "account_id": "100001",
+        "accounts_complete": true,
+        "roster_complete": true,
+        "accounts": [
+          {
+            "id": "zeta",
+            "name": "synthetic name",
+            "eligible": true,
+            "mall": true,
+            "selected": true,
+            "reason": "",
+            "issue": "synthetic",
+            "authorization_status": "requires_authorization"
+          },
+          {
+            "id": "Alpha",
+            "name": "Alpha",
+            "eligible": false,
+            "mall": false,
+            "selected": false,
+            "reason": "官方显示该号在本款不可选。",
+            "issue": ""
+          }
+        ],
+        "message": "已核对本款完整候选列表。",
+        "source": "web",
+        "requires_mall": false
+      }
+    }
+  },
+  {
+    "name": "roster_partial",
+    "raw": {
+      "product_id": "100001",
+      "account_id": "100001",
+      "accounts_complete": true,
+      "roster_complete": false,
+      "accounts": [
+        {
+          "id": "zeta",
+          "eligible": true,
+          "selected": true
+        },
+        {
+          "id": "Alpha",
+          "eligible": false
+        }
+      ]
+    },
+    "expected": {
+      "ok": true,
+      "data": {
+        "product_id": "100001",
+        "name": "",
+        "status": "partial",
+        "account_id": "100001",
+        "accounts_complete": false,
+        "roster_complete": false,
+        "accounts": [
+          {
+            "id": "zeta",
+            "name": "zeta",
+            "eligible": true,
+            "mall": false,
+            "selected": true,
+            "reason": "",
+            "issue": ""
+          },
+          {
+            "id": "Alpha",
+            "name": "Alpha",
+            "eligible": false,
+            "mall": false,
+            "selected": false,
+            "reason": "官方显示该号在本款不可选。",
+            "issue": ""
+          }
+        ],
+        "message": "本款候选列表尚未完整核实。",
+        "source": "web",
+        "requires_mall": false
+      }
+    }
+  },
+  {
+    "name": "no_roster_key",
+    "raw": {
+      "product_id": "100001",
+      "account_id": "100001",
+      "accounts_complete": true,
+      "accounts": [
+        {
+          "id": "zeta",
+          "eligible": true,
+          "selected": true
+        },
+        {
+          "id": "Alpha",
+          "eligible": false
+        }
+      ]
+    },
+    "expected": {
+      "ok": true,
+      "data": {
+        "product_id": "100001",
+        "name": "",
+        "status": "complete",
+        "account_id": "100001",
+        "accounts_complete": true,
+        "roster_complete": true,
+        "accounts": [
+          {
+            "id": "zeta",
+            "name": "zeta",
+            "eligible": true,
+            "mall": false,
+            "selected": true,
+            "reason": "",
+            "issue": ""
+          },
+          {
+            "id": "Alpha",
+            "name": "Alpha",
+            "eligible": false,
+            "mall": false,
+            "selected": false,
+            "reason": "官方显示该号在本款不可选。",
+            "issue": ""
+          }
+        ],
+        "message": "已核对本款完整候选列表。",
+        "source": "web",
+        "requires_mall": false
+      }
+    }
+  },
+  {
+    "name": "wrong_product",
+    "raw": {
+      "product_id": "100002",
+      "account_id": "100001",
+      "accounts_complete": true,
+      "roster_complete": true,
+      "accounts": [
+        {
+          "id": "zeta",
+          "eligible": true,
+          "selected": true
+        },
+        {
+          "id": "Alpha",
+          "eligible": false
+        }
+      ]
+    },
+    "expected": {
+      "ok": false,
+      "error": "后台返回的商品 ID 与本款不一致。"
+    }
+  },
+  {
+    "name": "wrong_owner",
+    "raw": {
+      "product_id": "100001",
+      "account_id": "100002",
+      "accounts_complete": true,
+      "roster_complete": true,
+      "accounts": [
+        {
+          "id": "zeta",
+          "eligible": true,
+          "selected": true
+        },
+        {
+          "id": "Alpha",
+          "eligible": false
+        }
+      ]
+    },
+    "expected": {
+      "ok": false,
+      "error": "后台返回的广告账户与本批不一致。"
+    }
+  },
+  {
+    "name": "missing_accounts",
+    "raw": {
+      "product_id": "100001",
+      "account_id": "100001",
+      "accounts_complete": true,
+      "roster_complete": true
+    },
+    "expected": {
+      "ok": false,
+      "error": "未取得该商品的抖音号候选列表。"
+    }
+  }
+]

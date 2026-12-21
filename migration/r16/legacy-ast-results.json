@@ -1,0 +1,954 @@
+{
+  "ast_methods": [
+    "action",
+    "_cached",
+    "_start",
+    "_retry",
+    "_snapshot",
+    "_run",
+    "_process",
+    "_remember",
+    "_legacy_row",
+    "_selection",
+    "_can_retry",
+    "_summarize"
+  ],
+  "proof_cases": 20,
+  "scenarios": [
+    {
+      "name": "cached",
+      "steps": [
+        {
+          "action": "cached",
+          "payload": {
+            "advertiser_id": "100001",
+            "product_ids": [
+              "100002",
+              "100003"
+            ],
+            "account_ids": [
+              "sample1"
+            ],
+            "read_mode": "web"
+          },
+          "result": {
+            "state": "cached",
+            "advertiser_id": "100001",
+            "account_ids": [
+              "sample1"
+            ],
+            "counts": {
+              "complete": 2
+            },
+            "cached_count": 2,
+            "legacy_count": 2,
+            "attempt_count": 0,
+            "read_count": 0,
+            "retry_product_ids": [],
+            "accounts": [
+              {
+                "id": "sample1",
+                "name": "sample1",
+                "eligible_product_ids": [],
+                "ineligible_product_ids": [],
+                "unknown_product_ids": [
+                  "100002",
+                  "100003"
+                ],
+                "mall_product_ids": []
+              }
+            ],
+            "rows": [
+              {
+                "product_id": "100002",
+                "status": "complete",
+                "source": "legacy_batch",
+                "cache_source": "legacy",
+                "evidence_scope": "selection",
+                "selection_ready": true,
+                "selection_reason": "",
+                "accounts_complete": false,
+                "roster_complete": false
+              },
+              {
+                "product_id": "100003",
+                "status": "complete",
+                "source": "legacy_batch",
+                "cache_source": "legacy",
+                "evidence_scope": "selection",
+                "selection_ready": true,
+                "selection_reason": "",
+                "accounts_complete": false,
+                "roster_complete": false
+              }
+            ]
+          }
+        }
+      ],
+      "legacy_calls": [
+        [
+          "100002",
+          "100003"
+        ]
+      ],
+      "web_reads": 0,
+      "notices": []
+    },
+    {
+      "name": "start",
+      "steps": [
+        {
+          "action": "start",
+          "payload": {
+            "advertiser_id": "100001",
+            "product_ids": [
+              "100002",
+              "100003"
+            ],
+            "account_ids": [
+              "sample1"
+            ],
+            "read_mode": "web"
+          },
+          "result": {
+            "state": "complete",
+            "advertiser_id": "100001",
+            "account_ids": [
+              "sample1"
+            ],
+            "counts": {
+              "complete": 2
+            },
+            "cached_count": 2,
+            "legacy_count": 2,
+            "attempt_count": 0,
+            "read_count": 0,
+            "retry_product_ids": [],
+            "accounts": [
+              {
+                "id": "sample1",
+                "name": "sample1",
+                "eligible_product_ids": [],
+                "ineligible_product_ids": [],
+                "unknown_product_ids": [
+                  "100002",
+                  "100003"
+                ],
+                "mall_product_ids": []
+              }
+            ],
+            "rows": [
+              {
+                "product_id": "100002",
+                "status": "complete",
+                "source": "legacy_batch",
+                "cache_source": "legacy",
+                "evidence_scope": "selection",
+                "selection_ready": true,
+                "selection_reason": "",
+                "accounts_complete": false,
+                "roster_complete": false
+              },
+              {
+                "product_id": "100003",
+                "status": "complete",
+                "source": "legacy_batch",
+                "cache_source": "legacy",
+                "evidence_scope": "selection",
+                "selection_ready": true,
+                "selection_reason": "",
+                "accounts_complete": false,
+                "roster_complete": false
+              }
+            ]
+          }
+        }
+      ],
+      "legacy_calls": [
+        [
+          "100002",
+          "100003"
+        ]
+      ],
+      "web_reads": 0,
+      "notices": [
+        [
+          "整批可选抖音号读取完成",
+          "已沿用本机记录 2 款。"
+        ]
+      ]
+    },
+    {
+      "name": "late_owner",
+      "steps": [
+        {
+          "action": "start",
+          "payload": {
+            "product_ids": [
+              "100002",
+              "100003"
+            ],
+            "account_ids": [
+              "sample1"
+            ],
+            "read_mode": "web"
+          },
+          "result": {
+            "state": "complete",
+            "advertiser_id": "100001",
+            "account_ids": [
+              "sample1"
+            ],
+            "counts": {
+              "complete": 2
+            },
+            "cached_count": 1,
+            "legacy_count": 1,
+            "attempt_count": 0,
+            "read_count": 1,
+            "retry_product_ids": [],
+            "accounts": [
+              {
+                "id": "sample1",
+                "name": "sample",
+                "eligible_product_ids": [
+                  "100002"
+                ],
+                "ineligible_product_ids": [],
+                "unknown_product_ids": [
+                  "100003"
+                ],
+                "mall_product_ids": [
+                  "100002"
+                ]
+              }
+            ],
+            "rows": [
+              {
+                "product_id": "100002",
+                "status": "complete",
+                "source": "web",
+                "cache_source": null,
+                "evidence_scope": null,
+                "selection_ready": true,
+                "selection_reason": "",
+                "accounts_complete": true,
+                "roster_complete": true
+              },
+              {
+                "product_id": "100003",
+                "status": "complete",
+                "source": "legacy_batch",
+                "cache_source": "legacy",
+                "evidence_scope": "selection",
+                "selection_ready": true,
+                "selection_reason": "",
+                "accounts_complete": false,
+                "roster_complete": false
+              }
+            ]
+          }
+        }
+      ],
+      "legacy_calls": [
+        [
+          "100003"
+        ]
+      ],
+      "web_reads": 1,
+      "notices": [
+        [
+          "整批可选抖音号读取完成",
+          "本次读取并核对 1 款。 已沿用本机记录 1 款。"
+        ]
+      ]
+    },
+    {
+      "name": "force",
+      "steps": [
+        {
+          "action": "start",
+          "payload": {
+            "advertiser_id": "100001",
+            "product_ids": [
+              "100002",
+              "100003"
+            ],
+            "account_ids": [
+              "sample1"
+            ],
+            "read_mode": "web",
+            "force_refresh": true
+          },
+          "result": {
+            "state": "complete",
+            "advertiser_id": "100001",
+            "account_ids": [
+              "sample1"
+            ],
+            "counts": {
+              "complete": 2
+            },
+            "cached_count": 0,
+            "legacy_count": 0,
+            "attempt_count": 0,
+            "read_count": 2,
+            "retry_product_ids": [],
+            "accounts": [
+              {
+                "id": "sample1",
+                "name": "sample",
+                "eligible_product_ids": [
+                  "100002",
+                  "100003"
+                ],
+                "ineligible_product_ids": [],
+                "unknown_product_ids": [],
+                "mall_product_ids": [
+                  "100002",
+                  "100003"
+                ]
+              }
+            ],
+            "rows": [
+              {
+                "product_id": "100002",
+                "status": "complete",
+                "source": "web",
+                "cache_source": null,
+                "evidence_scope": null,
+                "selection_ready": true,
+                "selection_reason": "",
+                "accounts_complete": true,
+                "roster_complete": true
+              },
+              {
+                "product_id": "100003",
+                "status": "complete",
+                "source": "web",
+                "cache_source": null,
+                "evidence_scope": null,
+                "selection_ready": true,
+                "selection_reason": "",
+                "accounts_complete": true,
+                "roster_complete": true
+              }
+            ]
+          }
+        }
+      ],
+      "legacy_calls": [],
+      "web_reads": 2,
+      "notices": [
+        [
+          "整批可选抖音号读取完成",
+          "本次读取并核对 2 款。"
+        ]
+      ]
+    },
+    {
+      "name": "retry_same",
+      "steps": [
+        {
+          "action": "start",
+          "payload": {
+            "advertiser_id": "100001",
+            "product_ids": [
+              "100002",
+              "100003"
+            ],
+            "account_ids": [
+              "sample1"
+            ],
+            "read_mode": "web"
+          },
+          "result": {
+            "state": "complete",
+            "advertiser_id": "100001",
+            "account_ids": [
+              "sample1"
+            ],
+            "counts": {
+              "complete": 2
+            },
+            "cached_count": 2,
+            "legacy_count": 2,
+            "attempt_count": 0,
+            "read_count": 0,
+            "retry_product_ids": [],
+            "accounts": [
+              {
+                "id": "sample1",
+                "name": "sample1",
+                "eligible_product_ids": [],
+                "ineligible_product_ids": [],
+                "unknown_product_ids": [
+                  "100002",
+                  "100003"
+                ],
+                "mall_product_ids": []
+              }
+            ],
+            "rows": [
+              {
+                "product_id": "100002",
+                "status": "complete",
+                "source": "legacy_batch",
+                "cache_source": "legacy",
+                "evidence_scope": "selection",
+                "selection_ready": true,
+                "selection_reason": "",
+                "accounts_complete": false,
+                "roster_complete": false
+              },
+              {
+                "product_id": "100003",
+                "status": "complete",
+                "source": "legacy_batch",
+                "cache_source": "legacy",
+                "evidence_scope": "selection",
+                "selection_ready": true,
+                "selection_reason": "",
+                "accounts_complete": false,
+                "roster_complete": false
+              }
+            ]
+          }
+        },
+        {
+          "action": "retry",
+          "payload": {},
+          "error": "仅可重试本批待核对、失败或取消的商品。"
+        }
+      ],
+      "legacy_calls": [
+        [
+          "100002",
+          "100003"
+        ]
+      ],
+      "web_reads": 0,
+      "notices": [
+        [
+          "整批可选抖音号读取完成",
+          "已沿用本机记录 2 款。"
+        ]
+      ]
+    },
+    {
+      "name": "retry_changed",
+      "steps": [
+        {
+          "action": "start",
+          "payload": {
+            "advertiser_id": "100001",
+            "product_ids": [
+              "100002",
+              "100003"
+            ],
+            "account_ids": [
+              "sample1"
+            ],
+            "read_mode": "web"
+          },
+          "result": {
+            "state": "complete",
+            "advertiser_id": "100001",
+            "account_ids": [
+              "sample1"
+            ],
+            "counts": {
+              "complete": 2
+            },
+            "cached_count": 2,
+            "legacy_count": 2,
+            "attempt_count": 0,
+            "read_count": 0,
+            "retry_product_ids": [],
+            "accounts": [
+              {
+                "id": "sample1",
+                "name": "sample1",
+                "eligible_product_ids": [],
+                "ineligible_product_ids": [],
+                "unknown_product_ids": [
+                  "100002",
+                  "100003"
+                ],
+                "mall_product_ids": []
+              }
+            ],
+            "rows": [
+              {
+                "product_id": "100002",
+                "status": "complete",
+                "source": "legacy_batch",
+                "cache_source": "legacy",
+                "evidence_scope": "selection",
+                "selection_ready": true,
+                "selection_reason": "",
+                "accounts_complete": false,
+                "roster_complete": false
+              },
+              {
+                "product_id": "100003",
+                "status": "complete",
+                "source": "legacy_batch",
+                "cache_source": "legacy",
+                "evidence_scope": "selection",
+                "selection_ready": true,
+                "selection_reason": "",
+                "accounts_complete": false,
+                "roster_complete": false
+              }
+            ]
+          }
+        },
+        {
+          "action": "retry",
+          "payload": {
+            "account_ids": [
+              "other"
+            ]
+          },
+          "result": {
+            "state": "complete",
+            "advertiser_id": "100001",
+            "account_ids": [
+              "other"
+            ],
+            "counts": {
+              "complete": 2
+            },
+            "cached_count": 0,
+            "legacy_count": 0,
+            "attempt_count": 0,
+            "read_count": 2,
+            "retry_product_ids": [],
+            "accounts": [
+              {
+                "id": "sample1",
+                "name": "sample",
+                "eligible_product_ids": [
+                  "100002",
+                  "100003"
+                ],
+                "ineligible_product_ids": [],
+                "unknown_product_ids": [],
+                "mall_product_ids": [
+                  "100002",
+                  "100003"
+                ]
+              }
+            ],
+            "rows": [
+              {
+                "product_id": "100002",
+                "status": "complete",
+                "source": "web",
+                "cache_source": null,
+                "evidence_scope": null,
+                "selection_ready": false,
+                "selection_reason": "other · 本款完整候选名单中没有该号。",
+                "accounts_complete": true,
+                "roster_complete": true
+              },
+              {
+                "product_id": "100003",
+                "status": "complete",
+                "source": "web",
+                "cache_source": null,
+                "evidence_scope": null,
+                "selection_ready": false,
+                "selection_reason": "other · 本款完整候选名单中没有该号。",
+                "accounts_complete": true,
+                "roster_complete": true
+              }
+            ]
+          }
+        }
+      ],
+      "legacy_calls": [
+        [
+          "100002",
+          "100003"
+        ]
+      ],
+      "web_reads": 2,
+      "notices": [
+        [
+          "整批可选抖音号读取完成",
+          "已沿用本机记录 2 款。"
+        ],
+        [
+          "整批可选抖音号读取完成",
+          "本次读取并核对 2 款。"
+        ]
+      ]
+    },
+    {
+      "name": "retry_force",
+      "steps": [
+        {
+          "action": "start",
+          "payload": {
+            "advertiser_id": "100001",
+            "product_ids": [
+              "100002",
+              "100003"
+            ],
+            "account_ids": [
+              "sample1"
+            ],
+            "read_mode": "web"
+          },
+          "result": {
+            "state": "complete",
+            "advertiser_id": "100001",
+            "account_ids": [
+              "sample1"
+            ],
+            "counts": {
+              "complete": 2
+            },
+            "cached_count": 2,
+            "legacy_count": 2,
+            "attempt_count": 0,
+            "read_count": 0,
+            "retry_product_ids": [],
+            "accounts": [
+              {
+                "id": "sample1",
+                "name": "sample1",
+                "eligible_product_ids": [],
+                "ineligible_product_ids": [],
+                "unknown_product_ids": [
+                  "100002",
+                  "100003"
+                ],
+                "mall_product_ids": []
+              }
+            ],
+            "rows": [
+              {
+                "product_id": "100002",
+                "status": "complete",
+                "source": "legacy_batch",
+                "cache_source": "legacy",
+                "evidence_scope": "selection",
+                "selection_ready": true,
+                "selection_reason": "",
+                "accounts_complete": false,
+                "roster_complete": false
+              },
+              {
+                "product_id": "100003",
+                "status": "complete",
+                "source": "legacy_batch",
+                "cache_source": "legacy",
+                "evidence_scope": "selection",
+                "selection_ready": true,
+                "selection_reason": "",
+                "accounts_complete": false,
+                "roster_complete": false
+              }
+            ]
+          }
+        },
+        {
+          "action": "retry",
+          "payload": {
+            "product_ids": [
+              "100002"
+            ],
+            "force_refresh": true,
+            "account_ids": [
+              "other"
+            ]
+          },
+          "result": {
+            "state": "complete",
+            "advertiser_id": "100001",
+            "account_ids": [
+              "other"
+            ],
+            "counts": {
+              "complete": 1,
+              "partial": 1
+            },
+            "cached_count": 1,
+            "legacy_count": 1,
+            "attempt_count": 0,
+            "read_count": 1,
+            "retry_product_ids": [
+              "100003"
+            ],
+            "accounts": [
+              {
+                "id": "sample1",
+                "name": "sample",
+                "eligible_product_ids": [
+                  "100002"
+                ],
+                "ineligible_product_ids": [],
+                "unknown_product_ids": [
+                  "100003"
+                ],
+                "mall_product_ids": [
+                  "100002"
+                ]
+              }
+            ],
+            "rows": [
+              {
+                "product_id": "100002",
+                "status": "complete",
+                "source": "web",
+                "cache_source": null,
+                "evidence_scope": null,
+                "selection_ready": false,
+                "selection_reason": "other · 本款完整候选名单中没有该号。",
+                "accounts_complete": true,
+                "roster_complete": true
+              },
+              {
+                "product_id": "100003",
+                "status": "partial",
+                "source": "legacy_batch",
+                "cache_source": "legacy",
+                "evidence_scope": "selection",
+                "selection_ready": false,
+                "selection_reason": "上次批次仅记录了当时所选抖音号组合。",
+                "accounts_complete": false,
+                "roster_complete": false
+              }
+            ]
+          }
+        }
+      ],
+      "legacy_calls": [
+        [
+          "100002",
+          "100003"
+        ]
+      ],
+      "web_reads": 1,
+      "notices": [
+        [
+          "整批可选抖音号读取完成",
+          "已沿用本机记录 2 款。"
+        ],
+        [
+          "整批可选抖音号读取完成",
+          "本次读取并核对 1 款。 已沿用本机记录 1 款。 还有 1 款待核对，可在整批结果中查看原因并重读。"
+        ]
+      ]
+    },
+    {
+      "name": "no_handles",
+      "steps": [
+        {
+          "action": "start",
+          "payload": {
+            "advertiser_id": "100001",
+            "product_ids": [
+              "100002",
+              "100003"
+            ],
+            "account_ids": [],
+            "read_mode": "web"
+          },
+          "result": {
+            "state": "complete",
+            "advertiser_id": "100001",
+            "account_ids": [],
+            "counts": {
+              "complete": 2
+            },
+            "cached_count": 0,
+            "legacy_count": 0,
+            "attempt_count": 0,
+            "read_count": 2,
+            "retry_product_ids": [],
+            "accounts": [
+              {
+                "id": "sample1",
+                "name": "sample",
+                "eligible_product_ids": [
+                  "100002",
+                  "100003"
+                ],
+                "ineligible_product_ids": [],
+                "unknown_product_ids": [],
+                "mall_product_ids": [
+                  "100002",
+                  "100003"
+                ]
+              }
+            ],
+            "rows": [
+              {
+                "product_id": "100002",
+                "status": "complete",
+                "source": "web",
+                "cache_source": null,
+                "evidence_scope": null,
+                "selection_ready": false,
+                "selection_reason": "尚未勾选抖音号。",
+                "accounts_complete": true,
+                "roster_complete": true
+              },
+              {
+                "product_id": "100003",
+                "status": "complete",
+                "source": "web",
+                "cache_source": null,
+                "evidence_scope": null,
+                "selection_ready": false,
+                "selection_reason": "尚未勾选抖音号。",
+                "accounts_complete": true,
+                "roster_complete": true
+              }
+            ]
+          }
+        }
+      ],
+      "legacy_calls": [],
+      "web_reads": 2,
+      "notices": [
+        [
+          "整批可选抖音号读取完成",
+          "本次读取并核对 2 款。"
+        ]
+      ]
+    },
+    {
+      "name": "sqlite_cached",
+      "steps": [
+        {
+          "action": "cached",
+          "payload": {
+            "advertiser_id": "100001",
+            "product_ids": [
+              "100002",
+              "100003"
+            ],
+            "account_ids": [
+              "sample1"
+            ],
+            "read_mode": "web"
+          },
+          "error": "合成 SQLite 读取失败。"
+        }
+      ],
+      "legacy_calls": [
+        [
+          "100002",
+          "100003"
+        ]
+      ],
+      "web_reads": 0,
+      "notices": []
+    },
+    {
+      "name": "sqlite_late",
+      "steps": [
+        {
+          "action": "start",
+          "payload": {
+            "product_ids": [
+              "100002",
+              "100003"
+            ],
+            "account_ids": [
+              "sample1"
+            ],
+            "read_mode": "web"
+          },
+          "result": {
+            "state": "complete",
+            "advertiser_id": "100001",
+            "account_ids": [
+              "sample1"
+            ],
+            "counts": {
+              "failed": 2
+            },
+            "cached_count": 0,
+            "legacy_count": 0,
+            "attempt_count": 0,
+            "read_count": 0,
+            "retry_product_ids": [
+              "100002",
+              "100003"
+            ],
+            "accounts": [],
+            "rows": [
+              {
+                "product_id": "100002",
+                "status": "failed",
+                "source": "",
+                "cache_source": null,
+                "evidence_scope": null,
+                "selection_ready": false,
+                "selection_reason": null,
+                "accounts_complete": false,
+                "roster_complete": false
+              },
+              {
+                "product_id": "100003",
+                "status": "failed",
+                "source": "",
+                "cache_source": null,
+                "evidence_scope": null,
+                "selection_ready": false,
+                "selection_reason": null,
+                "accounts_complete": false,
+                "roster_complete": false
+              }
+            ]
+          }
+        }
+      ],
+      "legacy_calls": [
+        [
+          "100003"
+        ]
+      ],
+      "web_reads": 1,
+      "notices": [
+        [
+          "整批可选抖音号读取完成",
+          "还有 2 款待核对，可在整批结果中查看原因并重读。"
+        ]
+      ]
+    }
+  ],
+  "strict_boundaries": [
+    {
+      "observation": -1.0,
+      "attempt": -1.0,
+      "legacy_count": 1
+    },
+    {
+      "observation": 0.0,
+      "attempt": 0.0,
+      "legacy_count": 0
+    },
+    {
+      "observation": 0.0,
+      "attempt": -1.0,
+      "legacy_count": 0
+    },
+    {
+      "observation": 1.0,
+      "attempt": 0.0,
+      "legacy_count": 0
+    },
+    {
+      "observation": -1.0,
+      "attempt": 0.0,
+      "legacy_count": 0
+    }
+  ]
+}

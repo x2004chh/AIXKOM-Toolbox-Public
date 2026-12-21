@@ -1,0 +1,17 @@
+[package]
+name = "liveclip-legacy"
+version = "0.1.0"
+edition.workspace = true
+rust-version.workspace = true
+
+[dependencies]
+liveclip-service = { path = "../liveclip-service" }
+rusqlite = { version = "=0.37.0", features = ["bundled", "limits"] }
+serde.workspace = true
+serde_json.workspace = true
+sha2 = "=0.10.9"
+tempfile = "=3.27.0"
+url = "=2.5.9"
+
+[lints]
+workspace = true

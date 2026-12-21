@@ -1,0 +1,542 @@
+[
+  {
+    "case": {
+      "name": "roi-1",
+      "action": "roi",
+      "value": "1"
+    },
+    "expected": {
+      "ok": true,
+      "data": "1.00"
+    }
+  },
+  {
+    "case": {
+      "name": "roi-1.20",
+      "action": "roi",
+      "value": "1.20"
+    },
+    "expected": {
+      "ok": true,
+      "data": "1.20"
+    }
+  },
+  {
+    "case": {
+      "name": "roi-0.01",
+      "action": "roi",
+      "value": "0.01"
+    },
+    "expected": {
+      "ok": true,
+      "data": "0.01"
+    }
+  },
+  {
+    "case": {
+      "name": "roi-1e2",
+      "action": "roi",
+      "value": "1e2"
+    },
+    "expected": {
+      "ok": true,
+      "data": "100.00"
+    }
+  },
+  {
+    "case": {
+      "name": "roi-1.200",
+      "action": "roi",
+      "value": "1.200"
+    },
+    "expected": {
+      "ok": true,
+      "data": "1.20"
+    }
+  },
+  {
+    "case": {
+      "name": "roi-0",
+      "action": "roi",
+      "value": "0"
+    },
+    "expected": {
+      "ok": false,
+      "error": "综合营销 ROI 须为正数，最多保留两位小数。"
+    }
+  },
+  {
+    "case": {
+      "name": "roi--1",
+      "action": "roi",
+      "value": "-1"
+    },
+    "expected": {
+      "ok": false,
+      "error": "综合营销 ROI 须为正数，最多保留两位小数。"
+    }
+  },
+  {
+    "case": {
+      "name": "roi-1.001",
+      "action": "roi",
+      "value": "1.001"
+    },
+    "expected": {
+      "ok": false,
+      "error": "综合营销 ROI 须为正数，最多保留两位小数。"
+    }
+  },
+  {
+    "case": {
+      "name": "roi-NaN",
+      "action": "roi",
+      "value": "NaN"
+    },
+    "expected": {
+      "ok": false,
+      "error": "综合营销 ROI 须为正数，最多保留两位小数。"
+    }
+  },
+  {
+    "case": {
+      "name": "roi-Infinity",
+      "action": "roi",
+      "value": "Infinity"
+    },
+    "expected": {
+      "ok": false,
+      "error": "综合营销 ROI 须为正数，最多保留两位小数。"
+    }
+  },
+  {
+    "case": {
+      "name": "roi-True",
+      "action": "roi",
+      "value": true
+    },
+    "expected": {
+      "ok": false,
+      "error": "综合营销 ROI 须为正数，最多保留两位小数。"
+    }
+  },
+  {
+    "case": {
+      "name": "roi-None",
+      "action": "roi",
+      "value": null
+    },
+    "expected": {
+      "ok": false,
+      "error": "综合营销 ROI 须为正数，最多保留两位小数。"
+    }
+  },
+  {
+    "case": {
+      "name": "roi-0.0001",
+      "action": "roi",
+      "value": "0.0001"
+    },
+    "expected": {
+      "ok": false,
+      "error": "综合营销 ROI 须为正数，最多保留两位小数。"
+    }
+  },
+  {
+    "case": {
+      "name": "roi-100000000000000000000000000",
+      "action": "roi",
+      "value": "100000000000000000000000000"
+    },
+    "expected": {
+      "ok": false,
+      "error": "综合营销 ROI 须为正数，最多保留两位小数。"
+    }
+  },
+  {
+    "case": {
+      "name": "roi-1E25",
+      "action": "roi",
+      "value": "1E25"
+    },
+    "expected": {
+      "ok": true,
+      "data": "10000000000000000000000000.00"
+    }
+  },
+  {
+    "case": {
+      "name": "roi-1E26",
+      "action": "roi",
+      "value": "1E26"
+    },
+    "expected": {
+      "ok": false,
+      "error": "综合营销 ROI 须为正数，最多保留两位小数。"
+    }
+  },
+  {
+    "case": {
+      "name": "roi-001.00",
+      "action": "roi",
+      "value": "001.00"
+    },
+    "expected": {
+      "ok": true,
+      "data": "1.00"
+    }
+  },
+  {
+    "case": {
+      "name": "row-裤子 ID:100001 计划 0 待投放",
+      "action": "row",
+      "text": "裤子 ID:100001 计划 0 待投放",
+      "details": [],
+      "links": []
+    },
+    "expected": {
+      "id": "100001",
+      "status": "absent",
+      "reason": "当前商品行显示计划 0、待投放，其他账户与历史状态待核对",
+      "plan_ids": [],
+      "card_coverage": "unknown"
+    }
+  },
+  {
+    "case": {
+      "name": "row-裤子 ID:100001 计划 2 投放中",
+      "action": "row",
+      "text": "裤子 ID:100001 计划 2 投放中",
+      "details": [],
+      "links": []
+    },
+    "expected": {
+      "id": "100001",
+      "status": "matched",
+      "reason": "当前商品行列出 2 条计划，显示投放中，商城资格待核对",
+      "plan_ids": [],
+      "card_coverage": "unknown"
+    }
+  },
+  {
+    "case": {
+      "name": "row-计划 ID:100001 商品 ID:100002 计划 1 已暂停",
+      "action": "row",
+      "text": "计划 ID:100001 商品 ID:100002 计划 1 已暂停",
+      "details": [],
+      "links": []
+    },
+    "expected": {
+      "id": "100002",
+      "status": "matched",
+      "reason": "当前商品行列出 1 条计划，显示已暂停，商城资格待核对",
+      "plan_ids": [
+        "100001"
+      ],
+      "card_coverage": "unknown"
+    }
+  },
+  {
+    "case": {
+      "name": "row-ID:100001 ID:100002 计划 1",
+      "action": "row",
+      "text": "ID:100001 ID:100002 计划 1",
+      "details": [],
+      "links": []
+    },
+    "expected": {
+      "id": "",
+      "status": "matched",
+      "reason": "当前商品行列出 1 条计划，商城资格待核对",
+      "plan_ids": [],
+      "card_coverage": "unknown"
+    }
+  },
+  {
+    "case": {
+      "name": "row-ID:100001 商品卡计划数:2 计划 3",
+      "action": "row",
+      "text": "ID:100001 商品卡计划数:2 计划 3",
+      "details": [],
+      "links": []
+    },
+    "expected": {
+      "id": "100001",
+      "status": "matched",
+      "reason": "当前商品行列出 3 条计划，本行明确列有商品卡计划",
+      "plan_ids": [],
+      "card_coverage": "confirmed"
+    }
+  },
+  {
+    "case": {
+      "name": "row-ID:100001 计划 0 已删除",
+      "action": "row",
+      "text": "ID:100001 计划 0 已删除",
+      "details": [],
+      "links": []
+    },
+    "expected": {
+      "id": "100001",
+      "status": "review",
+      "reason": "该行包含历史状态或计划信息不一致，请核对计划详情",
+      "plan_ids": [],
+      "card_coverage": "unknown"
+    }
+  },
+  {
+    "case": {
+      "name": "row-ID:100001... 计划 0 待投放",
+      "action": "row",
+      "text": "ID:100001... 计划 0 待投放",
+      "details": [],
+      "links": []
+    },
+    "expected": {
+      "id": "",
+      "status": "absent",
+      "reason": "当前商品行显示计划 0、待投放，其他账户与历史状态待核对",
+      "plan_ids": [],
+      "card_coverage": "unknown"
+    }
+  },
+  {
+    "case": {
+      "name": "row-ID:100001 计划 2 已暂停 投放中",
+      "action": "row",
+      "text": "ID:100001 计划 2 已暂停 投放中",
+      "details": [],
+      "links": []
+    },
+    "expected": {
+      "id": "100001",
+      "status": "matched",
+      "reason": "当前商品行列出 2 条计划，显示已暂停，商城资格待核对",
+      "plan_ids": [],
+      "card_coverage": "unknown"
+    }
+  },
+  {
+    "case": {
+      "name": "address-?aavid=100001",
+      "action": "address",
+      "value": "https://qianchuan.jinritemai.com/overall-prom?aavid=100001"
+    },
+    "expected": [
+      [
+        [
+          "aavid",
+          "100001"
+        ]
+      ],
+      []
+    ]
+  },
+  {
+    "case": {
+      "name": "address-?aavid=100001#?overallPromViewTab=plan",
+      "action": "address",
+      "value": "https://qianchuan.jinritemai.com/overall-prom?aavid=100001#?overallPromViewTab=plan"
+    },
+    "expected": [
+      [
+        [
+          "aavid",
+          "100001"
+        ]
+      ],
+      [
+        [
+          "overallPromViewTab",
+          "plan"
+        ]
+      ]
+    ]
+  },
+  {
+    "case": {
+      "name": "address-?aavid=100001#?overallPromViewTab=plan&searchValue=a%26b",
+      "action": "address",
+      "value": "https://qianchuan.jinritemai.com/overall-prom?aavid=100001#?overallPromViewTab=plan&searchValue=a%26b"
+    },
+    "expected": [
+      [
+        [
+          "aavid",
+          "100001"
+        ]
+      ],
+      [
+        [
+          "overallPromViewTab",
+          "plan"
+        ],
+        [
+          "searchValue",
+          "a&b"
+        ]
+      ]
+    ]
+  },
+  {
+    "case": {
+      "name": "address-?aavid=100001#",
+      "action": "address",
+      "value": "https://qianchuan.jinritemai.com/overall-prom?aavid=100001#"
+    },
+    "expected": null
+  },
+  {
+    "case": {
+      "name": "address-?aavid=100001#?overallPromViewTab=plan&aavid=100002",
+      "action": "address",
+      "value": "https://qianchuan.jinritemai.com/overall-prom?aavid=100001#?overallPromViewTab=plan&aavid=100002"
+    },
+    "expected": null
+  },
+  {
+    "case": {
+      "name": "address-?aavid=100001#?overallPromViewTab=plan&searchValue=%ZZ",
+      "action": "address",
+      "value": "https://qianchuan.jinritemai.com/overall-prom?aavid=100001#?overallPromViewTab=plan&searchValue=%ZZ"
+    },
+    "expected": null
+  },
+  {
+    "case": {
+      "name": "address-?aavid=100001&aavid=100002",
+      "action": "address",
+      "value": "https://qianchuan.jinritemai.com/overall-prom?aavid=100001&aavid=100002"
+    },
+    "expected": null
+  },
+  {
+    "case": {
+      "name": "log-clear",
+      "action": "check_log",
+      "plan": "200001",
+      "now": 2000000000.0,
+      "snapshot": {
+        "account_id": "100001",
+        "plan_id": "200001",
+        "captured_at": 2000000000.0,
+        "start": 1999992800.0,
+        "end": 2000003600.0,
+        "entries": [],
+        "complete": true,
+        "all_operations": true,
+        "current_roi": "1.00",
+        "editable": true
+      }
+    },
+    "expected": {
+      "ok": true,
+      "data": [
+        0.0,
+        true
+      ]
+    }
+  },
+  {
+    "case": {
+      "name": "log-partial",
+      "action": "check_log",
+      "plan": "200001",
+      "now": 2000000000.0,
+      "snapshot": {
+        "account_id": "100001",
+        "plan_id": "200001",
+        "captured_at": 2000000000.0,
+        "start": 1999992800.0,
+        "end": 2000003600.0,
+        "entries": [],
+        "complete": false,
+        "all_operations": true,
+        "current_roi": "1.00",
+        "editable": true
+      }
+    },
+    "expected": {
+      "ok": true,
+      "data": [
+        0.0,
+        false
+      ]
+    }
+  },
+  {
+    "case": {
+      "name": "log-old",
+      "action": "check_log",
+      "plan": "200001",
+      "now": 2000000000.0,
+      "snapshot": {
+        "account_id": "100001",
+        "plan_id": "200001",
+        "captured_at": 1999999940.0,
+        "start": 1999992800.0,
+        "end": 2000003600.0,
+        "entries": [],
+        "complete": true,
+        "all_operations": true,
+        "current_roi": "1.00",
+        "editable": true
+      }
+    },
+    "expected": {
+      "ok": false,
+      "error": "未取得当前计划最新的日志快照。"
+    }
+  },
+  {
+    "case": {
+      "name": "log-short-range",
+      "action": "check_log",
+      "plan": "200001",
+      "now": 2000000000.0,
+      "snapshot": {
+        "account_id": "100001",
+        "plan_id": "200001",
+        "captured_at": 2000000000.0,
+        "start": 1999997000.0,
+        "end": 2000003600.0,
+        "entries": [],
+        "complete": true,
+        "all_operations": true,
+        "current_roi": "1.00",
+        "editable": true
+      }
+    },
+    "expected": {
+      "ok": true,
+      "data": [
+        0.0,
+        false
+      ]
+    }
+  },
+  {
+    "case": {
+      "name": "log-wrong-plan",
+      "action": "check_log",
+      "plan": "200001",
+      "now": 2000000000.0,
+      "snapshot": {
+        "account_id": "100001",
+        "plan_id": "200002",
+        "captured_at": 2000000000.0,
+        "start": 1999992800.0,
+        "end": 2000003600.0,
+        "entries": [],
+        "complete": true,
+        "all_operations": true,
+        "current_roi": "1.00",
+        "editable": true
+      }
+    },
+    "expected": {
+      "ok": false,
+      "error": "当前日志与所选计划 ID 不一致。"
+    }
+  }
+]

@@ -1,0 +1,7 @@
+{
+  "name": "invariant",
+  "version": "2.2.4",
+  "license": "MIT",
+  "author": "Andres Suarez <zertosh@gmail.com>",
+  "repository": "https://github.com/zertosh/invariant"
+}

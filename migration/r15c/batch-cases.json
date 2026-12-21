@@ -1,0 +1,5136 @@
+[
+  {
+    "name": "cached_saved",
+    "stamp": 1797051261.0,
+    "seed": {
+      "qc_workbench_batches": [
+        {
+          "batch": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+          "account": "100001",
+          "config": {
+            "account_ids": [
+              "sample"
+            ],
+            "product_accounts": {
+              "100001": [
+                "sample"
+              ]
+            },
+            "expected_account_id": "100001",
+            "verify_new_products": true
+          },
+          "created": 1797051251.0,
+          "started": 1
+        }
+      ],
+      "qc_workbench_batch_items": [
+        {
+          "batch": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+          "position": 0,
+          "account": "100001",
+          "product": "100001",
+          "name": "track",
+          "stage": "ready",
+          "plan": "",
+          "message": "已核实本款所选抖音号均无计划，等待确认发布。"
+        }
+      ]
+    },
+    "sidecar": {
+      "version": 1,
+      "receipts": [
+        {
+          "owner": "100001",
+          "origin": "saved_selection",
+          "batch_id": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+          "handles": [
+            "sample"
+          ],
+          "evidence_at": 1797051261.0,
+          "products": {
+            "100001": "track"
+          }
+        }
+      ]
+    },
+    "fixture": {
+      "evidence": {
+        "qianchuan": {
+          "business": true,
+          "accounts": [
+            "100001"
+          ]
+        }
+      },
+      "ops": {
+        "accounts:state": [
+          {
+            "hasMain": true,
+            "empty": true,
+            "products": true,
+            "accounts": true,
+            "onlyOne": true
+          }
+        ],
+        "accounts:opening": [
+          {
+            "kind": "ready"
+          }
+        ],
+        "accounts:prepareMode": [
+          "ready"
+        ],
+        "accounts:baseline": [
+          {}
+        ],
+        "accounts:setProduct": [
+          true
+        ],
+        "accounts:submitSearch": [
+          true
+        ],
+        "accounts:result": [
+          {
+            "kind": "match",
+            "selected": 0,
+            "checked": false
+          }
+        ],
+        "accounts:selectProduct": [
+          true
+        ],
+        "accounts:candidate": [
+          {
+            "checked": true,
+            "selected": 1
+          }
+        ],
+        "accounts:next": [
+          true
+        ],
+        "accounts:read": [
+          {
+            "records": [
+              {
+                "id": "sample",
+                "eligible": true,
+                "selected": false
+              }
+            ],
+            "total": 1,
+            "selected": 0,
+            "filtered": false,
+            "empty": false,
+            "next": false,
+            "page": 1
+          }
+        ]
+      }
+    },
+    "steps": [
+      {
+        "action": "cached",
+        "payload": {
+          "advertiser_id": "100001",
+          "product_ids": [
+            "100001"
+          ],
+          "account_ids": [
+            "sample"
+          ],
+          "read_mode": "web"
+        }
+      }
+    ],
+    "bad_root": false,
+    "expected": {
+      "replies": [
+        {
+          "ok": true,
+          "data": {
+            "job_id": false,
+            "state": "cached",
+            "processed": 1,
+            "total": 1,
+            "advertiser_id": "100001",
+            "account_ids": [
+              "sample"
+            ],
+            "read_mode": "web",
+            "cancel_requested": false,
+            "cached_count": 1,
+            "legacy_count": 1,
+            "attempt_count": 0,
+            "read_count": 0,
+            "undispatched_count": 0,
+            "remaining_count": 0,
+            "rows": [
+              {
+                "product_id": "100001",
+                "name": "",
+                "status": "complete",
+                "account_id": "100001",
+                "accounts_complete": false,
+                "roster_complete": false,
+                "accounts": [
+                  {
+                    "id": "sample",
+                    "name": "sample",
+                    "eligible": null,
+                    "selected": false,
+                    "mall": null,
+                    "reason": "",
+                    "issue": ""
+                  }
+                ],
+                "message": "上次批次已选本组抖音号。",
+                "source": "legacy_batch",
+                "cache_source": "legacy",
+                "evidence_scope": "selection",
+                "legacy_origin": "saved_selection",
+                "evidence_handles": [
+                  "sample"
+                ],
+                "evidence_at": true,
+                "expires_at": true,
+                "selection_ready": true,
+                "selection_reason": "",
+                "requires_mall": false
+              }
+            ],
+            "accounts": [
+              {
+                "id": "sample",
+                "name": "sample",
+                "eligible_product_ids": [],
+                "ineligible_product_ids": [],
+                "unknown_product_ids": [
+                  "100001"
+                ],
+                "mall_product_ids": []
+              }
+            ],
+            "retry_product_ids": [],
+            "recheck_product_ids": [],
+            "counts": {
+              "complete": 1
+            },
+            "attempt": 1
+          }
+        }
+      ],
+      "tables": {
+        "qc_workbench_batches": [
+          {
+            "batch": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+            "account": "100001",
+            "config": {
+              "account_ids": [
+                "sample"
+              ],
+              "product_accounts": {
+                "100001": [
+                  "sample"
+                ]
+              },
+              "expected_account_id": "100001",
+              "verify_new_products": true
+            },
+            "created": 1797051251.0,
+            "started": 1
+          }
+        ],
+        "qc_workbench_batch_items": [
+          {
+            "batch": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+            "position": 0,
+            "account": "100001",
+            "product": "100001",
+            "name": "track",
+            "stage": "ready",
+            "plan": "",
+            "message": "已核实本款所选抖音号均无计划，等待确认发布。"
+          }
+        ],
+        "qc_workbench_plan_names": [],
+        "qc_workbench_item_groups": [],
+        "qc_roster_observations": [],
+        "qc_roster_attempts": [],
+        "qc_roster_api_hold": []
+      },
+      "web_reads": [],
+      "notices": [],
+      "leases": []
+    }
+  },
+  {
+    "name": "cached_official",
+    "stamp": 1797051261.0,
+    "seed": {
+      "qc_workbench_batches": [
+        {
+          "batch": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+          "account": "100001",
+          "config": {
+            "account_ids": [
+              "sample"
+            ],
+            "product_accounts": {
+              "100001": [
+                "sample"
+              ]
+            },
+            "expected_account_id": "100001",
+            "verify_new_products": true
+          },
+          "created": 1797051251.0,
+          "started": 1
+        }
+      ],
+      "qc_workbench_batch_items": [
+        {
+          "batch": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+          "position": 0,
+          "account": "100001",
+          "product": "100001",
+          "name": "track",
+          "stage": "ready",
+          "plan": "",
+          "message": "已核实本款所选抖音号均无计划，等待确认发布。"
+        }
+      ]
+    },
+    "sidecar": {
+      "version": 1,
+      "receipts": [
+        {
+          "owner": "100001",
+          "origin": "official_selection",
+          "batch_id": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+          "handles": [
+            "sample"
+          ],
+          "evidence_at": 1797051261.0,
+          "products": {
+            "100001": "track"
+          }
+        }
+      ]
+    },
+    "fixture": {
+      "evidence": {
+        "qianchuan": {
+          "business": true,
+          "accounts": [
+            "100001"
+          ]
+        }
+      },
+      "ops": {
+        "accounts:state": [
+          {
+            "hasMain": true,
+            "empty": true,
+            "products": true,
+            "accounts": true,
+            "onlyOne": true
+          }
+        ],
+        "accounts:opening": [
+          {
+            "kind": "ready"
+          }
+        ],
+        "accounts:prepareMode": [
+          "ready"
+        ],
+        "accounts:baseline": [
+          {}
+        ],
+        "accounts:setProduct": [
+          true
+        ],
+        "accounts:submitSearch": [
+          true
+        ],
+        "accounts:result": [
+          {
+            "kind": "match",
+            "selected": 0,
+            "checked": false
+          }
+        ],
+        "accounts:selectProduct": [
+          true
+        ],
+        "accounts:candidate": [
+          {
+            "checked": true,
+            "selected": 1
+          }
+        ],
+        "accounts:next": [
+          true
+        ],
+        "accounts:read": [
+          {
+            "records": [
+              {
+                "id": "sample",
+                "eligible": true,
+                "selected": false
+              }
+            ],
+            "total": 1,
+            "selected": 0,
+            "filtered": false,
+            "empty": false,
+            "next": false,
+            "page": 1
+          }
+        ]
+      }
+    },
+    "steps": [
+      {
+        "action": "cached",
+        "payload": {
+          "advertiser_id": "100001",
+          "product_ids": [
+            "100001"
+          ],
+          "account_ids": [
+            "sample"
+          ],
+          "read_mode": "web"
+        }
+      }
+    ],
+    "bad_root": false,
+    "expected": {
+      "replies": [
+        {
+          "ok": true,
+          "data": {
+            "job_id": false,
+            "state": "cached",
+            "processed": 1,
+            "total": 1,
+            "advertiser_id": "100001",
+            "account_ids": [
+              "sample"
+            ],
+            "read_mode": "web",
+            "cancel_requested": false,
+            "cached_count": 1,
+            "legacy_count": 1,
+            "attempt_count": 0,
+            "read_count": 0,
+            "undispatched_count": 0,
+            "remaining_count": 0,
+            "rows": [
+              {
+                "product_id": "100001",
+                "name": "",
+                "status": "complete",
+                "account_id": "100001",
+                "accounts_complete": false,
+                "roster_complete": false,
+                "accounts": [
+                  {
+                    "id": "sample",
+                    "name": "sample",
+                    "eligible": true,
+                    "selected": false,
+                    "mall": null,
+                    "reason": "",
+                    "issue": ""
+                  }
+                ],
+                "message": "上次批次已逐款核对本组抖音号。",
+                "source": "legacy_batch",
+                "cache_source": "legacy",
+                "evidence_scope": "selection",
+                "legacy_origin": "official_selection",
+                "evidence_handles": [
+                  "sample"
+                ],
+                "evidence_at": true,
+                "expires_at": true,
+                "selection_ready": true,
+                "selection_reason": "",
+                "requires_mall": false
+              }
+            ],
+            "accounts": [
+              {
+                "id": "sample",
+                "name": "sample",
+                "eligible_product_ids": [],
+                "ineligible_product_ids": [],
+                "unknown_product_ids": [
+                  "100001"
+                ],
+                "mall_product_ids": []
+              }
+            ],
+            "retry_product_ids": [],
+            "recheck_product_ids": [],
+            "counts": {
+              "complete": 1
+            },
+            "attempt": 1
+          }
+        }
+      ],
+      "tables": {
+        "qc_workbench_batches": [
+          {
+            "batch": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+            "account": "100001",
+            "config": {
+              "account_ids": [
+                "sample"
+              ],
+              "product_accounts": {
+                "100001": [
+                  "sample"
+                ]
+              },
+              "expected_account_id": "100001",
+              "verify_new_products": true
+            },
+            "created": 1797051251.0,
+            "started": 1
+          }
+        ],
+        "qc_workbench_batch_items": [
+          {
+            "batch": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+            "position": 0,
+            "account": "100001",
+            "product": "100001",
+            "name": "track",
+            "stage": "ready",
+            "plan": "",
+            "message": "已核实本款所选抖音号均无计划，等待确认发布。"
+          }
+        ],
+        "qc_workbench_plan_names": [],
+        "qc_workbench_item_groups": [],
+        "qc_roster_observations": [],
+        "qc_roster_attempts": [],
+        "qc_roster_api_hold": []
+      },
+      "web_reads": [],
+      "notices": [],
+      "leases": []
+    }
+  },
+  {
+    "name": "start",
+    "stamp": 1797051261.0,
+    "seed": {
+      "qc_workbench_batches": [
+        {
+          "batch": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+          "account": "100001",
+          "config": {
+            "account_ids": [
+              "sample"
+            ],
+            "product_accounts": {
+              "100001": [
+                "sample"
+              ]
+            },
+            "expected_account_id": "100001",
+            "verify_new_products": true
+          },
+          "created": 1797051251.0,
+          "started": 1
+        }
+      ],
+      "qc_workbench_batch_items": [
+        {
+          "batch": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+          "position": 0,
+          "account": "100001",
+          "product": "100001",
+          "name": "track",
+          "stage": "ready",
+          "plan": "",
+          "message": "已核实本款所选抖音号均无计划，等待确认发布。"
+        }
+      ]
+    },
+    "sidecar": {
+      "version": 1,
+      "receipts": [
+        {
+          "owner": "100001",
+          "origin": "saved_selection",
+          "batch_id": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+          "handles": [
+            "sample"
+          ],
+          "evidence_at": 1797051261.0,
+          "products": {
+            "100001": "track"
+          }
+        }
+      ]
+    },
+    "fixture": {
+      "evidence": {
+        "qianchuan": {
+          "business": true,
+          "accounts": [
+            "100001"
+          ]
+        }
+      },
+      "ops": {
+        "accounts:state": [
+          {
+            "hasMain": true,
+            "empty": true,
+            "products": true,
+            "accounts": true,
+            "onlyOne": true
+          }
+        ],
+        "accounts:opening": [
+          {
+            "kind": "ready"
+          }
+        ],
+        "accounts:prepareMode": [
+          "ready"
+        ],
+        "accounts:baseline": [
+          {}
+        ],
+        "accounts:setProduct": [
+          true
+        ],
+        "accounts:submitSearch": [
+          true
+        ],
+        "accounts:result": [
+          {
+            "kind": "match",
+            "selected": 0,
+            "checked": false
+          }
+        ],
+        "accounts:selectProduct": [
+          true
+        ],
+        "accounts:candidate": [
+          {
+            "checked": true,
+            "selected": 1
+          }
+        ],
+        "accounts:next": [
+          true
+        ],
+        "accounts:read": [
+          {
+            "records": [
+              {
+                "id": "sample",
+                "eligible": true,
+                "selected": false
+              }
+            ],
+            "total": 1,
+            "selected": 0,
+            "filtered": false,
+            "empty": false,
+            "next": false,
+            "page": 1
+          }
+        ]
+      }
+    },
+    "steps": [
+      {
+        "action": "start",
+        "payload": {
+          "advertiser_id": "100001",
+          "product_ids": [
+            "100001"
+          ],
+          "account_ids": [
+            "sample"
+          ],
+          "read_mode": "web"
+        }
+      }
+    ],
+    "bad_root": false,
+    "expected": {
+      "replies": [
+        {
+          "ok": true,
+          "data": {
+            "job_id": true,
+            "state": "complete",
+            "processed": 1,
+            "total": 1,
+            "advertiser_id": "100001",
+            "account_ids": [
+              "sample"
+            ],
+            "read_mode": "web",
+            "cancel_requested": false,
+            "cached_count": 1,
+            "legacy_count": 1,
+            "attempt_count": 0,
+            "read_count": 0,
+            "undispatched_count": 0,
+            "remaining_count": 0,
+            "rows": [
+              {
+                "product_id": "100001",
+                "name": "",
+                "status": "complete",
+                "account_id": "100001",
+                "accounts_complete": false,
+                "roster_complete": false,
+                "accounts": [
+                  {
+                    "id": "sample",
+                    "name": "sample",
+                    "eligible": null,
+                    "selected": false,
+                    "mall": null,
+                    "reason": "",
+                    "issue": ""
+                  }
+                ],
+                "message": "上次批次已选本组抖音号。",
+                "source": "legacy_batch",
+                "cache_source": "legacy",
+                "evidence_scope": "selection",
+                "legacy_origin": "saved_selection",
+                "evidence_handles": [
+                  "sample"
+                ],
+                "evidence_at": true,
+                "expires_at": true,
+                "selection_ready": true,
+                "selection_reason": "",
+                "requires_mall": false
+              }
+            ],
+            "accounts": [
+              {
+                "id": "sample",
+                "name": "sample",
+                "eligible_product_ids": [],
+                "ineligible_product_ids": [],
+                "unknown_product_ids": [
+                  "100001"
+                ],
+                "mall_product_ids": []
+              }
+            ],
+            "retry_product_ids": [],
+            "recheck_product_ids": [],
+            "counts": {
+              "complete": 1
+            },
+            "attempt": 1
+          }
+        }
+      ],
+      "tables": {
+        "qc_workbench_batches": [
+          {
+            "batch": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+            "account": "100001",
+            "config": {
+              "account_ids": [
+                "sample"
+              ],
+              "product_accounts": {
+                "100001": [
+                  "sample"
+                ]
+              },
+              "expected_account_id": "100001",
+              "verify_new_products": true
+            },
+            "created": 1797051251.0,
+            "started": 1
+          }
+        ],
+        "qc_workbench_batch_items": [
+          {
+            "batch": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+            "position": 0,
+            "account": "100001",
+            "product": "100001",
+            "name": "track",
+            "stage": "ready",
+            "plan": "",
+            "message": "已核实本款所选抖音号均无计划，等待确认发布。"
+          }
+        ],
+        "qc_workbench_plan_names": [],
+        "qc_workbench_item_groups": [],
+        "qc_roster_observations": [],
+        "qc_roster_attempts": [],
+        "qc_roster_api_hold": []
+      },
+      "web_reads": [],
+      "notices": [
+        [
+          "整批可选抖音号读取完成",
+          "已沿用本机记录 1 款。"
+        ]
+      ],
+      "leases": []
+    }
+  },
+  {
+    "name": "force",
+    "stamp": 1797051261.0,
+    "seed": {
+      "qc_workbench_batches": [
+        {
+          "batch": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+          "account": "100001",
+          "config": {
+            "account_ids": [
+              "sample"
+            ],
+            "product_accounts": {
+              "100001": [
+                "sample"
+              ]
+            },
+            "expected_account_id": "100001",
+            "verify_new_products": true
+          },
+          "created": 1797051251.0,
+          "started": 1
+        }
+      ],
+      "qc_workbench_batch_items": [
+        {
+          "batch": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+          "position": 0,
+          "account": "100001",
+          "product": "100001",
+          "name": "track",
+          "stage": "ready",
+          "plan": "",
+          "message": "已核实本款所选抖音号均无计划，等待确认发布。"
+        }
+      ]
+    },
+    "sidecar": {
+      "version": 1,
+      "receipts": [
+        {
+          "owner": "100001",
+          "origin": "saved_selection",
+          "batch_id": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+          "handles": [
+            "sample"
+          ],
+          "evidence_at": 1797051261.0,
+          "products": {
+            "100001": "track"
+          }
+        }
+      ]
+    },
+    "fixture": {
+      "evidence": {
+        "qianchuan": {
+          "business": true,
+          "accounts": [
+            "100001"
+          ]
+        }
+      },
+      "ops": {
+        "accounts:state": [
+          {
+            "hasMain": true,
+            "empty": true,
+            "products": true,
+            "accounts": true,
+            "onlyOne": true
+          }
+        ],
+        "accounts:opening": [
+          {
+            "kind": "ready"
+          }
+        ],
+        "accounts:prepareMode": [
+          "ready"
+        ],
+        "accounts:baseline": [
+          {}
+        ],
+        "accounts:setProduct": [
+          true
+        ],
+        "accounts:submitSearch": [
+          true
+        ],
+        "accounts:result": [
+          {
+            "kind": "match",
+            "selected": 0,
+            "checked": false
+          }
+        ],
+        "accounts:selectProduct": [
+          true
+        ],
+        "accounts:candidate": [
+          {
+            "checked": true,
+            "selected": 1
+          }
+        ],
+        "accounts:next": [
+          true
+        ],
+        "accounts:read": [
+          {
+            "records": [
+              {
+                "id": "sample",
+                "eligible": true,
+                "selected": false
+              }
+            ],
+            "total": 1,
+            "selected": 0,
+            "filtered": false,
+            "empty": false,
+            "next": false,
+            "page": 1
+          }
+        ]
+      }
+    },
+    "steps": [
+      {
+        "action": "start",
+        "payload": {
+          "advertiser_id": "100001",
+          "product_ids": [
+            "100001"
+          ],
+          "account_ids": [
+            "sample"
+          ],
+          "read_mode": "web",
+          "force_refresh": true
+        }
+      }
+    ],
+    "bad_root": false,
+    "expected": {
+      "replies": [
+        {
+          "ok": true,
+          "data": {
+            "job_id": true,
+            "state": "complete",
+            "processed": 1,
+            "total": 1,
+            "advertiser_id": "100001",
+            "account_ids": [
+              "sample"
+            ],
+            "read_mode": "web",
+            "cancel_requested": false,
+            "cached_count": 0,
+            "legacy_count": 0,
+            "attempt_count": 0,
+            "read_count": 1,
+            "undispatched_count": 0,
+            "remaining_count": 0,
+            "rows": [
+              {
+                "product_id": "100001",
+                "name": "",
+                "status": "complete",
+                "account_id": "100001",
+                "accounts_complete": true,
+                "roster_complete": true,
+                "accounts": [
+                  {
+                    "id": "sample",
+                    "name": "sample",
+                    "eligible": true,
+                    "mall": false,
+                    "selected": false,
+                    "reason": "",
+                    "issue": ""
+                  }
+                ],
+                "message": "已读完本商品的候选抖音号名单。",
+                "source": "web",
+                "requires_mall": false,
+                "selection_ready": true,
+                "selection_reason": "",
+                "read_attempted": true,
+                "evidence_at": true,
+                "expires_at": true
+              }
+            ],
+            "accounts": [
+              {
+                "id": "sample",
+                "name": "sample",
+                "eligible_product_ids": [
+                  "100001"
+                ],
+                "ineligible_product_ids": [],
+                "unknown_product_ids": [],
+                "mall_product_ids": []
+              }
+            ],
+            "retry_product_ids": [],
+            "recheck_product_ids": [],
+            "counts": {
+              "complete": 1
+            },
+            "attempt": 1
+          }
+        }
+      ],
+      "tables": {
+        "qc_workbench_batches": [
+          {
+            "batch": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+            "account": "100001",
+            "config": {
+              "account_ids": [
+                "sample"
+              ],
+              "product_accounts": {
+                "100001": [
+                  "sample"
+                ]
+              },
+              "expected_account_id": "100001",
+              "verify_new_products": true
+            },
+            "created": 1797051251.0,
+            "started": 1
+          }
+        ],
+        "qc_workbench_batch_items": [
+          {
+            "batch": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+            "position": 0,
+            "account": "100001",
+            "product": "100001",
+            "name": "track",
+            "stage": "ready",
+            "plan": "",
+            "message": "已核实本款所选抖音号均无计划，等待确认发布。"
+          }
+        ],
+        "qc_workbench_plan_names": [],
+        "qc_workbench_item_groups": [],
+        "qc_roster_observations": [
+          {
+            "owner": "cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc:100001",
+            "product": "100001",
+            "observed": true,
+            "scope": [
+              "sample"
+            ],
+            "data": {
+              "product_id": "100001",
+              "name": "",
+              "status": "complete",
+              "account_id": "100001",
+              "accounts_complete": true,
+              "roster_complete": true,
+              "accounts": [
+                {
+                  "id": "sample",
+                  "name": "sample",
+                  "eligible": true,
+                  "mall": false,
+                  "selected": false,
+                  "reason": "",
+                  "issue": ""
+                }
+              ],
+              "message": "已读完本商品的候选抖音号名单。",
+              "source": "web",
+              "requires_mall": false,
+              "selection_ready": true,
+              "selection_reason": "",
+              "read_attempted": true,
+              "evidence_at": true,
+              "expires_at": true
+            }
+          }
+        ],
+        "qc_roster_attempts": [],
+        "qc_roster_api_hold": []
+      },
+      "web_reads": [
+        [
+          "100001",
+          "100001"
+        ]
+      ],
+      "notices": [
+        [
+          "整批可选抖音号读取完成",
+          "本次读取并核对 1 款。"
+        ]
+      ],
+      "leases": [
+        "enter",
+        "drop"
+      ]
+    }
+  },
+  {
+    "name": "retry_same",
+    "stamp": 1797051261.0,
+    "seed": {
+      "qc_workbench_batches": [
+        {
+          "batch": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+          "account": "100001",
+          "config": {
+            "account_ids": [
+              "sample"
+            ],
+            "product_accounts": {
+              "100001": [
+                "sample"
+              ]
+            },
+            "expected_account_id": "100001",
+            "verify_new_products": true
+          },
+          "created": 1797051251.0,
+          "started": 1
+        }
+      ],
+      "qc_workbench_batch_items": [
+        {
+          "batch": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+          "position": 0,
+          "account": "100001",
+          "product": "100001",
+          "name": "track",
+          "stage": "ready",
+          "plan": "",
+          "message": "已核实本款所选抖音号均无计划，等待确认发布。"
+        }
+      ]
+    },
+    "sidecar": {
+      "version": 1,
+      "receipts": [
+        {
+          "owner": "100001",
+          "origin": "saved_selection",
+          "batch_id": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+          "handles": [
+            "sample"
+          ],
+          "evidence_at": 1797051261.0,
+          "products": {
+            "100001": "track"
+          }
+        }
+      ]
+    },
+    "fixture": {
+      "evidence": {
+        "qianchuan": {
+          "business": true,
+          "accounts": [
+            "100001"
+          ]
+        }
+      },
+      "ops": {
+        "accounts:state": [
+          {
+            "hasMain": true,
+            "empty": true,
+            "products": true,
+            "accounts": true,
+            "onlyOne": true
+          }
+        ],
+        "accounts:opening": [
+          {
+            "kind": "ready"
+          }
+        ],
+        "accounts:prepareMode": [
+          "ready"
+        ],
+        "accounts:baseline": [
+          {}
+        ],
+        "accounts:setProduct": [
+          true
+        ],
+        "accounts:submitSearch": [
+          true
+        ],
+        "accounts:result": [
+          {
+            "kind": "match",
+            "selected": 0,
+            "checked": false
+          }
+        ],
+        "accounts:selectProduct": [
+          true
+        ],
+        "accounts:candidate": [
+          {
+            "checked": true,
+            "selected": 1
+          }
+        ],
+        "accounts:next": [
+          true
+        ],
+        "accounts:read": [
+          {
+            "records": [
+              {
+                "id": "sample",
+                "eligible": true,
+                "selected": false
+              }
+            ],
+            "total": 1,
+            "selected": 0,
+            "filtered": false,
+            "empty": false,
+            "next": false,
+            "page": 1
+          }
+        ]
+      }
+    },
+    "steps": [
+      {
+        "action": "start",
+        "payload": {
+          "advertiser_id": "100001",
+          "product_ids": [
+            "100001"
+          ],
+          "account_ids": [
+            "sample"
+          ],
+          "read_mode": "web"
+        }
+      },
+      {
+        "action": "retry",
+        "payload": {}
+      }
+    ],
+    "bad_root": false,
+    "expected": {
+      "replies": [
+        {
+          "ok": true,
+          "data": {
+            "job_id": true,
+            "state": "complete",
+            "processed": 1,
+            "total": 1,
+            "advertiser_id": "100001",
+            "account_ids": [
+              "sample"
+            ],
+            "read_mode": "web",
+            "cancel_requested": false,
+            "cached_count": 1,
+            "legacy_count": 1,
+            "attempt_count": 0,
+            "read_count": 0,
+            "undispatched_count": 0,
+            "remaining_count": 0,
+            "rows": [
+              {
+                "product_id": "100001",
+                "name": "",
+                "status": "complete",
+                "account_id": "100001",
+                "accounts_complete": false,
+                "roster_complete": false,
+                "accounts": [
+                  {
+                    "id": "sample",
+                    "name": "sample",
+                    "eligible": null,
+                    "selected": false,
+                    "mall": null,
+                    "reason": "",
+                    "issue": ""
+                  }
+                ],
+                "message": "上次批次已选本组抖音号。",
+                "source": "legacy_batch",
+                "cache_source": "legacy",
+                "evidence_scope": "selection",
+                "legacy_origin": "saved_selection",
+                "evidence_handles": [
+                  "sample"
+                ],
+                "evidence_at": true,
+                "expires_at": true,
+                "selection_ready": true,
+                "selection_reason": "",
+                "requires_mall": false
+              }
+            ],
+            "accounts": [
+              {
+                "id": "sample",
+                "name": "sample",
+                "eligible_product_ids": [],
+                "ineligible_product_ids": [],
+                "unknown_product_ids": [
+                  "100001"
+                ],
+                "mall_product_ids": []
+              }
+            ],
+            "retry_product_ids": [],
+            "recheck_product_ids": [],
+            "counts": {
+              "complete": 1
+            },
+            "attempt": 1
+          }
+        },
+        {
+          "ok": false,
+          "error": "仅可重试本批待核对、失败或取消的商品。"
+        }
+      ],
+      "tables": {
+        "qc_workbench_batches": [
+          {
+            "batch": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+            "account": "100001",
+            "config": {
+              "account_ids": [
+                "sample"
+              ],
+              "product_accounts": {
+                "100001": [
+                  "sample"
+                ]
+              },
+              "expected_account_id": "100001",
+              "verify_new_products": true
+            },
+            "created": 1797051251.0,
+            "started": 1
+          }
+        ],
+        "qc_workbench_batch_items": [
+          {
+            "batch": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+            "position": 0,
+            "account": "100001",
+            "product": "100001",
+            "name": "track",
+            "stage": "ready",
+            "plan": "",
+            "message": "已核实本款所选抖音号均无计划，等待确认发布。"
+          }
+        ],
+        "qc_workbench_plan_names": [],
+        "qc_workbench_item_groups": [],
+        "qc_roster_observations": [],
+        "qc_roster_attempts": [],
+        "qc_roster_api_hold": []
+      },
+      "web_reads": [],
+      "notices": [
+        [
+          "整批可选抖音号读取完成",
+          "已沿用本机记录 1 款。"
+        ]
+      ],
+      "leases": []
+    }
+  },
+  {
+    "name": "retry_changed",
+    "stamp": 1797051261.0,
+    "seed": {
+      "qc_workbench_batches": [
+        {
+          "batch": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+          "account": "100001",
+          "config": {
+            "account_ids": [
+              "sample"
+            ],
+            "product_accounts": {
+              "100001": [
+                "sample"
+              ]
+            },
+            "expected_account_id": "100001",
+            "verify_new_products": true
+          },
+          "created": 1797051251.0,
+          "started": 1
+        }
+      ],
+      "qc_workbench_batch_items": [
+        {
+          "batch": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+          "position": 0,
+          "account": "100001",
+          "product": "100001",
+          "name": "track",
+          "stage": "ready",
+          "plan": "",
+          "message": "已核实本款所选抖音号均无计划，等待确认发布。"
+        }
+      ]
+    },
+    "sidecar": {
+      "version": 1,
+      "receipts": [
+        {
+          "owner": "100001",
+          "origin": "saved_selection",
+          "batch_id": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+          "handles": [
+            "sample"
+          ],
+          "evidence_at": 1797051261.0,
+          "products": {
+            "100001": "track"
+          }
+        }
+      ]
+    },
+    "fixture": {
+      "evidence": {
+        "qianchuan": {
+          "business": true,
+          "accounts": [
+            "100001"
+          ]
+        }
+      },
+      "ops": {
+        "accounts:state": [
+          {
+            "hasMain": true,
+            "empty": true,
+            "products": true,
+            "accounts": true,
+            "onlyOne": true
+          }
+        ],
+        "accounts:opening": [
+          {
+            "kind": "ready"
+          }
+        ],
+        "accounts:prepareMode": [
+          "ready"
+        ],
+        "accounts:baseline": [
+          {}
+        ],
+        "accounts:setProduct": [
+          true
+        ],
+        "accounts:submitSearch": [
+          true
+        ],
+        "accounts:result": [
+          {
+            "kind": "match",
+            "selected": 0,
+            "checked": false
+          }
+        ],
+        "accounts:selectProduct": [
+          true
+        ],
+        "accounts:candidate": [
+          {
+            "checked": true,
+            "selected": 1
+          }
+        ],
+        "accounts:next": [
+          true
+        ],
+        "accounts:read": [
+          {
+            "records": [
+              {
+                "id": "sample",
+                "eligible": true,
+                "selected": false
+              }
+            ],
+            "total": 1,
+            "selected": 0,
+            "filtered": false,
+            "empty": false,
+            "next": false,
+            "page": 1
+          }
+        ]
+      }
+    },
+    "steps": [
+      {
+        "action": "start",
+        "payload": {
+          "advertiser_id": "100001",
+          "product_ids": [
+            "100001"
+          ],
+          "account_ids": [
+            "sample"
+          ],
+          "read_mode": "web"
+        }
+      },
+      {
+        "action": "retry",
+        "payload": {
+          "account_ids": [
+            "other"
+          ]
+        }
+      }
+    ],
+    "bad_root": false,
+    "expected": {
+      "replies": [
+        {
+          "ok": true,
+          "data": {
+            "job_id": true,
+            "state": "complete",
+            "processed": 1,
+            "total": 1,
+            "advertiser_id": "100001",
+            "account_ids": [
+              "sample"
+            ],
+            "read_mode": "web",
+            "cancel_requested": false,
+            "cached_count": 1,
+            "legacy_count": 1,
+            "attempt_count": 0,
+            "read_count": 0,
+            "undispatched_count": 0,
+            "remaining_count": 0,
+            "rows": [
+              {
+                "product_id": "100001",
+                "name": "",
+                "status": "complete",
+                "account_id": "100001",
+                "accounts_complete": false,
+                "roster_complete": false,
+                "accounts": [
+                  {
+                    "id": "sample",
+                    "name": "sample",
+                    "eligible": null,
+                    "selected": false,
+                    "mall": null,
+                    "reason": "",
+                    "issue": ""
+                  }
+                ],
+                "message": "上次批次已选本组抖音号。",
+                "source": "legacy_batch",
+                "cache_source": "legacy",
+                "evidence_scope": "selection",
+                "legacy_origin": "saved_selection",
+                "evidence_handles": [
+                  "sample"
+                ],
+                "evidence_at": true,
+                "expires_at": true,
+                "selection_ready": true,
+                "selection_reason": "",
+                "requires_mall": false
+              }
+            ],
+            "accounts": [
+              {
+                "id": "sample",
+                "name": "sample",
+                "eligible_product_ids": [],
+                "ineligible_product_ids": [],
+                "unknown_product_ids": [
+                  "100001"
+                ],
+                "mall_product_ids": []
+              }
+            ],
+            "retry_product_ids": [],
+            "recheck_product_ids": [],
+            "counts": {
+              "complete": 1
+            },
+            "attempt": 1
+          }
+        },
+        {
+          "ok": true,
+          "data": {
+            "job_id": true,
+            "state": "complete",
+            "processed": 1,
+            "total": 1,
+            "advertiser_id": "100001",
+            "account_ids": [
+              "other"
+            ],
+            "read_mode": "web",
+            "cancel_requested": false,
+            "cached_count": 0,
+            "legacy_count": 0,
+            "attempt_count": 0,
+            "read_count": 1,
+            "undispatched_count": 0,
+            "remaining_count": 0,
+            "rows": [
+              {
+                "product_id": "100001",
+                "name": "",
+                "status": "complete",
+                "account_id": "100001",
+                "accounts_complete": true,
+                "roster_complete": true,
+                "accounts": [
+                  {
+                    "id": "sample",
+                    "name": "sample",
+                    "eligible": true,
+                    "mall": false,
+                    "selected": false,
+                    "reason": "",
+                    "issue": ""
+                  }
+                ],
+                "message": "已读完本商品的候选抖音号名单。",
+                "source": "web",
+                "requires_mall": false,
+                "selection_ready": false,
+                "selection_reason": "other · 本款完整候选名单中没有该号。",
+                "read_attempted": true,
+                "evidence_at": true,
+                "expires_at": true
+              }
+            ],
+            "accounts": [
+              {
+                "id": "sample",
+                "name": "sample",
+                "eligible_product_ids": [
+                  "100001"
+                ],
+                "ineligible_product_ids": [],
+                "unknown_product_ids": [],
+                "mall_product_ids": []
+              }
+            ],
+            "retry_product_ids": [],
+            "recheck_product_ids": [],
+            "counts": {
+              "complete": 1
+            },
+            "attempt": 2
+          }
+        }
+      ],
+      "tables": {
+        "qc_workbench_batches": [
+          {
+            "batch": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+            "account": "100001",
+            "config": {
+              "account_ids": [
+                "sample"
+              ],
+              "product_accounts": {
+                "100001": [
+                  "sample"
+                ]
+              },
+              "expected_account_id": "100001",
+              "verify_new_products": true
+            },
+            "created": 1797051251.0,
+            "started": 1
+          }
+        ],
+        "qc_workbench_batch_items": [
+          {
+            "batch": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+            "position": 0,
+            "account": "100001",
+            "product": "100001",
+            "name": "track",
+            "stage": "ready",
+            "plan": "",
+            "message": "已核实本款所选抖音号均无计划，等待确认发布。"
+          }
+        ],
+        "qc_workbench_plan_names": [],
+        "qc_workbench_item_groups": [],
+        "qc_roster_observations": [
+          {
+            "owner": "cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc:100001",
+            "product": "100001",
+            "observed": true,
+            "scope": [
+              "other"
+            ],
+            "data": {
+              "product_id": "100001",
+              "name": "",
+              "status": "complete",
+              "account_id": "100001",
+              "accounts_complete": true,
+              "roster_complete": true,
+              "accounts": [
+                {
+                  "id": "sample",
+                  "name": "sample",
+                  "eligible": true,
+                  "mall": false,
+                  "selected": false,
+                  "reason": "",
+                  "issue": ""
+                }
+              ],
+              "message": "已读完本商品的候选抖音号名单。",
+              "source": "web",
+              "requires_mall": false,
+              "selection_ready": false,
+              "selection_reason": "other · 本款完整候选名单中没有该号。",
+              "read_attempted": true,
+              "evidence_at": true,
+              "expires_at": true
+            }
+          }
+        ],
+        "qc_roster_attempts": [],
+        "qc_roster_api_hold": []
+      },
+      "web_reads": [
+        [
+          "100001",
+          "100001"
+        ]
+      ],
+      "notices": [
+        [
+          "整批可选抖音号读取完成",
+          "已沿用本机记录 1 款。"
+        ],
+        [
+          "整批可选抖音号读取完成",
+          "本次读取并核对 1 款。"
+        ]
+      ],
+      "leases": [
+        "enter",
+        "drop"
+      ]
+    }
+  },
+  {
+    "name": "retry_force",
+    "stamp": 1797051261.0,
+    "seed": {
+      "qc_workbench_batches": [
+        {
+          "batch": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+          "account": "100001",
+          "config": {
+            "account_ids": [
+              "sample"
+            ],
+            "product_accounts": {
+              "100001": [
+                "sample"
+              ]
+            },
+            "expected_account_id": "100001",
+            "verify_new_products": true
+          },
+          "created": 1797051251.0,
+          "started": 1
+        }
+      ],
+      "qc_workbench_batch_items": [
+        {
+          "batch": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+          "position": 0,
+          "account": "100001",
+          "product": "100001",
+          "name": "track",
+          "stage": "ready",
+          "plan": "",
+          "message": "已核实本款所选抖音号均无计划，等待确认发布。"
+        }
+      ]
+    },
+    "sidecar": {
+      "version": 1,
+      "receipts": [
+        {
+          "owner": "100001",
+          "origin": "saved_selection",
+          "batch_id": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+          "handles": [
+            "sample"
+          ],
+          "evidence_at": 1797051261.0,
+          "products": {
+            "100001": "track"
+          }
+        }
+      ]
+    },
+    "fixture": {
+      "evidence": {
+        "qianchuan": {
+          "business": true,
+          "accounts": [
+            "100001"
+          ]
+        }
+      },
+      "ops": {
+        "accounts:state": [
+          {
+            "hasMain": true,
+            "empty": true,
+            "products": true,
+            "accounts": true,
+            "onlyOne": true
+          }
+        ],
+        "accounts:opening": [
+          {
+            "kind": "ready"
+          }
+        ],
+        "accounts:prepareMode": [
+          "ready"
+        ],
+        "accounts:baseline": [
+          {}
+        ],
+        "accounts:setProduct": [
+          true
+        ],
+        "accounts:submitSearch": [
+          true
+        ],
+        "accounts:result": [
+          {
+            "kind": "match",
+            "selected": 0,
+            "checked": false
+          }
+        ],
+        "accounts:selectProduct": [
+          true
+        ],
+        "accounts:candidate": [
+          {
+            "checked": true,
+            "selected": 1
+          }
+        ],
+        "accounts:next": [
+          true
+        ],
+        "accounts:read": [
+          {
+            "records": [
+              {
+                "id": "sample",
+                "eligible": true,
+                "selected": false
+              }
+            ],
+            "total": 1,
+            "selected": 0,
+            "filtered": false,
+            "empty": false,
+            "next": false,
+            "page": 1
+          }
+        ]
+      }
+    },
+    "steps": [
+      {
+        "action": "start",
+        "payload": {
+          "advertiser_id": "100001",
+          "product_ids": [
+            "100001"
+          ],
+          "account_ids": [
+            "sample"
+          ],
+          "read_mode": "web"
+        }
+      },
+      {
+        "action": "retry",
+        "payload": {
+          "account_ids": [
+            "other"
+          ],
+          "product_ids": [
+            "100001"
+          ],
+          "force_refresh": true
+        }
+      }
+    ],
+    "bad_root": false,
+    "expected": {
+      "replies": [
+        {
+          "ok": true,
+          "data": {
+            "job_id": true,
+            "state": "complete",
+            "processed": 1,
+            "total": 1,
+            "advertiser_id": "100001",
+            "account_ids": [
+              "sample"
+            ],
+            "read_mode": "web",
+            "cancel_requested": false,
+            "cached_count": 1,
+            "legacy_count": 1,
+            "attempt_count": 0,
+            "read_count": 0,
+            "undispatched_count": 0,
+            "remaining_count": 0,
+            "rows": [
+              {
+                "product_id": "100001",
+                "name": "",
+                "status": "complete",
+                "account_id": "100001",
+                "accounts_complete": false,
+                "roster_complete": false,
+                "accounts": [
+                  {
+                    "id": "sample",
+                    "name": "sample",
+                    "eligible": null,
+                    "selected": false,
+                    "mall": null,
+                    "reason": "",
+                    "issue": ""
+                  }
+                ],
+                "message": "上次批次已选本组抖音号。",
+                "source": "legacy_batch",
+                "cache_source": "legacy",
+                "evidence_scope": "selection",
+                "legacy_origin": "saved_selection",
+                "evidence_handles": [
+                  "sample"
+                ],
+                "evidence_at": true,
+                "expires_at": true,
+                "selection_ready": true,
+                "selection_reason": "",
+                "requires_mall": false
+              }
+            ],
+            "accounts": [
+              {
+                "id": "sample",
+                "name": "sample",
+                "eligible_product_ids": [],
+                "ineligible_product_ids": [],
+                "unknown_product_ids": [
+                  "100001"
+                ],
+                "mall_product_ids": []
+              }
+            ],
+            "retry_product_ids": [],
+            "recheck_product_ids": [],
+            "counts": {
+              "complete": 1
+            },
+            "attempt": 1
+          }
+        },
+        {
+          "ok": true,
+          "data": {
+            "job_id": true,
+            "state": "complete",
+            "processed": 1,
+            "total": 1,
+            "advertiser_id": "100001",
+            "account_ids": [
+              "other"
+            ],
+            "read_mode": "web",
+            "cancel_requested": false,
+            "cached_count": 0,
+            "legacy_count": 0,
+            "attempt_count": 0,
+            "read_count": 1,
+            "undispatched_count": 0,
+            "remaining_count": 0,
+            "rows": [
+              {
+                "product_id": "100001",
+                "name": "",
+                "status": "complete",
+                "account_id": "100001",
+                "accounts_complete": true,
+                "roster_complete": true,
+                "accounts": [
+                  {
+                    "id": "sample",
+                    "name": "sample",
+                    "eligible": true,
+                    "mall": false,
+                    "selected": false,
+                    "reason": "",
+                    "issue": ""
+                  }
+                ],
+                "message": "已读完本商品的候选抖音号名单。",
+                "source": "web",
+                "requires_mall": false,
+                "selection_ready": false,
+                "selection_reason": "other · 本款完整候选名单中没有该号。",
+                "read_attempted": true,
+                "evidence_at": true,
+                "expires_at": true
+              }
+            ],
+            "accounts": [
+              {
+                "id": "sample",
+                "name": "sample",
+                "eligible_product_ids": [
+                  "100001"
+                ],
+                "ineligible_product_ids": [],
+                "unknown_product_ids": [],
+                "mall_product_ids": []
+              }
+            ],
+            "retry_product_ids": [],
+            "recheck_product_ids": [],
+            "counts": {
+              "complete": 1
+            },
+            "attempt": 2
+          }
+        }
+      ],
+      "tables": {
+        "qc_workbench_batches": [
+          {
+            "batch": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+            "account": "100001",
+            "config": {
+              "account_ids": [
+                "sample"
+              ],
+              "product_accounts": {
+                "100001": [
+                  "sample"
+                ]
+              },
+              "expected_account_id": "100001",
+              "verify_new_products": true
+            },
+            "created": 1797051251.0,
+            "started": 1
+          }
+        ],
+        "qc_workbench_batch_items": [
+          {
+            "batch": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+            "position": 0,
+            "account": "100001",
+            "product": "100001",
+            "name": "track",
+            "stage": "ready",
+            "plan": "",
+            "message": "已核实本款所选抖音号均无计划，等待确认发布。"
+          }
+        ],
+        "qc_workbench_plan_names": [],
+        "qc_workbench_item_groups": [],
+        "qc_roster_observations": [
+          {
+            "owner": "cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc:100001",
+            "product": "100001",
+            "observed": true,
+            "scope": [
+              "other"
+            ],
+            "data": {
+              "product_id": "100001",
+              "name": "",
+              "status": "complete",
+              "account_id": "100001",
+              "accounts_complete": true,
+              "roster_complete": true,
+              "accounts": [
+                {
+                  "id": "sample",
+                  "name": "sample",
+                  "eligible": true,
+                  "mall": false,
+                  "selected": false,
+                  "reason": "",
+                  "issue": ""
+                }
+              ],
+              "message": "已读完本商品的候选抖音号名单。",
+              "source": "web",
+              "requires_mall": false,
+              "selection_ready": false,
+              "selection_reason": "other · 本款完整候选名单中没有该号。",
+              "read_attempted": true,
+              "evidence_at": true,
+              "expires_at": true
+            }
+          }
+        ],
+        "qc_roster_attempts": [],
+        "qc_roster_api_hold": []
+      },
+      "web_reads": [
+        [
+          "100001",
+          "100001"
+        ]
+      ],
+      "notices": [
+        [
+          "整批可选抖音号读取完成",
+          "已沿用本机记录 1 款。"
+        ],
+        [
+          "整批可选抖音号读取完成",
+          "本次读取并核对 1 款。"
+        ]
+      ],
+      "leases": [
+        "enter",
+        "drop"
+      ]
+    }
+  },
+  {
+    "name": "late_owner",
+    "stamp": 1797051261.0,
+    "seed": {
+      "qc_workbench_batches": [
+        {
+          "batch": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+          "account": "100001",
+          "config": {
+            "account_ids": [
+              "sample"
+            ],
+            "product_accounts": {
+              "100002": [
+                "sample"
+              ]
+            },
+            "expected_account_id": "100001",
+            "verify_new_products": true
+          },
+          "created": 1797051251.0,
+          "started": 1
+        }
+      ],
+      "qc_workbench_batch_items": [
+        {
+          "batch": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+          "position": 0,
+          "account": "100001",
+          "product": "100002",
+          "name": "track",
+          "stage": "ready",
+          "plan": "",
+          "message": "已核实本款所选抖音号均无计划，等待确认发布。"
+        }
+      ]
+    },
+    "sidecar": {
+      "version": 1,
+      "receipts": [
+        {
+          "owner": "100001",
+          "origin": "saved_selection",
+          "batch_id": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+          "handles": [
+            "sample"
+          ],
+          "evidence_at": 1797051261.0,
+          "products": {
+            "100002": "track"
+          }
+        }
+      ]
+    },
+    "fixture": {
+      "evidence": {
+        "qianchuan": {
+          "business": true,
+          "accounts": [
+            "100001"
+          ]
+        }
+      },
+      "ops": {
+        "accounts:state": [
+          {
+            "hasMain": true,
+            "empty": true,
+            "products": true,
+            "accounts": true,
+            "onlyOne": true
+          }
+        ],
+        "accounts:opening": [
+          {
+            "kind": "ready"
+          }
+        ],
+        "accounts:prepareMode": [
+          "ready"
+        ],
+        "accounts:baseline": [
+          {}
+        ],
+        "accounts:setProduct": [
+          true
+        ],
+        "accounts:submitSearch": [
+          true
+        ],
+        "accounts:result": [
+          {
+            "kind": "match",
+            "selected": 0,
+            "checked": false
+          }
+        ],
+        "accounts:selectProduct": [
+          true
+        ],
+        "accounts:candidate": [
+          {
+            "checked": true,
+            "selected": 1
+          }
+        ],
+        "accounts:next": [
+          true
+        ],
+        "accounts:read": [
+          {
+            "records": [
+              {
+                "id": "sample",
+                "eligible": true,
+                "selected": false
+              }
+            ],
+            "total": 1,
+            "selected": 0,
+            "filtered": false,
+            "empty": false,
+            "next": false,
+            "page": 1
+          }
+        ]
+      }
+    },
+    "steps": [
+      {
+        "action": "start",
+        "payload": {
+          "product_ids": [
+            "100001",
+            "100002"
+          ],
+          "account_ids": [
+            "sample"
+          ],
+          "read_mode": "web"
+        }
+      }
+    ],
+    "bad_root": false,
+    "expected": {
+      "replies": [
+        {
+          "ok": true,
+          "data": {
+            "job_id": true,
+            "state": "complete",
+            "processed": 2,
+            "total": 2,
+            "advertiser_id": "100001",
+            "account_ids": [
+              "sample"
+            ],
+            "read_mode": "web",
+            "cancel_requested": false,
+            "cached_count": 1,
+            "legacy_count": 1,
+            "attempt_count": 0,
+            "read_count": 1,
+            "undispatched_count": 0,
+            "remaining_count": 0,
+            "rows": [
+              {
+                "product_id": "100001",
+                "name": "",
+                "status": "complete",
+                "account_id": "100001",
+                "accounts_complete": true,
+                "roster_complete": true,
+                "accounts": [
+                  {
+                    "id": "sample",
+                    "name": "sample",
+                    "eligible": true,
+                    "mall": false,
+                    "selected": false,
+                    "reason": "",
+                    "issue": ""
+                  }
+                ],
+                "message": "已读完本商品的候选抖音号名单。",
+                "source": "web",
+                "requires_mall": false,
+                "selection_ready": true,
+                "selection_reason": "",
+                "read_attempted": true,
+                "evidence_at": true,
+                "expires_at": true
+              },
+              {
+                "product_id": "100002",
+                "name": "",
+                "status": "complete",
+                "account_id": "100001",
+                "accounts_complete": false,
+                "roster_complete": false,
+                "accounts": [
+                  {
+                    "id": "sample",
+                    "name": "sample",
+                    "eligible": null,
+                    "selected": false,
+                    "mall": null,
+                    "reason": "",
+                    "issue": ""
+                  }
+                ],
+                "message": "上次批次已选本组抖音号。",
+                "source": "legacy_batch",
+                "cache_source": "legacy",
+                "evidence_scope": "selection",
+                "legacy_origin": "saved_selection",
+                "evidence_handles": [
+                  "sample"
+                ],
+                "evidence_at": true,
+                "expires_at": true,
+                "selection_ready": true,
+                "selection_reason": "",
+                "requires_mall": false
+              }
+            ],
+            "accounts": [
+              {
+                "id": "sample",
+                "name": "sample",
+                "eligible_product_ids": [
+                  "100001"
+                ],
+                "ineligible_product_ids": [],
+                "unknown_product_ids": [
+                  "100002"
+                ],
+                "mall_product_ids": []
+              }
+            ],
+            "retry_product_ids": [],
+            "recheck_product_ids": [],
+            "counts": {
+              "complete": 2
+            },
+            "attempt": 1
+          }
+        }
+      ],
+      "tables": {
+        "qc_workbench_batches": [
+          {
+            "batch": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+            "account": "100001",
+            "config": {
+              "account_ids": [
+                "sample"
+              ],
+              "product_accounts": {
+                "100002": [
+                  "sample"
+                ]
+              },
+              "expected_account_id": "100001",
+              "verify_new_products": true
+            },
+            "created": 1797051251.0,
+            "started": 1
+          }
+        ],
+        "qc_workbench_batch_items": [
+          {
+            "batch": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+            "position": 0,
+            "account": "100001",
+            "product": "100002",
+            "name": "track",
+            "stage": "ready",
+            "plan": "",
+            "message": "已核实本款所选抖音号均无计划，等待确认发布。"
+          }
+        ],
+        "qc_workbench_plan_names": [],
+        "qc_workbench_item_groups": [],
+        "qc_roster_observations": [
+          {
+            "owner": "cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc:100001",
+            "product": "100001",
+            "observed": true,
+            "scope": [
+              "sample"
+            ],
+            "data": {
+              "product_id": "100001",
+              "name": "",
+              "status": "complete",
+              "account_id": "100001",
+              "accounts_complete": true,
+              "roster_complete": true,
+              "accounts": [
+                {
+                  "id": "sample",
+                  "name": "sample",
+                  "eligible": true,
+                  "mall": false,
+                  "selected": false,
+                  "reason": "",
+                  "issue": ""
+                }
+              ],
+              "message": "已读完本商品的候选抖音号名单。",
+              "source": "web",
+              "requires_mall": false,
+              "selection_ready": true,
+              "selection_reason": "",
+              "read_attempted": true,
+              "evidence_at": true,
+              "expires_at": true
+            }
+          }
+        ],
+        "qc_roster_attempts": [],
+        "qc_roster_api_hold": []
+      },
+      "web_reads": [
+        [
+          "100001",
+          null
+        ]
+      ],
+      "notices": [
+        [
+          "整批可选抖音号读取完成",
+          "本次读取并核对 1 款。 已沿用本机记录 1 款。"
+        ]
+      ],
+      "leases": [
+        "enter",
+        "drop"
+      ]
+    }
+  },
+  {
+    "name": "empty_handles",
+    "stamp": 1797051261.0,
+    "seed": {
+      "qc_workbench_batches": [
+        {
+          "batch": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+          "account": "100001",
+          "config": {
+            "account_ids": [
+              "sample"
+            ],
+            "product_accounts": {
+              "100001": [
+                "sample"
+              ]
+            },
+            "expected_account_id": "100001",
+            "verify_new_products": true
+          },
+          "created": 1797051251.0,
+          "started": 1
+        }
+      ],
+      "qc_workbench_batch_items": [
+        {
+          "batch": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+          "position": 0,
+          "account": "100001",
+          "product": "100001",
+          "name": "track",
+          "stage": "ready",
+          "plan": "",
+          "message": "已核实本款所选抖音号均无计划，等待确认发布。"
+        }
+      ]
+    },
+    "sidecar": {
+      "version": 1,
+      "receipts": [
+        {
+          "owner": "100001",
+          "origin": "saved_selection",
+          "batch_id": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+          "handles": [
+            "sample"
+          ],
+          "evidence_at": 1797051261.0,
+          "products": {
+            "100001": "track"
+          }
+        }
+      ]
+    },
+    "fixture": {
+      "evidence": {
+        "qianchuan": {
+          "business": true,
+          "accounts": [
+            "100001"
+          ]
+        }
+      },
+      "ops": {
+        "accounts:state": [
+          {
+            "hasMain": true,
+            "empty": true,
+            "products": true,
+            "accounts": true,
+            "onlyOne": true
+          }
+        ],
+        "accounts:opening": [
+          {
+            "kind": "ready"
+          }
+        ],
+        "accounts:prepareMode": [
+          "ready"
+        ],
+        "accounts:baseline": [
+          {}
+        ],
+        "accounts:setProduct": [
+          true
+        ],
+        "accounts:submitSearch": [
+          true
+        ],
+        "accounts:result": [
+          {
+            "kind": "match",
+            "selected": 0,
+            "checked": false
+          }
+        ],
+        "accounts:selectProduct": [
+          true
+        ],
+        "accounts:candidate": [
+          {
+            "checked": true,
+            "selected": 1
+          }
+        ],
+        "accounts:next": [
+          true
+        ],
+        "accounts:read": [
+          {
+            "records": [
+              {
+                "id": "sample",
+                "eligible": true,
+                "selected": false
+              }
+            ],
+            "total": 1,
+            "selected": 0,
+            "filtered": false,
+            "empty": false,
+            "next": false,
+            "page": 1
+          }
+        ]
+      }
+    },
+    "steps": [
+      {
+        "action": "cached",
+        "payload": {
+          "advertiser_id": "100001",
+          "product_ids": [
+            "100001"
+          ],
+          "account_ids": [],
+          "read_mode": "web"
+        }
+      }
+    ],
+    "bad_root": false,
+    "expected": {
+      "replies": [
+        {
+          "ok": true,
+          "data": {
+            "job_id": false,
+            "state": "cached",
+            "processed": 0,
+            "total": 1,
+            "advertiser_id": "100001",
+            "account_ids": [],
+            "read_mode": "web",
+            "cancel_requested": false,
+            "cached_count": 0,
+            "legacy_count": 0,
+            "attempt_count": 0,
+            "read_count": 0,
+            "undispatched_count": 0,
+            "remaining_count": 1,
+            "rows": [
+              {
+                "product_id": "100001",
+                "name": "",
+                "status": "pending",
+                "account_id": "",
+                "accounts_complete": false,
+                "roster_complete": false,
+                "accounts": [],
+                "message": "",
+                "source": ""
+              }
+            ],
+            "accounts": [],
+            "retry_product_ids": [],
+            "recheck_product_ids": [],
+            "counts": {
+              "pending": 1
+            },
+            "attempt": 1
+          }
+        }
+      ],
+      "tables": {
+        "qc_workbench_batches": [
+          {
+            "batch": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+            "account": "100001",
+            "config": {
+              "account_ids": [
+                "sample"
+              ],
+              "product_accounts": {
+                "100001": [
+                  "sample"
+                ]
+              },
+              "expected_account_id": "100001",
+              "verify_new_products": true
+            },
+            "created": 1797051251.0,
+            "started": 1
+          }
+        ],
+        "qc_workbench_batch_items": [
+          {
+            "batch": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+            "position": 0,
+            "account": "100001",
+            "product": "100001",
+            "name": "track",
+            "stage": "ready",
+            "plan": "",
+            "message": "已核实本款所选抖音号均无计划，等待确认发布。"
+          }
+        ],
+        "qc_workbench_plan_names": [],
+        "qc_workbench_item_groups": [],
+        "qc_roster_observations": [],
+        "qc_roster_attempts": [],
+        "qc_roster_api_hold": []
+      },
+      "web_reads": [],
+      "notices": [],
+      "leases": []
+    }
+  },
+  {
+    "name": "changed_scope",
+    "stamp": 1797051261.0,
+    "seed": {
+      "qc_workbench_batches": [
+        {
+          "batch": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+          "account": "100001",
+          "config": {
+            "account_ids": [
+              "sample"
+            ],
+            "product_accounts": {
+              "100001": [
+                "sample"
+              ]
+            },
+            "expected_account_id": "100001",
+            "verify_new_products": true
+          },
+          "created": 1797051251.0,
+          "started": 1
+        }
+      ],
+      "qc_workbench_batch_items": [
+        {
+          "batch": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+          "position": 0,
+          "account": "100001",
+          "product": "100001",
+          "name": "track",
+          "stage": "ready",
+          "plan": "",
+          "message": "已核实本款所选抖音号均无计划，等待确认发布。"
+        }
+      ]
+    },
+    "sidecar": {
+      "version": 1,
+      "receipts": [
+        {
+          "owner": "100001",
+          "origin": "saved_selection",
+          "batch_id": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+          "handles": [
+            "sample"
+          ],
+          "evidence_at": 1797051261.0,
+          "products": {
+            "100001": "track"
+          }
+        }
+      ]
+    },
+    "fixture": {
+      "evidence": {
+        "qianchuan": {
+          "business": true,
+          "accounts": [
+            "100001"
+          ]
+        }
+      },
+      "ops": {
+        "accounts:state": [
+          {
+            "hasMain": true,
+            "empty": true,
+            "products": true,
+            "accounts": true,
+            "onlyOne": true
+          }
+        ],
+        "accounts:opening": [
+          {
+            "kind": "ready"
+          }
+        ],
+        "accounts:prepareMode": [
+          "ready"
+        ],
+        "accounts:baseline": [
+          {}
+        ],
+        "accounts:setProduct": [
+          true
+        ],
+        "accounts:submitSearch": [
+          true
+        ],
+        "accounts:result": [
+          {
+            "kind": "match",
+            "selected": 0,
+            "checked": false
+          }
+        ],
+        "accounts:selectProduct": [
+          true
+        ],
+        "accounts:candidate": [
+          {
+            "checked": true,
+            "selected": 1
+          }
+        ],
+        "accounts:next": [
+          true
+        ],
+        "accounts:read": [
+          {
+            "records": [
+              {
+                "id": "sample",
+                "eligible": true,
+                "selected": false
+              }
+            ],
+            "total": 1,
+            "selected": 0,
+            "filtered": false,
+            "empty": false,
+            "next": false,
+            "page": 1
+          }
+        ]
+      }
+    },
+    "steps": [
+      {
+        "action": "cached",
+        "payload": {
+          "advertiser_id": "100001",
+          "product_ids": [
+            "100001"
+          ],
+          "account_ids": [
+            "other"
+          ],
+          "read_mode": "web"
+        }
+      }
+    ],
+    "bad_root": false,
+    "expected": {
+      "replies": [
+        {
+          "ok": true,
+          "data": {
+            "job_id": false,
+            "state": "cached",
+            "processed": 0,
+            "total": 1,
+            "advertiser_id": "100001",
+            "account_ids": [
+              "other"
+            ],
+            "read_mode": "web",
+            "cancel_requested": false,
+            "cached_count": 0,
+            "legacy_count": 0,
+            "attempt_count": 0,
+            "read_count": 0,
+            "undispatched_count": 0,
+            "remaining_count": 1,
+            "rows": [
+              {
+                "product_id": "100001",
+                "name": "",
+                "status": "pending",
+                "account_id": "",
+                "accounts_complete": false,
+                "roster_complete": false,
+                "accounts": [],
+                "message": "",
+                "source": ""
+              }
+            ],
+            "accounts": [],
+            "retry_product_ids": [],
+            "recheck_product_ids": [],
+            "counts": {
+              "pending": 1
+            },
+            "attempt": 1
+          }
+        }
+      ],
+      "tables": {
+        "qc_workbench_batches": [
+          {
+            "batch": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+            "account": "100001",
+            "config": {
+              "account_ids": [
+                "sample"
+              ],
+              "product_accounts": {
+                "100001": [
+                  "sample"
+                ]
+              },
+              "expected_account_id": "100001",
+              "verify_new_products": true
+            },
+            "created": 1797051251.0,
+            "started": 1
+          }
+        ],
+        "qc_workbench_batch_items": [
+          {
+            "batch": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+            "position": 0,
+            "account": "100001",
+            "product": "100001",
+            "name": "track",
+            "stage": "ready",
+            "plan": "",
+            "message": "已核实本款所选抖音号均无计划，等待确认发布。"
+          }
+        ],
+        "qc_workbench_plan_names": [],
+        "qc_workbench_item_groups": [],
+        "qc_roster_observations": [],
+        "qc_roster_attempts": [],
+        "qc_roster_api_hold": []
+      },
+      "web_reads": [],
+      "notices": [],
+      "leases": []
+    }
+  },
+  {
+    "name": "sqlite_cached",
+    "stamp": 1797051261.0,
+    "seed": {
+      "qc_workbench_batches": [
+        {
+          "batch": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+          "account": "100001",
+          "config": {
+            "account_ids": [
+              "sample"
+            ],
+            "product_accounts": {
+              "100001": [
+                "sample"
+              ]
+            },
+            "expected_account_id": "100001",
+            "verify_new_products": true
+          },
+          "created": 1797051251.0,
+          "started": 1
+        }
+      ],
+      "qc_workbench_batch_items": [
+        {
+          "batch": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+          "position": 0,
+          "account": "100001",
+          "product": "100001",
+          "name": "track",
+          "stage": "ready",
+          "plan": "",
+          "message": "已核实本款所选抖音号均无计划，等待确认发布。"
+        }
+      ]
+    },
+    "sidecar": {
+      "version": 1,
+      "receipts": [
+        {
+          "owner": "100001",
+          "origin": "saved_selection",
+          "batch_id": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+          "handles": [
+            "sample"
+          ],
+          "evidence_at": 1797051261.0,
+          "products": {
+            "100001": "track"
+          }
+        }
+      ]
+    },
+    "fixture": {
+      "evidence": {
+        "qianchuan": {
+          "business": true,
+          "accounts": [
+            "100001"
+          ]
+        }
+      },
+      "ops": {
+        "accounts:state": [
+          {
+            "hasMain": true,
+            "empty": true,
+            "products": true,
+            "accounts": true,
+            "onlyOne": true
+          }
+        ],
+        "accounts:opening": [
+          {
+            "kind": "ready"
+          }
+        ],
+        "accounts:prepareMode": [
+          "ready"
+        ],
+        "accounts:baseline": [
+          {}
+        ],
+        "accounts:setProduct": [
+          true
+        ],
+        "accounts:submitSearch": [
+          true
+        ],
+        "accounts:result": [
+          {
+            "kind": "match",
+            "selected": 0,
+            "checked": false
+          }
+        ],
+        "accounts:selectProduct": [
+          true
+        ],
+        "accounts:candidate": [
+          {
+            "checked": true,
+            "selected": 1
+          }
+        ],
+        "accounts:next": [
+          true
+        ],
+        "accounts:read": [
+          {
+            "records": [
+              {
+                "id": "sample",
+                "eligible": true,
+                "selected": false
+              }
+            ],
+            "total": 1,
+            "selected": 0,
+            "filtered": false,
+            "empty": false,
+            "next": false,
+            "page": 1
+          }
+        ]
+      }
+    },
+    "steps": [
+      {
+        "action": "cached",
+        "payload": {
+          "advertiser_id": "100001",
+          "product_ids": [
+            "100001"
+          ],
+          "account_ids": [
+            "sample"
+          ],
+          "read_mode": "web"
+        }
+      }
+    ],
+    "bad_root": true,
+    "expected": {
+      "replies": [
+        {
+          "ok": false,
+          "error": "当前步骤未取得可核实的结果。"
+        }
+      ],
+      "tables": {
+        "qc_workbench_batches": [
+          {
+            "batch": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+            "account": "100001",
+            "config": {
+              "account_ids": [
+                "sample"
+              ],
+              "product_accounts": {
+                "100001": [
+                  "sample"
+                ]
+              },
+              "expected_account_id": "100001",
+              "verify_new_products": true
+            },
+            "created": 1797051251.0,
+            "started": 1
+          }
+        ],
+        "qc_workbench_batch_items": [
+          {
+            "batch": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+            "position": 0,
+            "account": "100001",
+            "product": "100001",
+            "name": "track",
+            "stage": "ready",
+            "plan": "",
+            "message": "已核实本款所选抖音号均无计划，等待确认发布。"
+          }
+        ],
+        "qc_workbench_plan_names": [],
+        "qc_workbench_item_groups": [],
+        "qc_roster_observations": [],
+        "qc_roster_attempts": [],
+        "qc_roster_api_hold": []
+      },
+      "web_reads": [],
+      "notices": [],
+      "leases": []
+    }
+  },
+  {
+    "name": "sqlite_late",
+    "stamp": 1797051261.0,
+    "seed": {
+      "qc_workbench_batches": [
+        {
+          "batch": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+          "account": "100001",
+          "config": {
+            "account_ids": [
+              "sample"
+            ],
+            "product_accounts": {
+              "100002": [
+                "sample"
+              ]
+            },
+            "expected_account_id": "100001",
+            "verify_new_products": true
+          },
+          "created": 1797051251.0,
+          "started": 1
+        }
+      ],
+      "qc_workbench_batch_items": [
+        {
+          "batch": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+          "position": 0,
+          "account": "100001",
+          "product": "100002",
+          "name": "track",
+          "stage": "ready",
+          "plan": "",
+          "message": "已核实本款所选抖音号均无计划，等待确认发布。"
+        }
+      ]
+    },
+    "sidecar": {
+      "version": 1,
+      "receipts": [
+        {
+          "owner": "100001",
+          "origin": "saved_selection",
+          "batch_id": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+          "handles": [
+            "sample"
+          ],
+          "evidence_at": 1797051261.0,
+          "products": {
+            "100002": "track"
+          }
+        }
+      ]
+    },
+    "fixture": {
+      "evidence": {
+        "qianchuan": {
+          "business": true,
+          "accounts": [
+            "100001"
+          ]
+        }
+      },
+      "ops": {
+        "accounts:state": [
+          {
+            "hasMain": true,
+            "empty": true,
+            "products": true,
+            "accounts": true,
+            "onlyOne": true
+          }
+        ],
+        "accounts:opening": [
+          {
+            "kind": "ready"
+          }
+        ],
+        "accounts:prepareMode": [
+          "ready"
+        ],
+        "accounts:baseline": [
+          {}
+        ],
+        "accounts:setProduct": [
+          true
+        ],
+        "accounts:submitSearch": [
+          true
+        ],
+        "accounts:result": [
+          {
+            "kind": "match",
+            "selected": 0,
+            "checked": false
+          }
+        ],
+        "accounts:selectProduct": [
+          true
+        ],
+        "accounts:candidate": [
+          {
+            "checked": true,
+            "selected": 1
+          }
+        ],
+        "accounts:next": [
+          true
+        ],
+        "accounts:read": [
+          {
+            "records": [
+              {
+                "id": "sample",
+                "eligible": true,
+                "selected": false
+              }
+            ],
+            "total": 1,
+            "selected": 0,
+            "filtered": false,
+            "empty": false,
+            "next": false,
+            "page": 1
+          }
+        ]
+      }
+    },
+    "steps": [
+      {
+        "action": "start",
+        "payload": {
+          "product_ids": [
+            "100001",
+            "100002"
+          ],
+          "account_ids": [
+            "sample"
+          ],
+          "read_mode": "web"
+        }
+      }
+    ],
+    "bad_root": true,
+    "expected": {
+      "replies": [
+        {
+          "ok": true,
+          "data": {
+            "job_id": true,
+            "state": "complete",
+            "processed": 2,
+            "total": 2,
+            "advertiser_id": "100001",
+            "account_ids": [
+              "sample"
+            ],
+            "read_mode": "web",
+            "cancel_requested": false,
+            "cached_count": 0,
+            "legacy_count": 0,
+            "attempt_count": 0,
+            "read_count": 0,
+            "undispatched_count": 0,
+            "remaining_count": 0,
+            "rows": [
+              {
+                "product_id": "100001",
+                "name": "",
+                "status": "failed",
+                "account_id": "100001",
+                "accounts_complete": false,
+                "roster_complete": false,
+                "accounts": [],
+                "message": "当前步骤未取得可核实的结果。",
+                "source": "",
+                "diagnostic": {
+                  "code": "read_failed",
+                  "kind": "qianchuan",
+                  "stage": "读取本款可选抖音号",
+                  "product_id": "100001",
+                  "plan_id": "",
+                  "reason": "当前步骤未取得可核实的结果。",
+                  "recovery": "核对当前页面及账户后，重新读取。",
+                  "retryable": true,
+                  "next_action": "retry_read",
+                  "write_state": "none",
+                  "reported_code": "",
+                  "evidence_level": "unknown"
+                },
+                "read_attempted": false,
+                "evidence_at": true,
+                "selection_ready": false,
+                "last_attempt_at": true,
+                "retry_after_at": true
+              },
+              {
+                "product_id": "100002",
+                "name": "",
+                "status": "failed",
+                "account_id": "100001",
+                "accounts_complete": false,
+                "roster_complete": false,
+                "accounts": [],
+                "message": "当前步骤未取得可核实的结果。",
+                "source": "",
+                "diagnostic": {
+                  "code": "read_failed",
+                  "kind": "qianchuan",
+                  "stage": "读取本款可选抖音号",
+                  "product_id": "100002",
+                  "plan_id": "",
+                  "reason": "当前步骤未取得可核实的结果。",
+                  "recovery": "核对当前页面及账户后，重新读取。",
+                  "retryable": true,
+                  "next_action": "retry_read",
+                  "write_state": "none",
+                  "reported_code": "",
+                  "evidence_level": "unknown"
+                },
+                "read_attempted": false,
+                "evidence_at": true,
+                "selection_ready": false,
+                "last_attempt_at": true,
+                "retry_after_at": true
+              }
+            ],
+            "accounts": [],
+            "retry_product_ids": [
+              "100001",
+              "100002"
+            ],
+            "recheck_product_ids": [],
+            "counts": {
+              "failed": 2
+            },
+            "attempt": 1
+          }
+        }
+      ],
+      "tables": {
+        "qc_workbench_batches": [
+          {
+            "batch": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+            "account": "100001",
+            "config": {
+              "account_ids": [
+                "sample"
+              ],
+              "product_accounts": {
+                "100002": [
+                  "sample"
+                ]
+              },
+              "expected_account_id": "100001",
+              "verify_new_products": true
+            },
+            "created": 1797051251.0,
+            "started": 1
+          }
+        ],
+        "qc_workbench_batch_items": [
+          {
+            "batch": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+            "position": 0,
+            "account": "100001",
+            "product": "100002",
+            "name": "track",
+            "stage": "ready",
+            "plan": "",
+            "message": "已核实本款所选抖音号均无计划，等待确认发布。"
+          }
+        ],
+        "qc_workbench_plan_names": [],
+        "qc_workbench_item_groups": [],
+        "qc_roster_observations": [
+          {
+            "owner": "cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc:100001",
+            "product": "100001",
+            "observed": true,
+            "scope": [
+              "sample"
+            ],
+            "data": {
+              "product_id": "100001",
+              "name": "",
+              "status": "complete",
+              "account_id": "100001",
+              "accounts_complete": true,
+              "roster_complete": true,
+              "accounts": [
+                {
+                  "id": "sample",
+                  "name": "sample",
+                  "eligible": true,
+                  "mall": false,
+                  "selected": false,
+                  "reason": "",
+                  "issue": ""
+                }
+              ],
+              "message": "已读完本商品的候选抖音号名单。",
+              "source": "web",
+              "requires_mall": false,
+              "selection_ready": true,
+              "selection_reason": "",
+              "read_attempted": true,
+              "evidence_at": true,
+              "expires_at": true
+            }
+          }
+        ],
+        "qc_roster_attempts": [
+          {
+            "owner": "cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc:100001",
+            "product": "100001",
+            "scope": [
+              "sample"
+            ],
+            "observed": true,
+            "retry_at": true,
+            "data": {
+              "product_id": "100001",
+              "name": "",
+              "status": "failed",
+              "account_id": "100001",
+              "accounts_complete": false,
+              "roster_complete": false,
+              "accounts": [],
+              "message": "当前步骤未取得可核实的结果。",
+              "source": "",
+              "diagnostic": {
+                "code": "read_failed",
+                "kind": "qianchuan",
+                "stage": "读取本款可选抖音号",
+                "product_id": "100001",
+                "plan_id": "",
+                "reason": "当前步骤未取得可核实的结果。",
+                "recovery": "核对当前页面及账户后，重新读取。",
+                "retryable": true,
+                "next_action": "retry_read",
+                "write_state": "none",
+                "reported_code": "",
+                "evidence_level": "unknown"
+              },
+              "read_attempted": false,
+              "evidence_at": true,
+              "selection_ready": false,
+              "last_attempt_at": true,
+              "retry_after_at": true
+            }
+          },
+          {
+            "owner": "cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc:100001",
+            "product": "100002",
+            "scope": [
+              "sample"
+            ],
+            "observed": true,
+            "retry_at": true,
+            "data": {
+              "product_id": "100002",
+              "name": "",
+              "status": "failed",
+              "account_id": "100001",
+              "accounts_complete": false,
+              "roster_complete": false,
+              "accounts": [],
+              "message": "当前步骤未取得可核实的结果。",
+              "source": "",
+              "diagnostic": {
+                "code": "read_failed",
+                "kind": "qianchuan",
+                "stage": "读取本款可选抖音号",
+                "product_id": "100002",
+                "plan_id": "",
+                "reason": "当前步骤未取得可核实的结果。",
+                "recovery": "核对当前页面及账户后，重新读取。",
+                "retryable": true,
+                "next_action": "retry_read",
+                "write_state": "none",
+                "reported_code": "",
+                "evidence_level": "unknown"
+              },
+              "read_attempted": false,
+              "evidence_at": true,
+              "selection_ready": false,
+              "last_attempt_at": true,
+              "retry_after_at": true
+            }
+          }
+        ],
+        "qc_roster_api_hold": []
+      },
+      "web_reads": [
+        [
+          "100001",
+          null
+        ]
+      ],
+      "notices": [
+        [
+          "整批可选抖音号读取完成",
+          "还有 2 款待核对，可在整批结果中查看原因并重读。"
+        ]
+      ],
+      "leases": [
+        "enter",
+        "drop"
+      ]
+    }
+  },
+  {
+    "name": "watermark--1--1",
+    "stamp": 1797051261.0,
+    "seed": {
+      "qc_workbench_batches": [
+        {
+          "batch": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+          "account": "100001",
+          "config": {
+            "account_ids": [
+              "sample"
+            ],
+            "product_accounts": {
+              "100001": [
+                "sample"
+              ]
+            },
+            "expected_account_id": "100001",
+            "verify_new_products": true
+          },
+          "created": 1797051251.0,
+          "started": 1
+        }
+      ],
+      "qc_workbench_batch_items": [
+        {
+          "batch": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+          "position": 0,
+          "account": "100001",
+          "product": "100001",
+          "name": "track",
+          "stage": "ready",
+          "plan": "",
+          "message": "已核实本款所选抖音号均无计划，等待确认发布。"
+        }
+      ],
+      "qc_roster_observations": [
+        {
+          "owner": "cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc:100001",
+          "product": "100001",
+          "scope": [
+            "sample"
+          ],
+          "observed": 1797051260.0,
+          "data": {
+            "product_id": "100099",
+            "account_id": "100001",
+            "status": "partial",
+            "accounts": [],
+            "roster_complete": false,
+            "message": "synthetic old"
+          }
+        }
+      ],
+      "qc_roster_attempts": [
+        {
+          "owner": "cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc:100001",
+          "product": "100001",
+          "scope": [
+            "sample"
+          ],
+          "observed": 1797051260.0,
+          "retry_at": 1797052161.0,
+          "data": {
+            "product_id": "100099",
+            "account_id": "100001",
+            "status": "partial",
+            "accounts": [],
+            "roster_complete": false,
+            "message": "synthetic old"
+          }
+        }
+      ]
+    },
+    "sidecar": {
+      "version": 1,
+      "receipts": [
+        {
+          "owner": "100001",
+          "origin": "saved_selection",
+          "batch_id": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+          "handles": [
+            "sample"
+          ],
+          "evidence_at": 1797051261.0,
+          "products": {
+            "100001": "track"
+          }
+        }
+      ]
+    },
+    "fixture": {
+      "evidence": {
+        "qianchuan": {
+          "business": true,
+          "accounts": [
+            "100001"
+          ]
+        }
+      },
+      "ops": {
+        "accounts:state": [
+          {
+            "hasMain": true,
+            "empty": true,
+            "products": true,
+            "accounts": true,
+            "onlyOne": true
+          }
+        ],
+        "accounts:opening": [
+          {
+            "kind": "ready"
+          }
+        ],
+        "accounts:prepareMode": [
+          "ready"
+        ],
+        "accounts:baseline": [
+          {}
+        ],
+        "accounts:setProduct": [
+          true
+        ],
+        "accounts:submitSearch": [
+          true
+        ],
+        "accounts:result": [
+          {
+            "kind": "match",
+            "selected": 0,
+            "checked": false
+          }
+        ],
+        "accounts:selectProduct": [
+          true
+        ],
+        "accounts:candidate": [
+          {
+            "checked": true,
+            "selected": 1
+          }
+        ],
+        "accounts:next": [
+          true
+        ],
+        "accounts:read": [
+          {
+            "records": [
+              {
+                "id": "sample",
+                "eligible": true,
+                "selected": false
+              }
+            ],
+            "total": 1,
+            "selected": 0,
+            "filtered": false,
+            "empty": false,
+            "next": false,
+            "page": 1
+          }
+        ]
+      }
+    },
+    "steps": [
+      {
+        "action": "cached",
+        "payload": {
+          "advertiser_id": "100001",
+          "product_ids": [
+            "100001"
+          ],
+          "account_ids": [
+            "sample"
+          ],
+          "read_mode": "web"
+        }
+      }
+    ],
+    "bad_root": false,
+    "expected": {
+      "replies": [
+        {
+          "ok": true,
+          "data": {
+            "job_id": false,
+            "state": "cached",
+            "processed": 1,
+            "total": 1,
+            "advertiser_id": "100001",
+            "account_ids": [
+              "sample"
+            ],
+            "read_mode": "web",
+            "cancel_requested": false,
+            "cached_count": 1,
+            "legacy_count": 1,
+            "attempt_count": 0,
+            "read_count": 0,
+            "undispatched_count": 0,
+            "remaining_count": 0,
+            "rows": [
+              {
+                "product_id": "100001",
+                "name": "",
+                "status": "complete",
+                "account_id": "100001",
+                "accounts_complete": false,
+                "roster_complete": false,
+                "accounts": [
+                  {
+                    "id": "sample",
+                    "name": "sample",
+                    "eligible": null,
+                    "selected": false,
+                    "mall": null,
+                    "reason": "",
+                    "issue": ""
+                  }
+                ],
+                "message": "上次批次已选本组抖音号。",
+                "source": "legacy_batch",
+                "cache_source": "legacy",
+                "evidence_scope": "selection",
+                "legacy_origin": "saved_selection",
+                "evidence_handles": [
+                  "sample"
+                ],
+                "evidence_at": true,
+                "expires_at": true,
+                "selection_ready": true,
+                "selection_reason": "",
+                "requires_mall": false
+              }
+            ],
+            "accounts": [
+              {
+                "id": "sample",
+                "name": "sample",
+                "eligible_product_ids": [],
+                "ineligible_product_ids": [],
+                "unknown_product_ids": [
+                  "100001"
+                ],
+                "mall_product_ids": []
+              }
+            ],
+            "retry_product_ids": [],
+            "recheck_product_ids": [],
+            "counts": {
+              "complete": 1
+            },
+            "attempt": 1
+          }
+        }
+      ],
+      "tables": {
+        "qc_workbench_batches": [
+          {
+            "batch": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+            "account": "100001",
+            "config": {
+              "account_ids": [
+                "sample"
+              ],
+              "product_accounts": {
+                "100001": [
+                  "sample"
+                ]
+              },
+              "expected_account_id": "100001",
+              "verify_new_products": true
+            },
+            "created": 1797051251.0,
+            "started": 1
+          }
+        ],
+        "qc_workbench_batch_items": [
+          {
+            "batch": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+            "position": 0,
+            "account": "100001",
+            "product": "100001",
+            "name": "track",
+            "stage": "ready",
+            "plan": "",
+            "message": "已核实本款所选抖音号均无计划，等待确认发布。"
+          }
+        ],
+        "qc_workbench_plan_names": [],
+        "qc_workbench_item_groups": [],
+        "qc_roster_observations": [
+          {
+            "owner": "cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc:100001",
+            "product": "100001",
+            "observed": true,
+            "scope": [
+              "sample"
+            ],
+            "data": {
+              "product_id": "100099",
+              "account_id": "100001",
+              "status": "partial",
+              "accounts": [],
+              "roster_complete": false,
+              "message": "synthetic old"
+            }
+          }
+        ],
+        "qc_roster_attempts": [
+          {
+            "owner": "cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc:100001",
+            "product": "100001",
+            "scope": [
+              "sample"
+            ],
+            "observed": true,
+            "retry_at": true,
+            "data": {
+              "product_id": "100099",
+              "account_id": "100001",
+              "status": "partial",
+              "accounts": [],
+              "roster_complete": false,
+              "message": "synthetic old"
+            }
+          }
+        ],
+        "qc_roster_api_hold": []
+      },
+      "web_reads": [],
+      "notices": [],
+      "leases": []
+    }
+  },
+  {
+    "name": "watermark-0-0",
+    "stamp": 1797051261.0,
+    "seed": {
+      "qc_workbench_batches": [
+        {
+          "batch": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+          "account": "100001",
+          "config": {
+            "account_ids": [
+              "sample"
+            ],
+            "product_accounts": {
+              "100001": [
+                "sample"
+              ]
+            },
+            "expected_account_id": "100001",
+            "verify_new_products": true
+          },
+          "created": 1797051251.0,
+          "started": 1
+        }
+      ],
+      "qc_workbench_batch_items": [
+        {
+          "batch": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+          "position": 0,
+          "account": "100001",
+          "product": "100001",
+          "name": "track",
+          "stage": "ready",
+          "plan": "",
+          "message": "已核实本款所选抖音号均无计划，等待确认发布。"
+        }
+      ],
+      "qc_roster_observations": [
+        {
+          "owner": "cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc:100001",
+          "product": "100001",
+          "scope": [
+            "sample"
+          ],
+          "observed": 1797051261.0,
+          "data": {
+            "product_id": "100099",
+            "account_id": "100001",
+            "status": "partial",
+            "accounts": [],
+            "roster_complete": false,
+            "message": "synthetic old"
+          }
+        }
+      ],
+      "qc_roster_attempts": [
+        {
+          "owner": "cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc:100001",
+          "product": "100001",
+          "scope": [
+            "sample"
+          ],
+          "observed": 1797051261.0,
+          "retry_at": 1797052161.0,
+          "data": {
+            "product_id": "100099",
+            "account_id": "100001",
+            "status": "partial",
+            "accounts": [],
+            "roster_complete": false,
+            "message": "synthetic old"
+          }
+        }
+      ]
+    },
+    "sidecar": {
+      "version": 1,
+      "receipts": [
+        {
+          "owner": "100001",
+          "origin": "saved_selection",
+          "batch_id": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+          "handles": [
+            "sample"
+          ],
+          "evidence_at": 1797051261.0,
+          "products": {
+            "100001": "track"
+          }
+        }
+      ]
+    },
+    "fixture": {
+      "evidence": {
+        "qianchuan": {
+          "business": true,
+          "accounts": [
+            "100001"
+          ]
+        }
+      },
+      "ops": {
+        "accounts:state": [
+          {
+            "hasMain": true,
+            "empty": true,
+            "products": true,
+            "accounts": true,
+            "onlyOne": true
+          }
+        ],
+        "accounts:opening": [
+          {
+            "kind": "ready"
+          }
+        ],
+        "accounts:prepareMode": [
+          "ready"
+        ],
+        "accounts:baseline": [
+          {}
+        ],
+        "accounts:setProduct": [
+          true
+        ],
+        "accounts:submitSearch": [
+          true
+        ],
+        "accounts:result": [
+          {
+            "kind": "match",
+            "selected": 0,
+            "checked": false
+          }
+        ],
+        "accounts:selectProduct": [
+          true
+        ],
+        "accounts:candidate": [
+          {
+            "checked": true,
+            "selected": 1
+          }
+        ],
+        "accounts:next": [
+          true
+        ],
+        "accounts:read": [
+          {
+            "records": [
+              {
+                "id": "sample",
+                "eligible": true,
+                "selected": false
+              }
+            ],
+            "total": 1,
+            "selected": 0,
+            "filtered": false,
+            "empty": false,
+            "next": false,
+            "page": 1
+          }
+        ]
+      }
+    },
+    "steps": [
+      {
+        "action": "cached",
+        "payload": {
+          "advertiser_id": "100001",
+          "product_ids": [
+            "100001"
+          ],
+          "account_ids": [
+            "sample"
+          ],
+          "read_mode": "web"
+        }
+      }
+    ],
+    "bad_root": false,
+    "expected": {
+      "replies": [
+        {
+          "ok": true,
+          "data": {
+            "job_id": false,
+            "state": "cached",
+            "processed": 0,
+            "total": 1,
+            "advertiser_id": "100001",
+            "account_ids": [
+              "sample"
+            ],
+            "read_mode": "web",
+            "cancel_requested": false,
+            "cached_count": 0,
+            "legacy_count": 0,
+            "attempt_count": 0,
+            "read_count": 0,
+            "undispatched_count": 0,
+            "remaining_count": 1,
+            "rows": [
+              {
+                "product_id": "100001",
+                "name": "",
+                "status": "pending",
+                "account_id": "",
+                "accounts_complete": false,
+                "roster_complete": false,
+                "accounts": [],
+                "message": "",
+                "source": ""
+              }
+            ],
+            "accounts": [],
+            "retry_product_ids": [],
+            "recheck_product_ids": [],
+            "counts": {
+              "pending": 1
+            },
+            "attempt": 1
+          }
+        }
+      ],
+      "tables": {
+        "qc_workbench_batches": [
+          {
+            "batch": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+            "account": "100001",
+            "config": {
+              "account_ids": [
+                "sample"
+              ],
+              "product_accounts": {
+                "100001": [
+                  "sample"
+                ]
+              },
+              "expected_account_id": "100001",
+              "verify_new_products": true
+            },
+            "created": 1797051251.0,
+            "started": 1
+          }
+        ],
+        "qc_workbench_batch_items": [
+          {
+            "batch": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+            "position": 0,
+            "account": "100001",
+            "product": "100001",
+            "name": "track",
+            "stage": "ready",
+            "plan": "",
+            "message": "已核实本款所选抖音号均无计划，等待确认发布。"
+          }
+        ],
+        "qc_workbench_plan_names": [],
+        "qc_workbench_item_groups": [],
+        "qc_roster_observations": [
+          {
+            "owner": "cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc:100001",
+            "product": "100001",
+            "observed": true,
+            "scope": [
+              "sample"
+            ],
+            "data": {
+              "product_id": "100099",
+              "account_id": "100001",
+              "status": "partial",
+              "accounts": [],
+              "roster_complete": false,
+              "message": "synthetic old"
+            }
+          }
+        ],
+        "qc_roster_attempts": [
+          {
+            "owner": "cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc:100001",
+            "product": "100001",
+            "scope": [
+              "sample"
+            ],
+            "observed": true,
+            "retry_at": true,
+            "data": {
+              "product_id": "100099",
+              "account_id": "100001",
+              "status": "partial",
+              "accounts": [],
+              "roster_complete": false,
+              "message": "synthetic old"
+            }
+          }
+        ],
+        "qc_roster_api_hold": []
+      },
+      "web_reads": [],
+      "notices": [],
+      "leases": []
+    }
+  },
+  {
+    "name": "watermark-0--1",
+    "stamp": 1797051261.0,
+    "seed": {
+      "qc_workbench_batches": [
+        {
+          "batch": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+          "account": "100001",
+          "config": {
+            "account_ids": [
+              "sample"
+            ],
+            "product_accounts": {
+              "100001": [
+                "sample"
+              ]
+            },
+            "expected_account_id": "100001",
+            "verify_new_products": true
+          },
+          "created": 1797051251.0,
+          "started": 1
+        }
+      ],
+      "qc_workbench_batch_items": [
+        {
+          "batch": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+          "position": 0,
+          "account": "100001",
+          "product": "100001",
+          "name": "track",
+          "stage": "ready",
+          "plan": "",
+          "message": "已核实本款所选抖音号均无计划，等待确认发布。"
+        }
+      ],
+      "qc_roster_observations": [
+        {
+          "owner": "cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc:100001",
+          "product": "100001",
+          "scope": [
+            "sample"
+          ],
+          "observed": 1797051261.0,
+          "data": {
+            "product_id": "100099",
+            "account_id": "100001",
+            "status": "partial",
+            "accounts": [],
+            "roster_complete": false,
+            "message": "synthetic old"
+          }
+        }
+      ],
+      "qc_roster_attempts": [
+        {
+          "owner": "cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc:100001",
+          "product": "100001",
+          "scope": [
+            "sample"
+          ],
+          "observed": 1797051260.0,
+          "retry_at": 1797052161.0,
+          "data": {
+            "product_id": "100099",
+            "account_id": "100001",
+            "status": "partial",
+            "accounts": [],
+            "roster_complete": false,
+            "message": "synthetic old"
+          }
+        }
+      ]
+    },
+    "sidecar": {
+      "version": 1,
+      "receipts": [
+        {
+          "owner": "100001",
+          "origin": "saved_selection",
+          "batch_id": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+          "handles": [
+            "sample"
+          ],
+          "evidence_at": 1797051261.0,
+          "products": {
+            "100001": "track"
+          }
+        }
+      ]
+    },
+    "fixture": {
+      "evidence": {
+        "qianchuan": {
+          "business": true,
+          "accounts": [
+            "100001"
+          ]
+        }
+      },
+      "ops": {
+        "accounts:state": [
+          {
+            "hasMain": true,
+            "empty": true,
+            "products": true,
+            "accounts": true,
+            "onlyOne": true
+          }
+        ],
+        "accounts:opening": [
+          {
+            "kind": "ready"
+          }
+        ],
+        "accounts:prepareMode": [
+          "ready"
+        ],
+        "accounts:baseline": [
+          {}
+        ],
+        "accounts:setProduct": [
+          true
+        ],
+        "accounts:submitSearch": [
+          true
+        ],
+        "accounts:result": [
+          {
+            "kind": "match",
+            "selected": 0,
+            "checked": false
+          }
+        ],
+        "accounts:selectProduct": [
+          true
+        ],
+        "accounts:candidate": [
+          {
+            "checked": true,
+            "selected": 1
+          }
+        ],
+        "accounts:next": [
+          true
+        ],
+        "accounts:read": [
+          {
+            "records": [
+              {
+                "id": "sample",
+                "eligible": true,
+                "selected": false
+              }
+            ],
+            "total": 1,
+            "selected": 0,
+            "filtered": false,
+            "empty": false,
+            "next": false,
+            "page": 1
+          }
+        ]
+      }
+    },
+    "steps": [
+      {
+        "action": "cached",
+        "payload": {
+          "advertiser_id": "100001",
+          "product_ids": [
+            "100001"
+          ],
+          "account_ids": [
+            "sample"
+          ],
+          "read_mode": "web"
+        }
+      }
+    ],
+    "bad_root": false,
+    "expected": {
+      "replies": [
+        {
+          "ok": true,
+          "data": {
+            "job_id": false,
+            "state": "cached",
+            "processed": 0,
+            "total": 1,
+            "advertiser_id": "100001",
+            "account_ids": [
+              "sample"
+            ],
+            "read_mode": "web",
+            "cancel_requested": false,
+            "cached_count": 0,
+            "legacy_count": 0,
+            "attempt_count": 0,
+            "read_count": 0,
+            "undispatched_count": 0,
+            "remaining_count": 1,
+            "rows": [
+              {
+                "product_id": "100001",
+                "name": "",
+                "status": "pending",
+                "account_id": "",
+                "accounts_complete": false,
+                "roster_complete": false,
+                "accounts": [],
+                "message": "",
+                "source": ""
+              }
+            ],
+            "accounts": [],
+            "retry_product_ids": [],
+            "recheck_product_ids": [],
+            "counts": {
+              "pending": 1
+            },
+            "attempt": 1
+          }
+        }
+      ],
+      "tables": {
+        "qc_workbench_batches": [
+          {
+            "batch": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+            "account": "100001",
+            "config": {
+              "account_ids": [
+                "sample"
+              ],
+              "product_accounts": {
+                "100001": [
+                  "sample"
+                ]
+              },
+              "expected_account_id": "100001",
+              "verify_new_products": true
+            },
+            "created": 1797051251.0,
+            "started": 1
+          }
+        ],
+        "qc_workbench_batch_items": [
+          {
+            "batch": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+            "position": 0,
+            "account": "100001",
+            "product": "100001",
+            "name": "track",
+            "stage": "ready",
+            "plan": "",
+            "message": "已核实本款所选抖音号均无计划，等待确认发布。"
+          }
+        ],
+        "qc_workbench_plan_names": [],
+        "qc_workbench_item_groups": [],
+        "qc_roster_observations": [
+          {
+            "owner": "cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc:100001",
+            "product": "100001",
+            "observed": true,
+            "scope": [
+              "sample"
+            ],
+            "data": {
+              "product_id": "100099",
+              "account_id": "100001",
+              "status": "partial",
+              "accounts": [],
+              "roster_complete": false,
+              "message": "synthetic old"
+            }
+          }
+        ],
+        "qc_roster_attempts": [
+          {
+            "owner": "cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc:100001",
+            "product": "100001",
+            "scope": [
+              "sample"
+            ],
+            "observed": true,
+            "retry_at": true,
+            "data": {
+              "product_id": "100099",
+              "account_id": "100001",
+              "status": "partial",
+              "accounts": [],
+              "roster_complete": false,
+              "message": "synthetic old"
+            }
+          }
+        ],
+        "qc_roster_api_hold": []
+      },
+      "web_reads": [],
+      "notices": [],
+      "leases": []
+    }
+  },
+  {
+    "name": "watermark--1-0",
+    "stamp": 1797051261.0,
+    "seed": {
+      "qc_workbench_batches": [
+        {
+          "batch": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+          "account": "100001",
+          "config": {
+            "account_ids": [
+              "sample"
+            ],
+            "product_accounts": {
+              "100001": [
+                "sample"
+              ]
+            },
+            "expected_account_id": "100001",
+            "verify_new_products": true
+          },
+          "created": 1797051251.0,
+          "started": 1
+        }
+      ],
+      "qc_workbench_batch_items": [
+        {
+          "batch": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+          "position": 0,
+          "account": "100001",
+          "product": "100001",
+          "name": "track",
+          "stage": "ready",
+          "plan": "",
+          "message": "已核实本款所选抖音号均无计划，等待确认发布。"
+        }
+      ],
+      "qc_roster_observations": [
+        {
+          "owner": "cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc:100001",
+          "product": "100001",
+          "scope": [
+            "sample"
+          ],
+          "observed": 1797051260.0,
+          "data": {
+            "product_id": "100099",
+            "account_id": "100001",
+            "status": "partial",
+            "accounts": [],
+            "roster_complete": false,
+            "message": "synthetic old"
+          }
+        }
+      ],
+      "qc_roster_attempts": [
+        {
+          "owner": "cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc:100001",
+          "product": "100001",
+          "scope": [
+            "sample"
+          ],
+          "observed": 1797051261.0,
+          "retry_at": 1797052161.0,
+          "data": {
+            "product_id": "100099",
+            "account_id": "100001",
+            "status": "partial",
+            "accounts": [],
+            "roster_complete": false,
+            "message": "synthetic old"
+          }
+        }
+      ]
+    },
+    "sidecar": {
+      "version": 1,
+      "receipts": [
+        {
+          "owner": "100001",
+          "origin": "saved_selection",
+          "batch_id": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+          "handles": [
+            "sample"
+          ],
+          "evidence_at": 1797051261.0,
+          "products": {
+            "100001": "track"
+          }
+        }
+      ]
+    },
+    "fixture": {
+      "evidence": {
+        "qianchuan": {
+          "business": true,
+          "accounts": [
+            "100001"
+          ]
+        }
+      },
+      "ops": {
+        "accounts:state": [
+          {
+            "hasMain": true,
+            "empty": true,
+            "products": true,
+            "accounts": true,
+            "onlyOne": true
+          }
+        ],
+        "accounts:opening": [
+          {
+            "kind": "ready"
+          }
+        ],
+        "accounts:prepareMode": [
+          "ready"
+        ],
+        "accounts:baseline": [
+          {}
+        ],
+        "accounts:setProduct": [
+          true
+        ],
+        "accounts:submitSearch": [
+          true
+        ],
+        "accounts:result": [
+          {
+            "kind": "match",
+            "selected": 0,
+            "checked": false
+          }
+        ],
+        "accounts:selectProduct": [
+          true
+        ],
+        "accounts:candidate": [
+          {
+            "checked": true,
+            "selected": 1
+          }
+        ],
+        "accounts:next": [
+          true
+        ],
+        "accounts:read": [
+          {
+            "records": [
+              {
+                "id": "sample",
+                "eligible": true,
+                "selected": false
+              }
+            ],
+            "total": 1,
+            "selected": 0,
+            "filtered": false,
+            "empty": false,
+            "next": false,
+            "page": 1
+          }
+        ]
+      }
+    },
+    "steps": [
+      {
+        "action": "cached",
+        "payload": {
+          "advertiser_id": "100001",
+          "product_ids": [
+            "100001"
+          ],
+          "account_ids": [
+            "sample"
+          ],
+          "read_mode": "web"
+        }
+      }
+    ],
+    "bad_root": false,
+    "expected": {
+      "replies": [
+        {
+          "ok": true,
+          "data": {
+            "job_id": false,
+            "state": "cached",
+            "processed": 0,
+            "total": 1,
+            "advertiser_id": "100001",
+            "account_ids": [
+              "sample"
+            ],
+            "read_mode": "web",
+            "cancel_requested": false,
+            "cached_count": 0,
+            "legacy_count": 0,
+            "attempt_count": 0,
+            "read_count": 0,
+            "undispatched_count": 0,
+            "remaining_count": 1,
+            "rows": [
+              {
+                "product_id": "100001",
+                "name": "",
+                "status": "pending",
+                "account_id": "",
+                "accounts_complete": false,
+                "roster_complete": false,
+                "accounts": [],
+                "message": "",
+                "source": ""
+              }
+            ],
+            "accounts": [],
+            "retry_product_ids": [],
+            "recheck_product_ids": [],
+            "counts": {
+              "pending": 1
+            },
+            "attempt": 1
+          }
+        }
+      ],
+      "tables": {
+        "qc_workbench_batches": [
+          {
+            "batch": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+            "account": "100001",
+            "config": {
+              "account_ids": [
+                "sample"
+              ],
+              "product_accounts": {
+                "100001": [
+                  "sample"
+                ]
+              },
+              "expected_account_id": "100001",
+              "verify_new_products": true
+            },
+            "created": 1797051251.0,
+            "started": 1
+          }
+        ],
+        "qc_workbench_batch_items": [
+          {
+            "batch": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+            "position": 0,
+            "account": "100001",
+            "product": "100001",
+            "name": "track",
+            "stage": "ready",
+            "plan": "",
+            "message": "已核实本款所选抖音号均无计划，等待确认发布。"
+          }
+        ],
+        "qc_workbench_plan_names": [],
+        "qc_workbench_item_groups": [],
+        "qc_roster_observations": [
+          {
+            "owner": "cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc:100001",
+            "product": "100001",
+            "observed": true,
+            "scope": [
+              "sample"
+            ],
+            "data": {
+              "product_id": "100099",
+              "account_id": "100001",
+              "status": "partial",
+              "accounts": [],
+              "roster_complete": false,
+              "message": "synthetic old"
+            }
+          }
+        ],
+        "qc_roster_attempts": [
+          {
+            "owner": "cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc:100001",
+            "product": "100001",
+            "scope": [
+              "sample"
+            ],
+            "observed": true,
+            "retry_at": true,
+            "data": {
+              "product_id": "100099",
+              "account_id": "100001",
+              "status": "partial",
+              "accounts": [],
+              "roster_complete": false,
+              "message": "synthetic old"
+            }
+          }
+        ],
+        "qc_roster_api_hold": []
+      },
+      "web_reads": [],
+      "notices": [],
+      "leases": []
+    }
+  },
+  {
+    "name": "watermark-1-0",
+    "stamp": 1797051261.0,
+    "seed": {
+      "qc_workbench_batches": [
+        {
+          "batch": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+          "account": "100001",
+          "config": {
+            "account_ids": [
+              "sample"
+            ],
+            "product_accounts": {
+              "100001": [
+                "sample"
+              ]
+            },
+            "expected_account_id": "100001",
+            "verify_new_products": true
+          },
+          "created": 1797051251.0,
+          "started": 1
+        }
+      ],
+      "qc_workbench_batch_items": [
+        {
+          "batch": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+          "position": 0,
+          "account": "100001",
+          "product": "100001",
+          "name": "track",
+          "stage": "ready",
+          "plan": "",
+          "message": "已核实本款所选抖音号均无计划，等待确认发布。"
+        }
+      ],
+      "qc_roster_observations": [
+        {
+          "owner": "cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc:100001",
+          "product": "100001",
+          "scope": [
+            "sample"
+          ],
+          "observed": 1797051262.0,
+          "data": {
+            "product_id": "100099",
+            "account_id": "100001",
+            "status": "partial",
+            "accounts": [],
+            "roster_complete": false,
+            "message": "synthetic old"
+          }
+        }
+      ],
+      "qc_roster_attempts": [
+        {
+          "owner": "cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc:100001",
+          "product": "100001",
+          "scope": [
+            "sample"
+          ],
+          "observed": 1797051261.0,
+          "retry_at": 1797052161.0,
+          "data": {
+            "product_id": "100099",
+            "account_id": "100001",
+            "status": "partial",
+            "accounts": [],
+            "roster_complete": false,
+            "message": "synthetic old"
+          }
+        }
+      ]
+    },
+    "sidecar": {
+      "version": 1,
+      "receipts": [
+        {
+          "owner": "100001",
+          "origin": "saved_selection",
+          "batch_id": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+          "handles": [
+            "sample"
+          ],
+          "evidence_at": 1797051261.0,
+          "products": {
+            "100001": "track"
+          }
+        }
+      ]
+    },
+    "fixture": {
+      "evidence": {
+        "qianchuan": {
+          "business": true,
+          "accounts": [
+            "100001"
+          ]
+        }
+      },
+      "ops": {
+        "accounts:state": [
+          {
+            "hasMain": true,
+            "empty": true,
+            "products": true,
+            "accounts": true,
+            "onlyOne": true
+          }
+        ],
+        "accounts:opening": [
+          {
+            "kind": "ready"
+          }
+        ],
+        "accounts:prepareMode": [
+          "ready"
+        ],
+        "accounts:baseline": [
+          {}
+        ],
+        "accounts:setProduct": [
+          true
+        ],
+        "accounts:submitSearch": [
+          true
+        ],
+        "accounts:result": [
+          {
+            "kind": "match",
+            "selected": 0,
+            "checked": false
+          }
+        ],
+        "accounts:selectProduct": [
+          true
+        ],
+        "accounts:candidate": [
+          {
+            "checked": true,
+            "selected": 1
+          }
+        ],
+        "accounts:next": [
+          true
+        ],
+        "accounts:read": [
+          {
+            "records": [
+              {
+                "id": "sample",
+                "eligible": true,
+                "selected": false
+              }
+            ],
+            "total": 1,
+            "selected": 0,
+            "filtered": false,
+            "empty": false,
+            "next": false,
+            "page": 1
+          }
+        ]
+      }
+    },
+    "steps": [
+      {
+        "action": "cached",
+        "payload": {
+          "advertiser_id": "100001",
+          "product_ids": [
+            "100001"
+          ],
+          "account_ids": [
+            "sample"
+          ],
+          "read_mode": "web"
+        }
+      }
+    ],
+    "bad_root": false,
+    "expected": {
+      "replies": [
+        {
+          "ok": true,
+          "data": {
+            "job_id": false,
+            "state": "cached",
+            "processed": 0,
+            "total": 1,
+            "advertiser_id": "100001",
+            "account_ids": [
+              "sample"
+            ],
+            "read_mode": "web",
+            "cancel_requested": false,
+            "cached_count": 0,
+            "legacy_count": 0,
+            "attempt_count": 0,
+            "read_count": 0,
+            "undispatched_count": 0,
+            "remaining_count": 1,
+            "rows": [
+              {
+                "product_id": "100001",
+                "name": "",
+                "status": "pending",
+                "account_id": "",
+                "accounts_complete": false,
+                "roster_complete": false,
+                "accounts": [],
+                "message": "",
+                "source": ""
+              }
+            ],
+            "accounts": [],
+            "retry_product_ids": [],
+            "recheck_product_ids": [],
+            "counts": {
+              "pending": 1
+            },
+            "attempt": 1
+          }
+        }
+      ],
+      "tables": {
+        "qc_workbench_batches": [
+          {
+            "batch": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+            "account": "100001",
+            "config": {
+              "account_ids": [
+                "sample"
+              ],
+              "product_accounts": {
+                "100001": [
+                  "sample"
+                ]
+              },
+              "expected_account_id": "100001",
+              "verify_new_products": true
+            },
+            "created": 1797051251.0,
+            "started": 1
+          }
+        ],
+        "qc_workbench_batch_items": [
+          {
+            "batch": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+            "position": 0,
+            "account": "100001",
+            "product": "100001",
+            "name": "track",
+            "stage": "ready",
+            "plan": "",
+            "message": "已核实本款所选抖音号均无计划，等待确认发布。"
+          }
+        ],
+        "qc_workbench_plan_names": [],
+        "qc_workbench_item_groups": [],
+        "qc_roster_observations": [
+          {
+            "owner": "cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc:100001",
+            "product": "100001",
+            "observed": true,
+            "scope": [
+              "sample"
+            ],
+            "data": {
+              "product_id": "100099",
+              "account_id": "100001",
+              "status": "partial",
+              "accounts": [],
+              "roster_complete": false,
+              "message": "synthetic old"
+            }
+          }
+        ],
+        "qc_roster_attempts": [
+          {
+            "owner": "cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc:100001",
+            "product": "100001",
+            "scope": [
+              "sample"
+            ],
+            "observed": true,
+            "retry_at": true,
+            "data": {
+              "product_id": "100099",
+              "account_id": "100001",
+              "status": "partial",
+              "accounts": [],
+              "roster_complete": false,
+              "message": "synthetic old"
+            }
+          }
+        ],
+        "qc_roster_api_hold": []
+      },
+      "web_reads": [],
+      "notices": [],
+      "leases": []
+    }
+  }
+]

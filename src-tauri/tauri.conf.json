@@ -1,0 +1,19 @@
+{
+  "productName": "AIXKOM电商工具箱（Rust 开发版）",
+  "version": "1.12.0-dev.0",
+  "identifier": "com.aixkom.toolbox.rustdev",
+  "build": {
+    "frontendDist": "../source/ui_dist"
+  },
+  "app": {
+    "windows": [],
+    "security": {
+      "capabilities": ["main-local"],
+      "csp": "default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob:; font-src 'self' data:; connect-src 'self' ipc: http://ipc.localhost; object-src 'none'; frame-src 'none'; base-uri 'none'; form-action 'none'; media-src 'self'"
+    }
+  },
+  "bundle": {
+    "active": false,
+    "icon": ["../source/assets/aixkom.ico"]
+  }
+}

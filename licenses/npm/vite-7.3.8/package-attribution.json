@@ -1,0 +1,12 @@
+{
+  "name": "vite",
+  "version": "7.3.8",
+  "license": "MIT",
+  "author": "Evan You",
+  "homepage": "https://vite.dev",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/vitejs/vite.git",
+    "directory": "packages/vite"
+  }
+}

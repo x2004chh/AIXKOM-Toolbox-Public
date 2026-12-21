@@ -1,0 +1,5886 @@
+[
+  {
+    "name": "snapshot-worker",
+    "reply": {
+      "ok": true,
+      "data": {
+        "products": {
+          "100002": {
+            "sample_a": {
+              "videos": [],
+              "images": [],
+              "posts": [],
+              "titles": []
+            }
+          }
+        },
+        "settings": {
+          "fields": {
+            "投放日预算": {
+              "type": "text",
+              "value": "100"
+            },
+            "综合营销ROI目标": {
+              "type": "text",
+              "value": "2"
+            },
+            "计划名称": {
+              "type": "text",
+              "value": "合成计划"
+            },
+            "联盟合作达人自动投": {
+              "type": "checkbox",
+              "value": false
+            },
+            "含达人佣金出价": {
+              "type": "checkbox",
+              "value": false
+            },
+            "开启智能防停投": {
+              "type": "checkbox",
+              "value": false
+            },
+            "从今日起长期投放": {
+              "type": "radio",
+              "value": true
+            }
+          },
+          "sections": {
+            "增值权益": [
+              "合成权益"
+            ],
+            "素材创意": [
+              "合成素材"
+            ]
+          }
+        },
+        "state": "active"
+      }
+    },
+    "calls": [
+      [
+        "evaluate",
+        "worker",
+        {
+          "op": "list",
+          "account": "100001",
+          "plan": "200001",
+          "pid": "100002"
+        }
+      ],
+      [
+        "evaluate",
+        "worker",
+        {
+          "op": "list",
+          "account": "100001",
+          "plan": "200001",
+          "pid": "100002"
+        }
+      ],
+      [
+        "evaluate",
+        "worker",
+        {
+          "op": "rowState",
+          "account": "100001",
+          "plan": "200001",
+          "pid": "100002"
+        }
+      ],
+      [
+        "evaluate",
+        "worker",
+        {
+          "op": "edit",
+          "account": "100001",
+          "plan": "200001",
+          "pid": "100002"
+        }
+      ],
+      [
+        "evaluate",
+        "worker",
+        {
+          "op": "identity",
+          "account": "100001",
+          "plan": "200001",
+          "pid": "100002"
+        }
+      ],
+      [
+        "evaluate",
+        "worker",
+        {
+          "op": "identity",
+          "account": "100001",
+          "plan": "200001",
+          "pid": "100002"
+        }
+      ],
+      [
+        "evaluate",
+        "worker",
+        {
+          "op": "base",
+          "account": "100001",
+          "plan": "200001",
+          "pid": "100002"
+        }
+      ],
+      [
+        "evaluate",
+        "worker",
+        {
+          "op": "identity",
+          "account": "100001",
+          "plan": "200001",
+          "pid": "100002"
+        }
+      ],
+      [
+        "evaluate",
+        "worker",
+        {
+          "op": "base",
+          "account": "100001",
+          "plan": "200001",
+          "pid": "100002"
+        }
+      ],
+      [
+        "evaluate",
+        "worker",
+        {
+          "op": "identity",
+          "account": "100001",
+          "plan": "200001",
+          "pid": "100002"
+        }
+      ],
+      [
+        "evaluate",
+        "worker",
+        {
+          "op": "openRoster",
+          "account": "100001",
+          "plan": "200001",
+          "pid": "100002"
+        }
+      ],
+      [
+        "evaluate",
+        "worker",
+        {
+          "op": "identity",
+          "account": "100001",
+          "plan": "200001",
+          "pid": "100002"
+        }
+      ],
+      [
+        "evaluate",
+        "worker",
+        {
+          "op": "read",
+          "account": "100001",
+          "plan": "200001",
+          "pid": "100002"
+        }
+      ],
+      [
+        "evaluate",
+        "worker",
+        {
+          "op": "identity",
+          "account": "100001",
+          "plan": "200001",
+          "pid": "100002"
+        }
+      ],
+      [
+        "evaluate",
+        "worker",
+        {
+          "op": "closeRoster",
+          "account": "100001",
+          "plan": "200001",
+          "pid": "100002",
+          "confirm": false
+        }
+      ],
+      [
+        "evaluate",
+        "worker",
+        {
+          "op": "identity",
+          "account": "100001",
+          "plan": "200001",
+          "pid": "100002"
+        }
+      ],
+      [
+        "evaluate",
+        "worker",
+        {
+          "op": "rosterOpen",
+          "account": "100001",
+          "plan": "200001",
+          "pid": "100002"
+        }
+      ],
+      [
+        "evaluate",
+        "worker",
+        {
+          "op": "identity",
+          "account": "100001",
+          "plan": "200001",
+          "pid": "100002"
+        }
+      ],
+      [
+        "evaluate",
+        "worker",
+        {
+          "op": "rosterOpen",
+          "account": "100001",
+          "plan": "200001",
+          "pid": "100002"
+        }
+      ],
+      [
+        "evaluate",
+        "worker",
+        {
+          "op": "identity",
+          "account": "100001",
+          "plan": "200001",
+          "pid": "100002"
+        }
+      ],
+      [
+        "evaluate",
+        "worker",
+        {
+          "op": "status",
+          "pid": "100002",
+          "aid": "sample_a",
+          "authors": [
+            {
+              "id": "sample_a",
+              "name": "合成甲",
+              "eligible": true,
+              "mall": true,
+              "selected": true
+            }
+          ],
+          "document": "/overall-product/edit?aavid=100001&adId=200001",
+          "session": "7d13c7cc3979406bacd815fc1d1466f6",
+          "opening_check": true
+        }
+      ],
+      [
+        "evaluate",
+        "worker",
+        {
+          "op": "identity",
+          "account": "100001",
+          "plan": "200001",
+          "pid": "100002"
+        }
+      ],
+      [
+        "evaluate",
+        "worker",
+        {
+          "op": "open",
+          "pid": "100002",
+          "aid": "sample_a",
+          "authors": [
+            {
+              "id": "sample_a",
+              "name": "合成甲",
+              "eligible": true,
+              "mall": true,
+              "selected": true
+            }
+          ],
+          "document": "/overall-product/edit?aavid=100001&adId=200001",
+          "session": "7d13c7cc3979406bacd815fc1d1466f6"
+        }
+      ],
+      [
+        "evaluate",
+        "worker",
+        {
+          "op": "identity",
+          "account": "100001",
+          "plan": "200001",
+          "pid": "100002"
+        }
+      ],
+      [
+        "evaluate",
+        "worker",
+        {
+          "op": "status",
+          "pid": "100002",
+          "aid": "sample_a",
+          "authors": [
+            {
+              "id": "sample_a",
+              "name": "合成甲",
+              "eligible": true,
+              "mall": true,
+              "selected": true
+            }
+          ],
+          "document": "/overall-product/edit?aavid=100001&adId=200001",
+          "session": "7d13c7cc3979406bacd815fc1d1466f6",
+          "opening_check": true
+        }
+      ],
+      [
+        "evaluate",
+        "worker",
+        {
+          "op": "identity",
+          "account": "100001",
+          "plan": "200001",
+          "pid": "100002"
+        }
+      ],
+      [
+        "evaluate",
+        "worker",
+        {
+          "op": "account",
+          "pid": "100002",
+          "aid": "sample_a",
+          "authors": [
+            {
+              "id": "sample_a",
+              "name": "合成甲",
+              "eligible": true,
+              "mall": true,
+              "selected": true
+            }
+          ],
+          "document": "/overall-product/edit?aavid=100001&adId=200001",
+          "session": "7d13c7cc3979406bacd815fc1d1466f6"
+        }
+      ],
+      [
+        "evaluate",
+        "worker",
+        {
+          "op": "identity",
+          "account": "100001",
+          "plan": "200001",
+          "pid": "100002"
+        }
+      ],
+      [
+        "evaluate",
+        "worker",
+        {
+          "op": "assets",
+          "pid": "100002",
+          "aid": "sample_a",
+          "authors": [
+            {
+              "id": "sample_a",
+              "name": "合成甲",
+              "eligible": true,
+              "mall": true,
+              "selected": true
+            }
+          ],
+          "document": "/overall-product/edit?aavid=100001&adId=200001",
+          "session": "7d13c7cc3979406bacd815fc1d1466f6"
+        }
+      ],
+      [
+        "evaluate",
+        "worker",
+        {
+          "op": "identity",
+          "account": "100001",
+          "plan": "200001",
+          "pid": "100002"
+        }
+      ],
+      [
+        "evaluate",
+        "worker",
+        {
+          "op": "status",
+          "pid": "100002",
+          "aid": "sample_a",
+          "authors": [
+            {
+              "id": "sample_a",
+              "name": "合成甲",
+              "eligible": true,
+              "mall": true,
+              "selected": true
+            }
+          ],
+          "document": "/overall-product/edit?aavid=100001&adId=200001",
+          "session": "7d13c7cc3979406bacd815fc1d1466f6"
+        }
+      ],
+      [
+        "evaluate",
+        "worker",
+        {
+          "op": "identity",
+          "account": "100001",
+          "plan": "200001",
+          "pid": "100002"
+        }
+      ],
+      [
+        "evaluate",
+        "worker",
+        {
+          "op": "closeM",
+          "pid": "100002",
+          "aid": "sample_a",
+          "authors": [
+            {
+              "id": "sample_a",
+              "name": "合成甲",
+              "eligible": true,
+              "mall": true,
+              "selected": true
+            }
+          ],
+          "document": "/overall-product/edit?aavid=100001&adId=200001",
+          "session": "7d13c7cc3979406bacd815fc1d1466f6",
+          "confirm": false
+        }
+      ],
+      [
+        "evaluate",
+        "worker",
+        {
+          "op": "identity",
+          "account": "100001",
+          "plan": "200001",
+          "pid": "100002"
+        }
+      ],
+      [
+        "evaluate",
+        "worker",
+        {
+          "op": "status",
+          "pid": "100002",
+          "aid": "sample_a",
+          "authors": [
+            {
+              "id": "sample_a",
+              "name": "合成甲",
+              "eligible": true,
+              "mall": true,
+              "selected": true
+            }
+          ],
+          "document": "/overall-product/edit?aavid=100001&adId=200001",
+          "session": "7d13c7cc3979406bacd815fc1d1466f6"
+        }
+      ],
+      [
+        "evaluate",
+        "worker",
+        {
+          "op": "identity",
+          "account": "100001",
+          "plan": "200001",
+          "pid": "100002"
+        }
+      ],
+      [
+        "evaluate",
+        "worker",
+        {
+          "op": "base",
+          "account": "100001",
+          "plan": "200001",
+          "pid": "100002"
+        }
+      ],
+      [
+        "evaluate",
+        "worker",
+        {
+          "op": "identity",
+          "account": "100001",
+          "plan": "200001",
+          "pid": "100002"
+        }
+      ],
+      [
+        "evaluate",
+        "worker",
+        {
+          "op": "base",
+          "account": "100001",
+          "plan": "200001",
+          "pid": "100002"
+        }
+      ]
+    ],
+    "notifications": []
+  },
+  {
+    "name": "matching-empty",
+    "reply": {
+      "ok": true,
+      "data": {
+        "id": "200001",
+        "state": "active",
+        "control": true,
+        "signature": [
+          "synthetic-signature"
+        ],
+        "words": [
+          "商品ID：100002",
+          "所选抖音号 ID：sample_a",
+          "已选主页视频：0 条"
+        ],
+        "submission_verified": true,
+        "same_roster": true,
+        "direct": true
+      }
+    },
+    "calls": [
+      [
+        "evaluate",
+        "worker",
+        {
+          "op": "select",
+          "owner": "100001",
+          "mode": "计划视图",
+          "target": "",
+          "lookup": true
+        }
+      ],
+      [
+        "evaluate",
+        "worker",
+        {
+          "op": "read_restart",
+          "account": "100001",
+          "pid": "100002"
+        }
+      ],
+      [
+        "evaluate",
+        "worker",
+        {
+          "op": "list",
+          "account": "100001",
+          "plan": "200001",
+          "pid": "100002"
+        }
+      ],
+      [
+        "evaluate",
+        "worker",
+        {
+          "op": "list",
+          "account": "100001",
+          "plan": "200001",
+          "pid": "100002"
+        }
+      ],
+      [
+        "evaluate",
+        "worker",
+        {
+          "op": "rowState",
+          "account": "100001",
+          "plan": "200001",
+          "pid": "100002"
+        }
+      ],
+      [
+        "evaluate",
+        "worker",
+        {
+          "op": "edit",
+          "account": "100001",
+          "plan": "200001",
+          "pid": "100002"
+        }
+      ],
+      [
+        "evaluate",
+        "worker",
+        {
+          "op": "identity",
+          "account": "100001",
+          "plan": "200001",
+          "pid": "100002"
+        }
+      ],
+      [
+        "evaluate",
+        "worker",
+        {
+          "op": "identity",
+          "account": "100001",
+          "plan": "200001",
+          "pid": "100002"
+        }
+      ],
+      [
+        "evaluate",
+        "worker",
+        {
+          "op": "base",
+          "account": "100001",
+          "plan": "200001",
+          "pid": "100002"
+        }
+      ],
+      [
+        "evaluate",
+        "worker",
+        {
+          "op": "identity",
+          "account": "100001",
+          "plan": "200001",
+          "pid": "100002"
+        }
+      ],
+      [
+        "evaluate",
+        "worker",
+        {
+          "op": "base",
+          "account": "100001",
+          "plan": "200001",
+          "pid": "100002"
+        }
+      ],
+      [
+        "evaluate",
+        "worker",
+        {
+          "op": "identity",
+          "account": "100001",
+          "plan": "200001",
+          "pid": "100002"
+        }
+      ],
+      [
+        "evaluate",
+        "worker",
+        {
+          "op": "openRoster",
+          "account": "100001",
+          "plan": "200001",
+          "pid": "100002"
+        }
+      ],
+      [
+        "evaluate",
+        "worker",
+        {
+          "op": "identity",
+          "account": "100001",
+          "plan": "200001",
+          "pid": "100002"
+        }
+      ],
+      [
+        "evaluate",
+        "worker",
+        {
+          "op": "read",
+          "account": "100001",
+          "plan": "200001",
+          "pid": "100002"
+        }
+      ],
+      [
+        "evaluate",
+        "worker",
+        {
+          "op": "identity",
+          "account": "100001",
+          "plan": "200001",
+          "pid": "100002"
+        }
+      ],
+      [
+        "evaluate",
+        "worker",
+        {
+          "op": "closeRoster",
+          "account": "100001",
+          "plan": "200001",
+          "pid": "100002",
+          "confirm": false
+        }
+      ],
+      [
+        "evaluate",
+        "worker",
+        {
+          "op": "identity",
+          "account": "100001",
+          "plan": "200001",
+          "pid": "100002"
+        }
+      ],
+      [
+        "evaluate",
+        "worker",
+        {
+          "op": "rosterOpen",
+          "account": "100001",
+          "plan": "200001",
+          "pid": "100002"
+        }
+      ],
+      [
+        "evaluate",
+        "worker",
+        {
+          "op": "identity",
+          "account": "100001",
+          "plan": "200001",
+          "pid": "100002"
+        }
+      ],
+      [
+        "evaluate",
+        "worker",
+        {
+          "op": "rosterOpen",
+          "account": "100001",
+          "plan": "200001",
+          "pid": "100002"
+        }
+      ],
+      [
+        "evaluate",
+        "worker",
+        {
+          "op": "identity",
+          "account": "100001",
+          "plan": "200001",
+          "pid": "100002"
+        }
+      ],
+      [
+        "evaluate",
+        "worker",
+        {
+          "op": "status",
+          "pid": "100002",
+          "aid": "sample_a",
+          "authors": [
+            {
+              "id": "sample_a",
+              "name": "合成甲",
+              "eligible": true,
+              "mall": true,
+              "selected": true
+            }
+          ],
+          "document": "/overall-product/edit?aavid=100001&adId=200001",
+          "session": "fad185895536448aabca5463492d8fa6",
+          "opening_check": true
+        }
+      ],
+      [
+        "evaluate",
+        "worker",
+        {
+          "op": "identity",
+          "account": "100001",
+          "plan": "200001",
+          "pid": "100002"
+        }
+      ],
+      [
+        "evaluate",
+        "worker",
+        {
+          "op": "open",
+          "pid": "100002",
+          "aid": "sample_a",
+          "authors": [
+            {
+              "id": "sample_a",
+              "name": "合成甲",
+              "eligible": true,
+              "mall": true,
+              "selected": true
+            }
+          ],
+          "document": "/overall-product/edit?aavid=100001&adId=200001",
+          "session": "fad185895536448aabca5463492d8fa6"
+        }
+      ],
+      [
+        "evaluate",
+        "worker",
+        {
+          "op": "identity",
+          "account": "100001",
+          "plan": "200001",
+          "pid": "100002"
+        }
+      ],
+      [
+        "evaluate",
+        "worker",
+        {
+          "op": "status",
+          "pid": "100002",
+          "aid": "sample_a",
+          "authors": [
+            {
+              "id": "sample_a",
+              "name": "合成甲",
+              "eligible": true,
+              "mall": true,
+              "selected": true
+            }
+          ],
+          "document": "/overall-product/edit?aavid=100001&adId=200001",
+          "session": "fad185895536448aabca5463492d8fa6",
+          "opening_check": true
+        }
+      ],
+      [
+        "evaluate",
+        "worker",
+        {
+          "op": "identity",
+          "account": "100001",
+          "plan": "200001",
+          "pid": "100002"
+        }
+      ],
+      [
+        "evaluate",
+        "worker",
+        {
+          "op": "account",
+          "pid": "100002",
+          "aid": "sample_a",
+          "authors": [
+            {
+              "id": "sample_a",
+              "name": "合成甲",
+              "eligible": true,
+              "mall": true,
+              "selected": true
+            }
+          ],
+          "document": "/overall-product/edit?aavid=100001&adId=200001",
+          "session": "fad185895536448aabca5463492d8fa6"
+        }
+      ],
+      [
+        "evaluate",
+        "worker",
+        {
+          "op": "identity",
+          "account": "100001",
+          "plan": "200001",
+          "pid": "100002"
+        }
+      ],
+      [
+        "evaluate",
+        "worker",
+        {
+          "op": "assets",
+          "pid": "100002",
+          "aid": "sample_a",
+          "authors": [
+            {
+              "id": "sample_a",
+              "name": "合成甲",
+              "eligible": true,
+              "mall": true,
+              "selected": true
+            }
+          ],
+          "document": "/overall-product/edit?aavid=100001&adId=200001",
+          "session": "fad185895536448aabca5463492d8fa6"
+        }
+      ],
+      [
+        "evaluate",
+        "worker",
+        {
+          "op": "identity",
+          "account": "100001",
+          "plan": "200001",
+          "pid": "100002"
+        }
+      ],
+      [
+        "evaluate",
+        "worker",
+        {
+          "op": "status",
+          "pid": "100002",
+          "aid": "sample_a",
+          "authors": [
+            {
+              "id": "sample_a",
+              "name": "合成甲",
+              "eligible": true,
+              "mall": true,
+              "selected": true
+            }
+          ],
+          "document": "/overall-product/edit?aavid=100001&adId=200001",
+          "session": "fad185895536448aabca5463492d8fa6"
+        }
+      ],
+      [
+        "evaluate",
+        "worker",
+        {
+          "op": "identity",
+          "account": "100001",
+          "plan": "200001",
+          "pid": "100002"
+        }
+      ],
+      [
+        "evaluate",
+        "worker",
+        {
+          "op": "closeM",
+          "pid": "100002",
+          "aid": "sample_a",
+          "authors": [
+            {
+              "id": "sample_a",
+              "name": "合成甲",
+              "eligible": true,
+              "mall": true,
+              "selected": true
+            }
+          ],
+          "document": "/overall-product/edit?aavid=100001&adId=200001",
+          "session": "fad185895536448aabca5463492d8fa6",
+          "confirm": false
+        }
+      ],
+      [
+        "evaluate",
+        "worker",
+        {
+          "op": "identity",
+          "account": "100001",
+          "plan": "200001",
+          "pid": "100002"
+        }
+      ],
+      [
+        "evaluate",
+        "worker",
+        {
+          "op": "status",
+          "pid": "100002",
+          "aid": "sample_a",
+          "authors": [
+            {
+              "id": "sample_a",
+              "name": "合成甲",
+              "eligible": true,
+              "mall": true,
+              "selected": true
+            }
+          ],
+          "document": "/overall-product/edit?aavid=100001&adId=200001",
+          "session": "fad185895536448aabca5463492d8fa6"
+        }
+      ],
+      [
+        "evaluate",
+        "worker",
+        {
+          "op": "identity",
+          "account": "100001",
+          "plan": "200001",
+          "pid": "100002"
+        }
+      ],
+      [
+        "evaluate",
+        "worker",
+        {
+          "op": "base",
+          "account": "100001",
+          "plan": "200001",
+          "pid": "100002"
+        }
+      ],
+      [
+        "evaluate",
+        "worker",
+        {
+          "op": "identity",
+          "account": "100001",
+          "plan": "200001",
+          "pid": "100002"
+        }
+      ],
+      [
+        "evaluate",
+        "worker",
+        {
+          "op": "base",
+          "account": "100001",
+          "plan": "200001",
+          "pid": "100002"
+        }
+      ],
+      [
+        "evaluate",
+        "worker",
+        {
+          "op": "select",
+          "owner": "100001",
+          "mode": "计划视图",
+          "target": "",
+          "lookup": true
+        }
+      ],
+      [
+        "evaluate",
+        "worker",
+        {
+          "op": "read",
+          "account": "100001",
+          "name": "合成计划",
+          "pid": "",
+          "id": "200001",
+          "direct_probe": true
+        }
+      ]
+    ],
+    "notifications": []
+  },
+  {
+    "name": "wrong-account",
+    "reply": {
+      "ok": false,
+      "error": "待核实素材的计划 ID 或广告账户与原回执不一致。",
+      "code": "",
+      "kind": ""
+    },
+    "calls": [
+      [
+        "evaluate",
+        "worker",
+        {
+          "op": "select",
+          "owner": "100001",
+          "mode": "计划视图",
+          "target": "",
+          "lookup": true
+        }
+      ]
+    ],
+    "notifications": []
+  },
+  {
+    "name": "wrong-plan",
+    "reply": {
+      "ok": false,
+      "error": "待核实素材的计划 ID 或广告账户与原回执不一致。",
+      "code": "",
+      "kind": ""
+    },
+    "calls": [
+      [
+        "evaluate",
+        "worker",
+        {
+          "op": "select",
+          "owner": "100001",
+          "mode": "计划视图",
+          "target": "",
+          "lookup": true
+        }
+      ]
+    ],
+    "notifications": []
+  },
+  {
+    "name": "restart-refused",
+    "reply": {
+      "ok": false,
+      "error": "回执页没有回显本次读取的投放户及商品，未重新打开。",
+      "code": "",
+      "kind": ""
+    },
+    "calls": [
+      [
+        "evaluate",
+        "worker",
+        {
+          "op": "select",
+          "owner": "100001",
+          "mode": "计划视图",
+          "target": "",
+          "lookup": true
+        }
+      ],
+      [
+        "evaluate",
+        "worker",
+        {
+          "op": "read_restart",
+          "account": "100001",
+          "pid": "100002"
+        }
+      ]
+    ],
+    "notifications": []
+  },
+  {
+    "name": "name-mismatch",
+    "reply": {
+      "ok": true,
+      "data": null
+    },
+    "calls": [
+      [
+        "evaluate",
+        "worker",
+        {
+          "op": "select",
+          "owner": "100001",
+          "mode": "计划视图",
+          "target": "",
+          "lookup": true
+        }
+      ],
+      [
+        "evaluate",
+        "worker",
+        {
+          "op": "read_restart",
+          "account": "100001",
+          "pid": "100002"
+        }
+      ],
+      [
+        "evaluate",
+        "worker",
+        {
+          "op": "list",
+          "account": "100001",
+          "plan": "200001",
+          "pid": "100002"
+        }
+      ],
+      [
+        "evaluate",
+        "worker",
+        {
+          "op": "list",
+          "account": "100001",
+          "plan": "200001",
+          "pid": "100002"
+        }
+      ],
+      [
+        "evaluate",
+        "worker",
+        {
+          "op": "rowState",
+          "account": "100001",
+          "plan": "200001",
+          "pid": "100002"
+        }
+      ],
+      [
+        "evaluate",
+        "worker",
+        {
+          "op": "edit",
+          "account": "100001",
+          "plan": "200001",
+          "pid": "100002"
+        }
+      ],
+      [
+        "evaluate",
+        "worker",
+        {
+          "op": "identity",
+          "account": "100001",
+          "plan": "200001",
+          "pid": "100002"
+        }
+      ],
+      [
+        "evaluate",
+        "worker",
+        {
+          "op": "identity",
+          "account": "100001",
+          "plan": "200001",
+          "pid": "100002"
+        }
+      ],
+      [
+        "evaluate",
+        "worker",
+        {
+          "op": "base",
+          "account": "100001",
+          "plan": "200001",
+          "pid": "100002"
+        }
+      ],
+      [
+        "evaluate",
+        "worker",
+        {
+          "op": "identity",
+          "account": "100001",
+          "plan": "200001",
+          "pid": "100002"
+        }
+      ],
+      [
+        "evaluate",
+        "worker",
+        {
+          "op": "base",
+          "account": "100001",
+          "plan": "200001",
+          "pid": "100002"
+        }
+      ],
+      [
+        "evaluate",
+        "worker",
+        {
+          "op": "identity",
+          "account": "100001",
+          "plan": "200001",
+          "pid": "100002"
+        }
+      ],
+      [
+        "evaluate",
+        "worker",
+        {
+          "op": "openRoster",
+          "account": "100001",
+          "plan": "200001",
+          "pid": "100002"
+        }
+      ],
+      [
+        "evaluate",
+        "worker",
+        {
+          "op": "identity",
+          "account": "100001",
+          "plan": "200001",
+          "pid": "100002"
+        }
+      ],
+      [
+        "evaluate",
+        "worker",
+        {
+          "op": "read",
+          "account": "100001",
+          "plan": "200001",
+          "pid": "100002"
+        }
+      ],
+      [
+        "evaluate",
+        "worker",
+        {
+          "op": "identity",
+          "account": "100001",
+          "plan": "200001",
+          "pid": "100002"
+        }
+      ],
+      [
+        "evaluate",
+        "worker",
+        {
+          "op": "closeRoster",
+          "account": "100001",
+          "plan": "200001",
+          "pid": "100002",
+          "confirm": false
+        }
+      ],
+      [
+        "evaluate",
+        "worker",
+        {
+          "op": "identity",
+          "account": "100001",
+          "plan": "200001",
+          "pid": "100002"
+        }
+      ],
+      [
+        "evaluate",
+        "worker",
+        {
+          "op": "rosterOpen",
+          "account": "100001",
+          "plan": "200001",
+          "pid": "100002"
+        }
+      ],
+      [
+        "evaluate",
+        "worker",
+        {
+          "op": "identity",
+          "account": "100001",
+          "plan": "200001",
+          "pid": "100002"
+        }
+      ],
+      [
+        "evaluate",
+        "worker",
+        {
+          "op": "rosterOpen",
+          "account": "100001",
+          "plan": "200001",
+          "pid": "100002"
+        }
+      ],
+      [
+        "evaluate",
+        "worker",
+        {
+          "op": "identity",
+          "account": "100001",
+          "plan": "200001",
+          "pid": "100002"
+        }
+      ],
+      [
+        "evaluate",
+        "worker",
+        {
+          "op": "status",
+          "pid": "100002",
+          "aid": "sample_a",
+          "authors": [
+            {
+              "id": "sample_a",
+              "name": "合成甲",
+              "eligible": true,
+              "mall": true,
+              "selected": true
+            }
+          ],
+          "document": "/overall-product/edit?aavid=100001&adId=200001",
+          "session": "5d8c4913428e4389b1f6695a193d3d90",
+          "opening_check": true
+        }
+      ],
+      [
+        "evaluate",
+        "worker",
+        {
+          "op": "identity",
+          "account": "100001",
+          "plan": "200001",
+          "pid": "100002"
+        }
+      ],
+      [
+        "evaluate",
+        "worker",
+        {
+          "op": "open",
+          "pid": "100002",
+          "aid": "sample_a",
+          "authors": [
+            {
+              "id": "sample_a",
+              "name": "合成甲",
+              "eligible": true,
+              "mall": true,
+              "selected": true
+            }
+          ],
+          "document": "/overall-product/edit?aavid=100001&adId=200001",
+          "session": "5d8c4913428e4389b1f6695a193d3d90"
+        }
+      ],
+      [
+        "evaluate",
+        "worker",
+        {
+          "op": "identity",
+          "account": "100001",
+          "plan": "200001",
+          "pid": "100002"
+        }
+      ],
+      [
+        "evaluate",
+        "worker",
+        {
+          "op": "status",
+          "pid": "100002",
+          "aid": "sample_a",
+          "authors": [
+            {
+              "id": "sample_a",
+              "name": "合成甲",
+              "eligible": true,
+              "mall": true,
+              "selected": true
+            }
+          ],
+          "document": "/overall-product/edit?aavid=100001&adId=200001",
+          "session": "5d8c4913428e4389b1f6695a193d3d90",
+          "opening_check": true
+        }
+      ],
+      [
+        "evaluate",
+        "worker",
+        {
+          "op": "identity",
+          "account": "100001",
+          "plan": "200001",
+          "pid": "100002"
+        }
+      ],
+      [
+        "evaluate",
+        "worker",
+        {
+          "op": "account",
+          "pid": "100002",
+          "aid": "sample_a",
+          "authors": [
+            {
+              "id": "sample_a",
+              "name": "合成甲",
+              "eligible": true,
+              "mall": true,
+              "selected": true
+            }
+          ],
+          "document": "/overall-product/edit?aavid=100001&adId=200001",
+          "session": "5d8c4913428e4389b1f6695a193d3d90"
+        }
+      ],
+      [
+        "evaluate",
+        "worker",
+        {
+          "op": "identity",
+          "account": "100001",
+          "plan": "200001",
+          "pid": "100002"
+        }
+      ],
+      [
+        "evaluate",
+        "worker",
+        {
+          "op": "assets",
+          "pid": "100002",
+          "aid": "sample_a",
+          "authors": [
+            {
+              "id": "sample_a",
+              "name": "合成甲",
+              "eligible": true,
+              "mall": true,
+              "selected": true
+            }
+          ],
+          "document": "/overall-product/edit?aavid=100001&adId=200001",
+          "session": "5d8c4913428e4389b1f6695a193d3d90"
+        }
+      ],
+      [
+        "evaluate",
+        "worker",
+        {
+          "op": "identity",
+          "account": "100001",
+          "plan": "200001",
+          "pid": "100002"
+        }
+      ],
+      [
+        "evaluate",
+        "worker",
+        {
+          "op": "status",
+          "pid": "100002",
+          "aid": "sample_a",
+          "authors": [
+            {
+              "id": "sample_a",
+              "name": "合成甲",
+              "eligible": true,
+              "mall": true,
+              "selected": true
+            }
+          ],
+          "document": "/overall-product/edit?aavid=100001&adId=200001",
+          "session": "5d8c4913428e4389b1f6695a193d3d90"
+        }
+      ],
+      [
+        "evaluate",
+        "worker",
+        {
+          "op": "identity",
+          "account": "100001",
+          "plan": "200001",
+          "pid": "100002"
+        }
+      ],
+      [
+        "evaluate",
+        "worker",
+        {
+          "op": "closeM",
+          "pid": "100002",
+          "aid": "sample_a",
+          "authors": [
+            {
+              "id": "sample_a",
+              "name": "合成甲",
+              "eligible": true,
+              "mall": true,
+              "selected": true
+            }
+          ],
+          "document": "/overall-product/edit?aavid=100001&adId=200001",
+          "session": "5d8c4913428e4389b1f6695a193d3d90",
+          "confirm": false
+        }
+      ],
+      [
+        "evaluate",
+        "worker",
+        {
+          "op": "identity",
+          "account": "100001",
+          "plan": "200001",
+          "pid": "100002"
+        }
+      ],
+      [
+        "evaluate",
+        "worker",
+        {
+          "op": "status",
+          "pid": "100002",
+          "aid": "sample_a",
+          "authors": [
+            {
+              "id": "sample_a",
+              "name": "合成甲",
+              "eligible": true,
+              "mall": true,
+              "selected": true
+            }
+          ],
+          "document": "/overall-product/edit?aavid=100001&adId=200001",
+          "session": "5d8c4913428e4389b1f6695a193d3d90"
+        }
+      ],
+      [
+        "evaluate",
+        "worker",
+        {
+          "op": "identity",
+          "account": "100001",
+          "plan": "200001",
+          "pid": "100002"
+        }
+      ],
+      [
+        "evaluate",
+        "worker",
+        {
+          "op": "base",
+          "account": "100001",
+          "plan": "200001",
+          "pid": "100002"
+        }
+      ],
+      [
+        "evaluate",
+        "worker",
+        {
+          "op": "identity",
+          "account": "100001",
+          "plan": "200001",
+          "pid": "100002"
+        }
+      ],
+      [
+        "evaluate",
+        "worker",
+        {
+          "op": "base",
+          "account": "100001",
+          "plan": "200001",
+          "pid": "100002"
+        }
+      ],
+      [
+        "evaluate",
+        "worker",
+        {
+          "op": "select",
+          "owner": "100001",
+          "mode": "计划视图",
+          "target": "",
+          "lookup": true
+        }
+      ]
+    ],
+    "notifications": []
+  },
+  {
+    "name": "extra-product",
+    "reply": {
+      "ok": true,
+      "data": null
+    },
+    "calls": [
+      [
+        "evaluate",
+        "worker",
+        {
+          "op": "select",
+          "owner": "100001",
+          "mode": "计划视图",
+          "target": "",
+          "lookup": true
+        }
+      ],
+      [
+        "evaluate",
+        "worker",
+        {
+          "op": "read_restart",
+          "account": "100001",
+          "pid": "100002"
+        }
+      ],
+      [
+        "evaluate",
+        "worker",
+        {
+          "op": "list",
+          "account": "100001",
+          "plan": "200001",
+          "pid": "100002"
+        }
+      ],
+      [
+        "evaluate",
+        "worker",
+        {
+          "op": "list",
+          "account": "100001",
+          "plan": "200001",
+          "pid": "100002"
+        }
+      ],
+      [
+        "evaluate",
+        "worker",
+        {
+          "op": "rowState",
+          "account": "100001",
+          "plan": "200001",
+          "pid": "100002"
+        }
+      ],
+      [
+        "evaluate",
+        "worker",
+        {
+          "op": "edit",
+          "account": "100001",
+          "plan": "200001",
+          "pid": "100002"
+        }
+      ],
+      [
+        "evaluate",
+        "worker",
+        {
+          "op": "identity",
+          "account": "100001",
+          "plan": "200001",
+          "pid": "100002"
+        }
+      ],
+      [
+        "evaluate",
+        "worker",
+        {
+          "op": "identity",
+          "account": "100001",
+          "plan": "200001",
+          "pid": "100002"
+        }
+      ],
+      [
+        "evaluate",
+        "worker",
+        {
+          "op": "base",
+          "account": "100001",
+          "plan": "200001",
+          "pid": "100002"
+        }
+      ],
+      [
+        "evaluate",
+        "worker",
+        {
+          "op": "identity",
+          "account": "100001",
+          "plan": "200001",
+          "pid": "100002"
+        }
+      ],
+      [
+        "evaluate",
+        "worker",
+        {
+          "op": "base",
+          "account": "100001",
+          "plan": "200001",
+          "pid": "100002"
+        }
+      ],
+      [
+        "evaluate",
+        "worker",
+        {
+          "op": "identity",
+          "account": "100001",
+          "plan": "200001",
+          "pid": "100002"
+        }
+      ],
+      [
+        "evaluate",
+        "worker",
+        {
+          "op": "openRoster",
+          "account": "100001",
+          "plan": "200001",
+          "pid": "100002"
+        }
+      ],
+      [
+        "evaluate",
+        "worker",
+        {
+          "op": "identity",
+          "account": "100001",
+          "plan": "200001",
+          "pid": "100002"
+        }
+      ],
+      [
+        "evaluate",
+        "worker",
+        {
+          "op": "read",
+          "account": "100001",
+          "plan": "200001",
+          "pid": "100002"
+        }
+      ],
+      [
+        "evaluate",
+        "worker",
+        {
+          "op": "identity",
+          "account": "100001",
+          "plan": "200001",
+          "pid": "100002"
+        }
+      ],
+      [
+        "evaluate",
+        "worker",
+        {
+          "op": "closeRoster",
+          "account": "100001",
+          "plan": "200001",
+          "pid": "100002",
+          "confirm": false
+        }
+      ],
+      [
+        "evaluate",
+        "worker",
+        {
+          "op": "identity",
+          "account": "100001",
+          "plan": "200001",
+          "pid": "100002"
+        }
+      ],
+      [
+        "evaluate",
+        "worker",
+        {
+          "op": "rosterOpen",
+          "account": "100001",
+          "plan": "200001",
+          "pid": "100002"
+        }
+      ],
+      [
+        "evaluate",
+        "worker",
+        {
+          "op": "identity",
+          "account": "100001",
+          "plan": "200001",
+          "pid": "100002"
+        }
+      ],
+      [
+        "evaluate",
+        "worker",
+        {
+          "op": "rosterOpen",
+          "account": "100001",
+          "plan": "200001",
+          "pid": "100002"
+        }
+      ],
+      [
+        "evaluate",
+        "worker",
+        {
+          "op": "identity",
+          "account": "100001",
+          "plan": "200001",
+          "pid": "100002"
+        }
+      ],
+      [
+        "evaluate",
+        "worker",
+        {
+          "op": "status",
+          "pid": "100002",
+          "aid": "sample_a",
+          "authors": [
+            {
+              "id": "sample_a",
+              "name": "合成甲",
+              "eligible": true,
+              "mall": true,
+              "selected": true
+            }
+          ],
+          "document": "/overall-product/edit?aavid=100001&adId=200001",
+          "session": "94a9abb2c215401d9efe3196bce0723f",
+          "opening_check": true
+        }
+      ],
+      [
+        "evaluate",
+        "worker",
+        {
+          "op": "identity",
+          "account": "100001",
+          "plan": "200001",
+          "pid": "100002"
+        }
+      ],
+      [
+        "evaluate",
+        "worker",
+        {
+          "op": "open",
+          "pid": "100002",
+          "aid": "sample_a",
+          "authors": [
+            {
+              "id": "sample_a",
+              "name": "合成甲",
+              "eligible": true,
+              "mall": true,
+              "selected": true
+            }
+          ],
+          "document": "/overall-product/edit?aavid=100001&adId=200001",
+          "session": "94a9abb2c215401d9efe3196bce0723f"
+        }
+      ],
+      [
+        "evaluate",
+        "worker",
+        {
+          "op": "identity",
+          "account": "100001",
+          "plan": "200001",
+          "pid": "100002"
+        }
+      ],
+      [
+        "evaluate",
+        "worker",
+        {
+          "op": "status",
+          "pid": "100002",
+          "aid": "sample_a",
+          "authors": [
+            {
+              "id": "sample_a",
+              "name": "合成甲",
+              "eligible": true,
+              "mall": true,
+              "selected": true
+            }
+          ],
+          "document": "/overall-product/edit?aavid=100001&adId=200001",
+          "session": "94a9abb2c215401d9efe3196bce0723f",
+          "opening_check": true
+        }
+      ],
+      [
+        "evaluate",
+        "worker",
+        {
+          "op": "identity",
+          "account": "100001",
+          "plan": "200001",
+          "pid": "100002"
+        }
+      ],
+      [
+        "evaluate",
+        "worker",
+        {
+          "op": "account",
+          "pid": "100002",
+          "aid": "sample_a",
+          "authors": [
+            {
+              "id": "sample_a",
+              "name": "合成甲",
+              "eligible": true,
+              "mall": true,
+              "selected": true
+            }
+          ],
+          "document": "/overall-product/edit?aavid=100001&adId=200001",
+          "session": "94a9abb2c215401d9efe3196bce0723f"
+        }
+      ],
+      [
+        "evaluate",
+        "worker",
+        {
+          "op": "identity",
+          "account": "100001",
+          "plan": "200001",
+          "pid": "100002"
+        }
+      ],
+      [
+        "evaluate",
+        "worker",
+        {
+          "op": "assets",
+          "pid": "100002",
+          "aid": "sample_a",
+          "authors": [
+            {
+              "id": "sample_a",
+              "name": "合成甲",
+              "eligible": true,
+              "mall": true,
+              "selected": true
+            }
+          ],
+          "document": "/overall-product/edit?aavid=100001&adId=200001",
+          "session": "94a9abb2c215401d9efe3196bce0723f"
+        }
+      ],
+      [
+        "evaluate",
+        "worker",
+        {
+          "op": "identity",
+          "account": "100001",
+          "plan": "200001",
+          "pid": "100002"
+        }
+      ],
+      [
+        "evaluate",
+        "worker",
+        {
+          "op": "status",
+          "pid": "100002",
+          "aid": "sample_a",
+          "authors": [
+            {
+              "id": "sample_a",
+              "name": "合成甲",
+              "eligible": true,
+              "mall": true,
+              "selected": true
+            }
+          ],
+          "document": "/overall-product/edit?aavid=100001&adId=200001",
+          "session": "94a9abb2c215401d9efe3196bce0723f"
+        }
+      ],
+      [
+        "evaluate",
+        "worker",
+        {
+          "op": "identity",
+          "account": "100001",
+          "plan": "200001",
+          "pid": "100002"
+        }
+      ],
+      [
+        "evaluate",
+        "worker",
+        {
+          "op": "closeM",
+          "pid": "100002",
+          "aid": "sample_a",
+          "authors": [
+            {
+              "id": "sample_a",
+              "name": "合成甲",
+              "eligible": true,
+              "mall": true,
+              "selected": true
+            }
+          ],
+          "document": "/overall-product/edit?aavid=100001&adId=200001",
+          "session": "94a9abb2c215401d9efe3196bce0723f",
+          "confirm": false
+        }
+      ],
+      [
+        "evaluate",
+        "worker",
+        {
+          "op": "identity",
+          "account": "100001",
+          "plan": "200001",
+          "pid": "100002"
+        }
+      ],
+      [
+        "evaluate",
+        "worker",
+        {
+          "op": "status",
+          "pid": "100002",
+          "aid": "sample_a",
+          "authors": [
+            {
+              "id": "sample_a",
+              "name": "合成甲",
+              "eligible": true,
+              "mall": true,
+              "selected": true
+            }
+          ],
+          "document": "/overall-product/edit?aavid=100001&adId=200001",
+          "session": "94a9abb2c215401d9efe3196bce0723f"
+        }
+      ],
+      [
+        "evaluate",
+        "worker",
+        {
+          "op": "identity",
+          "account": "100001",
+          "plan": "200001",
+          "pid": "100002"
+        }
+      ],
+      [
+        "evaluate",
+        "worker",
+        {
+          "op": "openRoster",
+          "account": "100001",
+          "plan": "200001",
+          "pid": "100003"
+        }
+      ],
+      [
+        "evaluate",
+        "worker",
+        {
+          "op": "identity",
+          "account": "100001",
+          "plan": "200001",
+          "pid": "100002"
+        }
+      ],
+      [
+        "evaluate",
+        "worker",
+        {
+          "op": "read",
+          "account": "100001",
+          "plan": "200001",
+          "pid": "100003"
+        }
+      ],
+      [
+        "evaluate",
+        "worker",
+        {
+          "op": "identity",
+          "account": "100001",
+          "plan": "200001",
+          "pid": "100002"
+        }
+      ],
+      [
+        "evaluate",
+        "worker",
+        {
+          "op": "closeRoster",
+          "account": "100001",
+          "plan": "200001",
+          "pid": "100003",
+          "confirm": false
+        }
+      ],
+      [
+        "evaluate",
+        "worker",
+        {
+          "op": "identity",
+          "account": "100001",
+          "plan": "200001",
+          "pid": "100002"
+        }
+      ],
+      [
+        "evaluate",
+        "worker",
+        {
+          "op": "rosterOpen",
+          "account": "100001",
+          "plan": "200001",
+          "pid": "100002"
+        }
+      ],
+      [
+        "evaluate",
+        "worker",
+        {
+          "op": "identity",
+          "account": "100001",
+          "plan": "200001",
+          "pid": "100002"
+        }
+      ],
+      [
+        "evaluate",
+        "worker",
+        {
+          "op": "rosterOpen",
+          "account": "100001",
+          "plan": "200001",
+          "pid": "100002"
+        }
+      ],
+      [
+        "evaluate",
+        "worker",
+        {
+          "op": "identity",
+          "account": "100001",
+          "plan": "200001",
+          "pid": "100002"
+        }
+      ],
+      [
+        "evaluate",
+        "worker",
+        {
+          "op": "status",
+          "pid": "100003",
+          "aid": "sample_a",
+          "authors": [
+            {
+              "id": "sample_a",
+              "name": "合成甲",
+              "eligible": true,
+              "mall": true,
+              "selected": true
+            }
+          ],
+          "document": "/overall-product/edit?aavid=100001&adId=200001",
+          "session": "8f5fc0633afa44868b969f66a416b5e7",
+          "opening_check": true
+        }
+      ],
+      [
+        "evaluate",
+        "worker",
+        {
+          "op": "identity",
+          "account": "100001",
+          "plan": "200001",
+          "pid": "100002"
+        }
+      ],
+      [
+        "evaluate",
+        "worker",
+        {
+          "op": "open",
+          "pid": "100003",
+          "aid": "sample_a",
+          "authors": [
+            {
+              "id": "sample_a",
+              "name": "合成甲",
+              "eligible": true,
+              "mall": true,
+              "selected": true
+            }
+          ],
+          "document": "/overall-product/edit?aavid=100001&adId=200001",
+          "session": "8f5fc0633afa44868b969f66a416b5e7"
+        }
+      ],
+      [
+        "evaluate",
+        "worker",
+        {
+          "op": "identity",
+          "account": "100001",
+          "plan": "200001",
+          "pid": "100002"
+        }
+      ],
+      [
+        "evaluate",
+        "worker",
+        {
+          "op": "status",
+          "pid": "100003",
+          "aid": "sample_a",
+          "authors": [
+            {
+              "id": "sample_a",
+              "name": "合成甲",
+              "eligible": true,
+              "mall": true,
+              "selected": true
+            }
+          ],
+          "document": "/overall-product/edit?aavid=100001&adId=200001",
+          "session": "8f5fc0633afa44868b969f66a416b5e7",
+          "opening_check": true
+        }
+      ],
+      [
+        "evaluate",
+        "worker",
+        {
+          "op": "identity",
+          "account": "100001",
+          "plan": "200001",
+          "pid": "100002"
+        }
+      ],
+      [
+        "evaluate",
+        "worker",
+        {
+          "op": "account",
+          "pid": "100003",
+          "aid": "sample_a",
+          "authors": [
+            {
+              "id": "sample_a",
+              "name": "合成甲",
+              "eligible": true,
+              "mall": true,
+              "selected": true
+            }
+          ],
+          "document": "/overall-product/edit?aavid=100001&adId=200001",
+          "session": "8f5fc0633afa44868b969f66a416b5e7"
+        }
+      ],
+      [
+        "evaluate",
+        "worker",
+        {
+          "op": "identity",
+          "account": "100001",
+          "plan": "200001",
+          "pid": "100002"
+        }
+      ],
+      [
+        "evaluate",
+        "worker",
+        {
+          "op": "assets",
+          "pid": "100003",
+          "aid": "sample_a",
+          "authors": [
+            {
+              "id": "sample_a",
+              "name": "合成甲",
+              "eligible": true,
+              "mall": true,
+              "selected": true
+            }
+          ],
+          "document": "/overall-product/edit?aavid=100001&adId=200001",
+          "session": "8f5fc0633afa44868b969f66a416b5e7"
+        }
+      ],
+      [
+        "evaluate",
+        "worker",
+        {
+          "op": "identity",
+          "account": "100001",
+          "plan": "200001",
+          "pid": "100002"
+        }
+      ],
+      [
+        "evaluate",
+        "worker",
+        {
+          "op": "status",
+          "pid": "100003",
+          "aid": "sample_a",
+          "authors": [
+            {
+              "id": "sample_a",
+              "name": "合成甲",
+              "eligible": true,
+              "mall": true,
+              "selected": true
+            }
+          ],
+          "document": "/overall-product/edit?aavid=100001&adId=200001",
+          "session": "8f5fc0633afa44868b969f66a416b5e7"
+        }
+      ],
+      [
+        "evaluate",
+        "worker",
+        {
+          "op": "identity",
+          "account": "100001",
+          "plan": "200001",
+          "pid": "100002"
+        }
+      ],
+      [
+        "evaluate",
+        "worker",
+        {
+          "op": "closeM",
+          "pid": "100003",
+          "aid": "sample_a",
+          "authors": [
+            {
+              "id": "sample_a",
+              "name": "合成甲",
+              "eligible": true,
+              "mall": true,
+              "selected": true
+            }
+          ],
+          "document": "/overall-product/edit?aavid=100001&adId=200001",
+          "session": "8f5fc0633afa44868b969f66a416b5e7",
+          "confirm": false
+        }
+      ],
+      [
+        "evaluate",
+        "worker",
+        {
+          "op": "identity",
+          "account": "100001",
+          "plan": "200001",
+          "pid": "100002"
+        }
+      ],
+      [
+        "evaluate",
+        "worker",
+        {
+          "op": "status",
+          "pid": "100003",
+          "aid": "sample_a",
+          "authors": [
+            {
+              "id": "sample_a",
+              "name": "合成甲",
+              "eligible": true,
+              "mall": true,
+              "selected": true
+            }
+          ],
+          "document": "/overall-product/edit?aavid=100001&adId=200001",
+          "session": "8f5fc0633afa44868b969f66a416b5e7"
+        }
+      ],
+      [
+        "evaluate",
+        "worker",
+        {
+          "op": "identity",
+          "account": "100001",
+          "plan": "200001",
+          "pid": "100002"
+        }
+      ],
+      [
+        "evaluate",
+        "worker",
+        {
+          "op": "base",
+          "account": "100001",
+          "plan": "200001",
+          "pid": "100002"
+        }
+      ],
+      [
+        "evaluate",
+        "worker",
+        {
+          "op": "identity",
+          "account": "100001",
+          "plan": "200001",
+          "pid": "100002"
+        }
+      ],
+      [
+        "evaluate",
+        "worker",
+        {
+          "op": "base",
+          "account": "100001",
+          "plan": "200001",
+          "pid": "100002"
+        }
+      ],
+      [
+        "evaluate",
+        "worker",
+        {
+          "op": "select",
+          "owner": "100001",
+          "mode": "计划视图",
+          "target": "",
+          "lookup": true
+        }
+      ]
+    ],
+    "notifications": []
+  },
+  {
+    "name": "author-mismatch",
+    "reply": {
+      "ok": true,
+      "data": null
+    },
+    "calls": [
+      [
+        "evaluate",
+        "worker",
+        {
+          "op": "select",
+          "owner": "100001",
+          "mode": "计划视图",
+          "target": "",
+          "lookup": true
+        }
+      ],
+      [
+        "evaluate",
+        "worker",
+        {
+          "op": "read_restart",
+          "account": "100001",
+          "pid": "100002"
+        }
+      ],
+      [
+        "evaluate",
+        "worker",
+        {
+          "op": "list",
+          "account": "100001",
+          "plan": "200001",
+          "pid": "100002"
+        }
+      ],
+      [
+        "evaluate",
+        "worker",
+        {
+          "op": "list",
+          "account": "100001",
+          "plan": "200001",
+          "pid": "100002"
+        }
+      ],
+      [
+        "evaluate",
+        "worker",
+        {
+          "op": "rowState",
+          "account": "100001",
+          "plan": "200001",
+          "pid": "100002"
+        }
+      ],
+      [
+        "evaluate",
+        "worker",
+        {
+          "op": "edit",
+          "account": "100001",
+          "plan": "200001",
+          "pid": "100002"
+        }
+      ],
+      [
+        "evaluate",
+        "worker",
+        {
+          "op": "identity",
+          "account": "100001",
+          "plan": "200001",
+          "pid": "100002"
+        }
+      ],
+      [
+        "evaluate",
+        "worker",
+        {
+          "op": "identity",
+          "account": "100001",
+          "plan": "200001",
+          "pid": "100002"
+        }
+      ],
+      [
+        "evaluate",
+        "worker",
+        {
+          "op": "base",
+          "account": "100001",
+          "plan": "200001",
+          "pid": "100002"
+        }
+      ],
+      [
+        "evaluate",
+        "worker",
+        {
+          "op": "identity",
+          "account": "100001",
+          "plan": "200001",
+          "pid": "100002"
+        }
+      ],
+      [
+        "evaluate",
+        "worker",
+        {
+          "op": "base",
+          "account": "100001",
+          "plan": "200001",
+          "pid": "100002"
+        }
+      ],
+      [
+        "evaluate",
+        "worker",
+        {
+          "op": "identity",
+          "account": "100001",
+          "plan": "200001",
+          "pid": "100002"
+        }
+      ],
+      [
+        "evaluate",
+        "worker",
+        {
+          "op": "openRoster",
+          "account": "100001",
+          "plan": "200001",
+          "pid": "100002"
+        }
+      ],
+      [
+        "evaluate",
+        "worker",
+        {
+          "op": "identity",
+          "account": "100001",
+          "plan": "200001",
+          "pid": "100002"
+        }
+      ],
+      [
+        "evaluate",
+        "worker",
+        {
+          "op": "read",
+          "account": "100001",
+          "plan": "200001",
+          "pid": "100002"
+        }
+      ],
+      [
+        "evaluate",
+        "worker",
+        {
+          "op": "identity",
+          "account": "100001",
+          "plan": "200001",
+          "pid": "100002"
+        }
+      ],
+      [
+        "evaluate",
+        "worker",
+        {
+          "op": "closeRoster",
+          "account": "100001",
+          "plan": "200001",
+          "pid": "100002",
+          "confirm": false
+        }
+      ],
+      [
+        "evaluate",
+        "worker",
+        {
+          "op": "identity",
+          "account": "100001",
+          "plan": "200001",
+          "pid": "100002"
+        }
+      ],
+      [
+        "evaluate",
+        "worker",
+        {
+          "op": "rosterOpen",
+          "account": "100001",
+          "plan": "200001",
+          "pid": "100002"
+        }
+      ],
+      [
+        "evaluate",
+        "worker",
+        {
+          "op": "identity",
+          "account": "100001",
+          "plan": "200001",
+          "pid": "100002"
+        }
+      ],
+      [
+        "evaluate",
+        "worker",
+        {
+          "op": "rosterOpen",
+          "account": "100001",
+          "plan": "200001",
+          "pid": "100002"
+        }
+      ],
+      [
+        "evaluate",
+        "worker",
+        {
+          "op": "identity",
+          "account": "100001",
+          "plan": "200001",
+          "pid": "100002"
+        }
+      ],
+      [
+        "evaluate",
+        "worker",
+        {
+          "op": "status",
+          "pid": "100002",
+          "aid": "sample_b",
+          "authors": [
+            {
+              "id": "sample_b",
+              "name": "合成乙",
+              "eligible": true,
+              "mall": true,
+              "selected": true
+            }
+          ],
+          "document": "/overall-product/edit?aavid=100001&adId=200001",
+          "session": "92b08f0dbdca437f801e841076bef9bf",
+          "opening_check": true
+        }
+      ],
+      [
+        "evaluate",
+        "worker",
+        {
+          "op": "identity",
+          "account": "100001",
+          "plan": "200001",
+          "pid": "100002"
+        }
+      ],
+      [
+        "evaluate",
+        "worker",
+        {
+          "op": "open",
+          "pid": "100002",
+          "aid": "sample_b",
+          "authors": [
+            {
+              "id": "sample_b",
+              "name": "合成乙",
+              "eligible": true,
+              "mall": true,
+              "selected": true
+            }
+          ],
+          "document": "/overall-product/edit?aavid=100001&adId=200001",
+          "session": "92b08f0dbdca437f801e841076bef9bf"
+        }
+      ],
+      [
+        "evaluate",
+        "worker",
+        {
+          "op": "identity",
+          "account": "100001",
+          "plan": "200001",
+          "pid": "100002"
+        }
+      ],
+      [
+        "evaluate",
+        "worker",
+        {
+          "op": "status",
+          "pid": "100002",
+          "aid": "sample_b",
+          "authors": [
+            {
+              "id": "sample_b",
+              "name": "合成乙",
+              "eligible": true,
+              "mall": true,
+              "selected": true
+            }
+          ],
+          "document": "/overall-product/edit?aavid=100001&adId=200001",
+          "session": "92b08f0dbdca437f801e841076bef9bf",
+          "opening_check": true
+        }
+      ],
+      [
+        "evaluate",
+        "worker",
+        {
+          "op": "identity",
+          "account": "100001",
+          "plan": "200001",
+          "pid": "100002"
+        }
+      ],
+      [
+        "evaluate",
+        "worker",
+        {
+          "op": "account",
+          "pid": "100002",
+          "aid": "sample_b",
+          "authors": [
+            {
+              "id": "sample_b",
+              "name": "合成乙",
+              "eligible": true,
+              "mall": true,
+              "selected": true
+            }
+          ],
+          "document": "/overall-product/edit?aavid=100001&adId=200001",
+          "session": "92b08f0dbdca437f801e841076bef9bf"
+        }
+      ],
+      [
+        "evaluate",
+        "worker",
+        {
+          "op": "identity",
+          "account": "100001",
+          "plan": "200001",
+          "pid": "100002"
+        }
+      ],
+      [
+        "evaluate",
+        "worker",
+        {
+          "op": "assets",
+          "pid": "100002",
+          "aid": "sample_b",
+          "authors": [
+            {
+              "id": "sample_b",
+              "name": "合成乙",
+              "eligible": true,
+              "mall": true,
+              "selected": true
+            }
+          ],
+          "document": "/overall-product/edit?aavid=100001&adId=200001",
+          "session": "92b08f0dbdca437f801e841076bef9bf"
+        }
+      ],
+      [
+        "evaluate",
+        "worker",
+        {
+          "op": "identity",
+          "account": "100001",
+          "plan": "200001",
+          "pid": "100002"
+        }
+      ],
+      [
+        "evaluate",
+        "worker",
+        {
+          "op": "status",
+          "pid": "100002",
+          "aid": "sample_b",
+          "authors": [
+            {
+              "id": "sample_b",
+              "name": "合成乙",
+              "eligible": true,
+              "mall": true,
+              "selected": true
+            }
+          ],
+          "document": "/overall-product/edit?aavid=100001&adId=200001",
+          "session": "92b08f0dbdca437f801e841076bef9bf"
+        }
+      ],
+      [
+        "evaluate",
+        "worker",
+        {
+          "op": "identity",
+          "account": "100001",
+          "plan": "200001",
+          "pid": "100002"
+        }
+      ],
+      [
+        "evaluate",
+        "worker",
+        {
+          "op": "closeM",
+          "pid": "100002",
+          "aid": "sample_b",
+          "authors": [
+            {
+              "id": "sample_b",
+              "name": "合成乙",
+              "eligible": true,
+              "mall": true,
+              "selected": true
+            }
+          ],
+          "document": "/overall-product/edit?aavid=100001&adId=200001",
+          "session": "92b08f0dbdca437f801e841076bef9bf",
+          "confirm": false
+        }
+      ],
+      [
+        "evaluate",
+        "worker",
+        {
+          "op": "identity",
+          "account": "100001",
+          "plan": "200001",
+          "pid": "100002"
+        }
+      ],
+      [
+        "evaluate",
+        "worker",
+        {
+          "op": "status",
+          "pid": "100002",
+          "aid": "sample_b",
+          "authors": [
+            {
+              "id": "sample_b",
+              "name": "合成乙",
+              "eligible": true,
+              "mall": true,
+              "selected": true
+            }
+          ],
+          "document": "/overall-product/edit?aavid=100001&adId=200001",
+          "session": "92b08f0dbdca437f801e841076bef9bf"
+        }
+      ],
+      [
+        "evaluate",
+        "worker",
+        {
+          "op": "identity",
+          "account": "100001",
+          "plan": "200001",
+          "pid": "100002"
+        }
+      ],
+      [
+        "evaluate",
+        "worker",
+        {
+          "op": "base",
+          "account": "100001",
+          "plan": "200001",
+          "pid": "100002"
+        }
+      ],
+      [
+        "evaluate",
+        "worker",
+        {
+          "op": "identity",
+          "account": "100001",
+          "plan": "200001",
+          "pid": "100002"
+        }
+      ],
+      [
+        "evaluate",
+        "worker",
+        {
+          "op": "base",
+          "account": "100001",
+          "plan": "200001",
+          "pid": "100002"
+        }
+      ],
+      [
+        "evaluate",
+        "worker",
+        {
+          "op": "select",
+          "owner": "100001",
+          "mode": "计划视图",
+          "target": "",
+          "lookup": true
+        }
+      ]
+    ],
+    "notifications": []
+  },
+  {
+    "name": "nonempty-videos",
+    "reply": {
+      "ok": true,
+      "data": null
+    },
+    "calls": [
+      [
+        "evaluate",
+        "worker",
+        {
+          "op": "select",
+          "owner": "100001",
+          "mode": "计划视图",
+          "target": "",
+          "lookup": true
+        }
+      ],
+      [
+        "evaluate",
+        "worker",
+        {
+          "op": "read_restart",
+          "account": "100001",
+          "pid": "100002"
+        }
+      ],
+      [
+        "evaluate",
+        "worker",
+        {
+          "op": "list",
+          "account": "100001",
+          "plan": "200001",
+          "pid": "100002"
+        }
+      ],
+      [
+        "evaluate",
+        "worker",
+        {
+          "op": "list",
+          "account": "100001",
+          "plan": "200001",
+          "pid": "100002"
+        }
+      ],
+      [
+        "evaluate",
+        "worker",
+        {
+          "op": "rowState",
+          "account": "100001",
+          "plan": "200001",
+          "pid": "100002"
+        }
+      ],
+      [
+        "evaluate",
+        "worker",
+        {
+          "op": "edit",
+          "account": "100001",
+          "plan": "200001",
+          "pid": "100002"
+        }
+      ],
+      [
+        "evaluate",
+        "worker",
+        {
+          "op": "identity",
+          "account": "100001",
+          "plan": "200001",
+          "pid": "100002"
+        }
+      ],
+      [
+        "evaluate",
+        "worker",
+        {
+          "op": "identity",
+          "account": "100001",
+          "plan": "200001",
+          "pid": "100002"
+        }
+      ],
+      [
+        "evaluate",
+        "worker",
+        {
+          "op": "base",
+          "account": "100001",
+          "plan": "200001",
+          "pid": "100002"
+        }
+      ],
+      [
+        "evaluate",
+        "worker",
+        {
+          "op": "identity",
+          "account": "100001",
+          "plan": "200001",
+          "pid": "100002"
+        }
+      ],
+      [
+        "evaluate",
+        "worker",
+        {
+          "op": "base",
+          "account": "100001",
+          "plan": "200001",
+          "pid": "100002"
+        }
+      ],
+      [
+        "evaluate",
+        "worker",
+        {
+          "op": "identity",
+          "account": "100001",
+          "plan": "200001",
+          "pid": "100002"
+        }
+      ],
+      [
+        "evaluate",
+        "worker",
+        {
+          "op": "openRoster",
+          "account": "100001",
+          "plan": "200001",
+          "pid": "100002"
+        }
+      ],
+      [
+        "evaluate",
+        "worker",
+        {
+          "op": "identity",
+          "account": "100001",
+          "plan": "200001",
+          "pid": "100002"
+        }
+      ],
+      [
+        "evaluate",
+        "worker",
+        {
+          "op": "read",
+          "account": "100001",
+          "plan": "200001",
+          "pid": "100002"
+        }
+      ],
+      [
+        "evaluate",
+        "worker",
+        {
+          "op": "identity",
+          "account": "100001",
+          "plan": "200001",
+          "pid": "100002"
+        }
+      ],
+      [
+        "evaluate",
+        "worker",
+        {
+          "op": "closeRoster",
+          "account": "100001",
+          "plan": "200001",
+          "pid": "100002",
+          "confirm": false
+        }
+      ],
+      [
+        "evaluate",
+        "worker",
+        {
+          "op": "identity",
+          "account": "100001",
+          "plan": "200001",
+          "pid": "100002"
+        }
+      ],
+      [
+        "evaluate",
+        "worker",
+        {
+          "op": "rosterOpen",
+          "account": "100001",
+          "plan": "200001",
+          "pid": "100002"
+        }
+      ],
+      [
+        "evaluate",
+        "worker",
+        {
+          "op": "identity",
+          "account": "100001",
+          "plan": "200001",
+          "pid": "100002"
+        }
+      ],
+      [
+        "evaluate",
+        "worker",
+        {
+          "op": "rosterOpen",
+          "account": "100001",
+          "plan": "200001",
+          "pid": "100002"
+        }
+      ],
+      [
+        "evaluate",
+        "worker",
+        {
+          "op": "identity",
+          "account": "100001",
+          "plan": "200001",
+          "pid": "100002"
+        }
+      ],
+      [
+        "evaluate",
+        "worker",
+        {
+          "op": "status",
+          "pid": "100002",
+          "aid": "sample_a",
+          "authors": [
+            {
+              "id": "sample_a",
+              "name": "合成甲",
+              "eligible": true,
+              "mall": true,
+              "selected": true
+            }
+          ],
+          "document": "/overall-product/edit?aavid=100001&adId=200001",
+          "session": "00188317e5ff482d9284da2e67a72a9a",
+          "opening_check": true
+        }
+      ],
+      [
+        "evaluate",
+        "worker",
+        {
+          "op": "identity",
+          "account": "100001",
+          "plan": "200001",
+          "pid": "100002"
+        }
+      ],
+      [
+        "evaluate",
+        "worker",
+        {
+          "op": "open",
+          "pid": "100002",
+          "aid": "sample_a",
+          "authors": [
+            {
+              "id": "sample_a",
+              "name": "合成甲",
+              "eligible": true,
+              "mall": true,
+              "selected": true
+            }
+          ],
+          "document": "/overall-product/edit?aavid=100001&adId=200001",
+          "session": "00188317e5ff482d9284da2e67a72a9a"
+        }
+      ],
+      [
+        "evaluate",
+        "worker",
+        {
+          "op": "identity",
+          "account": "100001",
+          "plan": "200001",
+          "pid": "100002"
+        }
+      ],
+      [
+        "evaluate",
+        "worker",
+        {
+          "op": "status",
+          "pid": "100002",
+          "aid": "sample_a",
+          "authors": [
+            {
+              "id": "sample_a",
+              "name": "合成甲",
+              "eligible": true,
+              "mall": true,
+              "selected": true
+            }
+          ],
+          "document": "/overall-product/edit?aavid=100001&adId=200001",
+          "session": "00188317e5ff482d9284da2e67a72a9a",
+          "opening_check": true
+        }
+      ],
+      [
+        "evaluate",
+        "worker",
+        {
+          "op": "identity",
+          "account": "100001",
+          "plan": "200001",
+          "pid": "100002"
+        }
+      ],
+      [
+        "evaluate",
+        "worker",
+        {
+          "op": "account",
+          "pid": "100002",
+          "aid": "sample_a",
+          "authors": [
+            {
+              "id": "sample_a",
+              "name": "合成甲",
+              "eligible": true,
+              "mall": true,
+              "selected": true
+            }
+          ],
+          "document": "/overall-product/edit?aavid=100001&adId=200001",
+          "session": "00188317e5ff482d9284da2e67a72a9a"
+        }
+      ],
+      [
+        "evaluate",
+        "worker",
+        {
+          "op": "identity",
+          "account": "100001",
+          "plan": "200001",
+          "pid": "100002"
+        }
+      ],
+      [
+        "evaluate",
+        "worker",
+        {
+          "op": "assets",
+          "pid": "100002",
+          "aid": "sample_a",
+          "authors": [
+            {
+              "id": "sample_a",
+              "name": "合成甲",
+              "eligible": true,
+              "mall": true,
+              "selected": true
+            }
+          ],
+          "document": "/overall-product/edit?aavid=100001&adId=200001",
+          "session": "00188317e5ff482d9284da2e67a72a9a"
+        }
+      ],
+      [
+        "evaluate",
+        "worker",
+        {
+          "op": "identity",
+          "account": "100001",
+          "plan": "200001",
+          "pid": "100002"
+        }
+      ],
+      [
+        "evaluate",
+        "worker",
+        {
+          "op": "status",
+          "pid": "100002",
+          "aid": "sample_a",
+          "authors": [
+            {
+              "id": "sample_a",
+              "name": "合成甲",
+              "eligible": true,
+              "mall": true,
+              "selected": true
+            }
+          ],
+          "document": "/overall-product/edit?aavid=100001&adId=200001",
+          "session": "00188317e5ff482d9284da2e67a72a9a"
+        }
+      ],
+      [
+        "evaluate",
+        "worker",
+        {
+          "op": "identity",
+          "account": "100001",
+          "plan": "200001",
+          "pid": "100002"
+        }
+      ],
+      [
+        "evaluate",
+        "worker",
+        {
+          "op": "closeM",
+          "pid": "100002",
+          "aid": "sample_a",
+          "authors": [
+            {
+              "id": "sample_a",
+              "name": "合成甲",
+              "eligible": true,
+              "mall": true,
+              "selected": true
+            }
+          ],
+          "document": "/overall-product/edit?aavid=100001&adId=200001",
+          "session": "00188317e5ff482d9284da2e67a72a9a",
+          "confirm": false
+        }
+      ],
+      [
+        "evaluate",
+        "worker",
+        {
+          "op": "identity",
+          "account": "100001",
+          "plan": "200001",
+          "pid": "100002"
+        }
+      ],
+      [
+        "evaluate",
+        "worker",
+        {
+          "op": "status",
+          "pid": "100002",
+          "aid": "sample_a",
+          "authors": [
+            {
+              "id": "sample_a",
+              "name": "合成甲",
+              "eligible": true,
+              "mall": true,
+              "selected": true
+            }
+          ],
+          "document": "/overall-product/edit?aavid=100001&adId=200001",
+          "session": "00188317e5ff482d9284da2e67a72a9a"
+        }
+      ],
+      [
+        "evaluate",
+        "worker",
+        {
+          "op": "identity",
+          "account": "100001",
+          "plan": "200001",
+          "pid": "100002"
+        }
+      ],
+      [
+        "evaluate",
+        "worker",
+        {
+          "op": "base",
+          "account": "100001",
+          "plan": "200001",
+          "pid": "100002"
+        }
+      ],
+      [
+        "evaluate",
+        "worker",
+        {
+          "op": "identity",
+          "account": "100001",
+          "plan": "200001",
+          "pid": "100002"
+        }
+      ],
+      [
+        "evaluate",
+        "worker",
+        {
+          "op": "base",
+          "account": "100001",
+          "plan": "200001",
+          "pid": "100002"
+        }
+      ],
+      [
+        "evaluate",
+        "worker",
+        {
+          "op": "select",
+          "owner": "100001",
+          "mode": "计划视图",
+          "target": "",
+          "lookup": true
+        }
+      ]
+    ],
+    "notifications": []
+  },
+  {
+    "name": "material-open-error",
+    "reply": {
+      "ok": false,
+      "error": "未找到本商品独立的「添加自选素材」入口。",
+      "code": "",
+      "kind": ""
+    },
+    "calls": [
+      [
+        "evaluate",
+        "worker",
+        {
+          "op": "select",
+          "owner": "100001",
+          "mode": "计划视图",
+          "target": "",
+          "lookup": true
+        }
+      ],
+      [
+        "evaluate",
+        "worker",
+        {
+          "op": "read_restart",
+          "account": "100001",
+          "pid": "100002"
+        }
+      ],
+      [
+        "evaluate",
+        "worker",
+        {
+          "op": "list",
+          "account": "100001",
+          "plan": "200001",
+          "pid": "100002"
+        }
+      ],
+      [
+        "evaluate",
+        "worker",
+        {
+          "op": "list",
+          "account": "100001",
+          "plan": "200001",
+          "pid": "100002"
+        }
+      ],
+      [
+        "evaluate",
+        "worker",
+        {
+          "op": "rowState",
+          "account": "100001",
+          "plan": "200001",
+          "pid": "100002"
+        }
+      ],
+      [
+        "evaluate",
+        "worker",
+        {
+          "op": "edit",
+          "account": "100001",
+          "plan": "200001",
+          "pid": "100002"
+        }
+      ],
+      [
+        "evaluate",
+        "worker",
+        {
+          "op": "identity",
+          "account": "100001",
+          "plan": "200001",
+          "pid": "100002"
+        }
+      ],
+      [
+        "evaluate",
+        "worker",
+        {
+          "op": "identity",
+          "account": "100001",
+          "plan": "200001",
+          "pid": "100002"
+        }
+      ],
+      [
+        "evaluate",
+        "worker",
+        {
+          "op": "base",
+          "account": "100001",
+          "plan": "200001",
+          "pid": "100002"
+        }
+      ],
+      [
+        "evaluate",
+        "worker",
+        {
+          "op": "identity",
+          "account": "100001",
+          "plan": "200001",
+          "pid": "100002"
+        }
+      ],
+      [
+        "evaluate",
+        "worker",
+        {
+          "op": "base",
+          "account": "100001",
+          "plan": "200001",
+          "pid": "100002"
+        }
+      ],
+      [
+        "evaluate",
+        "worker",
+        {
+          "op": "identity",
+          "account": "100001",
+          "plan": "200001",
+          "pid": "100002"
+        }
+      ],
+      [
+        "evaluate",
+        "worker",
+        {
+          "op": "openRoster",
+          "account": "100001",
+          "plan": "200001",
+          "pid": "100002"
+        }
+      ],
+      [
+        "evaluate",
+        "worker",
+        {
+          "op": "identity",
+          "account": "100001",
+          "plan": "200001",
+          "pid": "100002"
+        }
+      ],
+      [
+        "evaluate",
+        "worker",
+        {
+          "op": "read",
+          "account": "100001",
+          "plan": "200001",
+          "pid": "100002"
+        }
+      ],
+      [
+        "evaluate",
+        "worker",
+        {
+          "op": "identity",
+          "account": "100001",
+          "plan": "200001",
+          "pid": "100002"
+        }
+      ],
+      [
+        "evaluate",
+        "worker",
+        {
+          "op": "closeRoster",
+          "account": "100001",
+          "plan": "200001",
+          "pid": "100002",
+          "confirm": false
+        }
+      ],
+      [
+        "evaluate",
+        "worker",
+        {
+          "op": "identity",
+          "account": "100001",
+          "plan": "200001",
+          "pid": "100002"
+        }
+      ],
+      [
+        "evaluate",
+        "worker",
+        {
+          "op": "rosterOpen",
+          "account": "100001",
+          "plan": "200001",
+          "pid": "100002"
+        }
+      ],
+      [
+        "evaluate",
+        "worker",
+        {
+          "op": "identity",
+          "account": "100001",
+          "plan": "200001",
+          "pid": "100002"
+        }
+      ],
+      [
+        "evaluate",
+        "worker",
+        {
+          "op": "rosterOpen",
+          "account": "100001",
+          "plan": "200001",
+          "pid": "100002"
+        }
+      ],
+      [
+        "evaluate",
+        "worker",
+        {
+          "op": "identity",
+          "account": "100001",
+          "plan": "200001",
+          "pid": "100002"
+        }
+      ],
+      [
+        "evaluate",
+        "worker",
+        {
+          "op": "status",
+          "pid": "100002",
+          "aid": "sample_a",
+          "authors": [
+            {
+              "id": "sample_a",
+              "name": "合成甲",
+              "eligible": true,
+              "mall": true,
+              "selected": true
+            }
+          ],
+          "document": "/overall-product/edit?aavid=100001&adId=200001",
+          "session": "df1047c4b6f04f1baa3a656e81630909",
+          "opening_check": true
+        }
+      ],
+      [
+        "evaluate",
+        "worker",
+        {
+          "op": "identity",
+          "account": "100001",
+          "plan": "200001",
+          "pid": "100002"
+        }
+      ],
+      [
+        "evaluate",
+        "worker",
+        {
+          "op": "open",
+          "pid": "100002",
+          "aid": "sample_a",
+          "authors": [
+            {
+              "id": "sample_a",
+              "name": "合成甲",
+              "eligible": true,
+              "mall": true,
+              "selected": true
+            }
+          ],
+          "document": "/overall-product/edit?aavid=100001&adId=200001",
+          "session": "df1047c4b6f04f1baa3a656e81630909"
+        }
+      ],
+      [
+        "evaluate",
+        "worker",
+        {
+          "op": "select",
+          "owner": "100001",
+          "mode": "计划视图",
+          "target": "",
+          "lookup": true
+        }
+      ]
+    ],
+    "notifications": []
+  },
+  {
+    "name": "guard-identity",
+    "reply": {
+      "ok": false,
+      "error": "专用编辑页的广告账户、计划 ID、编辑标题或保存控件无法核实。",
+      "code": "",
+      "kind": ""
+    },
+    "calls": [
+      [
+        "evaluate",
+        "worker",
+        {
+          "op": "select",
+          "owner": "100001",
+          "mode": "计划视图",
+          "target": "",
+          "lookup": true
+        }
+      ],
+      [
+        "evaluate",
+        "worker",
+        {
+          "op": "read_restart",
+          "account": "100001",
+          "pid": "100002"
+        }
+      ],
+      [
+        "evaluate",
+        "worker",
+        {
+          "op": "list",
+          "account": "100001",
+          "plan": "200001",
+          "pid": "100002"
+        }
+      ],
+      [
+        "evaluate",
+        "worker",
+        {
+          "op": "list",
+          "account": "100001",
+          "plan": "200001",
+          "pid": "100002"
+        }
+      ],
+      [
+        "evaluate",
+        "worker",
+        {
+          "op": "rowState",
+          "account": "100001",
+          "plan": "200001",
+          "pid": "100002"
+        }
+      ],
+      [
+        "evaluate",
+        "worker",
+        {
+          "op": "edit",
+          "account": "100001",
+          "plan": "200001",
+          "pid": "100002"
+        }
+      ],
+      [
+        "evaluate",
+        "worker",
+        {
+          "op": "identity",
+          "account": "100001",
+          "plan": "200001",
+          "pid": "100002"
+        }
+      ],
+      [
+        "evaluate",
+        "worker",
+        {
+          "op": "identity",
+          "account": "100001",
+          "plan": "200001",
+          "pid": "100002"
+        }
+      ],
+      [
+        "evaluate",
+        "worker",
+        {
+          "op": "select",
+          "owner": "100001",
+          "mode": "计划视图",
+          "target": "",
+          "lookup": true
+        }
+      ]
+    ],
+    "notifications": []
+  },
+  {
+    "name": "guard-title",
+    "reply": {
+      "ok": false,
+      "error": "专用编辑页的广告账户、计划 ID、编辑标题或保存控件无法核实。",
+      "code": "",
+      "kind": ""
+    },
+    "calls": [
+      [
+        "evaluate",
+        "worker",
+        {
+          "op": "select",
+          "owner": "100001",
+          "mode": "计划视图",
+          "target": "",
+          "lookup": true
+        }
+      ],
+      [
+        "evaluate",
+        "worker",
+        {
+          "op": "read_restart",
+          "account": "100001",
+          "pid": "100002"
+        }
+      ],
+      [
+        "evaluate",
+        "worker",
+        {
+          "op": "list",
+          "account": "100001",
+          "plan": "200001",
+          "pid": "100002"
+        }
+      ],
+      [
+        "evaluate",
+        "worker",
+        {
+          "op": "list",
+          "account": "100001",
+          "plan": "200001",
+          "pid": "100002"
+        }
+      ],
+      [
+        "evaluate",
+        "worker",
+        {
+          "op": "rowState",
+          "account": "100001",
+          "plan": "200001",
+          "pid": "100002"
+        }
+      ],
+      [
+        "evaluate",
+        "worker",
+        {
+          "op": "edit",
+          "account": "100001",
+          "plan": "200001",
+          "pid": "100002"
+        }
+      ],
+      [
+        "evaluate",
+        "worker",
+        {
+          "op": "identity",
+          "account": "100001",
+          "plan": "200001",
+          "pid": "100002"
+        }
+      ],
+      [
+        "evaluate",
+        "worker",
+        {
+          "op": "identity",
+          "account": "100001",
+          "plan": "200001",
+          "pid": "100002"
+        }
+      ],
+      [
+        "evaluate",
+        "worker",
+        {
+          "op": "select",
+          "owner": "100001",
+          "mode": "计划视图",
+          "target": "",
+          "lookup": true
+        }
+      ]
+    ],
+    "notifications": []
+  },
+  {
+    "name": "guard-save-control",
+    "reply": {
+      "ok": false,
+      "error": "专用编辑页的广告账户、计划 ID、编辑标题或保存控件无法核实。",
+      "code": "",
+      "kind": ""
+    },
+    "calls": [
+      [
+        "evaluate",
+        "worker",
+        {
+          "op": "select",
+          "owner": "100001",
+          "mode": "计划视图",
+          "target": "",
+          "lookup": true
+        }
+      ],
+      [
+        "evaluate",
+        "worker",
+        {
+          "op": "read_restart",
+          "account": "100001",
+          "pid": "100002"
+        }
+      ],
+      [
+        "evaluate",
+        "worker",
+        {
+          "op": "list",
+          "account": "100001",
+          "plan": "200001",
+          "pid": "100002"
+        }
+      ],
+      [
+        "evaluate",
+        "worker",
+        {
+          "op": "list",
+          "account": "100001",
+          "plan": "200001",
+          "pid": "100002"
+        }
+      ],
+      [
+        "evaluate",
+        "worker",
+        {
+          "op": "rowState",
+          "account": "100001",
+          "plan": "200001",
+          "pid": "100002"
+        }
+      ],
+      [
+        "evaluate",
+        "worker",
+        {
+          "op": "edit",
+          "account": "100001",
+          "plan": "200001",
+          "pid": "100002"
+        }
+      ],
+      [
+        "evaluate",
+        "worker",
+        {
+          "op": "identity",
+          "account": "100001",
+          "plan": "200001",
+          "pid": "100002"
+        }
+      ],
+      [
+        "evaluate",
+        "worker",
+        {
+          "op": "identity",
+          "account": "100001",
+          "plan": "200001",
+          "pid": "100002"
+        }
+      ],
+      [
+        "evaluate",
+        "worker",
+        {
+          "op": "select",
+          "owner": "100001",
+          "mode": "计划视图",
+          "target": "",
+          "lookup": true
+        }
+      ]
+    ],
+    "notifications": []
+  },
+  {
+    "name": "guard-url",
+    "reply": {
+      "ok": false,
+      "error": "专用编辑页的广告账户、计划 ID、编辑标题或保存控件无法核实。",
+      "code": "",
+      "kind": ""
+    },
+    "calls": [
+      [
+        "evaluate",
+        "worker",
+        {
+          "op": "select",
+          "owner": "100001",
+          "mode": "计划视图",
+          "target": "",
+          "lookup": true
+        }
+      ],
+      [
+        "evaluate",
+        "worker",
+        {
+          "op": "read_restart",
+          "account": "100001",
+          "pid": "100002"
+        }
+      ],
+      [
+        "evaluate",
+        "worker",
+        {
+          "op": "list",
+          "account": "100001",
+          "plan": "200001",
+          "pid": "100002"
+        }
+      ],
+      [
+        "evaluate",
+        "worker",
+        {
+          "op": "list",
+          "account": "100001",
+          "plan": "200001",
+          "pid": "100002"
+        }
+      ],
+      [
+        "evaluate",
+        "worker",
+        {
+          "op": "rowState",
+          "account": "100001",
+          "plan": "200001",
+          "pid": "100002"
+        }
+      ],
+      [
+        "evaluate",
+        "worker",
+        {
+          "op": "edit",
+          "account": "100001",
+          "plan": "200001",
+          "pid": "100002"
+        }
+      ],
+      [
+        "evaluate",
+        "worker",
+        {
+          "op": "identity",
+          "account": "100001",
+          "plan": "200001",
+          "pid": "100002"
+        }
+      ],
+      [
+        "evaluate",
+        "worker",
+        {
+          "op": "identity",
+          "account": "100001",
+          "plan": "200001",
+          "pid": "100002"
+        }
+      ],
+      [
+        "evaluate",
+        "worker",
+        {
+          "op": "select",
+          "owner": "100001",
+          "mode": "计划视图",
+          "target": "",
+          "lookup": true
+        }
+      ]
+    ],
+    "notifications": []
+  },
+  {
+    "name": "finally-select-error",
+    "reply": {
+      "ok": false,
+      "error": "恢复计划视图失败。",
+      "code": "",
+      "kind": ""
+    },
+    "calls": [
+      [
+        "evaluate",
+        "worker",
+        {
+          "op": "select",
+          "owner": "100001",
+          "mode": "计划视图",
+          "target": "",
+          "lookup": true
+        }
+      ],
+      [
+        "evaluate",
+        "worker",
+        {
+          "op": "read_restart",
+          "account": "100001",
+          "pid": "100002"
+        }
+      ],
+      [
+        "evaluate",
+        "worker",
+        {
+          "op": "list",
+          "account": "100001",
+          "plan": "200001",
+          "pid": "100002"
+        }
+      ],
+      [
+        "evaluate",
+        "worker",
+        {
+          "op": "list",
+          "account": "100001",
+          "plan": "200001",
+          "pid": "100002"
+        }
+      ],
+      [
+        "evaluate",
+        "worker",
+        {
+          "op": "rowState",
+          "account": "100001",
+          "plan": "200001",
+          "pid": "100002"
+        }
+      ],
+      [
+        "evaluate",
+        "worker",
+        {
+          "op": "edit",
+          "account": "100001",
+          "plan": "200001",
+          "pid": "100002"
+        }
+      ],
+      [
+        "evaluate",
+        "worker",
+        {
+          "op": "identity",
+          "account": "100001",
+          "plan": "200001",
+          "pid": "100002"
+        }
+      ],
+      [
+        "evaluate",
+        "worker",
+        {
+          "op": "identity",
+          "account": "100001",
+          "plan": "200001",
+          "pid": "100002"
+        }
+      ],
+      [
+        "evaluate",
+        "worker",
+        {
+          "op": "base",
+          "account": "100001",
+          "plan": "200001",
+          "pid": "100002"
+        }
+      ],
+      [
+        "evaluate",
+        "worker",
+        {
+          "op": "identity",
+          "account": "100001",
+          "plan": "200001",
+          "pid": "100002"
+        }
+      ],
+      [
+        "evaluate",
+        "worker",
+        {
+          "op": "base",
+          "account": "100001",
+          "plan": "200001",
+          "pid": "100002"
+        }
+      ],
+      [
+        "evaluate",
+        "worker",
+        {
+          "op": "identity",
+          "account": "100001",
+          "plan": "200001",
+          "pid": "100002"
+        }
+      ],
+      [
+        "evaluate",
+        "worker",
+        {
+          "op": "openRoster",
+          "account": "100001",
+          "plan": "200001",
+          "pid": "100002"
+        }
+      ],
+      [
+        "evaluate",
+        "worker",
+        {
+          "op": "identity",
+          "account": "100001",
+          "plan": "200001",
+          "pid": "100002"
+        }
+      ],
+      [
+        "evaluate",
+        "worker",
+        {
+          "op": "read",
+          "account": "100001",
+          "plan": "200001",
+          "pid": "100002"
+        }
+      ],
+      [
+        "evaluate",
+        "worker",
+        {
+          "op": "identity",
+          "account": "100001",
+          "plan": "200001",
+          "pid": "100002"
+        }
+      ],
+      [
+        "evaluate",
+        "worker",
+        {
+          "op": "closeRoster",
+          "account": "100001",
+          "plan": "200001",
+          "pid": "100002",
+          "confirm": false
+        }
+      ],
+      [
+        "evaluate",
+        "worker",
+        {
+          "op": "identity",
+          "account": "100001",
+          "plan": "200001",
+          "pid": "100002"
+        }
+      ],
+      [
+        "evaluate",
+        "worker",
+        {
+          "op": "rosterOpen",
+          "account": "100001",
+          "plan": "200001",
+          "pid": "100002"
+        }
+      ],
+      [
+        "evaluate",
+        "worker",
+        {
+          "op": "identity",
+          "account": "100001",
+          "plan": "200001",
+          "pid": "100002"
+        }
+      ],
+      [
+        "evaluate",
+        "worker",
+        {
+          "op": "rosterOpen",
+          "account": "100001",
+          "plan": "200001",
+          "pid": "100002"
+        }
+      ],
+      [
+        "evaluate",
+        "worker",
+        {
+          "op": "identity",
+          "account": "100001",
+          "plan": "200001",
+          "pid": "100002"
+        }
+      ],
+      [
+        "evaluate",
+        "worker",
+        {
+          "op": "status",
+          "pid": "100002",
+          "aid": "sample_a",
+          "authors": [
+            {
+              "id": "sample_a",
+              "name": "合成甲",
+              "eligible": true,
+              "mall": true,
+              "selected": true
+            }
+          ],
+          "document": "/overall-product/edit?aavid=100001&adId=200001",
+          "session": "5c60682b45c74d149cdcb97f97ef7825",
+          "opening_check": true
+        }
+      ],
+      [
+        "evaluate",
+        "worker",
+        {
+          "op": "identity",
+          "account": "100001",
+          "plan": "200001",
+          "pid": "100002"
+        }
+      ],
+      [
+        "evaluate",
+        "worker",
+        {
+          "op": "open",
+          "pid": "100002",
+          "aid": "sample_a",
+          "authors": [
+            {
+              "id": "sample_a",
+              "name": "合成甲",
+              "eligible": true,
+              "mall": true,
+              "selected": true
+            }
+          ],
+          "document": "/overall-product/edit?aavid=100001&adId=200001",
+          "session": "5c60682b45c74d149cdcb97f97ef7825"
+        }
+      ],
+      [
+        "evaluate",
+        "worker",
+        {
+          "op": "identity",
+          "account": "100001",
+          "plan": "200001",
+          "pid": "100002"
+        }
+      ],
+      [
+        "evaluate",
+        "worker",
+        {
+          "op": "status",
+          "pid": "100002",
+          "aid": "sample_a",
+          "authors": [
+            {
+              "id": "sample_a",
+              "name": "合成甲",
+              "eligible": true,
+              "mall": true,
+              "selected": true
+            }
+          ],
+          "document": "/overall-product/edit?aavid=100001&adId=200001",
+          "session": "5c60682b45c74d149cdcb97f97ef7825",
+          "opening_check": true
+        }
+      ],
+      [
+        "evaluate",
+        "worker",
+        {
+          "op": "identity",
+          "account": "100001",
+          "plan": "200001",
+          "pid": "100002"
+        }
+      ],
+      [
+        "evaluate",
+        "worker",
+        {
+          "op": "account",
+          "pid": "100002",
+          "aid": "sample_a",
+          "authors": [
+            {
+              "id": "sample_a",
+              "name": "合成甲",
+              "eligible": true,
+              "mall": true,
+              "selected": true
+            }
+          ],
+          "document": "/overall-product/edit?aavid=100001&adId=200001",
+          "session": "5c60682b45c74d149cdcb97f97ef7825"
+        }
+      ],
+      [
+        "evaluate",
+        "worker",
+        {
+          "op": "identity",
+          "account": "100001",
+          "plan": "200001",
+          "pid": "100002"
+        }
+      ],
+      [
+        "evaluate",
+        "worker",
+        {
+          "op": "assets",
+          "pid": "100002",
+          "aid": "sample_a",
+          "authors": [
+            {
+              "id": "sample_a",
+              "name": "合成甲",
+              "eligible": true,
+              "mall": true,
+              "selected": true
+            }
+          ],
+          "document": "/overall-product/edit?aavid=100001&adId=200001",
+          "session": "5c60682b45c74d149cdcb97f97ef7825"
+        }
+      ],
+      [
+        "evaluate",
+        "worker",
+        {
+          "op": "identity",
+          "account": "100001",
+          "plan": "200001",
+          "pid": "100002"
+        }
+      ],
+      [
+        "evaluate",
+        "worker",
+        {
+          "op": "status",
+          "pid": "100002",
+          "aid": "sample_a",
+          "authors": [
+            {
+              "id": "sample_a",
+              "name": "合成甲",
+              "eligible": true,
+              "mall": true,
+              "selected": true
+            }
+          ],
+          "document": "/overall-product/edit?aavid=100001&adId=200001",
+          "session": "5c60682b45c74d149cdcb97f97ef7825"
+        }
+      ],
+      [
+        "evaluate",
+        "worker",
+        {
+          "op": "identity",
+          "account": "100001",
+          "plan": "200001",
+          "pid": "100002"
+        }
+      ],
+      [
+        "evaluate",
+        "worker",
+        {
+          "op": "closeM",
+          "pid": "100002",
+          "aid": "sample_a",
+          "authors": [
+            {
+              "id": "sample_a",
+              "name": "合成甲",
+              "eligible": true,
+              "mall": true,
+              "selected": true
+            }
+          ],
+          "document": "/overall-product/edit?aavid=100001&adId=200001",
+          "session": "5c60682b45c74d149cdcb97f97ef7825",
+          "confirm": false
+        }
+      ],
+      [
+        "evaluate",
+        "worker",
+        {
+          "op": "identity",
+          "account": "100001",
+          "plan": "200001",
+          "pid": "100002"
+        }
+      ],
+      [
+        "evaluate",
+        "worker",
+        {
+          "op": "status",
+          "pid": "100002",
+          "aid": "sample_a",
+          "authors": [
+            {
+              "id": "sample_a",
+              "name": "合成甲",
+              "eligible": true,
+              "mall": true,
+              "selected": true
+            }
+          ],
+          "document": "/overall-product/edit?aavid=100001&adId=200001",
+          "session": "5c60682b45c74d149cdcb97f97ef7825"
+        }
+      ],
+      [
+        "evaluate",
+        "worker",
+        {
+          "op": "identity",
+          "account": "100001",
+          "plan": "200001",
+          "pid": "100002"
+        }
+      ],
+      [
+        "evaluate",
+        "worker",
+        {
+          "op": "base",
+          "account": "100001",
+          "plan": "200001",
+          "pid": "100002"
+        }
+      ],
+      [
+        "evaluate",
+        "worker",
+        {
+          "op": "identity",
+          "account": "100001",
+          "plan": "200001",
+          "pid": "100002"
+        }
+      ],
+      [
+        "evaluate",
+        "worker",
+        {
+          "op": "base",
+          "account": "100001",
+          "plan": "200001",
+          "pid": "100002"
+        }
+      ],
+      [
+        "evaluate",
+        "worker",
+        {
+          "op": "select",
+          "owner": "100001",
+          "mode": "计划视图",
+          "target": "",
+          "lookup": true
+        }
+      ],
+      [
+        "evaluate",
+        "worker",
+        {
+          "op": "select",
+          "owner": "100001",
+          "mode": "计划视图",
+          "target": "",
+          "lookup": true
+        }
+      ],
+      [
+        "evaluate",
+        "worker",
+        {
+          "op": "select",
+          "owner": "100001",
+          "mode": "计划视图",
+          "target": "",
+          "lookup": true
+        }
+      ],
+      [
+        "evaluate",
+        "worker",
+        {
+          "op": "select",
+          "owner": "100001",
+          "mode": "计划视图",
+          "target": "",
+          "lookup": true
+        }
+      ],
+      [
+        "evaluate",
+        "worker",
+        {
+          "op": "select",
+          "owner": "100001",
+          "mode": "计划视图",
+          "target": "",
+          "lookup": true
+        }
+      ],
+      [
+        "evaluate",
+        "worker",
+        {
+          "op": "select",
+          "owner": "100001",
+          "mode": "计划视图",
+          "target": "",
+          "lookup": true
+        }
+      ],
+      [
+        "evaluate",
+        "worker",
+        {
+          "op": "select",
+          "owner": "100001",
+          "mode": "计划视图",
+          "target": "",
+          "lookup": true
+        }
+      ],
+      [
+        "evaluate",
+        "worker",
+        {
+          "op": "select",
+          "owner": "100001",
+          "mode": "计划视图",
+          "target": "",
+          "lookup": true
+        }
+      ],
+      [
+        "evaluate",
+        "worker",
+        {
+          "op": "select",
+          "owner": "100001",
+          "mode": "计划视图",
+          "target": "",
+          "lookup": true
+        }
+      ],
+      [
+        "evaluate",
+        "worker",
+        {
+          "op": "select",
+          "owner": "100001",
+          "mode": "计划视图",
+          "target": "",
+          "lookup": true
+        }
+      ],
+      [
+        "evaluate",
+        "worker",
+        {
+          "op": "select",
+          "owner": "100001",
+          "mode": "计划视图",
+          "target": "",
+          "lookup": true
+        }
+      ],
+      [
+        "evaluate",
+        "worker",
+        {
+          "op": "select",
+          "owner": "100001",
+          "mode": "计划视图",
+          "target": "",
+          "lookup": true
+        }
+      ],
+      [
+        "evaluate",
+        "worker",
+        {
+          "op": "select",
+          "owner": "100001",
+          "mode": "计划视图",
+          "target": "",
+          "lookup": true
+        }
+      ],
+      [
+        "evaluate",
+        "worker",
+        {
+          "op": "select",
+          "owner": "100001",
+          "mode": "计划视图",
+          "target": "",
+          "lookup": true
+        }
+      ],
+      [
+        "evaluate",
+        "worker",
+        {
+          "op": "select",
+          "owner": "100001",
+          "mode": "计划视图",
+          "target": "",
+          "lookup": true
+        }
+      ],
+      [
+        "evaluate",
+        "worker",
+        {
+          "op": "select",
+          "owner": "100001",
+          "mode": "计划视图",
+          "target": "",
+          "lookup": true
+        }
+      ],
+      [
+        "evaluate",
+        "worker",
+        {
+          "op": "select",
+          "owner": "100001",
+          "mode": "计划视图",
+          "target": "",
+          "lookup": true
+        }
+      ],
+      [
+        "evaluate",
+        "worker",
+        {
+          "op": "select",
+          "owner": "100001",
+          "mode": "计划视图",
+          "target": "",
+          "lookup": true
+        }
+      ],
+      [
+        "evaluate",
+        "worker",
+        {
+          "op": "select",
+          "owner": "100001",
+          "mode": "计划视图",
+          "target": "",
+          "lookup": true
+        }
+      ],
+      [
+        "evaluate",
+        "worker",
+        {
+          "op": "select",
+          "owner": "100001",
+          "mode": "计划视图",
+          "target": "",
+          "lookup": true
+        }
+      ],
+      [
+        "evaluate",
+        "worker",
+        {
+          "op": "select",
+          "owner": "100001",
+          "mode": "计划视图",
+          "target": "",
+          "lookup": true
+        }
+      ],
+      [
+        "evaluate",
+        "worker",
+        {
+          "op": "select",
+          "owner": "100001",
+          "mode": "计划视图",
+          "target": "",
+          "lookup": true
+        }
+      ],
+      [
+        "evaluate",
+        "worker",
+        {
+          "op": "select",
+          "owner": "100001",
+          "mode": "计划视图",
+          "target": "",
+          "lookup": true
+        }
+      ],
+      [
+        "evaluate",
+        "worker",
+        {
+          "op": "select",
+          "owner": "100001",
+          "mode": "计划视图",
+          "target": "",
+          "lookup": true
+        }
+      ],
+      [
+        "evaluate",
+        "worker",
+        {
+          "op": "select",
+          "owner": "100001",
+          "mode": "计划视图",
+          "target": "",
+          "lookup": true
+        }
+      ],
+      [
+        "evaluate",
+        "worker",
+        {
+          "op": "select",
+          "owner": "100001",
+          "mode": "计划视图",
+          "target": "",
+          "lookup": true
+        }
+      ],
+      [
+        "evaluate",
+        "worker",
+        {
+          "op": "select",
+          "owner": "100001",
+          "mode": "计划视图",
+          "target": "",
+          "lookup": true
+        }
+      ],
+      [
+        "evaluate",
+        "worker",
+        {
+          "op": "select",
+          "owner": "100001",
+          "mode": "计划视图",
+          "target": "",
+          "lookup": true
+        }
+      ],
+      [
+        "evaluate",
+        "worker",
+        {
+          "op": "select",
+          "owner": "100001",
+          "mode": "计划视图",
+          "target": "",
+          "lookup": true
+        }
+      ],
+      [
+        "evaluate",
+        "worker",
+        {
+          "op": "select",
+          "owner": "100001",
+          "mode": "计划视图",
+          "target": "",
+          "lookup": true
+        }
+      ],
+      [
+        "evaluate",
+        "worker",
+        {
+          "op": "select",
+          "owner": "100001",
+          "mode": "计划视图",
+          "target": "",
+          "lookup": true
+        }
+      ],
+      [
+        "evaluate",
+        "worker",
+        {
+          "op": "select",
+          "owner": "100001",
+          "mode": "计划视图",
+          "target": "",
+          "lookup": true
+        }
+      ],
+      [
+        "evaluate",
+        "worker",
+        {
+          "op": "select",
+          "owner": "100001",
+          "mode": "计划视图",
+          "target": "",
+          "lookup": true
+        }
+      ],
+      [
+        "evaluate",
+        "worker",
+        {
+          "op": "select",
+          "owner": "100001",
+          "mode": "计划视图",
+          "target": "",
+          "lookup": true
+        }
+      ],
+      [
+        "evaluate",
+        "worker",
+        {
+          "op": "select",
+          "owner": "100001",
+          "mode": "计划视图",
+          "target": "",
+          "lookup": true
+        }
+      ],
+      [
+        "evaluate",
+        "worker",
+        {
+          "op": "select",
+          "owner": "100001",
+          "mode": "计划视图",
+          "target": "",
+          "lookup": true
+        }
+      ],
+      [
+        "evaluate",
+        "worker",
+        {
+          "op": "select",
+          "owner": "100001",
+          "mode": "计划视图",
+          "target": "",
+          "lookup": true
+        }
+      ],
+      [
+        "evaluate",
+        "worker",
+        {
+          "op": "select",
+          "owner": "100001",
+          "mode": "计划视图",
+          "target": "",
+          "lookup": true
+        }
+      ],
+      [
+        "evaluate",
+        "worker",
+        {
+          "op": "select",
+          "owner": "100001",
+          "mode": "计划视图",
+          "target": "",
+          "lookup": true
+        }
+      ],
+      [
+        "evaluate",
+        "worker",
+        {
+          "op": "select",
+          "owner": "100001",
+          "mode": "计划视图",
+          "target": "",
+          "lookup": true
+        }
+      ],
+      [
+        "evaluate",
+        "worker",
+        {
+          "op": "select",
+          "owner": "100001",
+          "mode": "计划视图",
+          "target": "",
+          "lookup": true
+        }
+      ],
+      [
+        "evaluate",
+        "worker",
+        {
+          "op": "select",
+          "owner": "100001",
+          "mode": "计划视图",
+          "target": "",
+          "lookup": true
+        }
+      ],
+      [
+        "evaluate",
+        "worker",
+        {
+          "op": "select",
+          "owner": "100001",
+          "mode": "计划视图",
+          "target": "",
+          "lookup": true
+        }
+      ],
+      [
+        "evaluate",
+        "worker",
+        {
+          "op": "select",
+          "owner": "100001",
+          "mode": "计划视图",
+          "target": "",
+          "lookup": true
+        }
+      ],
+      [
+        "evaluate",
+        "worker",
+        {
+          "op": "select",
+          "owner": "100001",
+          "mode": "计划视图",
+          "target": "",
+          "lookup": true
+        }
+      ],
+      [
+        "evaluate",
+        "worker",
+        {
+          "op": "select",
+          "owner": "100001",
+          "mode": "计划视图",
+          "target": "",
+          "lookup": true
+        }
+      ],
+      [
+        "evaluate",
+        "worker",
+        {
+          "op": "select",
+          "owner": "100001",
+          "mode": "计划视图",
+          "target": "",
+          "lookup": true
+        }
+      ],
+      [
+        "evaluate",
+        "worker",
+        {
+          "op": "select",
+          "owner": "100001",
+          "mode": "计划视图",
+          "target": "",
+          "lookup": true
+        }
+      ],
+      [
+        "evaluate",
+        "worker",
+        {
+          "op": "select",
+          "owner": "100001",
+          "mode": "计划视图",
+          "target": "",
+          "lookup": true
+        }
+      ],
+      [
+        "evaluate",
+        "worker",
+        {
+          "op": "select",
+          "owner": "100001",
+          "mode": "计划视图",
+          "target": "",
+          "lookup": true
+        }
+      ],
+      [
+        "evaluate",
+        "worker",
+        {
+          "op": "select",
+          "owner": "100001",
+          "mode": "计划视图",
+          "target": "",
+          "lookup": true
+        }
+      ],
+      [
+        "evaluate",
+        "worker",
+        {
+          "op": "select",
+          "owner": "100001",
+          "mode": "计划视图",
+          "target": "",
+          "lookup": true
+        }
+      ],
+      [
+        "evaluate",
+        "worker",
+        {
+          "op": "select",
+          "owner": "100001",
+          "mode": "计划视图",
+          "target": "",
+          "lookup": true
+        }
+      ],
+      [
+        "evaluate",
+        "worker",
+        {
+          "op": "select",
+          "owner": "100001",
+          "mode": "计划视图",
+          "target": "",
+          "lookup": true
+        }
+      ],
+      [
+        "evaluate",
+        "worker",
+        {
+          "op": "select",
+          "owner": "100001",
+          "mode": "计划视图",
+          "target": "",
+          "lookup": true
+        }
+      ],
+      [
+        "evaluate",
+        "worker",
+        {
+          "op": "select",
+          "owner": "100001",
+          "mode": "计划视图",
+          "target": "",
+          "lookup": true
+        }
+      ],
+      [
+        "evaluate",
+        "worker",
+        {
+          "op": "select",
+          "owner": "100001",
+          "mode": "计划视图",
+          "target": "",
+          "lookup": true
+        }
+      ],
+      [
+        "evaluate",
+        "worker",
+        {
+          "op": "select",
+          "owner": "100001",
+          "mode": "计划视图",
+          "target": "",
+          "lookup": true
+        }
+      ],
+      [
+        "evaluate",
+        "worker",
+        {
+          "op": "select",
+          "owner": "100001",
+          "mode": "计划视图",
+          "target": "",
+          "lookup": true
+        }
+      ],
+      [
+        "evaluate",
+        "worker",
+        {
+          "op": "select",
+          "owner": "100001",
+          "mode": "计划视图",
+          "target": "",
+          "lookup": true
+        }
+      ],
+      [
+        "evaluate",
+        "worker",
+        {
+          "op": "select",
+          "owner": "100001",
+          "mode": "计划视图",
+          "target": "",
+          "lookup": true
+        }
+      ],
+      [
+        "evaluate",
+        "worker",
+        {
+          "op": "select",
+          "owner": "100001",
+          "mode": "计划视图",
+          "target": "",
+          "lookup": true
+        }
+      ],
+      [
+        "evaluate",
+        "worker",
+        {
+          "op": "select",
+          "owner": "100001",
+          "mode": "计划视图",
+          "target": "",
+          "lookup": true
+        }
+      ],
+      [
+        "evaluate",
+        "worker",
+        {
+          "op": "select",
+          "owner": "100001",
+          "mode": "计划视图",
+          "target": "",
+          "lookup": true
+        }
+      ],
+      [
+        "evaluate",
+        "worker",
+        {
+          "op": "select",
+          "owner": "100001",
+          "mode": "计划视图",
+          "target": "",
+          "lookup": true
+        }
+      ],
+      [
+        "evaluate",
+        "worker",
+        {
+          "op": "select",
+          "owner": "100001",
+          "mode": "计划视图",
+          "target": "",
+          "lookup": true
+        }
+      ],
+      [
+        "evaluate",
+        "worker",
+        {
+          "op": "select",
+          "owner": "100001",
+          "mode": "计划视图",
+          "target": "",
+          "lookup": true
+        }
+      ],
+      [
+        "evaluate",
+        "worker",
+        {
+          "op": "select",
+          "owner": "100001",
+          "mode": "计划视图",
+          "target": "",
+          "lookup": true
+        }
+      ],
+      [
+        "evaluate",
+        "worker",
+        {
+          "op": "select",
+          "owner": "100001",
+          "mode": "计划视图",
+          "target": "",
+          "lookup": true
+        }
+      ],
+      [
+        "evaluate",
+        "worker",
+        {
+          "op": "select",
+          "owner": "100001",
+          "mode": "计划视图",
+          "target": "",
+          "lookup": true
+        }
+      ],
+      [
+        "evaluate",
+        "worker",
+        {
+          "op": "select",
+          "owner": "100001",
+          "mode": "计划视图",
+          "target": "",
+          "lookup": true
+        }
+      ],
+      [
+        "evaluate",
+        "worker",
+        {
+          "op": "select",
+          "owner": "100001",
+          "mode": "计划视图",
+          "target": "",
+          "lookup": true
+        }
+      ],
+      [
+        "evaluate",
+        "worker",
+        {
+          "op": "select",
+          "owner": "100001",
+          "mode": "计划视图",
+          "target": "",
+          "lookup": true
+        }
+      ],
+      [
+        "evaluate",
+        "worker",
+        {
+          "op": "select",
+          "owner": "100001",
+          "mode": "计划视图",
+          "target": "",
+          "lookup": true
+        }
+      ],
+      [
+        "evaluate",
+        "worker",
+        {
+          "op": "select",
+          "owner": "100001",
+          "mode": "计划视图",
+          "target": "",
+          "lookup": true
+        }
+      ],
+      [
+        "evaluate",
+        "worker",
+        {
+          "op": "select",
+          "owner": "100001",
+          "mode": "计划视图",
+          "target": "",
+          "lookup": true
+        }
+      ],
+      [
+        "evaluate",
+        "worker",
+        {
+          "op": "select",
+          "owner": "100001",
+          "mode": "计划视图",
+          "target": "",
+          "lookup": true
+        }
+      ],
+      [
+        "evaluate",
+        "worker",
+        {
+          "op": "select",
+          "owner": "100001",
+          "mode": "计划视图",
+          "target": "",
+          "lookup": true
+        }
+      ],
+      [
+        "evaluate",
+        "worker",
+        {
+          "op": "select",
+          "owner": "100001",
+          "mode": "计划视图",
+          "target": "",
+          "lookup": true
+        }
+      ],
+      [
+        "evaluate",
+        "worker",
+        {
+          "op": "select",
+          "owner": "100001",
+          "mode": "计划视图",
+          "target": "",
+          "lookup": true
+        }
+      ],
+      [
+        "evaluate",
+        "worker",
+        {
+          "op": "select",
+          "owner": "100001",
+          "mode": "计划视图",
+          "target": "",
+          "lookup": true
+        }
+      ],
+      [
+        "evaluate",
+        "worker",
+        {
+          "op": "select",
+          "owner": "100001",
+          "mode": "计划视图",
+          "target": "",
+          "lookup": true
+        }
+      ],
+      [
+        "evaluate",
+        "worker",
+        {
+          "op": "select",
+          "owner": "100001",
+          "mode": "计划视图",
+          "target": "",
+          "lookup": true
+        }
+      ],
+      [
+        "evaluate",
+        "worker",
+        {
+          "op": "select",
+          "owner": "100001",
+          "mode": "计划视图",
+          "target": "",
+          "lookup": true
+        }
+      ],
+      [
+        "evaluate",
+        "worker",
+        {
+          "op": "select",
+          "owner": "100001",
+          "mode": "计划视图",
+          "target": "",
+          "lookup": true
+        }
+      ],
+      [
+        "evaluate",
+        "worker",
+        {
+          "op": "select",
+          "owner": "100001",
+          "mode": "计划视图",
+          "target": "",
+          "lookup": true
+        }
+      ],
+      [
+        "evaluate",
+        "worker",
+        {
+          "op": "select",
+          "owner": "100001",
+          "mode": "计划视图",
+          "target": "",
+          "lookup": true
+        }
+      ],
+      [
+        "evaluate",
+        "worker",
+        {
+          "op": "select",
+          "owner": "100001",
+          "mode": "计划视图",
+          "target": "",
+          "lookup": true
+        }
+      ],
+      [
+        "evaluate",
+        "worker",
+        {
+          "op": "select",
+          "owner": "100001",
+          "mode": "计划视图",
+          "target": "",
+          "lookup": true
+        }
+      ],
+      [
+        "evaluate",
+        "worker",
+        {
+          "op": "select",
+          "owner": "100001",
+          "mode": "计划视图",
+          "target": "",
+          "lookup": true
+        }
+      ],
+      [
+        "evaluate",
+        "worker",
+        {
+          "op": "select",
+          "owner": "100001",
+          "mode": "计划视图",
+          "target": "",
+          "lookup": true
+        }
+      ],
+      [
+        "evaluate",
+        "worker",
+        {
+          "op": "select",
+          "owner": "100001",
+          "mode": "计划视图",
+          "target": "",
+          "lookup": true
+        }
+      ],
+      [
+        "evaluate",
+        "worker",
+        {
+          "op": "select",
+          "owner": "100001",
+          "mode": "计划视图",
+          "target": "",
+          "lookup": true
+        }
+      ],
+      [
+        "evaluate",
+        "worker",
+        {
+          "op": "select",
+          "owner": "100001",
+          "mode": "计划视图",
+          "target": "",
+          "lookup": true
+        }
+      ],
+      [
+        "evaluate",
+        "worker",
+        {
+          "op": "select",
+          "owner": "100001",
+          "mode": "计划视图",
+          "target": "",
+          "lookup": true
+        }
+      ],
+      [
+        "evaluate",
+        "worker",
+        {
+          "op": "select",
+          "owner": "100001",
+          "mode": "计划视图",
+          "target": "",
+          "lookup": true
+        }
+      ],
+      [
+        "evaluate",
+        "worker",
+        {
+          "op": "select",
+          "owner": "100001",
+          "mode": "计划视图",
+          "target": "",
+          "lookup": true
+        }
+      ],
+      [
+        "evaluate",
+        "worker",
+        {
+          "op": "select",
+          "owner": "100001",
+          "mode": "计划视图",
+          "target": "",
+          "lookup": true
+        }
+      ],
+      [
+        "evaluate",
+        "worker",
+        {
+          "op": "select",
+          "owner": "100001",
+          "mode": "计划视图",
+          "target": "",
+          "lookup": true
+        }
+      ],
+      [
+        "evaluate",
+        "worker",
+        {
+          "op": "select",
+          "owner": "100001",
+          "mode": "计划视图",
+          "target": "",
+          "lookup": true
+        }
+      ],
+      [
+        "evaluate",
+        "worker",
+        {
+          "op": "select",
+          "owner": "100001",
+          "mode": "计划视图",
+          "target": "",
+          "lookup": true
+        }
+      ]
+    ],
+    "notifications": []
+  }
+]

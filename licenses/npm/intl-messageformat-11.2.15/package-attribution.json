@@ -1,0 +1,17 @@
+{
+  "name": "intl-messageformat",
+  "version": "11.2.15",
+  "license": "BSD-3-Clause",
+  "author": "Eric Ferraiuolo <eferraiuolo@gmail.com>",
+  "contributors": [
+    "Anthony Pipkin <a.pipkin@yahoo.com>",
+    "Caridy Patino <caridy@gmail.com>",
+    "Drew Folta <drew@folta.net>",
+    "Long Ho <holevietlong@gmail.com>"
+  ],
+  "homepage": "https://github.com/formatjs/formatjs",
+  "repository": {
+    "type": "git",
+    "url": "git@github.com:formatjs/formatjs.git"
+  }
+}

@@ -1,0 +1,17 @@
+[package]
+name = "aixkom-compression"
+version = "0.1.0"
+edition.workspace = true
+rust-version.workspace = true
+publish = false
+
+[dependencies]
+aixkom-compression-core = { path = "../compression-core" }
+serde.workspace = true
+serde_json.workspace = true
+tempfile = "3"
+sha2 = "0.10"
+image = { version = "0.25.9", default-features = false, features = ["jpeg","png","webp","bmp","gif"] }
+
+[lints]
+workspace = true

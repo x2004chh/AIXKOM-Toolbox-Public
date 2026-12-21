@@ -1,0 +1,15 @@
+[package]
+name = "aixkom-qianchuan-sheet"
+version = "0.1.0"
+edition.workspace = true
+rust-version.workspace = true
+
+[dependencies]
+encoding_rs = "=0.8.35"
+zip = { version = "=0.6.6", default-features = false, features = ["deflate"] }
+quick-xml = "=0.42.0"
+serde_json.workspace = true
+qianchuan-domain = { path = "../qianchuan-domain" }
+
+[lints]
+workspace = true

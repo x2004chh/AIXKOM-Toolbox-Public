@@ -1,0 +1,200 @@
+AIXKOM 电商工具箱 · 组件与构建参考
+
+以下内容描述各组件及其参考版本。本次只发布源码，未附带外部程序、模型或运行环境。
+各组件的原始许可证、版权和免责声明继续有效。详见 licenses/ 目录。
+
+一、本软件自有内容
+======================================================================
+
+主程序 aixkom-toolbox-rustdev.exe 与 runtime/liveclip/bin/liveclip-asr-worker.exe 的
+第一方代码由 AIXKOM 电商工具箱项目自行编写。内置平台主图规则来自用户已有的主图压缩
+项目；内置 AIXKOM 水印由用户提供。程序图标为 AIXKOM 品牌素材，其作者与授权未在仓库
+中记录。本文件不为用户素材另行授予商标或图片使用权。
+
+直播录制与切片功能以 LiveClip Studio 1.8.3 / HotClip 的行为作对照独立重写，未纳入其
+源代码、规则、模板、文案、字体或素材。程序内的 GB18030 映射表由 CPython 生成，生成所用的 CPython 版本未记录。
+
+======================================================================
+二、FFmpeg / FFprobe（runtime/liveclip/bin/ffmpeg.exe、ffprobe.exe）
+======================================================================
+
+版本：9.0.2-essentials_build-www.gyan.dev（ffmpeg 与 ffprobe 来自同一构建）
+构建者：gyan.dev
+编译器：gcc 16.2.0（Rev3, Built by MSYS2 project）
+文件：ffmpeg.exe  105,423,872 B  SHA-256 3256173F3F8BFFD7DF12227C68ADF68025EDB1832273A9530688A7BB1ED8EDEC
+      ffprobe.exe 105,221,120 B  SHA-256 F0D36ECBBDD3BCFAC3EFA078C96C7271C2E68B3810595552AC3B7F17E9A65C52
+版权：Copyright (c) 2000-2026 the FFmpeg developers（ffprobe 为 2007-2026）
+许可：GPL-3.0-or-later。configure 要点：--enable-gpl --enable-version3 --enable-static，
+      无 --enable-nonfree；两个程序均为静态构建，整体适用 GNU GPL 第 3 版。
+GPL v3 原文：licenses/ffmpeg/LICENSE
+完整 configure 记录（-version 与 -buildconf 原样输出）：licenses/ffmpeg/ffmpeg-configure-record.txt
+
+按 configure 记录启用的外部库（--enable-<名称>；只列名称，版本未记录）：
+  cairo、fontconfig、iconv、gnutls、libxml2、gmp、bzlib、lzma、zlib、libsrt、
+  libssh、libzmq、avisynth、sdl2、libwebp、libx264、libx265、libxvid、libaom、
+  libopenjpeg、libvpx、libass、libfreetype、libfribidi、libharfbuzz、libvidstab、
+  libvmaf、libzimg、libvpl、openal、libgme、libopenmpt、libopencore-amrwb、
+  libmp3lame、libtheora、libvo-amrwbenc、libgsm、libopencore-amrnb、libopus、
+  libspeex、libvorbis、librubberband
+同时启用的硬件加速与系统接口：
+  mediafoundation、amf、cuda-llvm、cuvid、dxva2、d3d11va、d3d12va、ffnvcodec、
+  nvdec、nvenc、vaapi
+以上各项是否都对应静态链接进二进制的第三方代码，未逐项核对；各外部库自身的许可原文
+未随包。
+
+未分发 FFmpeg 和 FFprobe 二进制文件。
+
+======================================================================
+三、语音识别模型（runtime/liveclip/models/whisper/ggml-model.bin）
+======================================================================
+
+文件：ggml-model.bin  574,041,195 B
+      SHA-256 394221709CD5AD1F40C46E6031CA61BCE88931E6E088C188294C6D5A55FFA7E2
+说明：据项目 L5/L5p 阶段记录为 Whisper large-v3-turbo 的 ggml Q5_0 量化文件。
+未证明：下载出处、量化方式（由谁、用何工具完成）与再分发许可均未证明。本包不附该
+      模型的许可原文，本文件也不据此推定任何许可。
+未分发模型文件。
+
+======================================================================
+四、whisper.cpp / ggml（编译进 liveclip-asr-worker.exe）
+======================================================================
+
+whisper.cpp 1.8.3，ggml 0.9.5，CPU 构建子集
+来源：whisper-rs-sys 0.15.0 crates.io 发布件
+      （SHA-256 6986c0fe081241d391f09b9a071fbcbb59720c3563628c3c829057cf69f2a56f）
+许可：MIT
+Copyright (c) 2023-2024 The ggml authors
+原文：licenses/whisper.cpp/LICENSE；源文件中的其他版权行见
+      licenses/whisper.cpp/EMBEDDED-NOTICES.txt，来源与清单核对见
+      licenses/whisper.cpp/SOURCE.json。该子集未单独附 ggml 许可文件，ggml 由同一份
+      LICENSE 覆盖。
+
+======================================================================
+五、Rust 依赖（编译进主程序或 worker）
+======================================================================
+
+完整清单、各包许可表达式和原文：licenses/rust/（licenses/rust/INDEX.json 含逐文件
+SHA-256，licenses/rust/README.md 为汇总）。
+统计：第三方 crate 322 个，其中主程序链接 242 个、worker 链接 18 个（均含在主程序的
+集合内），其余 80 个只在构建期使用（build 脚本依赖与过程宏），不进入二进制，原文
+同样保留。已附原文的 314 个，共 576 个文件。
+许可以 MIT、Apache-2.0、MIT OR Apache-2.0 为主，另有 Unicode-3.0、BSD-2/3-Clause、
+ISC、Zlib、BSL-1.0、Unlicense、CDLA-Permissive-2.0、MPL-2.0 等，逐包见 INDEX.json。
+
+需单独说明的组件：
+
+1. option-ext 0.2.0 — MPL-2.0（链接进主程序，未修改）
+   MPL-2.0 覆盖的源文件可从 crates.io 的 option-ext 0.2.0 发布件取得。
+   原文：licenses/rust/option-ext-0.2.0/
+   （cssparser、cssparser-macros、dtoa-short、selectors 也是 MPL-2.0，只在构建期
+   使用，不进入二进制。）
+
+2. webpki-roots 1.0.12 — CDLA-Permissive-2.0（内置根证书数据，来源 Mozilla CA 列表）
+   原文：licenses/rust/webpki-roots-1.0.12/
+
+3. FreeType 2.13.2（经 freetype-sys-nopng 0.24.0 静态编译）— FreeType License（FTL）
+   Portions of this software are copyright © 2023 The FreeType Project
+   (www.freetype.org). All rights reserved.
+   原文：licenses/rust/freetype-sys-nopng-0.24.0/freetype2/LICENSE.TXT、
+         licenses/rust/freetype-sys-nopng-0.24.0/freetype2/docs/FTL.TXT
+   （FreeType 为 FTL/GPLv2 双许可，本软件选用 FTL。）
+
+4. libjpeg-turbo 3.1.0（经 turbojpeg-sys 1.2.0 静态编译）— IJG / BSD-3-Clause / Zlib
+   This software is based in part on the work of the Independent JPEG Group.
+   原文：licenses/rust/turbojpeg-sys-1.2.0/libjpeg-turbo/LICENSE.md、
+         licenses/rust/turbojpeg-sys-1.2.0/libjpeg-turbo/README.ijg
+
+5. libwebp 1.3.1（经 libwebp-sys 0.9.6 静态编译）— BSD-3-Clause，附 Google 专利授权
+   原文：licenses/rust/libwebp-sys-0.9.6/vendor/COPYING、
+         licenses/rust/libwebp-sys-0.9.6/vendor/PATENTS、
+         licenses/rust/libwebp-sys-0.9.6/vendor/AUTHORS
+
+6. SQLite 3.50.2（经 libsqlite3-sys 0.35.0 bundled 编译）— 公有领域
+
+7. ring 0.17.14 — 许可见 licenses/rust/ring-0.17.14/（含 third_party/fiat/LICENSE 与
+   once_cell polyfill 原文）。crate 自带预编译汇编目标文件 pregenerated/*.o。
+
+8. 缺原文的 crate：下列包的 crates.io 发布件未附许可文件，离线无法补取，本包只记录
+   名称、版本与许可表达式。
+   链接进程序：alloc-stdlib 0.3.0（BSD-3-Clause）、clipboard-win 5.5.0（BSL-1.0）、
+   unicode-casefold 0.2.0（MIT/Apache-2.0）、webview2-com 0.39.1（MIT）、
+   webview2-com-sys 0.39.1（MIT）；libwebp-sys 0.9.6（MIT）与 turbojpeg-sys 1.2.0
+   （Unlicense OR MIT）只缺 crate 自身的原文，其内嵌 C 库的原文见上文第 4、5 项。
+   仅构建期：selectors 0.41.0（MPL-2.0）、tauri-plugin 2.8.0（Apache-2.0 OR MIT）、
+   webview2-com-macros 0.8.1（MIT）。
+
+======================================================================
+六、界面（ui_dist，同时嵌入主程序）
+======================================================================
+
+按 ui/package-lock.json，进入前端产物的生产依赖 18 个：
+1. React / React DOM 19.3.1、scheduler 0.28.0 — MIT
+   版权：Meta Platforms, Inc. and affiliates.
+   原文：licenses/npm/react-19.3.1/、licenses/npm/react-dom-19.3.1/、
+         licenses/npm/scheduler-0.28.0/
+2. Astryx Core / Neutral Theme 0.4.7 — MIT（Meta Open Source）
+   原文：licenses/upstream/astryx/LICENSE、licenses/npm/astryxdesign_core-0.4.7/、
+         licenses/npm/astryxdesign_theme-neutral-0.4.7/
+   （core 的 npm 包本身未附 LICENSE，随包的是同系列包的许可与官方仓库原文。）
+3. StyleX 0.17.5 — MIT（Meta Platforms, Inc. and affiliates.）；styleq 0.2.1 — MIT
+   原文：licenses/upstream/stylex/LICENSE、licenses/npm/stylexjs_stylex-0.17.5/、
+         licenses/npm/styleq-0.2.1/
+4. Lucide React 0.468.0 — ISC，含来自 Feather 的 MIT 归属说明
+   原文：licenses/npm/lucide-react-0.468.0/
+   @astryxdesign/theme-neutral 另嵌套依赖 lucide-react 1.90.0（ISC）：同版本原文缺失，
+   是否实际打入产物未证实。
+5. @tauri-apps/api 2.13.0 — Apache-2.0 OR MIT：原文缺失（本机无 node_modules，离线
+   无法补取）。
+6. intl-messageformat 11.2.15 — BSD-3-Clause；@formatjs/icu-messageformat-parser
+   3.5.18、@formatjs/icu-skeleton-parser 2.1.11、@formatjs/fast-memoize 3.1.7 — MIT
+   原文：licenses/npm/intl-messageformat-11.2.15/、
+         licenses/npm/formatjs_icu-messageformat-parser-3.5.18/、
+         licenses/npm/formatjs_icu-skeleton-parser-2.1.11/、
+         licenses/npm/formatjs_fast-memoize-3.1.7/
+7. css-mediaquery 0.1.2 — BSD；invariant 2.2.4、loose-envify 1.4.0、js-tokens 4.0.0 — MIT
+   原文：licenses/npm/css-mediaquery-0.1.2/、licenses/npm/invariant-2.2.4/、
+         licenses/npm/loose-envify-1.4.0/、licenses/npm/js-tokens-4.0.0/
+   （其中 stylex、css-mediaquery、invariant、loose-envify、js-tokens 是否进入产物
+   只有静态旁证，保留声明较稳妥。）
+构建工具（Vite、esbuild、Rollup、PostCSS 等）只在构建期使用，不进入 ui_dist，不随包
+附原文。随包的 ui_dist 未在受控环境按本仓 lock 重建，其构建来源未证明。
+
+======================================================================
+七、LightCraft（runtime/lightcraft/lightcraft-cli.exe）
+======================================================================
+
+LightCraft v0.21.1 Windows x64 CLI（ArtCraft / storytold），原生程序保持上游二进制
+CLI SHA-256：3c05bb500af6e220b741be8863fbaeacd463ccd2eb27905dd53673883e2a087c
+项目：https://github.com/storytold/lightcraft/releases/tag/v0.21.1
+许可：MIT OR Apache-2.0；ArtCraft 品牌标识另行授权，不属开源许可
+字体：随官方发行件嵌入的字体为 SIL Open Font License 1.1 等，逐项见原文
+原文：licenses/lightcraft/（LICENSE-MIT、LICENSE-APACHE、LICENSE-brand.txt、NOTICE、
+      ATTRIBUTION.md、FONT-LICENCES.txt、OFL-*.txt）
+这些许可文件的取得来源未在仓库记录。
+
+======================================================================
+八、Microsoft 组件
+======================================================================
+
+1. WebView2 Loader（WebView2LoaderStatic.lib，经 webview2-com-sys 0.39.1 静态链接进
+   主程序）— Microsoft 软件许可。crate 未附微软许可；crate 记录的 SDK 为
+   1.0.3650.58，本机只有 1.0.3719.77 的 SDK 许可文本，版本不同，未随包。
+2. Microsoft Edge WebView2 运行时：系统前置组件（Evergreen），不随包分发。
+3. Visual C++ 运行库：主程序与 worker 均静态链接 VC 运行库与 C++ 库（dumpbin
+   /DEPENDENTS 中无 VCRUNTIME140*.dll、MSVCP140*.dll），包内不放任何 DLL；通用 C
+   运行库（UCRT，api-ms-win-crt-*）使用 Windows 10/11 自带的系统组件。
+
+======================================================================
+九、随包 licenses/ 目录
+======================================================================
+
+licenses/ffmpeg/       GPL v3 原文与 FFmpeg configure 记录
+licenses/whisper.cpp/  whisper.cpp/ggml 原文、来源与内嵌版权行
+licenses/rust/         Rust crate 原文（INDEX.json、README.md 与 <名称>-<版本>/ 目录）
+licenses/npm/          进入 ui_dist 的 npm 生产依赖原文与 package-attribution.json
+licenses/upstream/     astryx、stylex 的官方上游原文
+licenses/lightcraft/   LightCraft 许可、字体与品牌声明
+
+原始许可证文本未改写。本包不含 1.11 Python/.NET 版的许可条目（python、nuget、
+comtypes、OpenCvSharp 等），因为相应组件不在本包内。若重新构建时依赖版本变化，
+应同步更新许可目录与本声明。

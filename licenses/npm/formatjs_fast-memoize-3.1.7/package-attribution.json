@@ -1,0 +1,11 @@
+{
+  "name": "@formatjs/fast-memoize",
+  "version": "3.1.7",
+  "license": "MIT",
+  "author": "Long Ho <holevietlong@gmail.com>",
+  "homepage": "https://github.com/formatjs/formatjs#readme",
+  "repository": {
+    "type": "git",
+    "url": "formatjs/formatjs.git"
+  }
+}

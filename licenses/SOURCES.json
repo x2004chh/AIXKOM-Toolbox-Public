@@ -1,0 +1,1123 @@
+{
+  "collected_on": "2026-11-16",
+  "note": "Attribution index includes runtime and build dependencies; not a complete binary inventory. Upstream Astryx license was fetched from main because the installed npm package omitted the license file.",
+  "components": [
+    {
+      "group": "npm",
+      "directory": "npm/astryxdesign_core-0.4.7",
+      "files": [
+        {
+          "path": "npm/astryxdesign_core-0.4.7/LICENSE-package-family.txt",
+          "sha256": "a6855be541fc8f446acd1bc4f2f8efce1ace6dce71dba32fcd8da553ee54b473"
+        },
+        {
+          "path": "npm/astryxdesign_core-0.4.7/package-attribution.json",
+          "sha256": "1bf63c2af9d0f61478ad5f86fc3663cee18cd7e6858ab644a163365c42ff17ea"
+        }
+      ],
+      "name": "@astryxdesign/core",
+      "version": "0.4.7",
+      "license": "MIT",
+      "repository": {
+        "type": "git",
+        "url": "git+https://github.com/facebook/astryx.git",
+        "directory": "packages/core"
+      },
+      "source": "installed npm package",
+      "supplement": "Upstream license copied from the same project or corresponding package family; source retained in upstream directory or sibling package directory."
+    },
+    {
+      "group": "npm",
+      "directory": "npm/astryxdesign_theme-neutral-0.4.7",
+      "files": [
+        {
+          "path": "npm/astryxdesign_theme-neutral-0.4.7/LICENSE",
+          "sha256": "a6855be541fc8f446acd1bc4f2f8efce1ace6dce71dba32fcd8da553ee54b473"
+        },
+        {
+          "path": "npm/astryxdesign_theme-neutral-0.4.7/package-attribution.json",
+          "sha256": "87cf391bdca7cf058b4d792cf7fd6efb1eb6e9bd8681b95b0393ed1c582df3fa"
+        }
+      ],
+      "name": "@astryxdesign/theme-neutral",
+      "version": "0.4.7",
+      "license": "MIT",
+      "repository": {
+        "type": "git",
+        "url": "git+https://github.com/facebook/astryx.git",
+        "directory": "packages/themes/neutral"
+      },
+      "source": "installed npm package"
+    },
+    {
+      "group": "npm",
+      "directory": "npm/css-mediaquery-0.1.2",
+      "files": [
+        {
+          "path": "npm/css-mediaquery-0.1.2/LICENSE",
+          "sha256": "d3dfa68a3c80e64eb10e46cef10e4208502da5ffb1387b11db00e42a507ab8f7"
+        },
+        {
+          "path": "npm/css-mediaquery-0.1.2/package-attribution.json",
+          "sha256": "4dfe514044e27c89cfdac80225916b89e2aad0bdc35590c4efd02124044d2f07"
+        }
+      ],
+      "name": "css-mediaquery",
+      "version": "0.1.2",
+      "license": "BSD",
+      "repository": {
+        "type": "git",
+        "url": "git://github.com/ericf/css-mediaquery.git"
+      },
+      "source": "installed npm package"
+    },
+    {
+      "group": "npm",
+      "directory": "npm/esbuild-0.28.2",
+      "files": [
+        {
+          "path": "npm/esbuild-0.28.2/LICENSE.md",
+          "sha256": "b40ec5baec7bb34fa5b1c09521fa3cd52d5fad7adafed74932a2010d3612a681"
+        },
+        {
+          "path": "npm/esbuild-0.28.2/package-attribution.json",
+          "sha256": "131e6418b7e647ddae59ee3f7669408df277843bc402cbdd9c1962899c606ed9"
+        }
+      ],
+      "name": "esbuild",
+      "version": "0.28.2",
+      "license": "MIT",
+      "repository": {
+        "type": "git",
+        "url": "git+https://github.com/evanw/esbuild.git"
+      },
+      "source": "installed npm package"
+    },
+    {
+      "group": "npm",
+      "directory": "npm/esbuild_win32-x64-0.28.2",
+      "files": [
+        {
+          "path": "npm/esbuild_win32-x64-0.28.2/LICENSE-upstream.txt",
+          "sha256": "b40ec5baec7bb34fa5b1c09521fa3cd52d5fad7adafed74932a2010d3612a681"
+        },
+        {
+          "path": "npm/esbuild_win32-x64-0.28.2/package-attribution.json",
+          "sha256": "0489f93e3d77be81b88bd4d6c68f25001adadbde680b49326198ab490aa08656"
+        }
+      ],
+      "name": "@esbuild/win32-x64",
+      "version": "0.28.2",
+      "license": "MIT",
+      "repository": {
+        "type": "git",
+        "url": "git+https://github.com/evanw/esbuild.git"
+      },
+      "source": "installed npm package",
+      "supplement": "Upstream license copied from the same project or corresponding package family; source retained in upstream directory or sibling package directory."
+    },
+    {
+      "group": "npm",
+      "directory": "npm/fdir-6.5.0",
+      "files": [
+        {
+          "path": "npm/fdir-6.5.0/LICENSE",
+          "sha256": "9a39f2aadab11a3697edd668ff2d8ad885b649737b7ab4d3bf12b34e5ada0c86"
+        },
+        {
+          "path": "npm/fdir-6.5.0/package-attribution.json",
+          "sha256": "9ac60053484084e554c7f2a34e522b69a4a47f0d1581c6fc0e004ad0644f5c35"
+        }
+      ],
+      "name": "fdir",
+      "version": "6.5.0",
+      "license": "MIT",
+      "repository": {
+        "type": "git",
+        "url": "git+https://github.com/thecodrr/fdir.git"
+      },
+      "source": "installed npm package"
+    },
+    {
+      "group": "npm",
+      "directory": "npm/formatjs_fast-memoize-3.1.7",
+      "files": [
+        {
+          "path": "npm/formatjs_fast-memoize-3.1.7/LICENSE.md",
+          "sha256": "b1cc980e28e9e48f377db191578a9361494ca7117185b69dd66cabaf5b460fb7"
+        },
+        {
+          "path": "npm/formatjs_fast-memoize-3.1.7/package-attribution.json",
+          "sha256": "c9aedd534b3ab73c63ffe10f012bb033135e21a0664b1c31760b61a5950a531f"
+        }
+      ],
+      "name": "@formatjs/fast-memoize",
+      "version": "3.1.7",
+      "license": "MIT",
+      "repository": {
+        "type": "git",
+        "url": "formatjs/formatjs.git"
+      },
+      "source": "installed npm package"
+    },
+    {
+      "group": "npm",
+      "directory": "npm/formatjs_icu-messageformat-parser-3.5.18",
+      "files": [
+        {
+          "path": "npm/formatjs_icu-messageformat-parser-3.5.18/LICENSE.md",
+          "sha256": "b1cc980e28e9e48f377db191578a9361494ca7117185b69dd66cabaf5b460fb7"
+        },
+        {
+          "path": "npm/formatjs_icu-messageformat-parser-3.5.18/package-attribution.json",
+          "sha256": "4aae7d27fb6271c0fc7690793364f93434f4d6b696eba510f03e9015179fd60a"
+        }
+      ],
+      "name": "@formatjs/icu-messageformat-parser",
+      "version": "3.5.18",
+      "license": "MIT",
+      "repository": {
+        "type": "git",
+        "url": "https://github.com/formatjs/formatjs.git",
+        "directory": "packages/icu-messageformat-parser"
+      },
+      "source": "installed npm package"
+    },
+    {
+      "group": "npm",
+      "directory": "npm/formatjs_icu-skeleton-parser-2.1.11",
+      "files": [
+        {
+          "path": "npm/formatjs_icu-skeleton-parser-2.1.11/LICENSE.md",
+          "sha256": "b1cc980e28e9e48f377db191578a9361494ca7117185b69dd66cabaf5b460fb7"
+        },
+        {
+          "path": "npm/formatjs_icu-skeleton-parser-2.1.11/package-attribution.json",
+          "sha256": "4bc8503d58dc7f272ff48e57ccc8f0e69776a8637d9b701ea3c8a2b1ffee00e0"
+        }
+      ],
+      "name": "@formatjs/icu-skeleton-parser",
+      "version": "2.1.11",
+      "license": "MIT",
+      "repository": {
+        "type": "git",
+        "url": "https://github.com/formatjs/formatjs.git",
+        "directory": "packages/icu-skeleton-parser"
+      },
+      "source": "installed npm package"
+    },
+    {
+      "group": "npm",
+      "directory": "npm/intl-messageformat-11.2.15",
+      "files": [
+        {
+          "path": "npm/intl-messageformat-11.2.15/LICENSE.md",
+          "sha256": "cc4143615b27c66eafbe913f132a9e41ac14c1e2ec6b2df24dafeaa97f028850"
+        },
+        {
+          "path": "npm/intl-messageformat-11.2.15/package-attribution.json",
+          "sha256": "c5b327a9ed8304e364bd5eeb978591e05ae60d9efe7687dcd62211b58f8974c0"
+        }
+      ],
+      "name": "intl-messageformat",
+      "version": "11.2.15",
+      "license": "BSD-3-Clause",
+      "repository": {
+        "type": "git",
+        "url": "git@github.com:formatjs/formatjs.git"
+      },
+      "source": "installed npm package"
+    },
+    {
+      "group": "npm",
+      "directory": "npm/invariant-2.2.4",
+      "files": [
+        {
+          "path": "npm/invariant-2.2.4/LICENSE",
+          "sha256": "f657f99d3fb9647db92628e96007aabb46e5f04f33e49999075aab8e250ca7ce"
+        },
+        {
+          "path": "npm/invariant-2.2.4/package-attribution.json",
+          "sha256": "2bdf432bfeefa85f82380de63cf1244eea79f91eb0072f20a44c26382a89053f"
+        }
+      ],
+      "name": "invariant",
+      "version": "2.2.4",
+      "license": "MIT",
+      "repository": "https://github.com/zertosh/invariant",
+      "source": "installed npm package"
+    },
+    {
+      "group": "npm",
+      "directory": "npm/jiti-2.7.0",
+      "files": [
+        {
+          "path": "npm/jiti-2.7.0/LICENSE",
+          "sha256": "46231df5a7733c3f52f11b71f3df61813007745b62b09031acfb45fb42d75082"
+        },
+        {
+          "path": "npm/jiti-2.7.0/package-attribution.json",
+          "sha256": "13a869fd08e998bb02968674379e7a831d99a352213d75e05641a6086368c611"
+        }
+      ],
+      "name": "jiti",
+      "version": "2.7.0",
+      "license": "MIT",
+      "repository": "unjs/jiti",
+      "source": "installed npm package"
+    },
+    {
+      "group": "npm",
+      "directory": "npm/js-tokens-4.0.0",
+      "files": [
+        {
+          "path": "npm/js-tokens-4.0.0/LICENSE",
+          "sha256": "2213d91c606205c71eb051a199478cdc2adde945893404d7f1421436dd6d5cc1"
+        },
+        {
+          "path": "npm/js-tokens-4.0.0/package-attribution.json",
+          "sha256": "abb09205d1384e7607bb9ac6e67c573d208226dd9890ff829a177e8e48522d37"
+        }
+      ],
+      "name": "js-tokens",
+      "version": "4.0.0",
+      "license": "MIT",
+      "repository": "lydell/js-tokens",
+      "source": "installed npm package"
+    },
+    {
+      "group": "npm",
+      "directory": "npm/loose-envify-1.4.0",
+      "files": [
+        {
+          "path": "npm/loose-envify-1.4.0/LICENSE",
+          "sha256": "4eb7543b08d955a6d23fcc224601d43ff566e775be918805e26210d7f6eb4893"
+        },
+        {
+          "path": "npm/loose-envify-1.4.0/package-attribution.json",
+          "sha256": "a98604b7ef37cf3a20968237951c9a75093793d7e414786bed307ba8d4d798f6"
+        }
+      ],
+      "name": "loose-envify",
+      "version": "1.4.0",
+      "license": "MIT",
+      "repository": {
+        "type": "git",
+        "url": "git://github.com/zertosh/loose-envify.git"
+      },
+      "source": "installed npm package"
+    },
+    {
+      "group": "npm",
+      "directory": "npm/lucide-react-0.468.0",
+      "files": [
+        {
+          "path": "npm/lucide-react-0.468.0/LICENSE",
+          "sha256": "1e7290b35280a048667bbf0ebabac1c7fd52a75300e8b2946ac165715997f2bc"
+        },
+        {
+          "path": "npm/lucide-react-0.468.0/package-attribution.json",
+          "sha256": "d436a6a4b8cb84e173d86414134b32d09aaf11678b5c2370175a838a6b3db221"
+        }
+      ],
+      "name": "lucide-react",
+      "version": "0.468.0",
+      "license": "ISC",
+      "repository": {
+        "type": "git",
+        "url": "https://github.com/lucide-icons/lucide.git",
+        "directory": "packages/lucide-react"
+      },
+      "source": "installed npm package"
+    },
+    {
+      "group": "npm",
+      "directory": "npm/lucide-react-1.72.0",
+      "files": [
+        {
+          "path": "npm/lucide-react-1.72.0/LICENSE",
+          "sha256": "b495047bd93a9b06913511076f504daba17d5bbeb3e0650f3bb53a4220329c57"
+        },
+        {
+          "path": "npm/lucide-react-1.72.0/package-attribution.json",
+          "sha256": "1e5613177d338d44c5fd8403810ab908688289db69c63e0b24f9713cda547fb0"
+        }
+      ],
+      "name": "lucide-react",
+      "version": "1.72.0",
+      "license": "ISC",
+      "repository": {
+        "type": "git",
+        "url": "https://github.com/lucide-icons/lucide.git",
+        "directory": "packages/lucide-react"
+      },
+      "source": "installed npm package"
+    },
+    {
+      "group": "npm",
+      "directory": "npm/nanoid-3.3.20",
+      "files": [
+        {
+          "path": "npm/nanoid-3.3.20/LICENSE",
+          "sha256": "da4db1480d9beea3483a2eda5c53b22238d0827d57da162b48f122e04d2d9987"
+        },
+        {
+          "path": "npm/nanoid-3.3.20/package-attribution.json",
+          "sha256": "8c7060e6c9e229b3465b19478310e6abae60b7e9c3ecea2aac62995427265730"
+        }
+      ],
+      "name": "nanoid",
+      "version": "3.3.20",
+      "license": "MIT",
+      "repository": "ai/nanoid",
+      "source": "installed npm package"
+    },
+    {
+      "group": "npm",
+      "directory": "npm/picocolors-1.1.1",
+      "files": [
+        {
+          "path": "npm/picocolors-1.1.1/LICENSE",
+          "sha256": "6582629e2979466878f6014313dcc2f3756c9616148682227ce3063dde310750"
+        },
+        {
+          "path": "npm/picocolors-1.1.1/package-attribution.json",
+          "sha256": "05d1e5829008b4ca340e9a3b5f42768b3256ff7dd13374902ee3ca7fdb19333c"
+        }
+      ],
+      "name": "picocolors",
+      "version": "1.1.1",
+      "license": "ISC",
+      "repository": "alexeyraspopov/picocolors",
+      "source": "installed npm package"
+    },
+    {
+      "group": "npm",
+      "directory": "npm/picomatch-4.0.7",
+      "files": [
+        {
+          "path": "npm/picomatch-4.0.7/LICENSE",
+          "sha256": "d0cd141b0c322fded5dfad1d4645bb2fedfc05b7321fe1009469638190d59ef9"
+        },
+        {
+          "path": "npm/picomatch-4.0.7/package-attribution.json",
+          "sha256": "5cc5528790101c34fab7c7d3cb16315ef81a2fc9da52f16016d451f1c64f8ead"
+        }
+      ],
+      "name": "picomatch",
+      "version": "4.0.7",
+      "license": "MIT",
+      "repository": "micromatch/picomatch",
+      "source": "installed npm package"
+    },
+    {
+      "group": "npm",
+      "directory": "npm/postcss-8.5.32",
+      "files": [
+        {
+          "path": "npm/postcss-8.5.32/LICENSE",
+          "sha256": "5be1f3465bba68a626777f984878814aaf35e7ef8e9fd314d469bcf887050fb8"
+        },
+        {
+          "path": "npm/postcss-8.5.32/package-attribution.json",
+          "sha256": "8ff3a87e72082737fe763747ff51fd72f127b0f03a9316ed251042525f98ff8a"
+        }
+      ],
+      "name": "postcss",
+      "version": "8.5.32",
+      "license": "MIT",
+      "repository": "postcss/postcss",
+      "source": "installed npm package"
+    },
+    {
+      "group": "npm",
+      "directory": "npm/react-19.3.1",
+      "files": [
+        {
+          "path": "npm/react-19.3.1/LICENSE",
+          "sha256": "da6d3703ed11cbe42bd212c725957c98da23cbff1998c05fa4b3d976d1a58e93"
+        },
+        {
+          "path": "npm/react-19.3.1/package-attribution.json",
+          "sha256": "9f24cdedb65ee0c560c6ca944bf59b3c3069b467bb40563772a25e3b3c910678"
+        }
+      ],
+      "name": "react",
+      "version": "19.3.1",
+      "license": "MIT",
+      "repository": {
+        "type": "git",
+        "url": "https://github.com/react/react.git",
+        "directory": "packages/react"
+      },
+      "source": "installed npm package"
+    },
+    {
+      "group": "npm",
+      "directory": "npm/react-dom-19.3.1",
+      "files": [
+        {
+          "path": "npm/react-dom-19.3.1/LICENSE",
+          "sha256": "da6d3703ed11cbe42bd212c725957c98da23cbff1998c05fa4b3d976d1a58e93"
+        },
+        {
+          "path": "npm/react-dom-19.3.1/package-attribution.json",
+          "sha256": "4f7b41029a4a0eba871672997455658992a4597ba07d5324c9ef093f9ec9c3e9"
+        }
+      ],
+      "name": "react-dom",
+      "version": "19.3.1",
+      "license": "MIT",
+      "repository": {
+        "type": "git",
+        "url": "https://github.com/react/react.git",
+        "directory": "packages/react-dom"
+      },
+      "source": "installed npm package"
+    },
+    {
+      "group": "npm",
+      "directory": "npm/rollup-4.68.2",
+      "files": [
+        {
+          "path": "npm/rollup-4.68.2/LICENSE.md",
+          "sha256": "fa1bd040c5bdeefe65b3821cebf474f2733ce65df13089bd151dda1778e62fe8"
+        },
+        {
+          "path": "npm/rollup-4.68.2/package-attribution.json",
+          "sha256": "b0daf0996b307556221c8b6df1d418c00de54c2705f687988c5d0cb86fad8cc1"
+        }
+      ],
+      "name": "rollup",
+      "version": "4.68.2",
+      "license": "MIT",
+      "repository": {
+        "type": "git",
+        "url": "git+https://github.com/rollup/rollup.git"
+      },
+      "source": "installed npm package"
+    },
+    {
+      "group": "npm",
+      "directory": "npm/rollup_rollup-win32-x64-gnu-4.68.2",
+      "files": [
+        {
+          "path": "npm/rollup_rollup-win32-x64-gnu-4.68.2/LICENSE-upstream.txt",
+          "sha256": "fa1bd040c5bdeefe65b3821cebf474f2733ce65df13089bd151dda1778e62fe8"
+        },
+        {
+          "path": "npm/rollup_rollup-win32-x64-gnu-4.68.2/package-attribution.json",
+          "sha256": "fec02e4b9614988f10e4d9a083cae99348b562c92656d8f0d6bd161a238be915"
+        }
+      ],
+      "name": "@rollup/rollup-win32-x64-gnu",
+      "version": "4.68.2",
+      "license": "MIT",
+      "repository": {
+        "type": "git",
+        "url": "git+https://github.com/rollup/rollup.git"
+      },
+      "source": "installed npm package",
+      "supplement": "Upstream license copied from the same project or corresponding package family; source retained in upstream directory or sibling package directory."
+    },
+    {
+      "group": "npm",
+      "directory": "npm/rollup_rollup-win32-x64-msvc-4.68.2",
+      "files": [
+        {
+          "path": "npm/rollup_rollup-win32-x64-msvc-4.68.2/LICENSE-upstream.txt",
+          "sha256": "fa1bd040c5bdeefe65b3821cebf474f2733ce65df13089bd151dda1778e62fe8"
+        },
+        {
+          "path": "npm/rollup_rollup-win32-x64-msvc-4.68.2/package-attribution.json",
+          "sha256": "5292b1494cde91de7c4a5c1569692cfcc031573ef4411bcb497c1a78d412db01"
+        }
+      ],
+      "name": "@rollup/rollup-win32-x64-msvc",
+      "version": "4.68.2",
+      "license": "MIT",
+      "repository": {
+        "type": "git",
+        "url": "git+https://github.com/rollup/rollup.git"
+      },
+      "source": "installed npm package",
+      "supplement": "Upstream license copied from the same project or corresponding package family; source retained in upstream directory or sibling package directory."
+    },
+    {
+      "group": "npm",
+      "directory": "npm/scheduler-0.28.0",
+      "files": [
+        {
+          "path": "npm/scheduler-0.28.0/LICENSE",
+          "sha256": "da6d3703ed11cbe42bd212c725957c98da23cbff1998c05fa4b3d976d1a58e93"
+        },
+        {
+          "path": "npm/scheduler-0.28.0/package-attribution.json",
+          "sha256": "1d1db8582d1eeca4b7a773691e444addd8d21de4f1152d9b0c571e69fdd8c8be"
+        }
+      ],
+      "name": "scheduler",
+      "version": "0.28.0",
+      "license": "MIT",
+      "repository": {
+        "type": "git",
+        "url": "https://github.com/react/react.git",
+        "directory": "packages/scheduler"
+      },
+      "source": "installed npm package"
+    },
+    {
+      "group": "npm",
+      "directory": "npm/source-map-js-1.2.2",
+      "files": [
+        {
+          "path": "npm/source-map-js-1.2.2/LICENSE",
+          "sha256": "6cb0631f71c7749763fd3dd1d5bee52dd1070ec17f2edc1710079ad070bd2fbd"
+        },
+        {
+          "path": "npm/source-map-js-1.2.2/package-attribution.json",
+          "sha256": "e47a513ce626f456e18a620c66ed856c992e35de82885db4f9d739072766ca9c"
+        }
+      ],
+      "name": "source-map-js",
+      "version": "1.2.2",
+      "license": "BSD-3-Clause",
+      "repository": "7rulnik/source-map-js",
+      "source": "installed npm package"
+    },
+    {
+      "group": "npm",
+      "directory": "npm/styleq-0.2.1",
+      "files": [
+        {
+          "path": "npm/styleq-0.2.1/LICENSE",
+          "sha256": "b00770e3c5d6a029cb104f7ac0d328c88ec684d31e8188c61ca91fcc17743cdc"
+        },
+        {
+          "path": "npm/styleq-0.2.1/package-attribution.json",
+          "sha256": "11f7aa917bad7d2d55302e382fbbb6445b7e76e220b281f8a1fea988f5e68e45"
+        }
+      ],
+      "name": "styleq",
+      "version": "0.2.1",
+      "license": "MIT",
+      "repository": "https://github.com/necolas/styleq",
+      "source": "installed npm package"
+    },
+    {
+      "group": "npm",
+      "directory": "npm/stylexjs_stylex-0.17.5",
+      "files": [
+        {
+          "path": "npm/stylexjs_stylex-0.17.5/LICENSE-upstream.txt",
+          "sha256": "da6d3703ed11cbe42bd212c725957c98da23cbff1998c05fa4b3d976d1a58e93"
+        },
+        {
+          "path": "npm/stylexjs_stylex-0.17.5/package-attribution.json",
+          "sha256": "2d1e1fe7de5b5d8d43964b52dba2f176ef3673ed7c54cad1683cb45ea321fcb4"
+        }
+      ],
+      "name": "@stylexjs/stylex",
+      "version": "0.17.5",
+      "license": "MIT",
+      "repository": {
+        "type": "git",
+        "url": "git+https://github.com/facebook/stylex.git"
+      },
+      "source": "installed npm package",
+      "supplement": "Upstream license copied from the same project or corresponding package family; source retained in upstream directory or sibling package directory."
+    },
+    {
+      "group": "npm",
+      "directory": "npm/tinyglobby-0.2.17",
+      "files": [
+        {
+          "path": "npm/tinyglobby-0.2.17/LICENSE",
+          "sha256": "22c68811e174cbbfb3813d4135918df4f540959c14d872e601d9abe83d3cde8f"
+        },
+        {
+          "path": "npm/tinyglobby-0.2.17/package-attribution.json",
+          "sha256": "c99ceaf5b389af3cad6fb8facde662667035f33d719f1f726e3dbc79b3e563ec"
+        }
+      ],
+      "name": "tinyglobby",
+      "version": "0.2.17",
+      "license": "MIT",
+      "repository": {
+        "type": "git",
+        "url": "git+https://github.com/SuperchupuDev/tinyglobby.git"
+      },
+      "source": "installed npm package"
+    },
+    {
+      "group": "npm",
+      "directory": "npm/types_estree-1.0.10",
+      "files": [
+        {
+          "path": "npm/types_estree-1.0.10/LICENSE",
+          "sha256": "c2cfccb812fe482101a8f04597dfc5a9991a6b2748266c47ac91b6a5aae15383"
+        },
+        {
+          "path": "npm/types_estree-1.0.10/package-attribution.json",
+          "sha256": "147349f0a66e5f5071f64399db082a1ed79f2d233e803ec8097a2bd95f1d6943"
+        }
+      ],
+      "name": "@types/estree",
+      "version": "1.0.10",
+      "license": "MIT",
+      "repository": {
+        "type": "git",
+        "url": "https://github.com/DefinitelyTyped/DefinitelyTyped.git",
+        "directory": "types/estree"
+      },
+      "source": "installed npm package"
+    },
+    {
+      "group": "npm",
+      "directory": "npm/vite-7.3.8",
+      "files": [
+        {
+          "path": "npm/vite-7.3.8/LICENSE.md",
+          "sha256": "a77a1c089806b39ad339535bdf3677f636c91d96693e8ad7b11fe733f650ea64"
+        },
+        {
+          "path": "npm/vite-7.3.8/package-attribution.json",
+          "sha256": "106579e3a88d7eac46efca5890accc029058f8203e7f935d16ad56223b58ea2a"
+        }
+      ],
+      "name": "vite",
+      "version": "7.3.8",
+      "license": "MIT",
+      "repository": {
+        "type": "git",
+        "url": "git+https://github.com/vitejs/vite.git",
+        "directory": "packages/vite"
+      },
+      "source": "installed npm package"
+    },
+    {
+      "group": "nuget",
+      "directory": "nuget/Microsoft.NETCore.App.Runtime.win-x64-10.0.11",
+      "files": [
+        {
+          "path": "nuget/Microsoft.NETCore.App.Runtime.win-x64-10.0.11/LICENSE.TXT",
+          "sha256": "d7a68596ab69b06f51ca278a6545148e4269a9381c26d597c13df5d88e08cf5b"
+        },
+        {
+          "path": "nuget/Microsoft.NETCore.App.Runtime.win-x64-10.0.11/microsoft.netcore.app.runtime.win-x64.nuspec",
+          "sha256": "f92d0844565db77c85b246f69c71ba2fd769678400b82edbb24c370620ad8f76"
+        },
+        {
+          "path": "nuget/Microsoft.NETCore.App.Runtime.win-x64-10.0.11/THIRD-PARTY-NOTICES.TXT",
+          "sha256": "6d15e10a101c6bfff2ab4429ed061bf76c456fc4b23ad6b03e0d0f8377148a21"
+        }
+      ],
+      "name": "Microsoft.NETCore.App.Runtime.win-x64-10.0.11",
+      "source": "installed NuGet package",
+      "id": "Microsoft.NETCore.App.Runtime.win-x64",
+      "version": "10.0.11",
+      "authors": "Microsoft",
+      "license": "MIT",
+      "projectUrl": "https://dot.net/",
+      "copyright": "© Microsoft Corporation. All rights reserved."
+    },
+    {
+      "group": "nuget",
+      "directory": "nuget/Microsoft.Web.WebView2-1.0.3719.77",
+      "files": [
+        {
+          "path": "nuget/Microsoft.Web.WebView2-1.0.3719.77/LICENSE.txt",
+          "sha256": "0af8f1b807512aae39c2ac1aa4d0cae65cabecb6fd554b8439a5162a0d6eca55"
+        },
+        {
+          "path": "nuget/Microsoft.Web.WebView2-1.0.3719.77/microsoft.web.webview2.nuspec",
+          "sha256": "8664509b904eec16bf806dede9297b87649f8e8e2e391083a57cc7ed6a4f873e"
+        },
+        {
+          "path": "nuget/Microsoft.Web.WebView2-1.0.3719.77/NOTICE.txt",
+          "sha256": "106423785c5b7eba0a8e61d1837f2132e9c828e20ad530f565d981c1df60dd90"
+        }
+      ],
+      "name": "Microsoft.Web.WebView2-1.0.3719.77",
+      "source": "installed NuGet package",
+      "id": "Microsoft.Web.WebView2",
+      "version": "1.0.3719.77",
+      "authors": "Microsoft",
+      "license": "LICENSE.txt",
+      "projectUrl": "https://aka.ms/webview",
+      "copyright": "© Microsoft Corporation. All rights reserved."
+    },
+    {
+      "group": "nuget",
+      "directory": "nuget/OpenCvSharp4-4.13.0.20260627",
+      "files": [
+        {
+          "path": "nuget/OpenCvSharp4-4.13.0.20260627/opencvsharp4.nuspec",
+          "sha256": "05b2ebc311a320d5b098a3504866d977cb46bc6a43ebb2285188d529713af812"
+        }
+      ],
+      "name": "OpenCvSharp4-4.13.0.20260627",
+      "source": "installed NuGet package",
+      "id": "OpenCvSharp4",
+      "version": "4.13.0.20260627",
+      "authors": "shimat",
+      "license": "Apache-2.0",
+      "projectUrl": "https://github.com/shimat/opencvsharp",
+      "copyright": "Copyright 2008-2026"
+    },
+    {
+      "group": "nuget",
+      "directory": "nuget/OpenCvSharp4.runtime.win.slim-4.13.0.20260627",
+      "files": [
+        {
+          "path": "nuget/OpenCvSharp4.runtime.win.slim-4.13.0.20260627/opencvsharp4.runtime.win.slim.nuspec",
+          "sha256": "c8c699e0683572f73152975e0cc0de1c4ee943e30e22ac76ee163256d9134c14"
+        }
+      ],
+      "name": "OpenCvSharp4.runtime.win.slim-4.13.0.20260627",
+      "source": "installed NuGet package",
+      "id": "OpenCvSharp4.runtime.win.slim",
+      "version": "4.13.0.20260627",
+      "authors": "shimat",
+      "license": "Apache-2.0",
+      "projectUrl": "https://github.com/shimat/opencvsharp",
+      "copyright": "Copyright 2008-2026"
+    },
+    {
+      "group": "nuget",
+      "directory": "nuget/SkiaSharp-4.151.1",
+      "files": [
+        {
+          "path": "nuget/SkiaSharp-4.151.1/LICENSE.txt",
+          "sha256": "89101e35a8c66fd4d6dffc1763259161d35cb564c169714ec227a768c89f2938"
+        },
+        {
+          "path": "nuget/SkiaSharp-4.151.1/skiasharp.nuspec",
+          "sha256": "26f8f2298b20d69874c1212995ad2e87d7fa81b30f604eafed5215ddaefd3283"
+        }
+      ],
+      "name": "SkiaSharp-4.151.1",
+      "source": "installed NuGet package",
+      "id": "SkiaSharp",
+      "version": "4.151.1",
+      "authors": "Microsoft",
+      "license": "MIT",
+      "projectUrl": "https://go.microsoft.com/fwlink/?linkid=868515",
+      "copyright": "© Microsoft Corporation. All rights reserved."
+    },
+    {
+      "group": "nuget",
+      "directory": "nuget/SkiaSharp.NativeAssets.Win32-4.151.1",
+      "files": [
+        {
+          "path": "nuget/SkiaSharp.NativeAssets.Win32-4.151.1/LICENSE.txt",
+          "sha256": "89101e35a8c66fd4d6dffc1763259161d35cb564c169714ec227a768c89f2938"
+        },
+        {
+          "path": "nuget/SkiaSharp.NativeAssets.Win32-4.151.1/skiasharp.nativeassets.win32.nuspec",
+          "sha256": "431a7f2f84f4a48c57968fde8f227eb22fbf507cb8abf1708e638a99366606a5"
+        },
+        {
+          "path": "nuget/SkiaSharp.NativeAssets.Win32-4.151.1/THIRD-PARTY-NOTICES.txt",
+          "sha256": "21504c46c4c58aa64c1055bd2dcbc5f9a136b4b8c412ed3cc6740e22c5b127f5"
+        }
+      ],
+      "name": "SkiaSharp.NativeAssets.Win32-4.151.1",
+      "source": "installed NuGet package",
+      "id": "SkiaSharp.NativeAssets.Win32",
+      "version": "4.151.1",
+      "authors": "Microsoft",
+      "license": "MIT",
+      "projectUrl": "https://go.microsoft.com/fwlink/?linkid=868515",
+      "copyright": "© Microsoft Corporation. All rights reserved."
+    },
+    {
+      "group": "python",
+      "directory": "python/altgraph-0.17.5",
+      "files": [
+        {
+          "path": "python/altgraph-0.17.5/LICENSE",
+          "sha256": "6c194d6db0c64d45535d10c95142b9b0cda7b7dcc7f1ddee302b3d536f3dbe46"
+        }
+      ],
+      "name": "altgraph-0.17.5",
+      "source": "installed Python distribution license or metadata"
+    },
+    {
+      "group": "python",
+      "directory": "python/bottle-0.13.4",
+      "files": [
+        {
+          "path": "python/bottle-0.13.4/LICENSE",
+          "sha256": "af150257b1f7cce92b6207854f2e8f90ea9ae52d7cac758d13a47bd12e2a2443"
+        }
+      ],
+      "name": "bottle-0.13.4",
+      "source": "installed Python distribution license or metadata"
+    },
+    {
+      "group": "python",
+      "directory": "python/cffi-2.1.1",
+      "files": [
+        {
+          "path": "python/cffi-2.1.1/LICENSE",
+          "sha256": "5ba24ddc57067f9249add644c3afc41a5d6dc37e23433ef759d95df370b0af63"
+        }
+      ],
+      "name": "cffi-2.1.1",
+      "source": "installed Python distribution license or metadata"
+    },
+    {
+      "group": "python",
+      "directory": "python/clr_loader-0.3.1",
+      "files": [
+        {
+          "path": "python/clr_loader-0.3.1/LICENSE",
+          "sha256": "dd6bdca10cdc3b24c6b0b6cef5fd611b7feb6917f127833283ddcdb310d3b453"
+        }
+      ],
+      "name": "clr_loader-0.3.1",
+      "source": "installed Python distribution license or metadata"
+    },
+    {
+      "group": "python",
+      "directory": "python/CPython-3.12.14",
+      "files": [
+        {
+          "path": "python/CPython-3.12.14/LICENSE.txt",
+          "sha256": "886a0ead2d89030ee62dbff52b04e47ab91998341295bb9c56fb952b4e081c7a"
+        }
+      ],
+      "name": "CPython-3.12.14",
+      "source": "installed Python distribution license or metadata"
+    },
+    {
+      "group": "python",
+      "directory": "python/packaging-26.3",
+      "files": [
+        {
+          "path": "python/packaging-26.3/LICENSE",
+          "sha256": "cad1ef5bd340d73e074ba614d26f7deaca5c7940c3d8c34852e65c4909686c48"
+        },
+        {
+          "path": "python/packaging-26.3/LICENSE.APACHE",
+          "sha256": "0d542e0c8804e39aa7f37eb00da5a762149dc682d7829451287e11b938e94594"
+        },
+        {
+          "path": "python/packaging-26.3/LICENSE.BSD",
+          "sha256": "b70e7e9b742f1cc6f948b34c16aa39ffece94196364bc88ff0d2180f0028fac5"
+        }
+      ],
+      "name": "packaging-26.3",
+      "source": "installed Python distribution license or metadata"
+    },
+    {
+      "group": "python",
+      "directory": "python/pefile-2024.8.26",
+      "files": [
+        {
+          "path": "python/pefile-2024.8.26/LICENSE",
+          "sha256": "b44409c067c6da52bfb54bb6624fb11a7b52157c3a13ae1400232f8196e86ad3"
+        }
+      ],
+      "name": "pefile-2024.8.26",
+      "source": "installed Python distribution license or metadata"
+    },
+    {
+      "group": "python",
+      "directory": "python/pillow-13.0.0",
+      "files": [
+        {
+          "path": "python/pillow-13.0.0/LICENSE",
+          "sha256": "988ffe8ab3480b0f4e9a0ab2702bffd73d9fb6b47198043fb3ba101a62fac236"
+        }
+      ],
+      "name": "pillow-13.0.0",
+      "source": "installed Python distribution license or metadata"
+    },
+    {
+      "group": "python",
+      "directory": "python/proxy_tools-0.1.0",
+      "files": [
+        {
+          "path": "python/proxy_tools-0.1.0/PACKAGE-METADATA.txt",
+          "sha256": "34f8db57e46ca03c6185c649a15cc52a0c9120f4f781e9b64701044b22a7fc86"
+        }
+      ],
+      "name": "proxy_tools-0.1.0",
+      "source": "installed Python distribution license or metadata"
+    },
+    {
+      "group": "python",
+      "directory": "python/pycparser-3.12",
+      "files": [
+        {
+          "path": "python/pycparser-3.12/LICENSE",
+          "sha256": "0a9e78156ae8b96caf1b4f11ac2df424b83de29736f9e757630548a6272fdf90"
+        }
+      ],
+      "name": "pycparser-3.12",
+      "source": "installed Python distribution license or metadata"
+    },
+    {
+      "group": "python",
+      "directory": "python/pyinstaller-6.22.3",
+      "files": [
+        {
+          "path": "python/pyinstaller-6.22.3/COPYING.txt",
+          "sha256": "0598064c7d2718e38d7914a7d08343b2fa008e3bea9ebba2aa7a6ffa5900dd64"
+        }
+      ],
+      "name": "pyinstaller-6.22.3",
+      "source": "installed Python distribution license or metadata"
+    },
+    {
+      "group": "python",
+      "directory": "python/pyinstaller-hooks-contrib-2026.10",
+      "files": [
+        {
+          "path": "python/pyinstaller-hooks-contrib-2026.10/LICENSE",
+          "sha256": "91d0baaff00773038e72c0a1fc9d5d2d38706b7a2b9c04f34296608f931b9cd0"
+        }
+      ],
+      "name": "pyinstaller-hooks-contrib-2026.10",
+      "source": "installed Python distribution license or metadata"
+    },
+    {
+      "group": "python",
+      "directory": "python/pythonnet-3.2.1",
+      "files": [
+        {
+          "path": "python/pythonnet-3.2.1/LICENSE",
+          "sha256": "e1dc3a6ff017a6800dc27a7220500f512b95fbcd996d38ebbbff85c693245369"
+        }
+      ],
+      "name": "pythonnet-3.2.1",
+      "source": "installed Python distribution license or metadata"
+    },
+    {
+      "group": "python",
+      "directory": "python/pywebview-6.2.1",
+      "files": [
+        {
+          "path": "python/pywebview-6.2.1/LICENSE",
+          "sha256": "4a988dd3598832cd3653de20dc33cb677d0fb53ab5551c879ca31280ae653675"
+        }
+      ],
+      "name": "pywebview-6.2.1",
+      "source": "installed Python distribution license or metadata"
+    },
+    {
+      "group": "python",
+      "directory": "python/pywin32-ctypes-0.2.3",
+      "files": [
+        {
+          "path": "python/pywin32-ctypes-0.2.3/LICENSE.txt",
+          "sha256": "dfa83b3e2709adfcdb838d9ad55823ca674abb780e60563d9dd9544ccbf785e9"
+        }
+      ],
+      "name": "pywin32-ctypes-0.2.3",
+      "source": "installed Python distribution license or metadata"
+    },
+    {
+      "group": "python",
+      "directory": "python/setuptools-84.2.1",
+      "files": [
+        {
+          "path": "python/setuptools-84.2.1/LICENSE",
+          "sha256": "5a57cb4db85e2a2dd88c290628908add57e3451449e0a9a71fdfb38776fd759d"
+        },
+        {
+          "path": "python/setuptools-84.2.1/LICENSE.APACHE",
+          "sha256": "0d542e0c8804e39aa7f37eb00da5a762149dc682d7829451287e11b938e94594"
+        },
+        {
+          "path": "python/setuptools-84.2.1/LICENSE.BSD",
+          "sha256": "b70e7e9b742f1cc6f948b34c16aa39ffece94196364bc88ff0d2180f0028fac5"
+        },
+        {
+          "path": "python/setuptools-84.2.1/LICENSE.txt",
+          "sha256": "30c23618679108f3e8ea1d2a658c7ca417bdfc891c98ef1a89fa4ff0c9828654"
+        },
+        {
+          "path": "python/setuptools-84.2.1/NOTICE",
+          "sha256": "09c9bcea95ca086f8bc5bed174e40bc835b297d40fb5f86bbbb570fe0a5581a7"
+        }
+      ],
+      "name": "setuptools-84.2.1",
+      "source": "installed Python distribution license or metadata"
+    },
+    {
+      "group": "python",
+      "directory": "python/typing_extensions-4.16.0",
+      "files": [
+        {
+          "path": "python/typing_extensions-4.16.0/LICENSE",
+          "sha256": "3b2f81fe21d181c499c59a256c8e1968455d6689d269aa85373bfb6af41da3bf"
+        }
+      ],
+      "name": "typing_extensions-4.16.0",
+      "source": "installed Python distribution license or metadata"
+    },
+    {
+      "group": "upstream",
+      "directory": "upstream/astryx",
+      "files": [
+        {
+          "path": "upstream/astryx/LICENSE",
+          "sha256": "a6855be541fc8f446acd1bc4f2f8efce1ace6dce71dba32fcd8da553ee54b473"
+        }
+      ],
+      "name": "astryx",
+      "source": "https://raw.githubusercontent.com/facebook/astryx/main/LICENSE"
+    },
+    {
+      "group": "upstream",
+      "directory": "upstream/opencv",
+      "files": [
+        {
+          "path": "upstream/opencv/LICENSE",
+          "sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30"
+        }
+      ],
+      "name": "opencv",
+      "source": "https://raw.githubusercontent.com/opencv/opencv/4.13.0/LICENSE"
+    },
+    {
+      "group": "upstream",
+      "directory": "upstream/opencvsharp",
+      "files": [
+        {
+          "path": "upstream/opencvsharp/LICENSE",
+          "sha256": "93a73400a67ba64071d073386c96b21da8d8265574de0c71520061f741b0d645"
+        }
+      ],
+      "name": "opencvsharp",
+      "source": "https://raw.githubusercontent.com/shimat/opencvsharp/b161e7e012f5101f6d5dc68a835c59db6cc88b18/LICENSE"
+    },
+    {
+      "group": "upstream",
+      "directory": "upstream/proxy_tools",
+      "files": [
+        {
+          "path": "upstream/proxy_tools/LICENSE.txt",
+          "sha256": "a428fb8a2e762af3eb0a6edbbb88e9b42ccfee80fd9b423958bcacf9b9abbfe4"
+        }
+      ],
+      "name": "proxy_tools",
+      "source": "https://raw.githubusercontent.com/jtushman/proxy_tools/master/LICENSE.txt"
+    },
+    {
+      "group": "upstream",
+      "directory": "upstream/stylex",
+      "name": "stylex",
+      "source": "https://raw.githubusercontent.com/facebook/stylex/main/LICENSE",
+      "files": [
+        {
+          "path": "upstream/stylex/LICENSE",
+          "sha256": "da6d3703ed11cbe42bd212c725957c98da23cbff1998c05fa4b3d976d1a58e93"
+        }
+      ]
+    }
+  ]
+}

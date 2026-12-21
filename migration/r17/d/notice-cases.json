@@ -1,0 +1,1322 @@
+[
+  {
+    "name": "publish-done",
+    "action": "publish",
+    "before": {
+      "activity": null,
+      "archived": false,
+      "counts": {
+        "published": 1,
+        "skipped": 1
+      },
+      "rows": [
+        {
+          "item_id": "track",
+          "status": "skipped",
+          "message": "合成停止。"
+        }
+      ],
+      "last_stop_item_id": null,
+      "receipt_pending_count": 0,
+      "conflict_count": 0,
+      "failed_count": 0,
+      "can_publish": true
+    },
+    "result": {
+      "activity": null,
+      "archived": false,
+      "counts": {
+        "published": 1,
+        "skipped": 1
+      },
+      "rows": [
+        {
+          "item_id": "track",
+          "status": "skipped",
+          "message": "合成停止。"
+        }
+      ],
+      "last_stop_item_id": null,
+      "receipt_pending_count": 0,
+      "conflict_count": 0,
+      "failed_count": 0
+    }
+  },
+  {
+    "name": "publish-pending",
+    "action": "publish",
+    "before": {
+      "activity": null,
+      "archived": false,
+      "counts": {
+        "published": 1,
+        "skipped": 1
+      },
+      "rows": [
+        {
+          "item_id": "track",
+          "status": "skipped",
+          "message": "合成停止。"
+        }
+      ],
+      "last_stop_item_id": null,
+      "receipt_pending_count": 0,
+      "conflict_count": 0,
+      "failed_count": 0,
+      "can_publish": true
+    },
+    "result": {
+      "activity": null,
+      "archived": false,
+      "counts": {
+        "published": 1,
+        "skipped": 1
+      },
+      "rows": [
+        {
+          "item_id": "track",
+          "status": "skipped",
+          "message": "合成停止。"
+        }
+      ],
+      "last_stop_item_id": "track",
+      "receipt_pending_count": 1,
+      "conflict_count": 0,
+      "failed_count": 0
+    }
+  },
+  {
+    "name": "publish-archived",
+    "action": "publish",
+    "before": {
+      "activity": null,
+      "archived": false,
+      "counts": {
+        "published": 1,
+        "skipped": 1
+      },
+      "rows": [
+        {
+          "item_id": "track",
+          "status": "skipped",
+          "message": "合成停止。"
+        }
+      ],
+      "last_stop_item_id": null,
+      "receipt_pending_count": 0,
+      "conflict_count": 0,
+      "failed_count": 0,
+      "can_publish": true
+    },
+    "result": {
+      "activity": null,
+      "archived": true,
+      "counts": {
+        "published": 1,
+        "skipped": 1
+      },
+      "rows": [
+        {
+          "item_id": "track",
+          "status": "skipped",
+          "message": "合成停止。"
+        }
+      ],
+      "last_stop_item_id": null,
+      "receipt_pending_count": 0,
+      "conflict_count": 0,
+      "failed_count": 0
+    }
+  },
+  {
+    "name": "publish-busy",
+    "action": "publish",
+    "before": {
+      "activity": null,
+      "archived": false,
+      "counts": {
+        "published": 1,
+        "skipped": 1
+      },
+      "rows": [
+        {
+          "item_id": "track",
+          "status": "skipped",
+          "message": "合成停止。"
+        }
+      ],
+      "last_stop_item_id": null,
+      "receipt_pending_count": 0,
+      "conflict_count": 0,
+      "failed_count": 0,
+      "can_publish": true
+    },
+    "result": {
+      "activity": {
+        "phase": "checking_receipt",
+        "product_id": "100002",
+        "item_id": "track",
+        "updated_at": 2000000000.0,
+        "started_at": 2000000000.0
+      },
+      "archived": false,
+      "counts": {
+        "published": 1,
+        "skipped": 1
+      },
+      "rows": [
+        {
+          "item_id": "track",
+          "status": "skipped",
+          "message": "合成停止。"
+        }
+      ],
+      "last_stop_item_id": null,
+      "receipt_pending_count": 0,
+      "conflict_count": 0,
+      "failed_count": 0
+    }
+  },
+  {
+    "name": "publish-no-permission",
+    "action": "publish",
+    "before": {
+      "activity": null,
+      "archived": false,
+      "counts": {
+        "published": 1,
+        "skipped": 1
+      },
+      "rows": [
+        {
+          "item_id": "track",
+          "status": "skipped",
+          "message": "合成停止。"
+        }
+      ],
+      "last_stop_item_id": null,
+      "receipt_pending_count": 0,
+      "conflict_count": 0,
+      "failed_count": 0,
+      "can_publish": false
+    },
+    "result": {
+      "activity": null,
+      "archived": false,
+      "counts": {
+        "published": 1,
+        "skipped": 1
+      },
+      "rows": [
+        {
+          "item_id": "track",
+          "status": "skipped",
+          "message": "合成停止。"
+        }
+      ],
+      "last_stop_item_id": null,
+      "receipt_pending_count": 0,
+      "conflict_count": 0,
+      "failed_count": 0
+    }
+  },
+  {
+    "name": "publish-already-archived",
+    "action": "publish",
+    "before": {
+      "activity": null,
+      "archived": true,
+      "counts": {
+        "published": 1,
+        "skipped": 1
+      },
+      "rows": [
+        {
+          "item_id": "track",
+          "status": "skipped",
+          "message": "合成停止。"
+        }
+      ],
+      "last_stop_item_id": null,
+      "receipt_pending_count": 0,
+      "conflict_count": 0,
+      "failed_count": 0,
+      "can_publish": true
+    },
+    "result": {
+      "activity": null,
+      "archived": false,
+      "counts": {
+        "published": 1,
+        "skipped": 1
+      },
+      "rows": [
+        {
+          "item_id": "track",
+          "status": "skipped",
+          "message": "合成停止。"
+        }
+      ],
+      "last_stop_item_id": null,
+      "receipt_pending_count": 0,
+      "conflict_count": 0,
+      "failed_count": 0
+    }
+  },
+  {
+    "name": "resume-done",
+    "action": "resume",
+    "before": {
+      "activity": null,
+      "archived": false,
+      "counts": {
+        "published": 1,
+        "skipped": 1
+      },
+      "rows": [
+        {
+          "item_id": "track",
+          "status": "skipped",
+          "message": "合成停止。"
+        }
+      ],
+      "last_stop_item_id": null,
+      "receipt_pending_count": 0,
+      "conflict_count": 0,
+      "failed_count": 0,
+      "can_resume": true
+    },
+    "result": {
+      "activity": null,
+      "archived": false,
+      "counts": {
+        "published": 1,
+        "skipped": 1
+      },
+      "rows": [
+        {
+          "item_id": "track",
+          "status": "skipped",
+          "message": "合成停止。"
+        }
+      ],
+      "last_stop_item_id": null,
+      "receipt_pending_count": 0,
+      "conflict_count": 0,
+      "failed_count": 0
+    }
+  },
+  {
+    "name": "resume-pending",
+    "action": "resume",
+    "before": {
+      "activity": null,
+      "archived": false,
+      "counts": {
+        "published": 1,
+        "skipped": 1
+      },
+      "rows": [
+        {
+          "item_id": "track",
+          "status": "skipped",
+          "message": "合成停止。"
+        }
+      ],
+      "last_stop_item_id": null,
+      "receipt_pending_count": 0,
+      "conflict_count": 0,
+      "failed_count": 0,
+      "can_resume": true
+    },
+    "result": {
+      "activity": null,
+      "archived": false,
+      "counts": {
+        "published": 1,
+        "skipped": 1
+      },
+      "rows": [
+        {
+          "item_id": "track",
+          "status": "skipped",
+          "message": "合成停止。"
+        }
+      ],
+      "last_stop_item_id": "track",
+      "receipt_pending_count": 1,
+      "conflict_count": 0,
+      "failed_count": 0
+    }
+  },
+  {
+    "name": "resume-archived",
+    "action": "resume",
+    "before": {
+      "activity": null,
+      "archived": false,
+      "counts": {
+        "published": 1,
+        "skipped": 1
+      },
+      "rows": [
+        {
+          "item_id": "track",
+          "status": "skipped",
+          "message": "合成停止。"
+        }
+      ],
+      "last_stop_item_id": null,
+      "receipt_pending_count": 0,
+      "conflict_count": 0,
+      "failed_count": 0,
+      "can_resume": true
+    },
+    "result": {
+      "activity": null,
+      "archived": true,
+      "counts": {
+        "published": 1,
+        "skipped": 1
+      },
+      "rows": [
+        {
+          "item_id": "track",
+          "status": "skipped",
+          "message": "合成停止。"
+        }
+      ],
+      "last_stop_item_id": null,
+      "receipt_pending_count": 0,
+      "conflict_count": 0,
+      "failed_count": 0
+    }
+  },
+  {
+    "name": "resume-busy",
+    "action": "resume",
+    "before": {
+      "activity": null,
+      "archived": false,
+      "counts": {
+        "published": 1,
+        "skipped": 1
+      },
+      "rows": [
+        {
+          "item_id": "track",
+          "status": "skipped",
+          "message": "合成停止。"
+        }
+      ],
+      "last_stop_item_id": null,
+      "receipt_pending_count": 0,
+      "conflict_count": 0,
+      "failed_count": 0,
+      "can_resume": true
+    },
+    "result": {
+      "activity": {
+        "phase": "checking_receipt",
+        "product_id": "100002",
+        "item_id": "track",
+        "updated_at": 2000000000.0,
+        "started_at": 2000000000.0
+      },
+      "archived": false,
+      "counts": {
+        "published": 1,
+        "skipped": 1
+      },
+      "rows": [
+        {
+          "item_id": "track",
+          "status": "skipped",
+          "message": "合成停止。"
+        }
+      ],
+      "last_stop_item_id": null,
+      "receipt_pending_count": 0,
+      "conflict_count": 0,
+      "failed_count": 0
+    }
+  },
+  {
+    "name": "resume-no-permission",
+    "action": "resume",
+    "before": {
+      "activity": null,
+      "archived": false,
+      "counts": {
+        "published": 1,
+        "skipped": 1
+      },
+      "rows": [
+        {
+          "item_id": "track",
+          "status": "skipped",
+          "message": "合成停止。"
+        }
+      ],
+      "last_stop_item_id": null,
+      "receipt_pending_count": 0,
+      "conflict_count": 0,
+      "failed_count": 0,
+      "can_resume": false
+    },
+    "result": {
+      "activity": null,
+      "archived": false,
+      "counts": {
+        "published": 1,
+        "skipped": 1
+      },
+      "rows": [
+        {
+          "item_id": "track",
+          "status": "skipped",
+          "message": "合成停止。"
+        }
+      ],
+      "last_stop_item_id": null,
+      "receipt_pending_count": 0,
+      "conflict_count": 0,
+      "failed_count": 0
+    }
+  },
+  {
+    "name": "resume-already-archived",
+    "action": "resume",
+    "before": {
+      "activity": null,
+      "archived": true,
+      "counts": {
+        "published": 1,
+        "skipped": 1
+      },
+      "rows": [
+        {
+          "item_id": "track",
+          "status": "skipped",
+          "message": "合成停止。"
+        }
+      ],
+      "last_stop_item_id": null,
+      "receipt_pending_count": 0,
+      "conflict_count": 0,
+      "failed_count": 0,
+      "can_resume": true
+    },
+    "result": {
+      "activity": null,
+      "archived": false,
+      "counts": {
+        "published": 1,
+        "skipped": 1
+      },
+      "rows": [
+        {
+          "item_id": "track",
+          "status": "skipped",
+          "message": "合成停止。"
+        }
+      ],
+      "last_stop_item_id": null,
+      "receipt_pending_count": 0,
+      "conflict_count": 0,
+      "failed_count": 0
+    }
+  },
+  {
+    "name": "retry_failed-done",
+    "action": "retry_failed",
+    "before": {
+      "activity": null,
+      "archived": false,
+      "counts": {
+        "published": 1,
+        "skipped": 1
+      },
+      "rows": [
+        {
+          "item_id": "track",
+          "status": "skipped",
+          "message": "合成停止。"
+        }
+      ],
+      "last_stop_item_id": null,
+      "receipt_pending_count": 0,
+      "conflict_count": 0,
+      "failed_count": 0,
+      "can_retry_failed": true
+    },
+    "result": {
+      "activity": null,
+      "archived": false,
+      "counts": {
+        "published": 1,
+        "skipped": 1
+      },
+      "rows": [
+        {
+          "item_id": "track",
+          "status": "skipped",
+          "message": "合成停止。"
+        }
+      ],
+      "last_stop_item_id": null,
+      "receipt_pending_count": 0,
+      "conflict_count": 0,
+      "failed_count": 0
+    }
+  },
+  {
+    "name": "retry_failed-pending",
+    "action": "retry_failed",
+    "before": {
+      "activity": null,
+      "archived": false,
+      "counts": {
+        "published": 1,
+        "skipped": 1
+      },
+      "rows": [
+        {
+          "item_id": "track",
+          "status": "skipped",
+          "message": "合成停止。"
+        }
+      ],
+      "last_stop_item_id": null,
+      "receipt_pending_count": 0,
+      "conflict_count": 0,
+      "failed_count": 0,
+      "can_retry_failed": true
+    },
+    "result": {
+      "activity": null,
+      "archived": false,
+      "counts": {
+        "published": 1,
+        "skipped": 1
+      },
+      "rows": [
+        {
+          "item_id": "track",
+          "status": "skipped",
+          "message": "合成停止。"
+        }
+      ],
+      "last_stop_item_id": "track",
+      "receipt_pending_count": 1,
+      "conflict_count": 0,
+      "failed_count": 0
+    }
+  },
+  {
+    "name": "retry_failed-archived",
+    "action": "retry_failed",
+    "before": {
+      "activity": null,
+      "archived": false,
+      "counts": {
+        "published": 1,
+        "skipped": 1
+      },
+      "rows": [
+        {
+          "item_id": "track",
+          "status": "skipped",
+          "message": "合成停止。"
+        }
+      ],
+      "last_stop_item_id": null,
+      "receipt_pending_count": 0,
+      "conflict_count": 0,
+      "failed_count": 0,
+      "can_retry_failed": true
+    },
+    "result": {
+      "activity": null,
+      "archived": true,
+      "counts": {
+        "published": 1,
+        "skipped": 1
+      },
+      "rows": [
+        {
+          "item_id": "track",
+          "status": "skipped",
+          "message": "合成停止。"
+        }
+      ],
+      "last_stop_item_id": null,
+      "receipt_pending_count": 0,
+      "conflict_count": 0,
+      "failed_count": 0
+    }
+  },
+  {
+    "name": "retry_failed-busy",
+    "action": "retry_failed",
+    "before": {
+      "activity": null,
+      "archived": false,
+      "counts": {
+        "published": 1,
+        "skipped": 1
+      },
+      "rows": [
+        {
+          "item_id": "track",
+          "status": "skipped",
+          "message": "合成停止。"
+        }
+      ],
+      "last_stop_item_id": null,
+      "receipt_pending_count": 0,
+      "conflict_count": 0,
+      "failed_count": 0,
+      "can_retry_failed": true
+    },
+    "result": {
+      "activity": {
+        "phase": "checking_receipt",
+        "product_id": "100002",
+        "item_id": "track",
+        "updated_at": 2000000000.0,
+        "started_at": 2000000000.0
+      },
+      "archived": false,
+      "counts": {
+        "published": 1,
+        "skipped": 1
+      },
+      "rows": [
+        {
+          "item_id": "track",
+          "status": "skipped",
+          "message": "合成停止。"
+        }
+      ],
+      "last_stop_item_id": null,
+      "receipt_pending_count": 0,
+      "conflict_count": 0,
+      "failed_count": 0
+    }
+  },
+  {
+    "name": "retry_failed-no-permission",
+    "action": "retry_failed",
+    "before": {
+      "activity": null,
+      "archived": false,
+      "counts": {
+        "published": 1,
+        "skipped": 1
+      },
+      "rows": [
+        {
+          "item_id": "track",
+          "status": "skipped",
+          "message": "合成停止。"
+        }
+      ],
+      "last_stop_item_id": null,
+      "receipt_pending_count": 0,
+      "conflict_count": 0,
+      "failed_count": 0,
+      "can_retry_failed": false
+    },
+    "result": {
+      "activity": null,
+      "archived": false,
+      "counts": {
+        "published": 1,
+        "skipped": 1
+      },
+      "rows": [
+        {
+          "item_id": "track",
+          "status": "skipped",
+          "message": "合成停止。"
+        }
+      ],
+      "last_stop_item_id": null,
+      "receipt_pending_count": 0,
+      "conflict_count": 0,
+      "failed_count": 0
+    }
+  },
+  {
+    "name": "retry_failed-already-archived",
+    "action": "retry_failed",
+    "before": {
+      "activity": null,
+      "archived": true,
+      "counts": {
+        "published": 1,
+        "skipped": 1
+      },
+      "rows": [
+        {
+          "item_id": "track",
+          "status": "skipped",
+          "message": "合成停止。"
+        }
+      ],
+      "last_stop_item_id": null,
+      "receipt_pending_count": 0,
+      "conflict_count": 0,
+      "failed_count": 0,
+      "can_retry_failed": true
+    },
+    "result": {
+      "activity": null,
+      "archived": false,
+      "counts": {
+        "published": 1,
+        "skipped": 1
+      },
+      "rows": [
+        {
+          "item_id": "track",
+          "status": "skipped",
+          "message": "合成停止。"
+        }
+      ],
+      "last_stop_item_id": null,
+      "receipt_pending_count": 0,
+      "conflict_count": 0,
+      "failed_count": 0
+    }
+  },
+  {
+    "name": "resolve_conflicts-done",
+    "action": "resolve_conflicts",
+    "before": {
+      "activity": null,
+      "archived": false,
+      "counts": {
+        "published": 1,
+        "skipped": 1
+      },
+      "rows": [
+        {
+          "item_id": "track",
+          "status": "skipped",
+          "message": "合成停止。"
+        }
+      ],
+      "last_stop_item_id": null,
+      "receipt_pending_count": 0,
+      "conflict_count": 0,
+      "failed_count": 0,
+      "can_resolve_conflicts": true
+    },
+    "result": {
+      "activity": null,
+      "archived": false,
+      "counts": {
+        "published": 1,
+        "skipped": 1
+      },
+      "rows": [
+        {
+          "item_id": "track",
+          "status": "skipped",
+          "message": "合成停止。"
+        }
+      ],
+      "last_stop_item_id": null,
+      "receipt_pending_count": 0,
+      "conflict_count": 0,
+      "failed_count": 0
+    }
+  },
+  {
+    "name": "resolve_conflicts-pending",
+    "action": "resolve_conflicts",
+    "before": {
+      "activity": null,
+      "archived": false,
+      "counts": {
+        "published": 1,
+        "skipped": 1
+      },
+      "rows": [
+        {
+          "item_id": "track",
+          "status": "skipped",
+          "message": "合成停止。"
+        }
+      ],
+      "last_stop_item_id": null,
+      "receipt_pending_count": 0,
+      "conflict_count": 0,
+      "failed_count": 0,
+      "can_resolve_conflicts": true
+    },
+    "result": {
+      "activity": null,
+      "archived": false,
+      "counts": {
+        "published": 1,
+        "skipped": 1
+      },
+      "rows": [
+        {
+          "item_id": "track",
+          "status": "skipped",
+          "message": "合成停止。"
+        }
+      ],
+      "last_stop_item_id": "track",
+      "receipt_pending_count": 1,
+      "conflict_count": 0,
+      "failed_count": 0
+    }
+  },
+  {
+    "name": "resolve_conflicts-archived",
+    "action": "resolve_conflicts",
+    "before": {
+      "activity": null,
+      "archived": false,
+      "counts": {
+        "published": 1,
+        "skipped": 1
+      },
+      "rows": [
+        {
+          "item_id": "track",
+          "status": "skipped",
+          "message": "合成停止。"
+        }
+      ],
+      "last_stop_item_id": null,
+      "receipt_pending_count": 0,
+      "conflict_count": 0,
+      "failed_count": 0,
+      "can_resolve_conflicts": true
+    },
+    "result": {
+      "activity": null,
+      "archived": true,
+      "counts": {
+        "published": 1,
+        "skipped": 1
+      },
+      "rows": [
+        {
+          "item_id": "track",
+          "status": "skipped",
+          "message": "合成停止。"
+        }
+      ],
+      "last_stop_item_id": null,
+      "receipt_pending_count": 0,
+      "conflict_count": 0,
+      "failed_count": 0
+    }
+  },
+  {
+    "name": "resolve_conflicts-busy",
+    "action": "resolve_conflicts",
+    "before": {
+      "activity": null,
+      "archived": false,
+      "counts": {
+        "published": 1,
+        "skipped": 1
+      },
+      "rows": [
+        {
+          "item_id": "track",
+          "status": "skipped",
+          "message": "合成停止。"
+        }
+      ],
+      "last_stop_item_id": null,
+      "receipt_pending_count": 0,
+      "conflict_count": 0,
+      "failed_count": 0,
+      "can_resolve_conflicts": true
+    },
+    "result": {
+      "activity": {
+        "phase": "checking_receipt",
+        "product_id": "100002",
+        "item_id": "track",
+        "updated_at": 2000000000.0,
+        "started_at": 2000000000.0
+      },
+      "archived": false,
+      "counts": {
+        "published": 1,
+        "skipped": 1
+      },
+      "rows": [
+        {
+          "item_id": "track",
+          "status": "skipped",
+          "message": "合成停止。"
+        }
+      ],
+      "last_stop_item_id": null,
+      "receipt_pending_count": 0,
+      "conflict_count": 0,
+      "failed_count": 0
+    }
+  },
+  {
+    "name": "resolve_conflicts-no-permission",
+    "action": "resolve_conflicts",
+    "before": {
+      "activity": null,
+      "archived": false,
+      "counts": {
+        "published": 1,
+        "skipped": 1
+      },
+      "rows": [
+        {
+          "item_id": "track",
+          "status": "skipped",
+          "message": "合成停止。"
+        }
+      ],
+      "last_stop_item_id": null,
+      "receipt_pending_count": 0,
+      "conflict_count": 0,
+      "failed_count": 0,
+      "can_resolve_conflicts": false
+    },
+    "result": {
+      "activity": null,
+      "archived": false,
+      "counts": {
+        "published": 1,
+        "skipped": 1
+      },
+      "rows": [
+        {
+          "item_id": "track",
+          "status": "skipped",
+          "message": "合成停止。"
+        }
+      ],
+      "last_stop_item_id": null,
+      "receipt_pending_count": 0,
+      "conflict_count": 0,
+      "failed_count": 0
+    }
+  },
+  {
+    "name": "resolve_conflicts-already-archived",
+    "action": "resolve_conflicts",
+    "before": {
+      "activity": null,
+      "archived": true,
+      "counts": {
+        "published": 1,
+        "skipped": 1
+      },
+      "rows": [
+        {
+          "item_id": "track",
+          "status": "skipped",
+          "message": "合成停止。"
+        }
+      ],
+      "last_stop_item_id": null,
+      "receipt_pending_count": 0,
+      "conflict_count": 0,
+      "failed_count": 0,
+      "can_resolve_conflicts": true
+    },
+    "result": {
+      "activity": null,
+      "archived": false,
+      "counts": {
+        "published": 1,
+        "skipped": 1
+      },
+      "rows": [
+        {
+          "item_id": "track",
+          "status": "skipped",
+          "message": "合成停止。"
+        }
+      ],
+      "last_stop_item_id": null,
+      "receipt_pending_count": 0,
+      "conflict_count": 0,
+      "failed_count": 0
+    }
+  },
+  {
+    "name": "publish_remaining-done",
+    "action": "publish_remaining",
+    "before": {
+      "activity": null,
+      "archived": false,
+      "counts": {
+        "published": 1,
+        "skipped": 1
+      },
+      "rows": [
+        {
+          "item_id": "track",
+          "status": "skipped",
+          "message": "合成停止。"
+        }
+      ],
+      "last_stop_item_id": null,
+      "receipt_pending_count": 0,
+      "conflict_count": 0,
+      "failed_count": 0,
+      "can_publish_remaining": true
+    },
+    "result": {
+      "activity": null,
+      "archived": false,
+      "counts": {
+        "published": 1,
+        "skipped": 1
+      },
+      "rows": [
+        {
+          "item_id": "track",
+          "status": "skipped",
+          "message": "合成停止。"
+        }
+      ],
+      "last_stop_item_id": null,
+      "receipt_pending_count": 0,
+      "conflict_count": 0,
+      "failed_count": 0
+    }
+  },
+  {
+    "name": "publish_remaining-pending",
+    "action": "publish_remaining",
+    "before": {
+      "activity": null,
+      "archived": false,
+      "counts": {
+        "published": 1,
+        "skipped": 1
+      },
+      "rows": [
+        {
+          "item_id": "track",
+          "status": "skipped",
+          "message": "合成停止。"
+        }
+      ],
+      "last_stop_item_id": null,
+      "receipt_pending_count": 0,
+      "conflict_count": 0,
+      "failed_count": 0,
+      "can_publish_remaining": true
+    },
+    "result": {
+      "activity": null,
+      "archived": false,
+      "counts": {
+        "published": 1,
+        "skipped": 1
+      },
+      "rows": [
+        {
+          "item_id": "track",
+          "status": "skipped",
+          "message": "合成停止。"
+        }
+      ],
+      "last_stop_item_id": "track",
+      "receipt_pending_count": 1,
+      "conflict_count": 0,
+      "failed_count": 0
+    }
+  },
+  {
+    "name": "publish_remaining-archived",
+    "action": "publish_remaining",
+    "before": {
+      "activity": null,
+      "archived": false,
+      "counts": {
+        "published": 1,
+        "skipped": 1
+      },
+      "rows": [
+        {
+          "item_id": "track",
+          "status": "skipped",
+          "message": "合成停止。"
+        }
+      ],
+      "last_stop_item_id": null,
+      "receipt_pending_count": 0,
+      "conflict_count": 0,
+      "failed_count": 0,
+      "can_publish_remaining": true
+    },
+    "result": {
+      "activity": null,
+      "archived": true,
+      "counts": {
+        "published": 1,
+        "skipped": 1
+      },
+      "rows": [
+        {
+          "item_id": "track",
+          "status": "skipped",
+          "message": "合成停止。"
+        }
+      ],
+      "last_stop_item_id": null,
+      "receipt_pending_count": 0,
+      "conflict_count": 0,
+      "failed_count": 0
+    }
+  },
+  {
+    "name": "publish_remaining-busy",
+    "action": "publish_remaining",
+    "before": {
+      "activity": null,
+      "archived": false,
+      "counts": {
+        "published": 1,
+        "skipped": 1
+      },
+      "rows": [
+        {
+          "item_id": "track",
+          "status": "skipped",
+          "message": "合成停止。"
+        }
+      ],
+      "last_stop_item_id": null,
+      "receipt_pending_count": 0,
+      "conflict_count": 0,
+      "failed_count": 0,
+      "can_publish_remaining": true
+    },
+    "result": {
+      "activity": {
+        "phase": "checking_receipt",
+        "product_id": "100002",
+        "item_id": "track",
+        "updated_at": 2000000000.0,
+        "started_at": 2000000000.0
+      },
+      "archived": false,
+      "counts": {
+        "published": 1,
+        "skipped": 1
+      },
+      "rows": [
+        {
+          "item_id": "track",
+          "status": "skipped",
+          "message": "合成停止。"
+        }
+      ],
+      "last_stop_item_id": null,
+      "receipt_pending_count": 0,
+      "conflict_count": 0,
+      "failed_count": 0
+    }
+  },
+  {
+    "name": "publish_remaining-no-permission",
+    "action": "publish_remaining",
+    "before": {
+      "activity": null,
+      "archived": false,
+      "counts": {
+        "published": 1,
+        "skipped": 1
+      },
+      "rows": [
+        {
+          "item_id": "track",
+          "status": "skipped",
+          "message": "合成停止。"
+        }
+      ],
+      "last_stop_item_id": null,
+      "receipt_pending_count": 0,
+      "conflict_count": 0,
+      "failed_count": 0,
+      "can_publish_remaining": false
+    },
+    "result": {
+      "activity": null,
+      "archived": false,
+      "counts": {
+        "published": 1,
+        "skipped": 1
+      },
+      "rows": [
+        {
+          "item_id": "track",
+          "status": "skipped",
+          "message": "合成停止。"
+        }
+      ],
+      "last_stop_item_id": null,
+      "receipt_pending_count": 0,
+      "conflict_count": 0,
+      "failed_count": 0
+    }
+  },
+  {
+    "name": "publish_remaining-already-archived",
+    "action": "publish_remaining",
+    "before": {
+      "activity": null,
+      "archived": true,
+      "counts": {
+        "published": 1,
+        "skipped": 1
+      },
+      "rows": [
+        {
+          "item_id": "track",
+          "status": "skipped",
+          "message": "合成停止。"
+        }
+      ],
+      "last_stop_item_id": null,
+      "receipt_pending_count": 0,
+      "conflict_count": 0,
+      "failed_count": 0,
+      "can_publish_remaining": true
+    },
+    "result": {
+      "activity": null,
+      "archived": false,
+      "counts": {
+        "published": 1,
+        "skipped": 1
+      },
+      "rows": [
+        {
+          "item_id": "track",
+          "status": "skipped",
+          "message": "合成停止。"
+        }
+      ],
+      "last_stop_item_id": null,
+      "receipt_pending_count": 0,
+      "conflict_count": 0,
+      "failed_count": 0
+    }
+  }
+]

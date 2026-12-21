@@ -1,0 +1,171 @@
+AIXKOM 电商工具箱 — 第三方组件与设计参考说明
+更新日期：2026-11-26
+
+Windows 抖店工作台商品读取功能使用 comtypes 1.5.0 和 Windows UI Automation。comtypes 项目地址 https://github.com/enthought/comtypes，随包许可证位于 licenses/comtypes/LICENSE.txt。
+
+本文件用于归属说明。各第三方组件的原始许可证、版权和免责声明继续有效，
+以随附 licenses/ 中的原文为准。本文件不替代原始许可证，也不表示相关作者、
+Meta、Microsoft、抖音或其他平台对本软件作出认可或背书。
+
+一、界面参考与项目范围
+
+ToolKnit Desktop
+项目：https://github.com/ZihangDong/toolknit-desktop
+本工具箱借鉴其工具卡片、工作台布局和轻量动效的设计思路。
+本版本未引入、复制或打包 ToolKnit 的业务代码；它不是本软件的运行依赖。
+本工具箱的电商流程、Python 桌面桥接与组件组合另行实现。
+
+Astryx 是实际使用的界面组件库，不只是视觉参考。
+电商主图处理核心来自用户工作区已有主图压缩项目，并在本项目中增加桌面接口。
+内置 AIXKOM 水印由用户提供。本文件不为用户素材另行授予商标或图片使用权。
+
+二、界面组件与构建工具
+
+1. Astryx Core / Neutral Theme 0.4.7
+   包：@astryxdesign/core、@astryxdesign/theme-neutral
+   作者：Meta Open Source / Meta Platforms, Inc.
+   许可：MIT
+   项目：https://github.com/facebook/astryx
+   原文：licenses/upstream/astryx/LICENSE
+   说明：core 的已安装 npm 包未附 LICENSE；已补充官方仓库原文，并保留
+   同版本 theme-neutral 包的许可文本与各包元数据。
+
+2. React / React DOM 19.3.1
+   版权：Meta Platforms, Inc. and affiliates.
+   许可：MIT
+   项目：https://github.com/facebook/react
+   原文：licenses/npm/react-19.3.1/、licenses/npm/react-dom-19.3.1/
+
+3. StyleX 0.17.5
+   包：@stylexjs/stylex
+   版权：Meta Platforms, Inc. and affiliates.
+   许可：MIT
+   项目：https://github.com/facebook/stylex
+   原文：licenses/upstream/stylex/LICENSE
+
+4. Lucide React
+   直接依赖版本：0.468.0；已安装依赖树中另包含 1.72.0。
+   许可：ISC；原文同时保留来自 Feather 的 MIT 归属说明。
+   版权：Lucide Contributors；Feather 部分归 Cole Bemis。
+   项目：https://github.com/lucide-icons/lucide
+   原文：licenses/npm/lucide-react-0.468.0/、licenses/npm/lucide-react-1.72.0/
+
+5. Vite 7.3.8、esbuild 0.28.2、Rollup 4.68.2
+   用途：前端构建及打包。
+   许可：各包主许可为 MIT，附属依赖以对应原文为准。
+   项目：https://github.com/vitejs/vite
+         https://github.com/evanw/esbuild
+         https://github.com/rollup/rollup
+   原文：licenses/npm/ 中对应目录。
+   平台专用 esbuild / Rollup 包若只提供包元数据，已同时附上对应上游包的许可。
+
+其他已解析的界面依赖（如 intl-messageformat、StyleQ、scheduler、PostCSS）
+的许可与包归属已保留在 licenses/npm/。收集范围包含构建依赖，不表示每个包
+都会以独立二进制随最终程序运行。
+
+三、Python 桌面与水印处理
+
+1. pywebview 6.2.1 — BSD 3-Clause
+   版权：Roman Sirokov 及贡献者。
+   项目：https://github.com/r0x0r/pywebview
+   原文：licenses/python/pywebview-6.2.1/
+
+2. Pillow 13.0.0 — MIT-CMU
+   版权：Secret Labs AB、Fredrik Lundh、Jeffrey “Alex” Clark 及贡献者。
+   项目：https://github.com/python-pillow/Pillow
+   原文：licenses/python/pillow-13.0.0/
+   Pillow 许可文件中的附属图像组件声明一并保留。
+
+3. pythonnet 3.2.1 — MIT
+   项目：https://github.com/pythonnet/pythonnet
+   原文与作者信息：licenses/python/pythonnet-3.2.1/
+
+4. clr_loader 0.3.1 — MIT
+   版权：Benedikt Reinartz。
+   项目：https://github.com/pythonnet/clr-loader
+   原文：licenses/python/clr_loader-0.3.1/
+
+5. Bottle 0.13.4 — MIT
+   项目：https://github.com/bottlepy/bottle
+   原文：licenses/python/bottle-0.13.4/
+
+6. proxy_tools 0.1.0 — 按源代码声明与上游 BSD 原文保留
+   版权：Armin Ronacher（2013）、Jonathan Tushman（2014）。
+   项目：https://github.com/jtushman/proxy_tools
+   原文：licenses/upstream/proxy_tools/LICENSE.txt
+   注意：已安装包 METADATA 的许可字段为 MIT，但包内源代码头注明 BSD，
+   上游 LICENSE.txt 也为 BSD 条款。本目录同时保留元数据及上游原文，
+   不将这项差异隐去，也不以本通知重写其许可。
+
+7. CPython 3.12.14 — Python Software Foundation 许可及所附历史声明
+   此版本随 Windows 分发；macOS 随包提供 CPython 3.12.16、PyObjC 和 py2app 原生启动器。
+   Mac 包的 Contents/Resources/licenses 与 Python 包内的 dist-info 目录保留相应声明。
+   Mac 发行包调整了 pywebview 的拖放路径解码，保留文件名中实际包含的百分号。
+   项目：https://www.python.org/
+   原文：licenses/python/CPython-3.12.14/LICENSE.txt
+
+CFFI、pycparser、typing_extensions 等运行依赖的原始许可也在 licenses/python/。
+
+四、主图处理引擎
+
+macOS 构建使用对应架构的 OpenCvSharp4.runtime.osx、SkiaSharp.NativeAssets.macOS
+和 Microsoft.NETCore.App.Runtime.osx。原包元数据及其随附声明位于 licenses/nuget/。
+
+1. OpenCvSharp4 / OpenCvSharp4.runtime.win.slim 4.13.0.20260627
+   作者：shimat 及贡献者。
+   许可：Apache-2.0
+   项目：https://github.com/shimat/opencvsharp
+   原文：licenses/upstream/opencvsharp/LICENSE
+   包版本及版权信息：licenses/nuget/OpenCvSharp4-4.13.0.20260627/
+                     licenses/nuget/OpenCvSharp4.runtime.win.slim-4.13.0.20260627/
+   许可文本按该 NuGet 包声明的源代码提交获取。
+
+2. OpenCV
+   许可：Apache-2.0
+   项目：https://github.com/opencv/opencv
+   随附 4.13.0 源码标签的许可：licenses/upstream/opencv/LICENSE
+
+3. SkiaSharp / SkiaSharp.NativeAssets.Win32 4.151.1
+   版权：Xamarin, Inc. / Microsoft Corporation 及各附属组件权利人。
+   主许可：MIT
+   项目：https://github.com/mono/SkiaSharp
+   原文及原生组件附属声明：licenses/nuget/SkiaSharp-4.151.1/
+                         licenses/nuget/SkiaSharp.NativeAssets.Win32-4.151.1/
+   请同时查看其中的 THIRD-PARTY-NOTICES.txt，不应将 Skia 等所有附属代码
+   简化为同一个 MIT 许可。
+
+4. .NET Runtime
+   版权：.NET Foundation、Microsoft Corporation 及贡献者。
+   主许可：MIT，附属组件有各自声明。
+   项目：https://github.com/dotnet/runtime
+   构建环境所用 10.0.11 包的许可与第三方声明：
+   licenses/nuget/Microsoft.NETCore.App.Runtime.win-x64-10.0.11/
+
+Microsoft Edge WebView2 是桌面界面使用的系统运行组件，适用 Microsoft 的
+相关条款。licenses/nuget/Microsoft.Web.WebView2-1.0.3719.77/ 保留构建环境
+中取得的 SDK 许可文本；该目录不代表已确定用户电脑上的 WebView2 Runtime
+版本，也不表示本包重新分发了完整浏览器运行时。
+
+商品调色使用 LightCraft v0.21.1 的官方原生 CLI，原生程序保持上游二进制内容。
+项目来源 https://github.com/storytold/lightcraft/releases/tag/v0.21.1
+本工具提供 AIXKOM 自有界面，许可证、NOTICE、字体及品牌声明见 licenses/lightcraft/。
+
+五、打包工具
+
+PyInstaller 6.22.3 的许可为 GPL v2 或更高版本，带允许将生成程序按其他许可
+分发的特别例外。完整条款见 licenses/python/pyinstaller-6.22.3/COPYING.txt。
+打包工具与附属包（如 pyinstaller-hooks-contrib、altgraph、pefile、setuptools）
+的原始声明同样保留，具体条款以各目录内原文为准。
+
+六、随附文件与来源
+
+licenses/SOURCES.json 记录已收集组件、来源及文件 SHA-256。
+licenses/npm/       npm 包许可、版权声明及包归属信息。
+licenses/python/    Python 运行和构建依赖的许可证。
+licenses/nuget/     NuGet 包许可、第三方声明及包元数据。
+licenses/upstream/  已安装包缺少许可文本时补充的官方上游原文。
+
+收集内容用于保留已采用组件的声明，并含部分构建工具。它不是最终二进制的
+完整物料清单，也不构成 Windows 实机测试、原生窗口或 DLL 完整性验收结论。
+若重新构建时更换依赖版本，应同步更新许可证和本通知。分发软件时请保留
+本文件与 licenses/，不要仅保留这一份摘要。

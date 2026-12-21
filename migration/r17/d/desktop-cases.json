@@ -1,0 +1,194 @@
+[
+  {
+    "name": "before-entry",
+    "action": "publish",
+    "payload": {
+      "batch_id": "seed",
+      "advertiser_id": "100001",
+      "accept_delivery_conflicts": 1
+    },
+    "seed": {
+      "qc_workbench_batches": [
+        {
+          "batch": "seed",
+          "account": "100001",
+          "config": {
+            "budget": "100",
+            "roi": "2",
+            "account_ids": [
+              "sample_a",
+              "sample_b"
+            ],
+            "expected_account_id": "100001",
+            "roster_storage": "per_product_cache",
+            "auto_accounts": false,
+            "include_videos": false,
+            "pause_when_empty": false
+          },
+          "created": 2000000000.0,
+          "started": 0
+        }
+      ],
+      "qc_workbench_batch_items": [
+        {
+          "batch": "seed",
+          "position": 0,
+          "account": "100001",
+          "product": "100002",
+          "name": "track",
+          "stage": "ready",
+          "plan": "",
+          "message": ""
+        }
+      ]
+    }
+  },
+  {
+    "name": "entered-no-pending",
+    "action": "publish",
+    "payload": {
+      "batch_id": "seed",
+      "advertiser_id": "100001",
+      "expected_item_ids": [
+        "track"
+      ],
+      "run_limit": true
+    },
+    "seed": {
+      "qc_workbench_batches": [
+        {
+          "batch": "seed",
+          "account": "100001",
+          "config": {
+            "budget": "100",
+            "roi": "2",
+            "account_ids": [
+              "sample_a",
+              "sample_b"
+            ],
+            "expected_account_id": "100001",
+            "roster_storage": "per_product_cache",
+            "auto_accounts": false,
+            "include_videos": false,
+            "pause_when_empty": false
+          },
+          "created": 2000000000.0,
+          "started": 0
+        }
+      ],
+      "qc_workbench_batch_items": [
+        {
+          "batch": "seed",
+          "position": 0,
+          "account": "100001",
+          "product": "100002",
+          "name": "track",
+          "stage": "ready",
+          "plan": "",
+          "message": ""
+        }
+      ]
+    }
+  },
+  {
+    "name": "entered-pending",
+    "action": "resume",
+    "payload": {
+      "batch_id": "seed",
+      "advertiser_id": "100001",
+      "expected_item_ids": [
+        "track",
+        "other"
+      ]
+    },
+    "seed": {
+      "qc_workbench_batches": [
+        {
+          "batch": "seed",
+          "account": "100001",
+          "config": {
+            "budget": "100",
+            "roi": "2",
+            "account_ids": [
+              "sample_a",
+              "sample_b"
+            ],
+            "expected_account_id": "100001",
+            "roster_storage": "per_product_cache",
+            "auto_accounts": false,
+            "include_videos": false,
+            "pause_when_empty": false
+          },
+          "created": 2000000000.0,
+          "started": 1
+        }
+      ],
+      "qc_workbench_batch_items": [
+        {
+          "batch": "seed",
+          "position": 0,
+          "account": "100001",
+          "product": "100002",
+          "name": "track",
+          "stage": "ready",
+          "plan": "",
+          "message": ""
+        },
+        {
+          "batch": "seed",
+          "position": 1,
+          "account": "100001",
+          "product": "100003",
+          "name": "other",
+          "stage": "submitted",
+          "plan": "",
+          "message": ""
+        }
+      ]
+    }
+  },
+  {
+    "name": "entered-state-read-failed",
+    "action": "publish",
+    "payload": {
+      "batch_id": "seed",
+      "advertiser_id": "100001"
+    },
+    "seed": {
+      "qc_workbench_batches": [
+        {
+          "batch": "seed",
+          "account": "100001",
+          "config": {
+            "budget": "100",
+            "roi": "2",
+            "account_ids": [
+              "sample_a",
+              "sample_b"
+            ],
+            "expected_account_id": "100001",
+            "roster_storage": "per_product_cache",
+            "auto_accounts": false,
+            "include_videos": false,
+            "pause_when_empty": false
+          },
+          "created": 2000000000.0,
+          "started": 0
+        }
+      ],
+      "qc_workbench_batch_items": [
+        {
+          "batch": "seed",
+          "position": 0,
+          "account": "100001",
+          "product": "100002",
+          "name": "track",
+          "stage": "ready",
+          "plan": "",
+          "message": ""
+        }
+      ]
+    },
+    "factory_error": true
+  }
+]

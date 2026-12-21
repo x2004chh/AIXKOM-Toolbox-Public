@@ -1,0 +1,12 @@
+[package]
+name = "qc-archive"
+version = "0.1.0"
+edition.workspace = true
+rust-version.workspace = true
+
+[dependencies]
+qc-types = { path = "../types" }
+serde_json = { workspace = true, features = ["preserve_order"] }
+
+[lints]
+workspace = true

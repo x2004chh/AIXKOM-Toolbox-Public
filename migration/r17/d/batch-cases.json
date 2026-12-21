@@ -1,0 +1,7742 @@
+[
+  {
+    "name": "empty-status",
+    "seed": {},
+    "actions": [
+      {
+        "kind": "status",
+        "payload": {}
+      }
+    ]
+  },
+  {
+    "name": "empty-archives",
+    "seed": {},
+    "actions": [
+      {
+        "kind": "archives",
+        "payload": {}
+      }
+    ]
+  },
+  {
+    "name": "status-ready",
+    "seed": {
+      "qc_workbench_batches": [
+        {
+          "batch": "seed",
+          "account": "100001",
+          "config": {
+            "budget": "100",
+            "roi": "2",
+            "account_ids": [
+              "sample_a",
+              "sample_b"
+            ],
+            "expected_account_id": "100001",
+            "roster_storage": "per_product_cache",
+            "auto_accounts": false,
+            "include_videos": false,
+            "pause_when_empty": false
+          },
+          "created": 2000000000.0,
+          "started": 0
+        }
+      ],
+      "qc_workbench_batch_items": [
+        {
+          "batch": "seed",
+          "position": 0,
+          "account": "100001",
+          "product": "100002",
+          "name": "track",
+          "stage": "ready",
+          "plan": "",
+          "message": ""
+        }
+      ]
+    },
+    "actions": [
+      {
+        "kind": "status",
+        "payload": {
+          "batch_id": "seed",
+          "advertiser_id": "100001"
+        }
+      }
+    ]
+  },
+  {
+    "name": "status-needs_draft",
+    "seed": {
+      "qc_workbench_batches": [
+        {
+          "batch": "seed",
+          "account": "100001",
+          "config": {
+            "budget": "100",
+            "roi": "2",
+            "account_ids": [
+              "sample_a",
+              "sample_b"
+            ],
+            "expected_account_id": "100001",
+            "roster_storage": "per_product_cache",
+            "auto_accounts": false,
+            "include_videos": false,
+            "pause_when_empty": false
+          },
+          "created": 2000000000.0,
+          "started": 0
+        }
+      ],
+      "qc_workbench_batch_items": [
+        {
+          "batch": "seed",
+          "position": 0,
+          "account": "100001",
+          "product": "100002",
+          "name": "track",
+          "stage": "needs_draft",
+          "plan": "",
+          "message": ""
+        }
+      ]
+    },
+    "actions": [
+      {
+        "kind": "status",
+        "payload": {
+          "batch_id": "seed",
+          "advertiser_id": "100001"
+        }
+      }
+    ]
+  },
+  {
+    "name": "status-product_failed",
+    "seed": {
+      "qc_workbench_batches": [
+        {
+          "batch": "seed",
+          "account": "100001",
+          "config": {
+            "budget": "100",
+            "roi": "2",
+            "account_ids": [
+              "sample_a",
+              "sample_b"
+            ],
+            "expected_account_id": "100001",
+            "roster_storage": "per_product_cache",
+            "auto_accounts": false,
+            "include_videos": false,
+            "pause_when_empty": false
+          },
+          "created": 2000000000.0,
+          "started": 0
+        }
+      ],
+      "qc_workbench_batch_items": [
+        {
+          "batch": "seed",
+          "position": 0,
+          "account": "100001",
+          "product": "100002",
+          "name": "track",
+          "stage": "product_failed",
+          "plan": "",
+          "message": ""
+        }
+      ]
+    },
+    "actions": [
+      {
+        "kind": "status",
+        "payload": {
+          "batch_id": "seed",
+          "advertiser_id": "100001"
+        }
+      }
+    ]
+  },
+  {
+    "name": "status-delivery_conflict",
+    "seed": {
+      "qc_workbench_batches": [
+        {
+          "batch": "seed",
+          "account": "100001",
+          "config": {
+            "budget": "100",
+            "roi": "2",
+            "account_ids": [
+              "sample_a",
+              "sample_b"
+            ],
+            "expected_account_id": "100001",
+            "roster_storage": "per_product_cache",
+            "auto_accounts": false,
+            "include_videos": false,
+            "pause_when_empty": false
+          },
+          "created": 2000000000.0,
+          "started": 0
+        }
+      ],
+      "qc_workbench_batch_items": [
+        {
+          "batch": "seed",
+          "position": 0,
+          "account": "100001",
+          "product": "100002",
+          "name": "track",
+          "stage": "delivery_conflict",
+          "plan": "",
+          "message": ""
+        }
+      ]
+    },
+    "actions": [
+      {
+        "kind": "status",
+        "payload": {
+          "batch_id": "seed",
+          "advertiser_id": "100001"
+        }
+      }
+    ]
+  },
+  {
+    "name": "status-skipped",
+    "seed": {
+      "qc_workbench_batches": [
+        {
+          "batch": "seed",
+          "account": "100001",
+          "config": {
+            "budget": "100",
+            "roi": "2",
+            "account_ids": [
+              "sample_a",
+              "sample_b"
+            ],
+            "expected_account_id": "100001",
+            "roster_storage": "per_product_cache",
+            "auto_accounts": false,
+            "include_videos": false,
+            "pause_when_empty": false
+          },
+          "created": 2000000000.0,
+          "started": 0
+        }
+      ],
+      "qc_workbench_batch_items": [
+        {
+          "batch": "seed",
+          "position": 0,
+          "account": "100001",
+          "product": "100002",
+          "name": "track",
+          "stage": "skipped",
+          "plan": "",
+          "message": ""
+        }
+      ]
+    },
+    "actions": [
+      {
+        "kind": "status",
+        "payload": {
+          "batch_id": "seed",
+          "advertiser_id": "100001"
+        }
+      }
+    ]
+  },
+  {
+    "name": "status-sending",
+    "seed": {
+      "qc_workbench_batches": [
+        {
+          "batch": "seed",
+          "account": "100001",
+          "config": {
+            "budget": "100",
+            "roi": "2",
+            "account_ids": [
+              "sample_a",
+              "sample_b"
+            ],
+            "expected_account_id": "100001",
+            "roster_storage": "per_product_cache",
+            "auto_accounts": false,
+            "include_videos": false,
+            "pause_when_empty": false
+          },
+          "created": 2000000000.0,
+          "started": 0
+        }
+      ],
+      "qc_workbench_batch_items": [
+        {
+          "batch": "seed",
+          "position": 0,
+          "account": "100001",
+          "product": "100002",
+          "name": "track",
+          "stage": "sending",
+          "plan": "",
+          "message": ""
+        }
+      ]
+    },
+    "actions": [
+      {
+        "kind": "status",
+        "payload": {
+          "batch_id": "seed",
+          "advertiser_id": "100001"
+        }
+      }
+    ]
+  },
+  {
+    "name": "status-submitted",
+    "seed": {
+      "qc_workbench_batches": [
+        {
+          "batch": "seed",
+          "account": "100001",
+          "config": {
+            "budget": "100",
+            "roi": "2",
+            "account_ids": [
+              "sample_a",
+              "sample_b"
+            ],
+            "expected_account_id": "100001",
+            "roster_storage": "per_product_cache",
+            "auto_accounts": false,
+            "include_videos": false,
+            "pause_when_empty": false
+          },
+          "created": 2000000000.0,
+          "started": 0
+        }
+      ],
+      "qc_workbench_batch_items": [
+        {
+          "batch": "seed",
+          "position": 0,
+          "account": "100001",
+          "product": "100002",
+          "name": "track",
+          "stage": "submitted",
+          "plan": "",
+          "message": ""
+        }
+      ]
+    },
+    "actions": [
+      {
+        "kind": "status",
+        "payload": {
+          "batch_id": "seed",
+          "advertiser_id": "100001"
+        }
+      }
+    ]
+  },
+  {
+    "name": "status-unknown",
+    "seed": {
+      "qc_workbench_batches": [
+        {
+          "batch": "seed",
+          "account": "100001",
+          "config": {
+            "budget": "100",
+            "roi": "2",
+            "account_ids": [
+              "sample_a",
+              "sample_b"
+            ],
+            "expected_account_id": "100001",
+            "roster_storage": "per_product_cache",
+            "auto_accounts": false,
+            "include_videos": false,
+            "pause_when_empty": false
+          },
+          "created": 2000000000.0,
+          "started": 0
+        }
+      ],
+      "qc_workbench_batch_items": [
+        {
+          "batch": "seed",
+          "position": 0,
+          "account": "100001",
+          "product": "100002",
+          "name": "track",
+          "stage": "unknown",
+          "plan": "",
+          "message": ""
+        }
+      ]
+    },
+    "actions": [
+      {
+        "kind": "status",
+        "payload": {
+          "batch_id": "seed",
+          "advertiser_id": "100001"
+        }
+      }
+    ]
+  },
+  {
+    "name": "status-published_pause_pending",
+    "seed": {
+      "qc_workbench_batches": [
+        {
+          "batch": "seed",
+          "account": "100001",
+          "config": {
+            "budget": "100",
+            "roi": "2",
+            "account_ids": [
+              "sample_a",
+              "sample_b"
+            ],
+            "expected_account_id": "100001",
+            "roster_storage": "per_product_cache",
+            "auto_accounts": false,
+            "include_videos": false,
+            "pause_when_empty": false
+          },
+          "created": 2000000000.0,
+          "started": 0
+        }
+      ],
+      "qc_workbench_batch_items": [
+        {
+          "batch": "seed",
+          "position": 0,
+          "account": "100001",
+          "product": "100002",
+          "name": "track",
+          "stage": "published_pause_pending",
+          "plan": "",
+          "message": ""
+        }
+      ]
+    },
+    "actions": [
+      {
+        "kind": "status",
+        "payload": {
+          "batch_id": "seed",
+          "advertiser_id": "100001"
+        }
+      }
+    ]
+  },
+  {
+    "name": "status-published",
+    "seed": {
+      "qc_workbench_batches": [
+        {
+          "batch": "seed",
+          "account": "100001",
+          "config": {
+            "budget": "100",
+            "roi": "2",
+            "account_ids": [
+              "sample_a",
+              "sample_b"
+            ],
+            "expected_account_id": "100001",
+            "roster_storage": "per_product_cache",
+            "auto_accounts": false,
+            "include_videos": false,
+            "pause_when_empty": false
+          },
+          "created": 2000000000.0,
+          "started": 0
+        }
+      ],
+      "qc_workbench_batch_items": [
+        {
+          "batch": "seed",
+          "position": 0,
+          "account": "100001",
+          "product": "100002",
+          "name": "track",
+          "stage": "published",
+          "plan": "",
+          "message": ""
+        }
+      ]
+    },
+    "actions": [
+      {
+        "kind": "status",
+        "payload": {
+          "batch_id": "seed",
+          "advertiser_id": "100001"
+        }
+      }
+    ]
+  },
+  {
+    "name": "status-paused",
+    "seed": {
+      "qc_workbench_batches": [
+        {
+          "batch": "seed",
+          "account": "100001",
+          "config": {
+            "budget": "100",
+            "roi": "2",
+            "account_ids": [
+              "sample_a",
+              "sample_b"
+            ],
+            "expected_account_id": "100001",
+            "roster_storage": "per_product_cache",
+            "auto_accounts": false,
+            "include_videos": false,
+            "pause_when_empty": false
+          },
+          "created": 2000000000.0,
+          "started": 0
+        }
+      ],
+      "qc_workbench_batch_items": [
+        {
+          "batch": "seed",
+          "position": 0,
+          "account": "100001",
+          "product": "100002",
+          "name": "track",
+          "stage": "paused",
+          "plan": "",
+          "message": ""
+        }
+      ]
+    },
+    "actions": [
+      {
+        "kind": "status",
+        "payload": {
+          "batch_id": "seed",
+          "advertiser_id": "100001"
+        }
+      }
+    ]
+  },
+  {
+    "name": "status-product_unavailable",
+    "seed": {
+      "qc_workbench_batches": [
+        {
+          "batch": "seed",
+          "account": "100001",
+          "config": {
+            "budget": "100",
+            "roi": "2",
+            "account_ids": [
+              "sample_a",
+              "sample_b"
+            ],
+            "expected_account_id": "100001",
+            "roster_storage": "per_product_cache",
+            "auto_accounts": false,
+            "include_videos": false,
+            "pause_when_empty": false
+          },
+          "created": 2000000000.0,
+          "started": 0
+        }
+      ],
+      "qc_workbench_batch_items": [
+        {
+          "batch": "seed",
+          "position": 0,
+          "account": "100001",
+          "product": "100002",
+          "name": "track",
+          "stage": "product_unavailable",
+          "plan": "",
+          "message": ""
+        }
+      ]
+    },
+    "actions": [
+      {
+        "kind": "status",
+        "payload": {
+          "batch_id": "seed",
+          "advertiser_id": "100001"
+        }
+      }
+    ]
+  },
+  {
+    "name": "status-product_no_match",
+    "seed": {
+      "qc_workbench_batches": [
+        {
+          "batch": "seed",
+          "account": "100001",
+          "config": {
+            "budget": "100",
+            "roi": "2",
+            "account_ids": [
+              "sample_a",
+              "sample_b"
+            ],
+            "expected_account_id": "100001",
+            "roster_storage": "per_product_cache",
+            "auto_accounts": false,
+            "include_videos": false,
+            "pause_when_empty": false
+          },
+          "created": 2000000000.0,
+          "started": 0
+        }
+      ],
+      "qc_workbench_batch_items": [
+        {
+          "batch": "seed",
+          "position": 0,
+          "account": "100001",
+          "product": "100002",
+          "name": "track",
+          "stage": "product_no_match",
+          "plan": "",
+          "message": ""
+        }
+      ]
+    },
+    "actions": [
+      {
+        "kind": "status",
+        "payload": {
+          "batch_id": "seed",
+          "advertiser_id": "100001"
+        }
+      }
+    ]
+  },
+  {
+    "name": "stale-submitted",
+    "seed": {
+      "qc_workbench_batches": [
+        {
+          "batch": "seed",
+          "account": "100001",
+          "config": {
+            "budget": "100",
+            "roi": "2",
+            "account_ids": [
+              "sample_a",
+              "sample_b"
+            ],
+            "expected_account_id": "100001",
+            "roster_storage": "per_product_cache",
+            "auto_accounts": false,
+            "include_videos": false,
+            "pause_when_empty": false
+          },
+          "created": 2000000000.0,
+          "started": 0
+        }
+      ],
+      "qc_workbench_batch_items": [
+        {
+          "batch": "seed",
+          "position": 0,
+          "account": "100001",
+          "product": "100002",
+          "name": "track",
+          "stage": "needs_draft",
+          "plan": "",
+          "message": ""
+        }
+      ],
+      "qc_workbench_plan_names": [
+        {
+          "tracking": "track",
+          "display": "合成名",
+          "submitted": 2000000000.0,
+          "official_id": null
+        }
+      ]
+    },
+    "actions": [
+      {
+        "kind": "status",
+        "payload": {}
+      }
+    ]
+  },
+  {
+    "name": "stale-official",
+    "seed": {
+      "qc_workbench_batches": [
+        {
+          "batch": "seed",
+          "account": "100001",
+          "config": {
+            "budget": "100",
+            "roi": "2",
+            "account_ids": [
+              "sample_a",
+              "sample_b"
+            ],
+            "expected_account_id": "100001",
+            "roster_storage": "per_product_cache",
+            "auto_accounts": false,
+            "include_videos": false,
+            "pause_when_empty": false
+          },
+          "created": 2000000000.0,
+          "started": 0
+        }
+      ],
+      "qc_workbench_batch_items": [
+        {
+          "batch": "seed",
+          "position": 0,
+          "account": "100001",
+          "product": "100002",
+          "name": "track",
+          "stage": "needs_draft",
+          "plan": "",
+          "message": ""
+        }
+      ],
+      "qc_workbench_plan_names": [
+        {
+          "tracking": "track",
+          "display": "合成名",
+          "submitted": null,
+          "official_id": "200001"
+        }
+      ]
+    },
+    "actions": [
+      {
+        "kind": "status",
+        "payload": {}
+      }
+    ]
+  },
+  {
+    "name": "stale-receipt",
+    "seed": {
+      "qc_workbench_batches": [
+        {
+          "batch": "seed",
+          "account": "100001",
+          "config": {
+            "budget": "100",
+            "roi": "2",
+            "account_ids": [
+              "sample_a",
+              "sample_b"
+            ],
+            "expected_account_id": "100001",
+            "roster_storage": "per_product_cache",
+            "auto_accounts": false,
+            "include_videos": false,
+            "pause_when_empty": false
+          },
+          "created": 2000000000.0,
+          "started": 0
+        }
+      ],
+      "qc_workbench_batch_items": [
+        {
+          "batch": "seed",
+          "position": 0,
+          "account": "100001",
+          "product": "100002",
+          "name": "track",
+          "stage": "needs_draft",
+          "plan": "",
+          "message": ""
+        }
+      ],
+      "qc_workbench_receipts": [
+        {
+          "account": "100001",
+          "product": "100002",
+          "name": "track",
+          "authors": [
+            "sample_a",
+            "sample_b"
+          ],
+          "created": 2000000000.0,
+          "stage": "waiting",
+          "message": ""
+        }
+      ]
+    },
+    "actions": [
+      {
+        "kind": "status",
+        "payload": {}
+      }
+    ]
+  },
+  {
+    "name": "stale-plan",
+    "seed": {
+      "qc_workbench_batches": [
+        {
+          "batch": "seed",
+          "account": "100001",
+          "config": {
+            "budget": "100",
+            "roi": "2",
+            "account_ids": [
+              "sample_a",
+              "sample_b"
+            ],
+            "expected_account_id": "100001",
+            "roster_storage": "per_product_cache",
+            "auto_accounts": false,
+            "include_videos": false,
+            "pause_when_empty": false
+          },
+          "created": 2000000000.0,
+          "started": 0
+        }
+      ],
+      "qc_workbench_batch_items": [
+        {
+          "batch": "seed",
+          "position": 0,
+          "account": "100001",
+          "product": "100002",
+          "name": "track",
+          "stage": "needs_draft",
+          "plan": "200001",
+          "message": ""
+        }
+      ]
+    },
+    "actions": [
+      {
+        "kind": "status",
+        "payload": {}
+      }
+    ]
+  },
+  {
+    "name": "owner-100001",
+    "seed": {
+      "qc_workbench_batches": [
+        {
+          "batch": "seed",
+          "account": "100001",
+          "config": {
+            "budget": "100",
+            "roi": "2",
+            "account_ids": [
+              "sample_a",
+              "sample_b"
+            ],
+            "expected_account_id": "100001",
+            "roster_storage": "per_product_cache",
+            "auto_accounts": false,
+            "include_videos": false,
+            "pause_when_empty": false
+          },
+          "created": 2000000000.0,
+          "started": 0
+        }
+      ],
+      "qc_workbench_batch_items": [
+        {
+          "batch": "seed",
+          "position": 0,
+          "account": "100001",
+          "product": "100002",
+          "name": "track",
+          "stage": "ready",
+          "plan": "",
+          "message": ""
+        }
+      ]
+    },
+    "actions": [
+      {
+        "kind": "status",
+        "payload": {
+          "batch_id": "seed",
+          "advertiser_id": "100001"
+        }
+      }
+    ]
+  },
+  {
+    "name": "owner-100003",
+    "seed": {
+      "qc_workbench_batches": [
+        {
+          "batch": "seed",
+          "account": "100001",
+          "config": {
+            "budget": "100",
+            "roi": "2",
+            "account_ids": [
+              "sample_a",
+              "sample_b"
+            ],
+            "expected_account_id": "100001",
+            "roster_storage": "per_product_cache",
+            "auto_accounts": false,
+            "include_videos": false,
+            "pause_when_empty": false
+          },
+          "created": 2000000000.0,
+          "started": 0
+        }
+      ],
+      "qc_workbench_batch_items": [
+        {
+          "batch": "seed",
+          "position": 0,
+          "account": "100001",
+          "product": "100002",
+          "name": "track",
+          "stage": "ready",
+          "plan": "",
+          "message": ""
+        }
+      ]
+    },
+    "actions": [
+      {
+        "kind": "status",
+        "payload": {
+          "batch_id": "seed",
+          "advertiser_id": "100003"
+        }
+      }
+    ]
+  },
+  {
+    "name": "owner-bad",
+    "seed": {
+      "qc_workbench_batches": [
+        {
+          "batch": "seed",
+          "account": "100001",
+          "config": {
+            "budget": "100",
+            "roi": "2",
+            "account_ids": [
+              "sample_a",
+              "sample_b"
+            ],
+            "expected_account_id": "100001",
+            "roster_storage": "per_product_cache",
+            "auto_accounts": false,
+            "include_videos": false,
+            "pause_when_empty": false
+          },
+          "created": 2000000000.0,
+          "started": 0
+        }
+      ],
+      "qc_workbench_batch_items": [
+        {
+          "batch": "seed",
+          "position": 0,
+          "account": "100001",
+          "product": "100002",
+          "name": "track",
+          "stage": "ready",
+          "plan": "",
+          "message": ""
+        }
+      ]
+    },
+    "actions": [
+      {
+        "kind": "status",
+        "payload": {
+          "batch_id": "seed",
+          "advertiser_id": "bad"
+        }
+      }
+    ]
+  },
+  {
+    "name": "owner-",
+    "seed": {
+      "qc_workbench_batches": [
+        {
+          "batch": "seed",
+          "account": "100001",
+          "config": {
+            "budget": "100",
+            "roi": "2",
+            "account_ids": [
+              "sample_a",
+              "sample_b"
+            ],
+            "expected_account_id": "100001",
+            "roster_storage": "per_product_cache",
+            "auto_accounts": false,
+            "include_videos": false,
+            "pause_when_empty": false
+          },
+          "created": 2000000000.0,
+          "started": 0
+        }
+      ],
+      "qc_workbench_batch_items": [
+        {
+          "batch": "seed",
+          "position": 0,
+          "account": "100001",
+          "product": "100002",
+          "name": "track",
+          "stage": "ready",
+          "plan": "",
+          "message": ""
+        }
+      ]
+    },
+    "actions": [
+      {
+        "kind": "status",
+        "payload": {
+          "batch_id": "seed",
+          "advertiser_id": ""
+        }
+      }
+    ]
+  },
+  {
+    "name": "missing-batch",
+    "seed": {
+      "qc_workbench_batches": [
+        {
+          "batch": "seed",
+          "account": "100001",
+          "config": {
+            "budget": "100",
+            "roi": "2",
+            "account_ids": [
+              "sample_a",
+              "sample_b"
+            ],
+            "expected_account_id": "100001",
+            "roster_storage": "per_product_cache",
+            "auto_accounts": false,
+            "include_videos": false,
+            "pause_when_empty": false
+          },
+          "created": 2000000000.0,
+          "started": 0
+        }
+      ],
+      "qc_workbench_batch_items": [
+        {
+          "batch": "seed",
+          "position": 0,
+          "account": "100001",
+          "product": "100002",
+          "name": "track",
+          "stage": "ready",
+          "plan": "",
+          "message": ""
+        }
+      ]
+    },
+    "actions": [
+      {
+        "kind": "status",
+        "payload": {
+          "batch_id": "missing"
+        }
+      }
+    ]
+  },
+  {
+    "name": "archive-roundtrip",
+    "seed": {
+      "qc_workbench_batches": [
+        {
+          "batch": "seed",
+          "account": "100001",
+          "config": {
+            "budget": "100",
+            "roi": "2",
+            "account_ids": [
+              "sample_a",
+              "sample_b"
+            ],
+            "expected_account_id": "100001",
+            "roster_storage": "per_product_cache",
+            "auto_accounts": false,
+            "include_videos": false,
+            "pause_when_empty": false
+          },
+          "created": 2000000000.0,
+          "started": 0
+        }
+      ],
+      "qc_workbench_batch_items": [
+        {
+          "batch": "seed",
+          "position": 0,
+          "account": "100001",
+          "product": "100002",
+          "name": "track",
+          "stage": "ready",
+          "plan": "",
+          "message": ""
+        }
+      ]
+    },
+    "actions": [
+      {
+        "kind": "archive",
+        "payload": {
+          "batch_id": "seed",
+          "advertiser_id": "100001",
+          "title": "合成存档"
+        }
+      },
+      {
+        "kind": "archives",
+        "payload": {
+          "batch_id": "seed",
+          "advertiser_id": "100001",
+          "title": "合成存档"
+        }
+      },
+      {
+        "kind": "status",
+        "payload": {
+          "batch_id": "seed",
+          "advertiser_id": "100001",
+          "title": "合成存档"
+        }
+      },
+      {
+        "kind": "restore",
+        "payload": {
+          "batch_id": "seed",
+          "advertiser_id": "100001",
+          "title": "合成存档"
+        }
+      },
+      {
+        "kind": "rename_archive",
+        "payload": {
+          "batch_id": "seed",
+          "advertiser_id": "100001",
+          "title": "合成存档"
+        }
+      },
+      {
+        "kind": "status",
+        "payload": {
+          "batch_id": "seed",
+          "advertiser_id": "100001",
+          "title": "合成存档"
+        }
+      }
+    ]
+  },
+  {
+    "name": "archive-title-None",
+    "seed": {
+      "qc_workbench_batches": [
+        {
+          "batch": "seed",
+          "account": "100001",
+          "config": {
+            "budget": "100",
+            "roi": "2",
+            "account_ids": [
+              "sample_a",
+              "sample_b"
+            ],
+            "expected_account_id": "100001",
+            "roster_storage": "per_product_cache",
+            "auto_accounts": false,
+            "include_videos": false,
+            "pause_when_empty": false
+          },
+          "created": 2000000000.0,
+          "started": 0
+        }
+      ],
+      "qc_workbench_batch_items": [
+        {
+          "batch": "seed",
+          "position": 0,
+          "account": "100001",
+          "product": "100002",
+          "name": "track",
+          "stage": "ready",
+          "plan": "",
+          "message": ""
+        }
+      ]
+    },
+    "actions": [
+      {
+        "kind": "archive",
+        "payload": {
+          "batch_id": "seed",
+          "advertiser_id": "100001",
+          "title": null
+        }
+      }
+    ]
+  },
+  {
+    "name": "archive-title-",
+    "seed": {
+      "qc_workbench_batches": [
+        {
+          "batch": "seed",
+          "account": "100001",
+          "config": {
+            "budget": "100",
+            "roi": "2",
+            "account_ids": [
+              "sample_a",
+              "sample_b"
+            ],
+            "expected_account_id": "100001",
+            "roster_storage": "per_product_cache",
+            "auto_accounts": false,
+            "include_videos": false,
+            "pause_when_empty": false
+          },
+          "created": 2000000000.0,
+          "started": 0
+        }
+      ],
+      "qc_workbench_batch_items": [
+        {
+          "batch": "seed",
+          "position": 0,
+          "account": "100001",
+          "product": "100002",
+          "name": "track",
+          "stage": "ready",
+          "plan": "",
+          "message": ""
+        }
+      ]
+    },
+    "actions": [
+      {
+        "kind": "archive",
+        "payload": {
+          "batch_id": "seed",
+          "advertiser_id": "100001",
+          "title": ""
+        }
+      }
+    ]
+  },
+  {
+    "name": "archive-title-123",
+    "seed": {
+      "qc_workbench_batches": [
+        {
+          "batch": "seed",
+          "account": "100001",
+          "config": {
+            "budget": "100",
+            "roi": "2",
+            "account_ids": [
+              "sample_a",
+              "sample_b"
+            ],
+            "expected_account_id": "100001",
+            "roster_storage": "per_product_cache",
+            "auto_accounts": false,
+            "include_videos": false,
+            "pause_when_empty": false
+          },
+          "created": 2000000000.0,
+          "started": 0
+        }
+      ],
+      "qc_workbench_batch_items": [
+        {
+          "batch": "seed",
+          "position": 0,
+          "account": "100001",
+          "product": "100002",
+          "name": "track",
+          "stage": "ready",
+          "plan": "",
+          "message": ""
+        }
+      ]
+    },
+    "actions": [
+      {
+        "kind": "archive",
+        "payload": {
+          "batch_id": "seed",
+          "advertiser_id": "100001",
+          "title": 123
+        }
+      }
+    ]
+  },
+  {
+    "name": "archive-title- a\n b ",
+    "seed": {
+      "qc_workbench_batches": [
+        {
+          "batch": "seed",
+          "account": "100001",
+          "config": {
+            "budget": "100",
+            "roi": "2",
+            "account_ids": [
+              "sample_a",
+              "sample_b"
+            ],
+            "expected_account_id": "100001",
+            "roster_storage": "per_product_cache",
+            "auto_accounts": false,
+            "include_videos": false,
+            "pause_when_empty": false
+          },
+          "created": 2000000000.0,
+          "started": 0
+        }
+      ],
+      "qc_workbench_batch_items": [
+        {
+          "batch": "seed",
+          "position": 0,
+          "account": "100001",
+          "product": "100002",
+          "name": "track",
+          "stage": "ready",
+          "plan": "",
+          "message": ""
+        }
+      ]
+    },
+    "actions": [
+      {
+        "kind": "archive",
+        "payload": {
+          "batch_id": "seed",
+          "advertiser_id": "100001",
+          "title": " a\n b "
+        }
+      }
+    ]
+  },
+  {
+    "name": "archive-title-xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx",
+    "seed": {
+      "qc_workbench_batches": [
+        {
+          "batch": "seed",
+          "account": "100001",
+          "config": {
+            "budget": "100",
+            "roi": "2",
+            "account_ids": [
+              "sample_a",
+              "sample_b"
+            ],
+            "expected_account_id": "100001",
+            "roster_storage": "per_product_cache",
+            "auto_accounts": false,
+            "include_videos": false,
+            "pause_when_empty": false
+          },
+          "created": 2000000000.0,
+          "started": 0
+        }
+      ],
+      "qc_workbench_batch_items": [
+        {
+          "batch": "seed",
+          "position": 0,
+          "account": "100001",
+          "product": "100002",
+          "name": "track",
+          "stage": "ready",
+          "plan": "",
+          "message": ""
+        }
+      ]
+    },
+    "actions": [
+      {
+        "kind": "archive",
+        "payload": {
+          "batch_id": "seed",
+          "advertiser_id": "100001",
+          "title": "xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx"
+        }
+      }
+    ]
+  },
+  {
+    "name": "same-created-ab",
+    "seed": {
+      "qc_workbench_batches": [
+        {
+          "batch": "a",
+          "account": "100001",
+          "config": {
+            "budget": "100",
+            "roi": "2",
+            "account_ids": [
+              "sample_a",
+              "sample_b"
+            ],
+            "expected_account_id": "100001",
+            "roster_storage": "per_product_cache",
+            "auto_accounts": false,
+            "include_videos": false,
+            "pause_when_empty": false
+          },
+          "created": 2000000000.0,
+          "started": 0
+        },
+        {
+          "batch": "b",
+          "account": "100001",
+          "config": {
+            "budget": "100",
+            "roi": "2",
+            "account_ids": [
+              "sample_a",
+              "sample_b"
+            ],
+            "expected_account_id": "100001",
+            "roster_storage": "per_product_cache",
+            "auto_accounts": false,
+            "include_videos": false,
+            "pause_when_empty": false
+          },
+          "created": 2000000000.0,
+          "started": 0
+        }
+      ],
+      "qc_workbench_batch_items": [
+        {
+          "batch": "a",
+          "position": 0,
+          "account": "100001",
+          "product": "100002",
+          "name": "item-a",
+          "stage": "ready",
+          "plan": "",
+          "message": ""
+        },
+        {
+          "batch": "b",
+          "position": 0,
+          "account": "100001",
+          "product": "100002",
+          "name": "item-b",
+          "stage": "ready",
+          "plan": "",
+          "message": ""
+        }
+      ]
+    },
+    "actions": [
+      {
+        "kind": "status",
+        "payload": {
+          "advertiser_id": "100001"
+        }
+      },
+      {
+        "kind": "archives",
+        "payload": {}
+      }
+    ]
+  },
+  {
+    "name": "same-created-started-ab",
+    "seed": {
+      "qc_workbench_batches": [
+        {
+          "batch": "a",
+          "account": "100001",
+          "config": {
+            "budget": "100",
+            "roi": "2",
+            "account_ids": [
+              "sample_a",
+              "sample_b"
+            ],
+            "expected_account_id": "100001",
+            "roster_storage": "per_product_cache",
+            "auto_accounts": false,
+            "include_videos": false,
+            "pause_when_empty": false
+          },
+          "created": 2000000000.0,
+          "started": 1
+        },
+        {
+          "batch": "b",
+          "account": "100001",
+          "config": {
+            "budget": "100",
+            "roi": "2",
+            "account_ids": [
+              "sample_a",
+              "sample_b"
+            ],
+            "expected_account_id": "100001",
+            "roster_storage": "per_product_cache",
+            "auto_accounts": false,
+            "include_videos": false,
+            "pause_when_empty": false
+          },
+          "created": 2000000000.0,
+          "started": 1
+        }
+      ],
+      "qc_workbench_batch_items": [
+        {
+          "batch": "a",
+          "position": 0,
+          "account": "100001",
+          "product": "100002",
+          "name": "item-a",
+          "stage": "ready",
+          "plan": "",
+          "message": ""
+        },
+        {
+          "batch": "b",
+          "position": 0,
+          "account": "100001",
+          "product": "100002",
+          "name": "item-b",
+          "stage": "ready",
+          "plan": "",
+          "message": ""
+        }
+      ]
+    },
+    "actions": [
+      {
+        "kind": "status",
+        "payload": {
+          "advertiser_id": "100001"
+        }
+      },
+      {
+        "kind": "archives",
+        "payload": {}
+      }
+    ]
+  },
+  {
+    "name": "same-created-ba",
+    "seed": {
+      "qc_workbench_batches": [
+        {
+          "batch": "b",
+          "account": "100001",
+          "config": {
+            "budget": "100",
+            "roi": "2",
+            "account_ids": [
+              "sample_a",
+              "sample_b"
+            ],
+            "expected_account_id": "100001",
+            "roster_storage": "per_product_cache",
+            "auto_accounts": false,
+            "include_videos": false,
+            "pause_when_empty": false
+          },
+          "created": 2000000000.0,
+          "started": 0
+        },
+        {
+          "batch": "a",
+          "account": "100001",
+          "config": {
+            "budget": "100",
+            "roi": "2",
+            "account_ids": [
+              "sample_a",
+              "sample_b"
+            ],
+            "expected_account_id": "100001",
+            "roster_storage": "per_product_cache",
+            "auto_accounts": false,
+            "include_videos": false,
+            "pause_when_empty": false
+          },
+          "created": 2000000000.0,
+          "started": 0
+        }
+      ],
+      "qc_workbench_batch_items": [
+        {
+          "batch": "b",
+          "position": 0,
+          "account": "100001",
+          "product": "100002",
+          "name": "item-b",
+          "stage": "ready",
+          "plan": "",
+          "message": ""
+        },
+        {
+          "batch": "a",
+          "position": 0,
+          "account": "100001",
+          "product": "100002",
+          "name": "item-a",
+          "stage": "ready",
+          "plan": "",
+          "message": ""
+        }
+      ]
+    },
+    "actions": [
+      {
+        "kind": "status",
+        "payload": {
+          "advertiser_id": "100001"
+        }
+      },
+      {
+        "kind": "archives",
+        "payload": {}
+      }
+    ]
+  },
+  {
+    "name": "same-created-started-ba",
+    "seed": {
+      "qc_workbench_batches": [
+        {
+          "batch": "b",
+          "account": "100001",
+          "config": {
+            "budget": "100",
+            "roi": "2",
+            "account_ids": [
+              "sample_a",
+              "sample_b"
+            ],
+            "expected_account_id": "100001",
+            "roster_storage": "per_product_cache",
+            "auto_accounts": false,
+            "include_videos": false,
+            "pause_when_empty": false
+          },
+          "created": 2000000000.0,
+          "started": 1
+        },
+        {
+          "batch": "a",
+          "account": "100001",
+          "config": {
+            "budget": "100",
+            "roi": "2",
+            "account_ids": [
+              "sample_a",
+              "sample_b"
+            ],
+            "expected_account_id": "100001",
+            "roster_storage": "per_product_cache",
+            "auto_accounts": false,
+            "include_videos": false,
+            "pause_when_empty": false
+          },
+          "created": 2000000000.0,
+          "started": 1
+        }
+      ],
+      "qc_workbench_batch_items": [
+        {
+          "batch": "b",
+          "position": 0,
+          "account": "100001",
+          "product": "100002",
+          "name": "item-b",
+          "stage": "ready",
+          "plan": "",
+          "message": ""
+        },
+        {
+          "batch": "a",
+          "position": 0,
+          "account": "100001",
+          "product": "100002",
+          "name": "item-a",
+          "stage": "ready",
+          "plan": "",
+          "message": ""
+        }
+      ]
+    },
+    "actions": [
+      {
+        "kind": "status",
+        "payload": {
+          "advertiser_id": "100001"
+        }
+      },
+      {
+        "kind": "archives",
+        "payload": {}
+      }
+    ]
+  },
+  {
+    "name": "preview-base-34",
+    "seed": {},
+    "actions": [
+      {
+        "kind": "preview",
+        "payload": {
+          "advertiser_id": "100001",
+          "product_ids": [
+            "100002",
+            "100003"
+          ],
+          "account_ids": [
+            "sample_a",
+            "sample_b"
+          ],
+          "budget": "100",
+          "roi": "2",
+          "include_videos": false,
+          "pause_when_empty": false
+        }
+      },
+      {
+        "kind": "status",
+        "payload": {}
+      },
+      {
+        "kind": "archives",
+        "payload": {}
+      }
+    ]
+  },
+  {
+    "name": "preview-include_videos-35",
+    "seed": {},
+    "actions": [
+      {
+        "kind": "preview",
+        "payload": {
+          "advertiser_id": "100001",
+          "product_ids": [
+            "100002",
+            "100003"
+          ],
+          "account_ids": [
+            "sample_a",
+            "sample_b"
+          ],
+          "budget": "100",
+          "roi": "2",
+          "include_videos": true,
+          "pause_when_empty": false
+        }
+      },
+      {
+        "kind": "status",
+        "payload": {}
+      },
+      {
+        "kind": "archives",
+        "payload": {}
+      }
+    ]
+  },
+  {
+    "name": "preview-budget-36",
+    "seed": {},
+    "actions": [
+      {
+        "kind": "preview",
+        "payload": {
+          "advertiser_id": "100001",
+          "product_ids": [
+            "100002",
+            "100003"
+          ],
+          "account_ids": [
+            "sample_a",
+            "sample_b"
+          ],
+          "budget": "100.50",
+          "roi": "2",
+          "include_videos": false,
+          "pause_when_empty": false
+        }
+      },
+      {
+        "kind": "status",
+        "payload": {}
+      },
+      {
+        "kind": "archives",
+        "payload": {}
+      }
+    ]
+  },
+  {
+    "name": "preview-roi-37",
+    "seed": {},
+    "actions": [
+      {
+        "kind": "preview",
+        "payload": {
+          "advertiser_id": "100001",
+          "product_ids": [
+            "100002",
+            "100003"
+          ],
+          "account_ids": [
+            "sample_a",
+            "sample_b"
+          ],
+          "budget": "100",
+          "roi": "1.5",
+          "include_videos": false,
+          "pause_when_empty": false
+        }
+      },
+      {
+        "kind": "status",
+        "payload": {}
+      },
+      {
+        "kind": "archives",
+        "payload": {}
+      }
+    ]
+  },
+  {
+    "name": "preview-product_ids-38",
+    "seed": {},
+    "actions": [
+      {
+        "kind": "preview",
+        "payload": {
+          "advertiser_id": "100001",
+          "product_ids": [],
+          "account_ids": [
+            "sample_a",
+            "sample_b"
+          ],
+          "budget": "100",
+          "roi": "2",
+          "include_videos": false,
+          "pause_when_empty": false
+        }
+      },
+      {
+        "kind": "status",
+        "payload": {}
+      },
+      {
+        "kind": "archives",
+        "payload": {}
+      }
+    ]
+  },
+  {
+    "name": "preview-product_ids-39",
+    "seed": {},
+    "actions": [
+      {
+        "kind": "preview",
+        "payload": {
+          "advertiser_id": "100001",
+          "product_ids": [
+            "100002",
+            "100002"
+          ],
+          "account_ids": [
+            "sample_a",
+            "sample_b"
+          ],
+          "budget": "100",
+          "roi": "2",
+          "include_videos": false,
+          "pause_when_empty": false
+        }
+      },
+      {
+        "kind": "status",
+        "payload": {}
+      },
+      {
+        "kind": "archives",
+        "payload": {}
+      }
+    ]
+  },
+  {
+    "name": "preview-account_ids-40",
+    "seed": {},
+    "actions": [
+      {
+        "kind": "preview",
+        "payload": {
+          "advertiser_id": "100001",
+          "product_ids": [
+            "100002",
+            "100003"
+          ],
+          "account_ids": [
+            "x",
+            "X"
+          ],
+          "budget": "100",
+          "roi": "2",
+          "include_videos": false,
+          "pause_when_empty": false
+        }
+      },
+      {
+        "kind": "status",
+        "payload": {}
+      },
+      {
+        "kind": "archives",
+        "payload": {}
+      }
+    ]
+  },
+  {
+    "name": "preview-commission-41",
+    "seed": {},
+    "actions": [
+      {
+        "kind": "preview",
+        "payload": {
+          "advertiser_id": "100001",
+          "product_ids": [
+            "100002",
+            "100003"
+          ],
+          "account_ids": [
+            "sample_a",
+            "sample_b"
+          ],
+          "budget": "100",
+          "roi": "2",
+          "include_videos": false,
+          "pause_when_empty": false,
+          "commission": 1
+        }
+      },
+      {
+        "kind": "status",
+        "payload": {}
+      },
+      {
+        "kind": "archives",
+        "payload": {}
+      }
+    ]
+  },
+  {
+    "name": "preview-advertiser_id-42",
+    "seed": {},
+    "actions": [
+      {
+        "kind": "preview",
+        "payload": {
+          "advertiser_id": "bad",
+          "product_ids": [
+            "100002",
+            "100003"
+          ],
+          "account_ids": [
+            "sample_a",
+            "sample_b"
+          ],
+          "budget": "100",
+          "roi": "2",
+          "include_videos": false,
+          "pause_when_empty": false
+        }
+      },
+      {
+        "kind": "status",
+        "payload": {}
+      },
+      {
+        "kind": "archives",
+        "payload": {}
+      }
+    ]
+  },
+  {
+    "name": "preview-product_accounts-43",
+    "seed": {},
+    "actions": [
+      {
+        "kind": "preview",
+        "payload": {
+          "advertiser_id": "100001",
+          "product_ids": [
+            "100002",
+            "100003"
+          ],
+          "account_ids": [
+            "sample_a",
+            "sample_b"
+          ],
+          "budget": "100",
+          "roi": "2",
+          "include_videos": false,
+          "pause_when_empty": false,
+          "product_accounts": {
+            "100002": [
+              "sample_a"
+            ],
+            "100003": []
+          }
+        }
+      },
+      {
+        "kind": "status",
+        "payload": {}
+      },
+      {
+        "kind": "archives",
+        "payload": {}
+      }
+    ]
+  },
+  {
+    "name": "preview-product_target_accounts-44",
+    "seed": {},
+    "actions": [
+      {
+        "kind": "preview",
+        "payload": {
+          "advertiser_id": "100001",
+          "product_ids": [
+            "100002",
+            "100003"
+          ],
+          "account_ids": [
+            "sample_a",
+            "sample_b"
+          ],
+          "budget": "100",
+          "roi": "2",
+          "include_videos": false,
+          "pause_when_empty": false,
+          "product_target_accounts": {
+            "100002": [
+              "sample_a"
+            ],
+            "100003": [
+              "sample_b"
+            ]
+          }
+        }
+      },
+      {
+        "kind": "status",
+        "payload": {}
+      },
+      {
+        "kind": "archives",
+        "payload": {}
+      }
+    ]
+  },
+  {
+    "name": "preview-independent_account_ids-45",
+    "seed": {},
+    "actions": [
+      {
+        "kind": "preview",
+        "payload": {
+          "advertiser_id": "100001",
+          "product_ids": [
+            "100002",
+            "100003"
+          ],
+          "account_ids": [
+            "sample_a",
+            "sample_b"
+          ],
+          "budget": "100",
+          "roi": "2",
+          "include_videos": false,
+          "pause_when_empty": false,
+          "independent_account_ids": [
+            "sample_b"
+          ]
+        }
+      },
+      {
+        "kind": "status",
+        "payload": {}
+      },
+      {
+        "kind": "archives",
+        "payload": {}
+      }
+    ]
+  },
+  {
+    "name": "preview-independent_account_ids-46",
+    "seed": {},
+    "actions": [
+      {
+        "kind": "preview",
+        "payload": {
+          "advertiser_id": "100001",
+          "product_ids": [
+            "100002",
+            "100003"
+          ],
+          "account_ids": [
+            "sample_a",
+            "sample_b"
+          ],
+          "budget": "100",
+          "roi": "2",
+          "include_videos": false,
+          "pause_when_empty": false,
+          "independent_account_ids": [
+            "other"
+          ]
+        }
+      },
+      {
+        "kind": "status",
+        "payload": {}
+      },
+      {
+        "kind": "archives",
+        "payload": {}
+      }
+    ]
+  },
+  {
+    "name": "regroup-True",
+    "seed": {},
+    "actions": [
+      {
+        "kind": "preview",
+        "payload": {
+          "advertiser_id": "100001",
+          "product_ids": [
+            "100002",
+            "100003"
+          ],
+          "account_ids": [
+            "sample_a",
+            "sample_b"
+          ],
+          "budget": "100",
+          "roi": "2",
+          "include_videos": false,
+          "pause_when_empty": false,
+          "naming": {
+            "products": [
+              {
+                "id": "100002",
+                "style_code": "A1"
+              },
+              {
+                "id": "100003",
+                "style_code": "B2"
+              }
+            ],
+            "naming_date": "2033-05-18"
+          }
+        }
+      },
+      {
+        "kind": "regroup_preview",
+        "payload": {
+          "batch_id": "$batch",
+          "advertiser_id": "100001",
+          "independent_account_ids": [
+            "sample_b"
+          ],
+          "expected_item_ids": "$items"
+        }
+      },
+      {
+        "kind": "status",
+        "payload": {
+          "batch_id": "$batch"
+        }
+      }
+    ]
+  },
+  {
+    "name": "regroup-False",
+    "seed": {},
+    "actions": [
+      {
+        "kind": "preview",
+        "payload": {
+          "advertiser_id": "100001",
+          "product_ids": [
+            "100002",
+            "100003"
+          ],
+          "account_ids": [
+            "sample_a",
+            "sample_b"
+          ],
+          "budget": "100",
+          "roi": "2",
+          "include_videos": false,
+          "pause_when_empty": false,
+          "naming": {
+            "products": [
+              {
+                "id": "100002",
+                "style_code": "A1"
+              },
+              {
+                "id": "100003",
+                "style_code": "B2"
+              }
+            ],
+            "naming_date": "2033-05-18"
+          }
+        }
+      },
+      {
+        "kind": "regroup",
+        "payload": {
+          "batch_id": "$batch",
+          "advertiser_id": "100001",
+          "independent_account_ids": [
+            "sample_b"
+          ],
+          "expected_item_ids": "$items"
+        }
+      },
+      {
+        "kind": "status",
+        "payload": {
+          "batch_id": "$batch"
+        }
+      }
+    ]
+  },
+  {
+    "name": "skip-delivery_conflict",
+    "seed": {
+      "qc_workbench_batches": [
+        {
+          "batch": "seed",
+          "account": "100001",
+          "config": {
+            "budget": "100",
+            "roi": "2",
+            "account_ids": [
+              "sample_a",
+              "sample_b"
+            ],
+            "expected_account_id": "100001",
+            "roster_storage": "per_product_cache",
+            "auto_accounts": false,
+            "include_videos": false,
+            "pause_when_empty": false
+          },
+          "created": 2000000000.0,
+          "started": 0
+        }
+      ],
+      "qc_workbench_batch_items": [
+        {
+          "batch": "seed",
+          "position": 0,
+          "account": "100001",
+          "product": "100002",
+          "name": "track",
+          "stage": "delivery_conflict",
+          "plan": "",
+          "message": ""
+        }
+      ]
+    },
+    "actions": [
+      {
+        "kind": "skip_conflict",
+        "payload": {
+          "batch_id": "seed",
+          "advertiser_id": "100001",
+          "item_ids": [
+            "track"
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "name": "skip-needs_draft",
+    "seed": {
+      "qc_workbench_batches": [
+        {
+          "batch": "seed",
+          "account": "100001",
+          "config": {
+            "budget": "100",
+            "roi": "2",
+            "account_ids": [
+              "sample_a",
+              "sample_b"
+            ],
+            "expected_account_id": "100001",
+            "roster_storage": "per_product_cache",
+            "auto_accounts": false,
+            "include_videos": false,
+            "pause_when_empty": false
+          },
+          "created": 2000000000.0,
+          "started": 0
+        }
+      ],
+      "qc_workbench_batch_items": [
+        {
+          "batch": "seed",
+          "position": 0,
+          "account": "100001",
+          "product": "100002",
+          "name": "track",
+          "stage": "needs_draft",
+          "plan": "",
+          "message": "千川要求确认投放互斥。本款已退出官方确认窗口，尚未发布。"
+        }
+      ]
+    },
+    "actions": [
+      {
+        "kind": "skip_conflict",
+        "payload": {
+          "batch_id": "seed",
+          "advertiser_id": "100001",
+          "item_ids": [
+            "track"
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "name": "skip-ready",
+    "seed": {
+      "qc_workbench_batches": [
+        {
+          "batch": "seed",
+          "account": "100001",
+          "config": {
+            "budget": "100",
+            "roi": "2",
+            "account_ids": [
+              "sample_a",
+              "sample_b"
+            ],
+            "expected_account_id": "100001",
+            "roster_storage": "per_product_cache",
+            "auto_accounts": false,
+            "include_videos": false,
+            "pause_when_empty": false
+          },
+          "created": 2000000000.0,
+          "started": 0
+        }
+      ],
+      "qc_workbench_batch_items": [
+        {
+          "batch": "seed",
+          "position": 0,
+          "account": "100001",
+          "product": "100002",
+          "name": "track",
+          "stage": "ready",
+          "plan": "",
+          "message": ""
+        }
+      ]
+    },
+    "actions": [
+      {
+        "kind": "skip_conflict",
+        "payload": {
+          "batch_id": "seed",
+          "advertiser_id": "100001",
+          "item_ids": [
+            "track"
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "name": "prioritize-1",
+    "seed": {
+      "qc_workbench_batches": [
+        {
+          "batch": "seed",
+          "account": "100001",
+          "config": {
+            "budget": "100",
+            "roi": "2",
+            "account_ids": [
+              "sample_a",
+              "sample_b"
+            ],
+            "expected_account_id": "100001",
+            "roster_storage": "per_product_cache",
+            "auto_accounts": false,
+            "include_videos": false,
+            "pause_when_empty": false
+          },
+          "created": 2000000000.0,
+          "started": 0
+        }
+      ],
+      "qc_workbench_batch_items": [
+        {
+          "batch": "seed",
+          "position": 0,
+          "account": "100001",
+          "product": "100002",
+          "name": "track",
+          "stage": "needs_draft",
+          "plan": "",
+          "message": ""
+        }
+      ],
+      "qc_workbench_item_progress": [
+        {
+          "tracking": "track",
+          "batch": "seed",
+          "retried": 0,
+          "halted": 1
+        }
+      ]
+    },
+    "actions": [
+      {
+        "kind": "prioritize",
+        "payload": {
+          "batch_id": "seed",
+          "advertiser_id": "100001",
+          "item_ids": [
+            "track"
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "name": "prioritize-0",
+    "seed": {
+      "qc_workbench_batches": [
+        {
+          "batch": "seed",
+          "account": "100001",
+          "config": {
+            "budget": "100",
+            "roi": "2",
+            "account_ids": [
+              "sample_a",
+              "sample_b"
+            ],
+            "expected_account_id": "100001",
+            "roster_storage": "per_product_cache",
+            "auto_accounts": false,
+            "include_videos": false,
+            "pause_when_empty": false
+          },
+          "created": 2000000000.0,
+          "started": 0
+        }
+      ],
+      "qc_workbench_batch_items": [
+        {
+          "batch": "seed",
+          "position": 0,
+          "account": "100001",
+          "product": "100002",
+          "name": "track",
+          "stage": "needs_draft",
+          "plan": "",
+          "message": ""
+        }
+      ],
+      "qc_workbench_item_progress": [
+        {
+          "tracking": "track",
+          "batch": "seed",
+          "retried": 0,
+          "halted": 0
+        }
+      ]
+    },
+    "actions": [
+      {
+        "kind": "prioritize",
+        "payload": {
+          "batch_id": "seed",
+          "advertiser_id": "100001",
+          "item_ids": [
+            "track"
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "name": "publish-normal",
+    "seed": {
+      "qc_workbench_batches": [
+        {
+          "batch": "seed",
+          "account": "100001",
+          "config": {
+            "budget": "100",
+            "roi": "2",
+            "account_ids": [
+              "sample_a"
+            ],
+            "expected_account_id": "100001",
+            "roster_storage": "per_product_cache",
+            "auto_accounts": false,
+            "include_videos": false,
+            "pause_when_empty": false
+          },
+          "created": 2000000000.0,
+          "started": 0
+        }
+      ],
+      "qc_workbench_batch_items": [
+        {
+          "batch": "seed",
+          "position": 0,
+          "account": "100001",
+          "product": "100002",
+          "name": "track",
+          "stage": "ready",
+          "plan": "",
+          "message": ""
+        }
+      ],
+      "qc_workbench_plan_names": [
+        {
+          "tracking": "track",
+          "display": "合成计划",
+          "submitted": null,
+          "official_id": null
+        }
+      ]
+    },
+    "actions": [
+      {
+        "kind": "publish",
+        "payload": {
+          "batch_id": "seed",
+          "advertiser_id": "100001"
+        }
+      },
+      {
+        "kind": "resume",
+        "payload": {
+          "batch_id": "seed",
+          "advertiser_id": "100001"
+        }
+      },
+      {
+        "kind": "reconcile",
+        "payload": {
+          "batch_id": "seed",
+          "advertiser_id": "100001"
+        }
+      }
+    ],
+    "io": {
+      "mode": "normal"
+    }
+  },
+  {
+    "name": "publish-unnamed",
+    "seed": {
+      "qc_workbench_batches": [
+        {
+          "batch": "seed",
+          "account": "100001",
+          "config": {
+            "budget": "100",
+            "roi": "2",
+            "account_ids": [
+              "sample_a"
+            ],
+            "expected_account_id": "100001",
+            "roster_storage": "per_product_cache",
+            "auto_accounts": false,
+            "include_videos": false,
+            "pause_when_empty": false
+          },
+          "created": 2000000000.0,
+          "started": 0
+        }
+      ],
+      "qc_workbench_batch_items": [
+        {
+          "batch": "seed",
+          "position": 0,
+          "account": "100001",
+          "product": "100002",
+          "name": "track",
+          "stage": "ready",
+          "plan": "",
+          "message": ""
+        }
+      ]
+    },
+    "actions": [
+      {
+        "kind": "publish",
+        "payload": {
+          "batch_id": "seed",
+          "advertiser_id": "100001"
+        }
+      },
+      {
+        "kind": "resume",
+        "payload": {
+          "batch_id": "seed",
+          "advertiser_id": "100001"
+        }
+      },
+      {
+        "kind": "reconcile",
+        "payload": {
+          "batch_id": "seed",
+          "advertiser_id": "100001"
+        }
+      }
+    ],
+    "io": {
+      "mode": "unnamed"
+    }
+  },
+  {
+    "name": "publish-no-receipt",
+    "seed": {
+      "qc_workbench_batches": [
+        {
+          "batch": "seed",
+          "account": "100001",
+          "config": {
+            "budget": "100",
+            "roi": "2",
+            "account_ids": [
+              "sample_a"
+            ],
+            "expected_account_id": "100001",
+            "roster_storage": "per_product_cache",
+            "auto_accounts": false,
+            "include_videos": false,
+            "pause_when_empty": false
+          },
+          "created": 2000000000.0,
+          "started": 0
+        }
+      ],
+      "qc_workbench_batch_items": [
+        {
+          "batch": "seed",
+          "position": 0,
+          "account": "100001",
+          "product": "100002",
+          "name": "track",
+          "stage": "ready",
+          "plan": "",
+          "message": ""
+        }
+      ],
+      "qc_workbench_plan_names": [
+        {
+          "tracking": "track",
+          "display": "合成计划",
+          "submitted": null,
+          "official_id": null
+        }
+      ]
+    },
+    "actions": [
+      {
+        "kind": "publish",
+        "payload": {
+          "batch_id": "seed",
+          "advertiser_id": "100001"
+        }
+      },
+      {
+        "kind": "resume",
+        "payload": {
+          "batch_id": "seed",
+          "advertiser_id": "100001"
+        }
+      },
+      {
+        "kind": "reconcile",
+        "payload": {
+          "batch_id": "seed",
+          "advertiser_id": "100001"
+        }
+      }
+    ],
+    "io": {
+      "mode": "no-receipt"
+    }
+  },
+  {
+    "name": "publish-cancelled",
+    "seed": {
+      "qc_workbench_batches": [
+        {
+          "batch": "seed",
+          "account": "100001",
+          "config": {
+            "budget": "100",
+            "roi": "2",
+            "account_ids": [
+              "sample_a"
+            ],
+            "expected_account_id": "100001",
+            "roster_storage": "per_product_cache",
+            "auto_accounts": false,
+            "include_videos": false,
+            "pause_when_empty": false
+          },
+          "created": 2000000000.0,
+          "started": 0
+        }
+      ],
+      "qc_workbench_batch_items": [
+        {
+          "batch": "seed",
+          "position": 0,
+          "account": "100001",
+          "product": "100002",
+          "name": "track",
+          "stage": "ready",
+          "plan": "",
+          "message": ""
+        }
+      ],
+      "qc_workbench_plan_names": [
+        {
+          "tracking": "track",
+          "display": "合成计划",
+          "submitted": null,
+          "official_id": null
+        }
+      ]
+    },
+    "actions": [
+      {
+        "kind": "publish",
+        "payload": {
+          "batch_id": "seed",
+          "advertiser_id": "100001"
+        }
+      },
+      {
+        "kind": "resume",
+        "payload": {
+          "batch_id": "seed",
+          "advertiser_id": "100001"
+        }
+      },
+      {
+        "kind": "reconcile",
+        "payload": {
+          "batch_id": "seed",
+          "advertiser_id": "100001"
+        }
+      }
+    ],
+    "io": {
+      "mode": "cancelled"
+    }
+  },
+  {
+    "name": "publish-submit-error",
+    "seed": {
+      "qc_workbench_batches": [
+        {
+          "batch": "seed",
+          "account": "100001",
+          "config": {
+            "budget": "100",
+            "roi": "2",
+            "account_ids": [
+              "sample_a"
+            ],
+            "expected_account_id": "100001",
+            "roster_storage": "per_product_cache",
+            "auto_accounts": false,
+            "include_videos": false,
+            "pause_when_empty": false
+          },
+          "created": 2000000000.0,
+          "started": 0
+        }
+      ],
+      "qc_workbench_batch_items": [
+        {
+          "batch": "seed",
+          "position": 0,
+          "account": "100001",
+          "product": "100002",
+          "name": "track",
+          "stage": "ready",
+          "plan": "",
+          "message": ""
+        }
+      ],
+      "qc_workbench_plan_names": [
+        {
+          "tracking": "track",
+          "display": "合成计划",
+          "submitted": null,
+          "official_id": null
+        }
+      ]
+    },
+    "actions": [
+      {
+        "kind": "publish",
+        "payload": {
+          "batch_id": "seed",
+          "advertiser_id": "100001"
+        }
+      },
+      {
+        "kind": "resume",
+        "payload": {
+          "batch_id": "seed",
+          "advertiser_id": "100001"
+        }
+      },
+      {
+        "kind": "reconcile",
+        "payload": {
+          "batch_id": "seed",
+          "advertiser_id": "100001"
+        }
+      }
+    ],
+    "io": {
+      "mode": "submit-error"
+    }
+  },
+  {
+    "name": "publish-prepare-error",
+    "seed": {
+      "qc_workbench_batches": [
+        {
+          "batch": "seed",
+          "account": "100001",
+          "config": {
+            "budget": "100",
+            "roi": "2",
+            "account_ids": [
+              "sample_a"
+            ],
+            "expected_account_id": "100001",
+            "roster_storage": "per_product_cache",
+            "auto_accounts": false,
+            "include_videos": false,
+            "pause_when_empty": false
+          },
+          "created": 2000000000.0,
+          "started": 0
+        }
+      ],
+      "qc_workbench_batch_items": [
+        {
+          "batch": "seed",
+          "position": 0,
+          "account": "100001",
+          "product": "100002",
+          "name": "track",
+          "stage": "ready",
+          "plan": "",
+          "message": ""
+        }
+      ],
+      "qc_workbench_plan_names": [
+        {
+          "tracking": "track",
+          "display": "合成计划",
+          "submitted": null,
+          "official_id": null
+        }
+      ]
+    },
+    "actions": [
+      {
+        "kind": "publish",
+        "payload": {
+          "batch_id": "seed",
+          "advertiser_id": "100001"
+        }
+      },
+      {
+        "kind": "resume",
+        "payload": {
+          "batch_id": "seed",
+          "advertiser_id": "100001"
+        }
+      },
+      {
+        "kind": "reconcile",
+        "payload": {
+          "batch_id": "seed",
+          "advertiser_id": "100001"
+        }
+      }
+    ],
+    "io": {
+      "mode": "prepare-error"
+    }
+  },
+  {
+    "name": "publish-product-issue",
+    "seed": {
+      "qc_workbench_batches": [
+        {
+          "batch": "seed",
+          "account": "100001",
+          "config": {
+            "budget": "100",
+            "roi": "2",
+            "account_ids": [
+              "sample_a"
+            ],
+            "expected_account_id": "100001",
+            "roster_storage": "per_product_cache",
+            "auto_accounts": false,
+            "include_videos": false,
+            "pause_when_empty": false
+          },
+          "created": 2000000000.0,
+          "started": 0
+        }
+      ],
+      "qc_workbench_batch_items": [
+        {
+          "batch": "seed",
+          "position": 0,
+          "account": "100001",
+          "product": "100002",
+          "name": "track",
+          "stage": "ready",
+          "plan": "",
+          "message": ""
+        }
+      ],
+      "qc_workbench_plan_names": [
+        {
+          "tracking": "track",
+          "display": "合成计划",
+          "submitted": null,
+          "official_id": null
+        }
+      ]
+    },
+    "actions": [
+      {
+        "kind": "publish",
+        "payload": {
+          "batch_id": "seed",
+          "advertiser_id": "100001"
+        }
+      },
+      {
+        "kind": "resume",
+        "payload": {
+          "batch_id": "seed",
+          "advertiser_id": "100001"
+        }
+      },
+      {
+        "kind": "reconcile",
+        "payload": {
+          "batch_id": "seed",
+          "advertiser_id": "100001"
+        }
+      }
+    ],
+    "io": {
+      "mode": "product-issue"
+    }
+  },
+  {
+    "name": "publish-read-retry",
+    "seed": {
+      "qc_workbench_batches": [
+        {
+          "batch": "seed",
+          "account": "100001",
+          "config": {
+            "budget": "100",
+            "roi": "2",
+            "account_ids": [
+              "sample_a"
+            ],
+            "expected_account_id": "100001",
+            "roster_storage": "per_product_cache",
+            "auto_accounts": false,
+            "include_videos": false,
+            "pause_when_empty": false
+          },
+          "created": 2000000000.0,
+          "started": 0
+        }
+      ],
+      "qc_workbench_batch_items": [
+        {
+          "batch": "seed",
+          "position": 0,
+          "account": "100001",
+          "product": "100002",
+          "name": "track",
+          "stage": "ready",
+          "plan": "",
+          "message": ""
+        }
+      ],
+      "qc_workbench_plan_names": [
+        {
+          "tracking": "track",
+          "display": "合成计划",
+          "submitted": null,
+          "official_id": null
+        }
+      ]
+    },
+    "actions": [
+      {
+        "kind": "publish",
+        "payload": {
+          "batch_id": "seed",
+          "advertiser_id": "100001"
+        }
+      },
+      {
+        "kind": "resume",
+        "payload": {
+          "batch_id": "seed",
+          "advertiser_id": "100001"
+        }
+      },
+      {
+        "kind": "reconcile",
+        "payload": {
+          "batch_id": "seed",
+          "advertiser_id": "100001"
+        }
+      }
+    ],
+    "io": {
+      "mode": "read-retry"
+    }
+  },
+  {
+    "name": "publish-partial",
+    "seed": {
+      "qc_workbench_batches": [
+        {
+          "batch": "seed",
+          "account": "100001",
+          "config": {
+            "budget": "100",
+            "roi": "2",
+            "account_ids": [
+              "sample_a"
+            ],
+            "expected_account_id": "100001",
+            "roster_storage": "per_product_cache",
+            "auto_accounts": false,
+            "include_videos": false,
+            "pause_when_empty": false
+          },
+          "created": 2000000000.0,
+          "started": 0
+        }
+      ],
+      "qc_workbench_batch_items": [
+        {
+          "batch": "seed",
+          "position": 0,
+          "account": "100001",
+          "product": "100002",
+          "name": "track",
+          "stage": "ready",
+          "plan": "",
+          "message": ""
+        },
+        {
+          "batch": "seed",
+          "position": 1,
+          "account": "100001",
+          "product": "100003",
+          "name": "track2",
+          "stage": "ready",
+          "plan": "",
+          "message": ""
+        }
+      ],
+      "qc_workbench_plan_names": [
+        {
+          "tracking": "track",
+          "display": "合成计划",
+          "submitted": null,
+          "official_id": null
+        }
+      ]
+    },
+    "actions": [
+      {
+        "kind": "publish",
+        "payload": {
+          "batch_id": "seed",
+          "advertiser_id": "100001"
+        }
+      },
+      {
+        "kind": "resume",
+        "payload": {
+          "batch_id": "seed",
+          "advertiser_id": "100001"
+        }
+      },
+      {
+        "kind": "reconcile",
+        "payload": {
+          "batch_id": "seed",
+          "advertiser_id": "100001"
+        }
+      }
+    ],
+    "io": {
+      "mode": "partial"
+    }
+  },
+  {
+    "name": "publish-wrong-owner",
+    "seed": {
+      "qc_workbench_batches": [
+        {
+          "batch": "seed",
+          "account": "100001",
+          "config": {
+            "budget": "100",
+            "roi": "2",
+            "account_ids": [
+              "sample_a"
+            ],
+            "expected_account_id": "100001",
+            "roster_storage": "per_product_cache",
+            "auto_accounts": false,
+            "include_videos": false,
+            "pause_when_empty": false
+          },
+          "created": 2000000000.0,
+          "started": 0
+        }
+      ],
+      "qc_workbench_batch_items": [
+        {
+          "batch": "seed",
+          "position": 0,
+          "account": "100001",
+          "product": "100002",
+          "name": "track",
+          "stage": "ready",
+          "plan": "",
+          "message": ""
+        }
+      ],
+      "qc_workbench_plan_names": [
+        {
+          "tracking": "track",
+          "display": "合成计划",
+          "submitted": null,
+          "official_id": null
+        }
+      ]
+    },
+    "actions": [
+      {
+        "kind": "publish",
+        "payload": {
+          "batch_id": "seed",
+          "advertiser_id": "100001"
+        }
+      },
+      {
+        "kind": "resume",
+        "payload": {
+          "batch_id": "seed",
+          "advertiser_id": "100001"
+        }
+      },
+      {
+        "kind": "reconcile",
+        "payload": {
+          "batch_id": "seed",
+          "advertiser_id": "100001"
+        }
+      }
+    ],
+    "io": {
+      "mode": "wrong-owner"
+    }
+  },
+  {
+    "name": "publish-proof-mismatch",
+    "seed": {
+      "qc_workbench_batches": [
+        {
+          "batch": "seed",
+          "account": "100001",
+          "config": {
+            "budget": "100",
+            "roi": "2",
+            "account_ids": [
+              "sample_a"
+            ],
+            "expected_account_id": "100001",
+            "roster_storage": "per_product_cache",
+            "auto_accounts": false,
+            "include_videos": false,
+            "pause_when_empty": false
+          },
+          "created": 2000000000.0,
+          "started": 0
+        }
+      ],
+      "qc_workbench_batch_items": [
+        {
+          "batch": "seed",
+          "position": 0,
+          "account": "100001",
+          "product": "100002",
+          "name": "track",
+          "stage": "ready",
+          "plan": "",
+          "message": ""
+        }
+      ],
+      "qc_workbench_plan_names": [
+        {
+          "tracking": "track",
+          "display": "合成计划",
+          "submitted": null,
+          "official_id": null
+        }
+      ]
+    },
+    "actions": [
+      {
+        "kind": "publish",
+        "payload": {
+          "batch_id": "seed",
+          "advertiser_id": "100001"
+        }
+      },
+      {
+        "kind": "resume",
+        "payload": {
+          "batch_id": "seed",
+          "advertiser_id": "100001"
+        }
+      },
+      {
+        "kind": "reconcile",
+        "payload": {
+          "batch_id": "seed",
+          "advertiser_id": "100001"
+        }
+      }
+    ],
+    "io": {
+      "mode": "proof-mismatch"
+    }
+  },
+  {
+    "name": "publish-register-failure",
+    "seed": {
+      "qc_workbench_batches": [
+        {
+          "batch": "seed",
+          "account": "100001",
+          "config": {
+            "budget": "100",
+            "roi": "2",
+            "account_ids": [
+              "sample_a"
+            ],
+            "expected_account_id": "100001",
+            "roster_storage": "per_product_cache",
+            "auto_accounts": false,
+            "include_videos": false,
+            "pause_when_empty": true
+          },
+          "created": 2000000000.0,
+          "started": 0
+        }
+      ],
+      "qc_workbench_batch_items": [
+        {
+          "batch": "seed",
+          "position": 0,
+          "account": "100001",
+          "product": "100002",
+          "name": "track",
+          "stage": "ready",
+          "plan": "",
+          "message": ""
+        }
+      ],
+      "qc_workbench_plan_names": [
+        {
+          "tracking": "track",
+          "display": "合成计划",
+          "submitted": null,
+          "official_id": null
+        }
+      ]
+    },
+    "actions": [
+      {
+        "kind": "publish",
+        "payload": {
+          "batch_id": "seed",
+          "advertiser_id": "100001"
+        }
+      },
+      {
+        "kind": "resume",
+        "payload": {
+          "batch_id": "seed",
+          "advertiser_id": "100001"
+        }
+      },
+      {
+        "kind": "reconcile",
+        "payload": {
+          "batch_id": "seed",
+          "advertiser_id": "100001"
+        }
+      }
+    ],
+    "io": {
+      "mode": "register-failure"
+    }
+  },
+  {
+    "name": "publish-pause-empty",
+    "seed": {
+      "qc_workbench_batches": [
+        {
+          "batch": "seed",
+          "account": "100001",
+          "config": {
+            "budget": "100",
+            "roi": "2",
+            "account_ids": [
+              "sample_a"
+            ],
+            "expected_account_id": "100001",
+            "roster_storage": "per_product_cache",
+            "auto_accounts": false,
+            "include_videos": false,
+            "pause_when_empty": true
+          },
+          "created": 2000000000.0,
+          "started": 0
+        }
+      ],
+      "qc_workbench_batch_items": [
+        {
+          "batch": "seed",
+          "position": 0,
+          "account": "100001",
+          "product": "100002",
+          "name": "track",
+          "stage": "ready",
+          "plan": "",
+          "message": ""
+        }
+      ],
+      "qc_workbench_plan_names": [
+        {
+          "tracking": "track",
+          "display": "合成计划",
+          "submitted": null,
+          "official_id": null
+        }
+      ]
+    },
+    "actions": [
+      {
+        "kind": "publish",
+        "payload": {
+          "batch_id": "seed",
+          "advertiser_id": "100001"
+        }
+      },
+      {
+        "kind": "resume",
+        "payload": {
+          "batch_id": "seed",
+          "advertiser_id": "100001"
+        }
+      },
+      {
+        "kind": "reconcile",
+        "payload": {
+          "batch_id": "seed",
+          "advertiser_id": "100001"
+        }
+      }
+    ],
+    "io": {
+      "mode": "pause-empty"
+    }
+  },
+  {
+    "name": "publish-pause-restart",
+    "seed": {
+      "qc_workbench_batches": [
+        {
+          "batch": "seed",
+          "account": "100001",
+          "config": {
+            "budget": "100",
+            "roi": "2",
+            "account_ids": [
+              "sample_a"
+            ],
+            "expected_account_id": "100001",
+            "roster_storage": "per_product_cache",
+            "auto_accounts": false,
+            "include_videos": false,
+            "pause_when_empty": true
+          },
+          "created": 2000000000.0,
+          "started": 0
+        }
+      ],
+      "qc_workbench_batch_items": [
+        {
+          "batch": "seed",
+          "position": 0,
+          "account": "100001",
+          "product": "100002",
+          "name": "track",
+          "stage": "ready",
+          "plan": "",
+          "message": ""
+        }
+      ],
+      "qc_workbench_plan_names": [
+        {
+          "tracking": "track",
+          "display": "合成计划",
+          "submitted": null,
+          "official_id": null
+        }
+      ]
+    },
+    "actions": [
+      {
+        "kind": "publish",
+        "payload": {
+          "batch_id": "seed",
+          "advertiser_id": "100001"
+        }
+      },
+      {
+        "kind": "resume",
+        "payload": {
+          "batch_id": "seed",
+          "advertiser_id": "100001"
+        }
+      },
+      {
+        "kind": "reconcile",
+        "payload": {
+          "batch_id": "seed",
+          "advertiser_id": "100001"
+        }
+      }
+    ],
+    "io": {
+      "mode": "pause-restart"
+    }
+  },
+  {
+    "name": "publish-pause-guard-error",
+    "seed": {
+      "qc_workbench_batches": [
+        {
+          "batch": "seed",
+          "account": "100001",
+          "config": {
+            "budget": "100",
+            "roi": "2",
+            "account_ids": [
+              "sample_a"
+            ],
+            "expected_account_id": "100001",
+            "roster_storage": "per_product_cache",
+            "auto_accounts": false,
+            "include_videos": false,
+            "pause_when_empty": true
+          },
+          "created": 2000000000.0,
+          "started": 0
+        }
+      ],
+      "qc_workbench_batch_items": [
+        {
+          "batch": "seed",
+          "position": 0,
+          "account": "100001",
+          "product": "100002",
+          "name": "track",
+          "stage": "ready",
+          "plan": "",
+          "message": ""
+        }
+      ],
+      "qc_workbench_plan_names": [
+        {
+          "tracking": "track",
+          "display": "合成计划",
+          "submitted": null,
+          "official_id": null
+        }
+      ]
+    },
+    "actions": [
+      {
+        "kind": "publish",
+        "payload": {
+          "batch_id": "seed",
+          "advertiser_id": "100001"
+        }
+      },
+      {
+        "kind": "resume",
+        "payload": {
+          "batch_id": "seed",
+          "advertiser_id": "100001"
+        }
+      },
+      {
+        "kind": "reconcile",
+        "payload": {
+          "batch_id": "seed",
+          "advertiser_id": "100001"
+        }
+      }
+    ],
+    "io": {
+      "mode": "pause-guard-error"
+    }
+  },
+  {
+    "name": "preflight-review",
+    "seed": {
+      "qc_workbench_batches": [
+        {
+          "batch": "seed",
+          "account": "100001",
+          "config": {
+            "budget": "100",
+            "roi": "2",
+            "account_ids": [
+              "sample_a"
+            ],
+            "expected_account_id": "100001",
+            "roster_storage": "per_product_cache",
+            "auto_accounts": false,
+            "include_videos": false,
+            "pause_when_empty": false
+          },
+          "created": 2000000000.0,
+          "started": 0
+        }
+      ],
+      "qc_workbench_batch_items": [
+        {
+          "batch": "seed",
+          "position": 0,
+          "account": "100001",
+          "product": "100002",
+          "name": "track",
+          "stage": "ready",
+          "plan": "",
+          "message": ""
+        }
+      ],
+      "qc_workbench_plan_names": [
+        {
+          "tracking": "track",
+          "display": "合成计划",
+          "submitted": null,
+          "official_id": null
+        }
+      ]
+    },
+    "actions": [
+      {
+        "kind": "publish",
+        "payload": {
+          "batch_id": "seed",
+          "advertiser_id": "100001"
+        }
+      }
+    ],
+    "io": {
+      "preflight": "review"
+    }
+  },
+  {
+    "name": "preflight-skip",
+    "seed": {
+      "qc_workbench_batches": [
+        {
+          "batch": "seed",
+          "account": "100001",
+          "config": {
+            "budget": "100",
+            "roi": "2",
+            "account_ids": [
+              "sample_a"
+            ],
+            "expected_account_id": "100001",
+            "roster_storage": "per_product_cache",
+            "auto_accounts": false,
+            "include_videos": false,
+            "pause_when_empty": false
+          },
+          "created": 2000000000.0,
+          "started": 0
+        }
+      ],
+      "qc_workbench_batch_items": [
+        {
+          "batch": "seed",
+          "position": 0,
+          "account": "100001",
+          "product": "100002",
+          "name": "track",
+          "stage": "ready",
+          "plan": "",
+          "message": ""
+        }
+      ],
+      "qc_workbench_plan_names": [
+        {
+          "tracking": "track",
+          "display": "合成计划",
+          "submitted": null,
+          "official_id": null
+        }
+      ]
+    },
+    "actions": [
+      {
+        "kind": "publish",
+        "payload": {
+          "batch_id": "seed",
+          "advertiser_id": "100001"
+        }
+      }
+    ],
+    "io": {
+      "preflight": "skip"
+    }
+  },
+  {
+    "name": "preflight-repair",
+    "seed": {
+      "qc_workbench_batches": [
+        {
+          "batch": "seed",
+          "account": "100001",
+          "config": {
+            "budget": "100",
+            "roi": "2",
+            "account_ids": [
+              "sample_a"
+            ],
+            "expected_account_id": "100001",
+            "roster_storage": "per_product_cache",
+            "auto_accounts": false,
+            "include_videos": false,
+            "pause_when_empty": false
+          },
+          "created": 2000000000.0,
+          "started": 0
+        }
+      ],
+      "qc_workbench_batch_items": [
+        {
+          "batch": "seed",
+          "position": 0,
+          "account": "100001",
+          "product": "100002",
+          "name": "track",
+          "stage": "ready",
+          "plan": "",
+          "message": ""
+        }
+      ],
+      "qc_workbench_plan_names": [
+        {
+          "tracking": "track",
+          "display": "合成计划",
+          "submitted": null,
+          "official_id": null
+        }
+      ]
+    },
+    "actions": [
+      {
+        "kind": "publish",
+        "payload": {
+          "batch_id": "seed",
+          "advertiser_id": "100001"
+        }
+      }
+    ],
+    "io": {
+      "preflight": "repair"
+    }
+  },
+  {
+    "name": "preflight-stale",
+    "seed": {
+      "qc_workbench_batches": [
+        {
+          "batch": "seed",
+          "account": "100001",
+          "config": {
+            "budget": "100",
+            "roi": "2",
+            "account_ids": [
+              "sample_a"
+            ],
+            "expected_account_id": "100001",
+            "roster_storage": "per_product_cache",
+            "auto_accounts": false,
+            "include_videos": false,
+            "pause_when_empty": false
+          },
+          "created": 2000000000.0,
+          "started": 0
+        }
+      ],
+      "qc_workbench_batch_items": [
+        {
+          "batch": "seed",
+          "position": 0,
+          "account": "100001",
+          "product": "100002",
+          "name": "track",
+          "stage": "ready",
+          "plan": "",
+          "message": ""
+        }
+      ],
+      "qc_workbench_plan_names": [
+        {
+          "tracking": "track",
+          "display": "合成计划",
+          "submitted": null,
+          "official_id": null
+        }
+      ]
+    },
+    "actions": [
+      {
+        "kind": "publish",
+        "payload": {
+          "batch_id": "seed",
+          "advertiser_id": "100001"
+        }
+      }
+    ],
+    "io": {
+      "preflight": "stale"
+    }
+  },
+  {
+    "name": "preflight-future",
+    "seed": {
+      "qc_workbench_batches": [
+        {
+          "batch": "seed",
+          "account": "100001",
+          "config": {
+            "budget": "100",
+            "roi": "2",
+            "account_ids": [
+              "sample_a"
+            ],
+            "expected_account_id": "100001",
+            "roster_storage": "per_product_cache",
+            "auto_accounts": false,
+            "include_videos": false,
+            "pause_when_empty": false
+          },
+          "created": 2000000000.0,
+          "started": 0
+        }
+      ],
+      "qc_workbench_batch_items": [
+        {
+          "batch": "seed",
+          "position": 0,
+          "account": "100001",
+          "product": "100002",
+          "name": "track",
+          "stage": "ready",
+          "plan": "",
+          "message": ""
+        }
+      ],
+      "qc_workbench_plan_names": [
+        {
+          "tracking": "track",
+          "display": "合成计划",
+          "submitted": null,
+          "official_id": null
+        }
+      ]
+    },
+    "actions": [
+      {
+        "kind": "publish",
+        "payload": {
+          "batch_id": "seed",
+          "advertiser_id": "100001"
+        }
+      }
+    ],
+    "io": {
+      "preflight": "future"
+    }
+  },
+  {
+    "name": "preflight-empty",
+    "seed": {
+      "qc_workbench_batches": [
+        {
+          "batch": "seed",
+          "account": "100001",
+          "config": {
+            "budget": "100",
+            "roi": "2",
+            "account_ids": [
+              "sample_a"
+            ],
+            "expected_account_id": "100001",
+            "roster_storage": "per_product_cache",
+            "auto_accounts": false,
+            "include_videos": false,
+            "pause_when_empty": false
+          },
+          "created": 2000000000.0,
+          "started": 0
+        }
+      ],
+      "qc_workbench_batch_items": [
+        {
+          "batch": "seed",
+          "position": 0,
+          "account": "100001",
+          "product": "100002",
+          "name": "track",
+          "stage": "ready",
+          "plan": "",
+          "message": ""
+        }
+      ],
+      "qc_workbench_plan_names": [
+        {
+          "tracking": "track",
+          "display": "合成计划",
+          "submitted": null,
+          "official_id": null
+        }
+      ]
+    },
+    "actions": [
+      {
+        "kind": "publish",
+        "payload": {
+          "batch_id": "seed",
+          "advertiser_id": "100001"
+        }
+      }
+    ],
+    "io": {
+      "preflight": "empty"
+    }
+  },
+  {
+    "name": "preflight-prior",
+    "seed": {
+      "qc_workbench_batches": [
+        {
+          "batch": "seed",
+          "account": "100001",
+          "config": {
+            "budget": "100",
+            "roi": "2",
+            "account_ids": [
+              "sample_a"
+            ],
+            "expected_account_id": "100001",
+            "roster_storage": "per_product_cache",
+            "auto_accounts": false,
+            "include_videos": false,
+            "pause_when_empty": false
+          },
+          "created": 2000000000.0,
+          "started": 0
+        }
+      ],
+      "qc_workbench_batch_items": [
+        {
+          "batch": "seed",
+          "position": 0,
+          "account": "100001",
+          "product": "100002",
+          "name": "track",
+          "stage": "ready",
+          "plan": "",
+          "message": ""
+        }
+      ],
+      "qc_workbench_plan_names": [
+        {
+          "tracking": "track",
+          "display": "合成计划",
+          "submitted": null,
+          "official_id": null
+        }
+      ]
+    },
+    "actions": [
+      {
+        "kind": "publish",
+        "payload": {
+          "batch_id": "seed",
+          "advertiser_id": "100001"
+        }
+      }
+    ],
+    "io": {
+      "preflight": "prior"
+    }
+  },
+  {
+    "name": "preflight-prior-invalid",
+    "seed": {
+      "qc_workbench_batches": [
+        {
+          "batch": "seed",
+          "account": "100001",
+          "config": {
+            "budget": "100",
+            "roi": "2",
+            "account_ids": [
+              "sample_a"
+            ],
+            "expected_account_id": "100001",
+            "roster_storage": "per_product_cache",
+            "auto_accounts": false,
+            "include_videos": false,
+            "pause_when_empty": false
+          },
+          "created": 2000000000.0,
+          "started": 0
+        }
+      ],
+      "qc_workbench_batch_items": [
+        {
+          "batch": "seed",
+          "position": 0,
+          "account": "100001",
+          "product": "100002",
+          "name": "track",
+          "stage": "ready",
+          "plan": "",
+          "message": ""
+        }
+      ],
+      "qc_workbench_plan_names": [
+        {
+          "tracking": "track",
+          "display": "合成计划",
+          "submitted": null,
+          "official_id": null
+        }
+      ]
+    },
+    "actions": [
+      {
+        "kind": "publish",
+        "payload": {
+          "batch_id": "seed",
+          "advertiser_id": "100001"
+        }
+      }
+    ],
+    "io": {
+      "preflight": "prior-invalid"
+    }
+  },
+  {
+    "name": "preflight-read-error",
+    "seed": {
+      "qc_workbench_batches": [
+        {
+          "batch": "seed",
+          "account": "100001",
+          "config": {
+            "budget": "100",
+            "roi": "2",
+            "account_ids": [
+              "sample_a"
+            ],
+            "expected_account_id": "100001",
+            "roster_storage": "per_product_cache",
+            "auto_accounts": false,
+            "include_videos": false,
+            "pause_when_empty": false
+          },
+          "created": 2000000000.0,
+          "started": 0
+        }
+      ],
+      "qc_workbench_batch_items": [
+        {
+          "batch": "seed",
+          "position": 0,
+          "account": "100001",
+          "product": "100002",
+          "name": "track",
+          "stage": "ready",
+          "plan": "",
+          "message": ""
+        }
+      ],
+      "qc_workbench_plan_names": [
+        {
+          "tracking": "track",
+          "display": "合成计划",
+          "submitted": null,
+          "official_id": null
+        }
+      ]
+    },
+    "actions": [
+      {
+        "kind": "publish",
+        "payload": {
+          "batch_id": "seed",
+          "advertiser_id": "100001"
+        }
+      }
+    ],
+    "io": {
+      "preflight": "read-error"
+    }
+  },
+  {
+    "name": "delivery-release-None",
+    "seed": {
+      "qc_workbench_batches": [
+        {
+          "batch": "seed",
+          "account": "100001",
+          "config": {
+            "budget": "100",
+            "roi": "2",
+            "account_ids": [
+              "sample_a"
+            ],
+            "expected_account_id": "100001",
+            "roster_storage": "per_product_cache",
+            "auto_accounts": false,
+            "include_videos": false,
+            "pause_when_empty": false
+          },
+          "created": 2000000000.0,
+          "started": 1
+        }
+      ],
+      "qc_workbench_batch_items": [
+        {
+          "batch": "seed",
+          "position": 0,
+          "account": "100001",
+          "product": "100002",
+          "name": "track",
+          "stage": "delivery_conflict",
+          "plan": "",
+          "message": ""
+        }
+      ]
+    },
+    "actions": [
+      {
+        "kind": "resolve_conflicts",
+        "payload": {
+          "batch_id": "seed",
+          "advertiser_id": "100001",
+          "expected_item_ids": [
+            "track"
+          ],
+          "accept_delivery_conflicts": true
+        }
+      }
+    ],
+    "io": {
+      "mode": "cancelled"
+    }
+  },
+  {
+    "name": "delivery-release-2000000000.0",
+    "seed": {
+      "qc_workbench_batches": [
+        {
+          "batch": "seed",
+          "account": "100001",
+          "config": {
+            "budget": "100",
+            "roi": "2",
+            "account_ids": [
+              "sample_a"
+            ],
+            "expected_account_id": "100001",
+            "roster_storage": "per_product_cache",
+            "auto_accounts": false,
+            "include_videos": false,
+            "pause_when_empty": false
+          },
+          "created": 2000000000.0,
+          "started": 1
+        }
+      ],
+      "qc_workbench_batch_items": [
+        {
+          "batch": "seed",
+          "position": 0,
+          "account": "100001",
+          "product": "100002",
+          "name": "track",
+          "stage": "delivery_conflict",
+          "plan": "",
+          "message": ""
+        }
+      ],
+      "qc_workbench_plan_names": [
+        {
+          "tracking": "track",
+          "display": "合成计划",
+          "submitted": null,
+          "official_id": null
+        }
+      ]
+    },
+    "actions": [
+      {
+        "kind": "resolve_conflicts",
+        "payload": {
+          "batch_id": "seed",
+          "advertiser_id": "100001",
+          "expected_item_ids": [
+            "track"
+          ],
+          "accept_delivery_conflicts": true
+        }
+      }
+    ],
+    "io": {
+      "mode": "cancelled"
+    }
+  },
+  {
+    "name": "scoped-batch_create",
+    "seed": {},
+    "actions": [
+      {
+        "kind": "save_draft",
+        "payload": {
+          "advertiser_id": "100001",
+          "purpose": "batch_create",
+          "form": {
+            "product_ids": [
+              "100002",
+              "100002"
+            ],
+            "budget": "100",
+            "roi": "2",
+            "pause_when_empty": true
+          }
+        }
+      },
+      {
+        "kind": "restore_draft",
+        "payload": {
+          "advertiser_id": "100001",
+          "purpose": "batch_create"
+        }
+      }
+    ]
+  },
+  {
+    "name": "scoped-gap_fill",
+    "seed": {},
+    "actions": [
+      {
+        "kind": "save_draft",
+        "payload": {
+          "advertiser_id": "100001",
+          "purpose": "gap_fill",
+          "form": {
+            "product_ids": [
+              "100002",
+              "100002"
+            ],
+            "budget": "100",
+            "roi": "2",
+            "pause_when_empty": true
+          }
+        }
+      },
+      {
+        "kind": "restore_draft",
+        "payload": {
+          "advertiser_id": "100001",
+          "purpose": "gap_fill"
+        }
+      }
+    ]
+  },
+  {
+    "name": "scoped-other",
+    "seed": {},
+    "actions": [
+      {
+        "kind": "save_draft",
+        "payload": {
+          "advertiser_id": "100001",
+          "purpose": "other",
+          "form": {
+            "product_ids": [
+              "100002",
+              "100002"
+            ],
+            "budget": "100",
+            "roi": "2",
+            "pause_when_empty": true
+          }
+        }
+      },
+      {
+        "kind": "restore_draft",
+        "payload": {
+          "advertiser_id": "100001",
+          "purpose": "other"
+        }
+      }
+    ]
+  },
+  {
+    "name": "scoped-form-83",
+    "seed": {},
+    "actions": [
+      {
+        "kind": "save_draft",
+        "payload": {
+          "advertiser_id": "100001",
+          "purpose": "batch_create",
+          "form": null
+        }
+      },
+      {
+        "kind": "restore_draft",
+        "payload": {
+          "advertiser_id": "100001",
+          "purpose": "batch_create"
+        }
+      }
+    ]
+  },
+  {
+    "name": "scoped-form-84",
+    "seed": {},
+    "actions": [
+      {
+        "kind": "save_draft",
+        "payload": {
+          "advertiser_id": "100001",
+          "purpose": "batch_create",
+          "form": {}
+        }
+      },
+      {
+        "kind": "restore_draft",
+        "payload": {
+          "advertiser_id": "100001",
+          "purpose": "batch_create"
+        }
+      }
+    ]
+  },
+  {
+    "name": "scoped-form-85",
+    "seed": {},
+    "actions": [
+      {
+        "kind": "save_draft",
+        "payload": {
+          "advertiser_id": "100001",
+          "purpose": "batch_create",
+          "form": {
+            "product_ids": []
+          }
+        }
+      },
+      {
+        "kind": "restore_draft",
+        "payload": {
+          "advertiser_id": "100001",
+          "purpose": "batch_create"
+        }
+      }
+    ]
+  },
+  {
+    "name": "scoped-form-86",
+    "seed": {},
+    "actions": [
+      {
+        "kind": "save_draft",
+        "payload": {
+          "advertiser_id": "100001",
+          "purpose": "batch_create",
+          "form": {
+            "product_ids": [
+              "bad"
+            ]
+          }
+        }
+      },
+      {
+        "kind": "restore_draft",
+        "payload": {
+          "advertiser_id": "100001",
+          "purpose": "batch_create"
+        }
+      }
+    ]
+  },
+  {
+    "name": "scoped-form-87",
+    "seed": {},
+    "actions": [
+      {
+        "kind": "save_draft",
+        "payload": {
+          "advertiser_id": "100001",
+          "purpose": "batch_create",
+          "form": {
+            "product_ids": [
+              "100002"
+            ],
+            "budget": "bad"
+          }
+        }
+      },
+      {
+        "kind": "restore_draft",
+        "payload": {
+          "advertiser_id": "100001",
+          "purpose": "batch_create"
+        }
+      }
+    ]
+  },
+  {
+    "name": "scoped-form-88",
+    "seed": {},
+    "actions": [
+      {
+        "kind": "save_draft",
+        "payload": {
+          "advertiser_id": "100001",
+          "purpose": "batch_create",
+          "form": {
+            "product_ids": [
+              "100002"
+            ],
+            "include_videos": 1
+          }
+        }
+      },
+      {
+        "kind": "restore_draft",
+        "payload": {
+          "advertiser_id": "100001",
+          "purpose": "batch_create"
+        }
+      }
+    ]
+  },
+  {
+    "name": "scoped-form-89",
+    "seed": {},
+    "actions": [
+      {
+        "kind": "save_draft",
+        "payload": {
+          "advertiser_id": "100001",
+          "purpose": "batch_create",
+          "form": {
+            "product_ids": [
+              "100002",
+              "100003"
+            ],
+            "roi": "1.50"
+          }
+        }
+      },
+      {
+        "kind": "restore_draft",
+        "payload": {
+          "advertiser_id": "100001",
+          "purpose": "batch_create"
+        }
+      }
+    ]
+  },
+  {
+    "name": "scoped-batch-ready",
+    "seed": {
+      "qc_workbench_batches": [
+        {
+          "batch": "dddddddddddddddddddddddddddddddd",
+          "account": "100001",
+          "config": {
+            "budget": "100",
+            "roi": "2",
+            "account_ids": [
+              "sample_a",
+              "sample_b"
+            ],
+            "expected_account_id": "100001",
+            "roster_storage": "per_product_cache",
+            "auto_accounts": false,
+            "include_videos": false,
+            "pause_when_empty": false
+          },
+          "created": 2000000000.0,
+          "started": 0
+        }
+      ],
+      "qc_workbench_batch_items": [
+        {
+          "batch": "dddddddddddddddddddddddddddddddd",
+          "position": 0,
+          "account": "100001",
+          "product": "100002",
+          "name": "track",
+          "stage": "ready",
+          "plan": "",
+          "message": ""
+        }
+      ]
+    },
+    "actions": [
+      {
+        "kind": "save_draft",
+        "payload": {
+          "advertiser_id": "100001",
+          "purpose": "batch_create",
+          "batch_id": "dddddddddddddddddddddddddddddddd",
+          "form": {
+            "product_ids": [
+              "100002"
+            ]
+          }
+        }
+      },
+      {
+        "kind": "restore_draft",
+        "payload": {
+          "advertiser_id": "100001",
+          "purpose": "batch_create"
+        }
+      }
+    ]
+  },
+  {
+    "name": "scoped-batch-needs_draft",
+    "seed": {
+      "qc_workbench_batches": [
+        {
+          "batch": "dddddddddddddddddddddddddddddddd",
+          "account": "100001",
+          "config": {
+            "budget": "100",
+            "roi": "2",
+            "account_ids": [
+              "sample_a",
+              "sample_b"
+            ],
+            "expected_account_id": "100001",
+            "roster_storage": "per_product_cache",
+            "auto_accounts": false,
+            "include_videos": false,
+            "pause_when_empty": false
+          },
+          "created": 2000000000.0,
+          "started": 0
+        }
+      ],
+      "qc_workbench_batch_items": [
+        {
+          "batch": "dddddddddddddddddddddddddddddddd",
+          "position": 0,
+          "account": "100001",
+          "product": "100002",
+          "name": "track",
+          "stage": "needs_draft",
+          "plan": "",
+          "message": ""
+        }
+      ]
+    },
+    "actions": [
+      {
+        "kind": "save_draft",
+        "payload": {
+          "advertiser_id": "100001",
+          "purpose": "batch_create",
+          "batch_id": "dddddddddddddddddddddddddddddddd",
+          "form": {
+            "product_ids": [
+              "100002"
+            ]
+          }
+        }
+      },
+      {
+        "kind": "restore_draft",
+        "payload": {
+          "advertiser_id": "100001",
+          "purpose": "batch_create"
+        }
+      }
+    ]
+  },
+  {
+    "name": "scoped-batch-sending",
+    "seed": {
+      "qc_workbench_batches": [
+        {
+          "batch": "dddddddddddddddddddddddddddddddd",
+          "account": "100001",
+          "config": {
+            "budget": "100",
+            "roi": "2",
+            "account_ids": [
+              "sample_a",
+              "sample_b"
+            ],
+            "expected_account_id": "100001",
+            "roster_storage": "per_product_cache",
+            "auto_accounts": false,
+            "include_videos": false,
+            "pause_when_empty": false
+          },
+          "created": 2000000000.0,
+          "started": 0
+        }
+      ],
+      "qc_workbench_batch_items": [
+        {
+          "batch": "dddddddddddddddddddddddddddddddd",
+          "position": 0,
+          "account": "100001",
+          "product": "100002",
+          "name": "track",
+          "stage": "sending",
+          "plan": "",
+          "message": ""
+        }
+      ]
+    },
+    "actions": [
+      {
+        "kind": "save_draft",
+        "payload": {
+          "advertiser_id": "100001",
+          "purpose": "batch_create",
+          "batch_id": "dddddddddddddddddddddddddddddddd",
+          "form": {
+            "product_ids": [
+              "100002"
+            ]
+          }
+        }
+      },
+      {
+        "kind": "restore_draft",
+        "payload": {
+          "advertiser_id": "100001",
+          "purpose": "batch_create"
+        }
+      }
+    ]
+  },
+  {
+    "name": "scoped-batch-skipped",
+    "seed": {
+      "qc_workbench_batches": [
+        {
+          "batch": "dddddddddddddddddddddddddddddddd",
+          "account": "100001",
+          "config": {
+            "budget": "100",
+            "roi": "2",
+            "account_ids": [
+              "sample_a",
+              "sample_b"
+            ],
+            "expected_account_id": "100001",
+            "roster_storage": "per_product_cache",
+            "auto_accounts": false,
+            "include_videos": false,
+            "pause_when_empty": false
+          },
+          "created": 2000000000.0,
+          "started": 0
+        }
+      ],
+      "qc_workbench_batch_items": [
+        {
+          "batch": "dddddddddddddddddddddddddddddddd",
+          "position": 0,
+          "account": "100001",
+          "product": "100002",
+          "name": "track",
+          "stage": "skipped",
+          "plan": "",
+          "message": ""
+        }
+      ]
+    },
+    "actions": [
+      {
+        "kind": "save_draft",
+        "payload": {
+          "advertiser_id": "100001",
+          "purpose": "batch_create",
+          "batch_id": "dddddddddddddddddddddddddddddddd",
+          "form": {
+            "product_ids": [
+              "100002"
+            ]
+          }
+        }
+      },
+      {
+        "kind": "restore_draft",
+        "payload": {
+          "advertiser_id": "100001",
+          "purpose": "batch_create"
+        }
+      }
+    ]
+  },
+  {
+    "name": "scoped-batch-published",
+    "seed": {
+      "qc_workbench_batches": [
+        {
+          "batch": "dddddddddddddddddddddddddddddddd",
+          "account": "100001",
+          "config": {
+            "budget": "100",
+            "roi": "2",
+            "account_ids": [
+              "sample_a",
+              "sample_b"
+            ],
+            "expected_account_id": "100001",
+            "roster_storage": "per_product_cache",
+            "auto_accounts": false,
+            "include_videos": false,
+            "pause_when_empty": false
+          },
+          "created": 2000000000.0,
+          "started": 0
+        }
+      ],
+      "qc_workbench_batch_items": [
+        {
+          "batch": "dddddddddddddddddddddddddddddddd",
+          "position": 0,
+          "account": "100001",
+          "product": "100002",
+          "name": "track",
+          "stage": "published",
+          "plan": "",
+          "message": ""
+        }
+      ]
+    },
+    "actions": [
+      {
+        "kind": "save_draft",
+        "payload": {
+          "advertiser_id": "100001",
+          "purpose": "batch_create",
+          "batch_id": "dddddddddddddddddddddddddddddddd",
+          "form": {
+            "product_ids": [
+              "100002"
+            ]
+          }
+        }
+      },
+      {
+        "kind": "restore_draft",
+        "payload": {
+          "advertiser_id": "100001",
+          "purpose": "batch_create"
+        }
+      }
+    ]
+  },
+  {
+    "name": "scoped-batch-delivery_conflict",
+    "seed": {
+      "qc_workbench_batches": [
+        {
+          "batch": "dddddddddddddddddddddddddddddddd",
+          "account": "100001",
+          "config": {
+            "budget": "100",
+            "roi": "2",
+            "account_ids": [
+              "sample_a",
+              "sample_b"
+            ],
+            "expected_account_id": "100001",
+            "roster_storage": "per_product_cache",
+            "auto_accounts": false,
+            "include_videos": false,
+            "pause_when_empty": false
+          },
+          "created": 2000000000.0,
+          "started": 0
+        }
+      ],
+      "qc_workbench_batch_items": [
+        {
+          "batch": "dddddddddddddddddddddddddddddddd",
+          "position": 0,
+          "account": "100001",
+          "product": "100002",
+          "name": "track",
+          "stage": "delivery_conflict",
+          "plan": "",
+          "message": ""
+        }
+      ]
+    },
+    "actions": [
+      {
+        "kind": "save_draft",
+        "payload": {
+          "advertiser_id": "100001",
+          "purpose": "batch_create",
+          "batch_id": "dddddddddddddddddddddddddddddddd",
+          "form": {
+            "product_ids": [
+              "100002"
+            ]
+          }
+        }
+      },
+      {
+        "kind": "restore_draft",
+        "payload": {
+          "advertiser_id": "100001",
+          "purpose": "batch_create"
+        }
+      }
+    ]
+  },
+  {
+    "name": "scoped-owner-mismatch",
+    "seed": {},
+    "actions": [
+      {
+        "kind": "save_draft",
+        "payload": {
+          "advertiser_id": "100003",
+          "purpose": "batch_create",
+          "form": {
+            "product_ids": [
+              "100002"
+            ]
+          }
+        }
+      }
+    ]
+  },
+  {
+    "name": "scoped-incomplete-catalog",
+    "seed": {},
+    "actions": [
+      {
+        "kind": "save_draft",
+        "payload": {
+          "advertiser_id": "100001",
+          "purpose": "gap_fill",
+          "form": {
+            "product_ids": [
+              "100002"
+            ]
+          }
+        }
+      },
+      {
+        "kind": "restore_draft",
+        "payload": {
+          "advertiser_id": "100001",
+          "purpose": "gap_fill"
+        }
+      }
+    ],
+    "io": {
+      "catalog": {
+        "complete": false,
+        "items": []
+      }
+    }
+  },
+  {
+    "name": "scoped-missing-product",
+    "seed": {},
+    "actions": [
+      {
+        "kind": "save_draft",
+        "payload": {
+          "advertiser_id": "100001",
+          "purpose": "gap_fill",
+          "form": {
+            "product_ids": [
+              "100002"
+            ]
+          }
+        }
+      },
+      {
+        "kind": "restore_draft",
+        "payload": {
+          "advertiser_id": "100001",
+          "purpose": "gap_fill"
+        }
+      }
+    ],
+    "io": {
+      "catalog": {
+        "complete": true,
+        "items": []
+      }
+    }
+  },
+  {
+    "name": "recheck-roster-normal",
+    "seed": {
+      "qc_workbench_batches": [
+        {
+          "batch": "seed",
+          "account": "100001",
+          "config": {
+            "budget": "100",
+            "roi": "2",
+            "account_ids": [
+              "sample_a",
+              "sample_b"
+            ],
+            "expected_account_id": "100001",
+            "roster_storage": "per_product_cache",
+            "auto_accounts": false,
+            "include_videos": false,
+            "pause_when_empty": false,
+            "product_accounts": {
+              "100002": []
+            }
+          },
+          "created": 2000000000.0,
+          "started": 0
+        }
+      ],
+      "qc_workbench_batch_items": [
+        {
+          "batch": "seed",
+          "position": 0,
+          "account": "100001",
+          "product": "100002",
+          "name": "track",
+          "stage": "skipped",
+          "plan": "",
+          "message": "该款没有已核实可用的所选号，已跳过。"
+        }
+      ]
+    },
+    "actions": [
+      {
+        "kind": "recheck",
+        "payload": {
+          "batch_id": "seed",
+          "advertiser_id": "100001",
+          "item_ids": [
+            "track"
+          ]
+        }
+      }
+    ],
+    "io": {
+      "roster": "normal"
+    }
+  },
+  {
+    "name": "recheck-roster-incomplete",
+    "seed": {
+      "qc_workbench_batches": [
+        {
+          "batch": "seed",
+          "account": "100001",
+          "config": {
+            "budget": "100",
+            "roi": "2",
+            "account_ids": [
+              "sample_a",
+              "sample_b"
+            ],
+            "expected_account_id": "100001",
+            "roster_storage": "per_product_cache",
+            "auto_accounts": false,
+            "include_videos": false,
+            "pause_when_empty": false,
+            "product_accounts": {
+              "100002": []
+            }
+          },
+          "created": 2000000000.0,
+          "started": 0
+        }
+      ],
+      "qc_workbench_batch_items": [
+        {
+          "batch": "seed",
+          "position": 0,
+          "account": "100001",
+          "product": "100002",
+          "name": "track",
+          "stage": "skipped",
+          "plan": "",
+          "message": "该款没有已核实可用的所选号，已跳过。"
+        }
+      ]
+    },
+    "actions": [
+      {
+        "kind": "recheck",
+        "payload": {
+          "batch_id": "seed",
+          "advertiser_id": "100001",
+          "item_ids": [
+            "track"
+          ]
+        }
+      }
+    ],
+    "io": {
+      "roster": "incomplete"
+    }
+  },
+  {
+    "name": "recheck-roster-ineligible",
+    "seed": {
+      "qc_workbench_batches": [
+        {
+          "batch": "seed",
+          "account": "100001",
+          "config": {
+            "budget": "100",
+            "roi": "2",
+            "account_ids": [
+              "sample_a",
+              "sample_b"
+            ],
+            "expected_account_id": "100001",
+            "roster_storage": "per_product_cache",
+            "auto_accounts": false,
+            "include_videos": false,
+            "pause_when_empty": false,
+            "product_accounts": {
+              "100002": []
+            }
+          },
+          "created": 2000000000.0,
+          "started": 0
+        }
+      ],
+      "qc_workbench_batch_items": [
+        {
+          "batch": "seed",
+          "position": 0,
+          "account": "100001",
+          "product": "100002",
+          "name": "track",
+          "stage": "skipped",
+          "plan": "",
+          "message": "该款没有已核实可用的所选号，已跳过。"
+        }
+      ]
+    },
+    "actions": [
+      {
+        "kind": "recheck",
+        "payload": {
+          "batch_id": "seed",
+          "advertiser_id": "100001",
+          "item_ids": [
+            "track"
+          ]
+        }
+      }
+    ],
+    "io": {
+      "roster": "ineligible"
+    }
+  },
+  {
+    "name": "recheck-roster-read-error",
+    "seed": {
+      "qc_workbench_batches": [
+        {
+          "batch": "seed",
+          "account": "100001",
+          "config": {
+            "budget": "100",
+            "roi": "2",
+            "account_ids": [
+              "sample_a",
+              "sample_b"
+            ],
+            "expected_account_id": "100001",
+            "roster_storage": "per_product_cache",
+            "auto_accounts": false,
+            "include_videos": false,
+            "pause_when_empty": false,
+            "product_accounts": {
+              "100002": []
+            }
+          },
+          "created": 2000000000.0,
+          "started": 0
+        }
+      ],
+      "qc_workbench_batch_items": [
+        {
+          "batch": "seed",
+          "position": 0,
+          "account": "100001",
+          "product": "100002",
+          "name": "track",
+          "stage": "skipped",
+          "plan": "",
+          "message": "该款没有已核实可用的所选号，已跳过。"
+        }
+      ]
+    },
+    "actions": [
+      {
+        "kind": "recheck",
+        "payload": {
+          "batch_id": "seed",
+          "advertiser_id": "100001",
+          "item_ids": [
+            "track"
+          ]
+        }
+      }
+    ],
+    "io": {
+      "roster": "read-error"
+    }
+  },
+  {
+    "name": "recheck-roster-outcome",
+    "seed": {
+      "qc_workbench_batches": [
+        {
+          "batch": "seed",
+          "account": "100001",
+          "config": {
+            "budget": "100",
+            "roi": "2",
+            "account_ids": [
+              "sample_a",
+              "sample_b"
+            ],
+            "expected_account_id": "100001",
+            "roster_storage": "per_product_cache",
+            "auto_accounts": false,
+            "include_videos": false,
+            "pause_when_empty": false,
+            "product_accounts": {
+              "100002": []
+            }
+          },
+          "created": 2000000000.0,
+          "started": 0
+        }
+      ],
+      "qc_workbench_batch_items": [
+        {
+          "batch": "seed",
+          "position": 0,
+          "account": "100001",
+          "product": "100002",
+          "name": "track",
+          "stage": "skipped",
+          "plan": "",
+          "message": "该款没有已核实可用的所选号，已跳过。"
+        }
+      ]
+    },
+    "actions": [
+      {
+        "kind": "recheck",
+        "payload": {
+          "batch_id": "seed",
+          "advertiser_id": "100001",
+          "item_ids": [
+            "track"
+          ]
+        }
+      }
+    ],
+    "io": {
+      "roster": "outcome"
+    }
+  },
+  {
+    "name": "recheck-roster-legacy",
+    "seed": {
+      "qc_workbench_batches": [
+        {
+          "batch": "seed",
+          "account": "100001",
+          "config": {
+            "budget": "100",
+            "roi": "2",
+            "account_ids": [
+              "sample_a",
+              "sample_b"
+            ],
+            "expected_account_id": "100001",
+            "roster_storage": "per_product_cache",
+            "auto_accounts": false,
+            "include_videos": false,
+            "pause_when_empty": false,
+            "product_accounts": {
+              "100002": []
+            }
+          },
+          "created": 2000000000.0,
+          "started": 0
+        }
+      ],
+      "qc_workbench_batch_items": [
+        {
+          "batch": "seed",
+          "position": 0,
+          "account": "100001",
+          "product": "100002",
+          "name": "track",
+          "stage": "skipped",
+          "plan": "",
+          "message": "该款没有已核实可用的所选号，已跳过。"
+        }
+      ]
+    },
+    "actions": [
+      {
+        "kind": "recheck",
+        "payload": {
+          "batch_id": "seed",
+          "advertiser_id": "100001",
+          "item_ids": [
+            "track"
+          ]
+        }
+      }
+    ],
+    "io": {
+      "roster": "legacy"
+    }
+  },
+  {
+    "name": "recheck-roster-forced-legacy",
+    "seed": {
+      "qc_workbench_batches": [
+        {
+          "batch": "seed",
+          "account": "100001",
+          "config": {
+            "budget": "100",
+            "roi": "2",
+            "account_ids": [
+              "sample_a",
+              "sample_b"
+            ],
+            "expected_account_id": "100001",
+            "roster_storage": "per_product_cache",
+            "auto_accounts": false,
+            "include_videos": false,
+            "pause_when_empty": false,
+            "product_accounts": {
+              "100002": []
+            }
+          },
+          "created": 2000000000.0,
+          "started": 0
+        }
+      ],
+      "qc_workbench_batch_items": [
+        {
+          "batch": "seed",
+          "position": 0,
+          "account": "100001",
+          "product": "100002",
+          "name": "track",
+          "stage": "skipped",
+          "plan": "",
+          "message": "该款没有已核实可用的所选号，已跳过。旧错误"
+        }
+      ]
+    },
+    "actions": [
+      {
+        "kind": "recheck",
+        "payload": {
+          "batch_id": "seed",
+          "advertiser_id": "100001",
+          "item_ids": [
+            "track"
+          ]
+        }
+      }
+    ],
+    "io": {
+      "roster": "forced-legacy"
+    }
+  },
+  {
+    "name": "recheck-coverage-new",
+    "seed": {
+      "qc_workbench_batches": [
+        {
+          "batch": "seed",
+          "account": "100001",
+          "config": {
+            "budget": "100",
+            "roi": "2",
+            "account_ids": [
+              "sample_a",
+              "sample_b"
+            ],
+            "expected_account_id": "100001",
+            "roster_storage": "per_product_cache",
+            "auto_accounts": false,
+            "include_videos": false,
+            "pause_when_empty": false
+          },
+          "created": 2000000000.0,
+          "started": 0
+        }
+      ],
+      "qc_workbench_batch_items": [
+        {
+          "batch": "seed",
+          "position": 0,
+          "account": "100001",
+          "product": "100002",
+          "name": "track",
+          "stage": "needs_draft",
+          "plan": "",
+          "message": "发布前尚未核实该商品与所选抖音号的计划关系。"
+        }
+      ]
+    },
+    "actions": [
+      {
+        "kind": "recheck",
+        "payload": {
+          "batch_id": "seed",
+          "advertiser_id": "100001"
+        }
+      }
+    ],
+    "io": {
+      "preflight": "new"
+    }
+  },
+  {
+    "name": "recheck-coverage-skip",
+    "seed": {
+      "qc_workbench_batches": [
+        {
+          "batch": "seed",
+          "account": "100001",
+          "config": {
+            "budget": "100",
+            "roi": "2",
+            "account_ids": [
+              "sample_a",
+              "sample_b"
+            ],
+            "expected_account_id": "100001",
+            "roster_storage": "per_product_cache",
+            "auto_accounts": false,
+            "include_videos": false,
+            "pause_when_empty": false
+          },
+          "created": 2000000000.0,
+          "started": 0
+        }
+      ],
+      "qc_workbench_batch_items": [
+        {
+          "batch": "seed",
+          "position": 0,
+          "account": "100001",
+          "product": "100002",
+          "name": "track",
+          "stage": "needs_draft",
+          "plan": "",
+          "message": "发布前尚未核实该商品与所选抖音号的计划关系。"
+        }
+      ]
+    },
+    "actions": [
+      {
+        "kind": "recheck",
+        "payload": {
+          "batch_id": "seed",
+          "advertiser_id": "100001"
+        }
+      }
+    ],
+    "io": {
+      "preflight": "skip"
+    }
+  },
+  {
+    "name": "recheck-coverage-repair",
+    "seed": {
+      "qc_workbench_batches": [
+        {
+          "batch": "seed",
+          "account": "100001",
+          "config": {
+            "budget": "100",
+            "roi": "2",
+            "account_ids": [
+              "sample_a",
+              "sample_b"
+            ],
+            "expected_account_id": "100001",
+            "roster_storage": "per_product_cache",
+            "auto_accounts": false,
+            "include_videos": false,
+            "pause_when_empty": false
+          },
+          "created": 2000000000.0,
+          "started": 0
+        }
+      ],
+      "qc_workbench_batch_items": [
+        {
+          "batch": "seed",
+          "position": 0,
+          "account": "100001",
+          "product": "100002",
+          "name": "track",
+          "stage": "needs_draft",
+          "plan": "",
+          "message": "发布前尚未核实该商品与所选抖音号的计划关系。"
+        }
+      ]
+    },
+    "actions": [
+      {
+        "kind": "recheck",
+        "payload": {
+          "batch_id": "seed",
+          "advertiser_id": "100001"
+        }
+      }
+    ],
+    "io": {
+      "preflight": "repair"
+    }
+  },
+  {
+    "name": "recheck-coverage-review",
+    "seed": {
+      "qc_workbench_batches": [
+        {
+          "batch": "seed",
+          "account": "100001",
+          "config": {
+            "budget": "100",
+            "roi": "2",
+            "account_ids": [
+              "sample_a",
+              "sample_b"
+            ],
+            "expected_account_id": "100001",
+            "roster_storage": "per_product_cache",
+            "auto_accounts": false,
+            "include_videos": false,
+            "pause_when_empty": false
+          },
+          "created": 2000000000.0,
+          "started": 0
+        }
+      ],
+      "qc_workbench_batch_items": [
+        {
+          "batch": "seed",
+          "position": 0,
+          "account": "100001",
+          "product": "100002",
+          "name": "track",
+          "stage": "needs_draft",
+          "plan": "",
+          "message": "发布前尚未核实该商品与所选抖音号的计划关系。"
+        }
+      ]
+    },
+    "actions": [
+      {
+        "kind": "recheck",
+        "payload": {
+          "batch_id": "seed",
+          "advertiser_id": "100001"
+        }
+      }
+    ],
+    "io": {
+      "preflight": "review"
+    }
+  },
+  {
+    "name": "recheck-coverage-read-error",
+    "seed": {
+      "qc_workbench_batches": [
+        {
+          "batch": "seed",
+          "account": "100001",
+          "config": {
+            "budget": "100",
+            "roi": "2",
+            "account_ids": [
+              "sample_a",
+              "sample_b"
+            ],
+            "expected_account_id": "100001",
+            "roster_storage": "per_product_cache",
+            "auto_accounts": false,
+            "include_videos": false,
+            "pause_when_empty": false
+          },
+          "created": 2000000000.0,
+          "started": 0
+        }
+      ],
+      "qc_workbench_batch_items": [
+        {
+          "batch": "seed",
+          "position": 0,
+          "account": "100001",
+          "product": "100002",
+          "name": "track",
+          "stage": "needs_draft",
+          "plan": "",
+          "message": "发布前尚未核实该商品与所选抖音号的计划关系。"
+        }
+      ]
+    },
+    "actions": [
+      {
+        "kind": "recheck",
+        "payload": {
+          "batch_id": "seed",
+          "advertiser_id": "100001"
+        }
+      }
+    ],
+    "io": {
+      "preflight": "read-error"
+    }
+  },
+  {
+    "name": "regroup-fixed-regroup",
+    "seed": {
+      "qc_workbench_batches": [
+        {
+          "batch": "seed",
+          "account": "100001",
+          "config": {
+            "budget": "100",
+            "roi": "2",
+            "account_ids": [
+              "sample_a",
+              "sample_b"
+            ],
+            "expected_account_id": "100001",
+            "roster_storage": "per_product_cache",
+            "auto_accounts": false,
+            "include_videos": false,
+            "pause_when_empty": false
+          },
+          "created": 2000000000.0,
+          "started": 0
+        }
+      ],
+      "qc_workbench_batch_items": [
+        {
+          "batch": "seed",
+          "position": 0,
+          "account": "100001",
+          "product": "100002",
+          "name": "track",
+          "stage": "ready",
+          "plan": "",
+          "message": ""
+        },
+        {
+          "batch": "seed",
+          "position": 1,
+          "account": "100001",
+          "product": "100002",
+          "name": "track2",
+          "stage": "submitted",
+          "plan": "",
+          "message": ""
+        }
+      ]
+    },
+    "actions": [
+      {
+        "kind": "regroup",
+        "payload": {
+          "batch_id": "seed",
+          "advertiser_id": "100001",
+          "independent_account_ids": [
+            "sample_b"
+          ],
+          "expected_item_ids": [
+            "track",
+            "track2"
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "name": "regroup-fixed-regroup_preview",
+    "seed": {
+      "qc_workbench_batches": [
+        {
+          "batch": "seed",
+          "account": "100001",
+          "config": {
+            "budget": "100",
+            "roi": "2",
+            "account_ids": [
+              "sample_a",
+              "sample_b"
+            ],
+            "expected_account_id": "100001",
+            "roster_storage": "per_product_cache",
+            "auto_accounts": false,
+            "include_videos": false,
+            "pause_when_empty": false
+          },
+          "created": 2000000000.0,
+          "started": 0
+        }
+      ],
+      "qc_workbench_batch_items": [
+        {
+          "batch": "seed",
+          "position": 0,
+          "account": "100001",
+          "product": "100002",
+          "name": "track",
+          "stage": "ready",
+          "plan": "",
+          "message": ""
+        },
+        {
+          "batch": "seed",
+          "position": 1,
+          "account": "100001",
+          "product": "100002",
+          "name": "track2",
+          "stage": "submitted",
+          "plan": "",
+          "message": ""
+        }
+      ]
+    },
+    "actions": [
+      {
+        "kind": "regroup_preview",
+        "payload": {
+          "batch_id": "seed",
+          "advertiser_id": "100001",
+          "independent_account_ids": [
+            "sample_b"
+          ],
+          "expected_item_ids": [
+            "track",
+            "track2"
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "name": "cross-api-pending-None",
+    "seed": {
+      "qc_workbench_batches": [
+        {
+          "batch": "seed",
+          "account": "100001",
+          "config": {
+            "budget": "100",
+            "roi": "2",
+            "account_ids": [
+              "sample_a"
+            ],
+            "expected_account_id": "100001",
+            "roster_storage": "per_product_cache",
+            "auto_accounts": false,
+            "include_videos": false,
+            "pause_when_empty": false
+          },
+          "created": 2000000000.0,
+          "started": 0
+        }
+      ],
+      "qc_workbench_batch_items": [
+        {
+          "batch": "seed",
+          "position": 0,
+          "account": "100001",
+          "product": "100002",
+          "name": "track",
+          "stage": "ready",
+          "plan": "",
+          "message": ""
+        }
+      ],
+      "qc_creations": [
+        {
+          "account": "100001",
+          "product": "100002",
+          "name": "api",
+          "plan": null,
+          "stage": "pending",
+          "pause": 0
+        }
+      ]
+    },
+    "actions": [
+      {
+        "kind": "publish",
+        "payload": {
+          "batch_id": "seed",
+          "advertiser_id": "100001"
+        }
+      }
+    ]
+  },
+  {
+    "name": "cross-api-pending-['sample_a']",
+    "seed": {
+      "qc_workbench_batches": [
+        {
+          "batch": "seed",
+          "account": "100001",
+          "config": {
+            "budget": "100",
+            "roi": "2",
+            "account_ids": [
+              "sample_a"
+            ],
+            "expected_account_id": "100001",
+            "roster_storage": "per_product_cache",
+            "auto_accounts": false,
+            "include_videos": false,
+            "pause_when_empty": false
+          },
+          "created": 2000000000.0,
+          "started": 0
+        }
+      ],
+      "qc_workbench_batch_items": [
+        {
+          "batch": "seed",
+          "position": 0,
+          "account": "100001",
+          "product": "100002",
+          "name": "track",
+          "stage": "ready",
+          "plan": "",
+          "message": ""
+        }
+      ],
+      "qc_creations": [
+        {
+          "account": "100001",
+          "product": "100002",
+          "name": "api",
+          "plan": null,
+          "stage": "pending",
+          "pause": 0
+        }
+      ],
+      "qc_api_creation_scopes": [
+        {
+          "account": "100001",
+          "product": "100002",
+          "actors": "",
+          "name": "api",
+          "plan": "",
+          "handles": [
+            "sample_a"
+          ]
+        }
+      ]
+    },
+    "actions": [
+      {
+        "kind": "publish",
+        "payload": {
+          "batch_id": "seed",
+          "advertiser_id": "100001"
+        }
+      }
+    ]
+  },
+  {
+    "name": "cross-api-pending-['sample_b']",
+    "seed": {
+      "qc_workbench_batches": [
+        {
+          "batch": "seed",
+          "account": "100001",
+          "config": {
+            "budget": "100",
+            "roi": "2",
+            "account_ids": [
+              "sample_a"
+            ],
+            "expected_account_id": "100001",
+            "roster_storage": "per_product_cache",
+            "auto_accounts": false,
+            "include_videos": false,
+            "pause_when_empty": false
+          },
+          "created": 2000000000.0,
+          "started": 0
+        }
+      ],
+      "qc_workbench_batch_items": [
+        {
+          "batch": "seed",
+          "position": 0,
+          "account": "100001",
+          "product": "100002",
+          "name": "track",
+          "stage": "ready",
+          "plan": "",
+          "message": ""
+        }
+      ],
+      "qc_creations": [
+        {
+          "account": "100001",
+          "product": "100002",
+          "name": "api",
+          "plan": null,
+          "stage": "pending",
+          "pause": 0
+        }
+      ],
+      "qc_api_creation_scopes": [
+        {
+          "account": "100001",
+          "product": "100002",
+          "actors": "",
+          "name": "api",
+          "plan": "",
+          "handles": [
+            "sample_b"
+          ]
+        }
+      ]
+    },
+    "actions": [
+      {
+        "kind": "publish",
+        "payload": {
+          "batch_id": "seed",
+          "advertiser_id": "100001"
+        }
+      }
+    ]
+  },
+  {
+    "name": "cross-api-unknown-None",
+    "seed": {
+      "qc_workbench_batches": [
+        {
+          "batch": "seed",
+          "account": "100001",
+          "config": {
+            "budget": "100",
+            "roi": "2",
+            "account_ids": [
+              "sample_a"
+            ],
+            "expected_account_id": "100001",
+            "roster_storage": "per_product_cache",
+            "auto_accounts": false,
+            "include_videos": false,
+            "pause_when_empty": false
+          },
+          "created": 2000000000.0,
+          "started": 0
+        }
+      ],
+      "qc_workbench_batch_items": [
+        {
+          "batch": "seed",
+          "position": 0,
+          "account": "100001",
+          "product": "100002",
+          "name": "track",
+          "stage": "ready",
+          "plan": "",
+          "message": ""
+        }
+      ],
+      "qc_creations": [
+        {
+          "account": "100001",
+          "product": "100002",
+          "name": "api",
+          "plan": null,
+          "stage": "unknown",
+          "pause": 0
+        }
+      ]
+    },
+    "actions": [
+      {
+        "kind": "publish",
+        "payload": {
+          "batch_id": "seed",
+          "advertiser_id": "100001"
+        }
+      }
+    ]
+  },
+  {
+    "name": "cross-api-unknown-['sample_a']",
+    "seed": {
+      "qc_workbench_batches": [
+        {
+          "batch": "seed",
+          "account": "100001",
+          "config": {
+            "budget": "100",
+            "roi": "2",
+            "account_ids": [
+              "sample_a"
+            ],
+            "expected_account_id": "100001",
+            "roster_storage": "per_product_cache",
+            "auto_accounts": false,
+            "include_videos": false,
+            "pause_when_empty": false
+          },
+          "created": 2000000000.0,
+          "started": 0
+        }
+      ],
+      "qc_workbench_batch_items": [
+        {
+          "batch": "seed",
+          "position": 0,
+          "account": "100001",
+          "product": "100002",
+          "name": "track",
+          "stage": "ready",
+          "plan": "",
+          "message": ""
+        }
+      ],
+      "qc_creations": [
+        {
+          "account": "100001",
+          "product": "100002",
+          "name": "api",
+          "plan": null,
+          "stage": "unknown",
+          "pause": 0
+        }
+      ],
+      "qc_api_creation_scopes": [
+        {
+          "account": "100001",
+          "product": "100002",
+          "actors": "",
+          "name": "api",
+          "plan": "",
+          "handles": [
+            "sample_a"
+          ]
+        }
+      ]
+    },
+    "actions": [
+      {
+        "kind": "publish",
+        "payload": {
+          "batch_id": "seed",
+          "advertiser_id": "100001"
+        }
+      }
+    ]
+  },
+  {
+    "name": "cross-api-unknown-['sample_b']",
+    "seed": {
+      "qc_workbench_batches": [
+        {
+          "batch": "seed",
+          "account": "100001",
+          "config": {
+            "budget": "100",
+            "roi": "2",
+            "account_ids": [
+              "sample_a"
+            ],
+            "expected_account_id": "100001",
+            "roster_storage": "per_product_cache",
+            "auto_accounts": false,
+            "include_videos": false,
+            "pause_when_empty": false
+          },
+          "created": 2000000000.0,
+          "started": 0
+        }
+      ],
+      "qc_workbench_batch_items": [
+        {
+          "batch": "seed",
+          "position": 0,
+          "account": "100001",
+          "product": "100002",
+          "name": "track",
+          "stage": "ready",
+          "plan": "",
+          "message": ""
+        }
+      ],
+      "qc_creations": [
+        {
+          "account": "100001",
+          "product": "100002",
+          "name": "api",
+          "plan": null,
+          "stage": "unknown",
+          "pause": 0
+        }
+      ],
+      "qc_api_creation_scopes": [
+        {
+          "account": "100001",
+          "product": "100002",
+          "actors": "",
+          "name": "api",
+          "plan": "",
+          "handles": [
+            "sample_b"
+          ]
+        }
+      ]
+    },
+    "actions": [
+      {
+        "kind": "publish",
+        "payload": {
+          "batch_id": "seed",
+          "advertiser_id": "100001"
+        }
+      }
+    ]
+  },
+  {
+    "name": "cross-api-created-None",
+    "seed": {
+      "qc_workbench_batches": [
+        {
+          "batch": "seed",
+          "account": "100001",
+          "config": {
+            "budget": "100",
+            "roi": "2",
+            "account_ids": [
+              "sample_a"
+            ],
+            "expected_account_id": "100001",
+            "roster_storage": "per_product_cache",
+            "auto_accounts": false,
+            "include_videos": false,
+            "pause_when_empty": false
+          },
+          "created": 2000000000.0,
+          "started": 0
+        }
+      ],
+      "qc_workbench_batch_items": [
+        {
+          "batch": "seed",
+          "position": 0,
+          "account": "100001",
+          "product": "100002",
+          "name": "track",
+          "stage": "ready",
+          "plan": "",
+          "message": ""
+        }
+      ],
+      "qc_creations": [
+        {
+          "account": "100001",
+          "product": "100002",
+          "name": "api",
+          "plan": "200003",
+          "stage": "created",
+          "pause": 0
+        }
+      ]
+    },
+    "actions": [
+      {
+        "kind": "publish",
+        "payload": {
+          "batch_id": "seed",
+          "advertiser_id": "100001"
+        }
+      }
+    ]
+  },
+  {
+    "name": "cross-api-created-['sample_a']",
+    "seed": {
+      "qc_workbench_batches": [
+        {
+          "batch": "seed",
+          "account": "100001",
+          "config": {
+            "budget": "100",
+            "roi": "2",
+            "account_ids": [
+              "sample_a"
+            ],
+            "expected_account_id": "100001",
+            "roster_storage": "per_product_cache",
+            "auto_accounts": false,
+            "include_videos": false,
+            "pause_when_empty": false
+          },
+          "created": 2000000000.0,
+          "started": 0
+        }
+      ],
+      "qc_workbench_batch_items": [
+        {
+          "batch": "seed",
+          "position": 0,
+          "account": "100001",
+          "product": "100002",
+          "name": "track",
+          "stage": "ready",
+          "plan": "",
+          "message": ""
+        }
+      ],
+      "qc_creations": [
+        {
+          "account": "100001",
+          "product": "100002",
+          "name": "api",
+          "plan": "200003",
+          "stage": "created",
+          "pause": 0
+        }
+      ],
+      "qc_api_creation_scopes": [
+        {
+          "account": "100001",
+          "product": "100002",
+          "actors": "",
+          "name": "api",
+          "plan": "200003",
+          "handles": [
+            "sample_a"
+          ]
+        }
+      ]
+    },
+    "actions": [
+      {
+        "kind": "publish",
+        "payload": {
+          "batch_id": "seed",
+          "advertiser_id": "100001"
+        }
+      }
+    ]
+  },
+  {
+    "name": "cross-api-created-['sample_b']",
+    "seed": {
+      "qc_workbench_batches": [
+        {
+          "batch": "seed",
+          "account": "100001",
+          "config": {
+            "budget": "100",
+            "roi": "2",
+            "account_ids": [
+              "sample_a"
+            ],
+            "expected_account_id": "100001",
+            "roster_storage": "per_product_cache",
+            "auto_accounts": false,
+            "include_videos": false,
+            "pause_when_empty": false
+          },
+          "created": 2000000000.0,
+          "started": 0
+        }
+      ],
+      "qc_workbench_batch_items": [
+        {
+          "batch": "seed",
+          "position": 0,
+          "account": "100001",
+          "product": "100002",
+          "name": "track",
+          "stage": "ready",
+          "plan": "",
+          "message": ""
+        }
+      ],
+      "qc_creations": [
+        {
+          "account": "100001",
+          "product": "100002",
+          "name": "api",
+          "plan": "200003",
+          "stage": "created",
+          "pause": 0
+        }
+      ],
+      "qc_api_creation_scopes": [
+        {
+          "account": "100001",
+          "product": "100002",
+          "actors": "",
+          "name": "api",
+          "plan": "200003",
+          "handles": [
+            "sample_b"
+          ]
+        }
+      ]
+    },
+    "actions": [
+      {
+        "kind": "publish",
+        "payload": {
+          "batch_id": "seed",
+          "advertiser_id": "100001"
+        }
+      }
+    ]
+  },
+  {
+    "name": "cross-api-paused-None",
+    "seed": {
+      "qc_workbench_batches": [
+        {
+          "batch": "seed",
+          "account": "100001",
+          "config": {
+            "budget": "100",
+            "roi": "2",
+            "account_ids": [
+              "sample_a"
+            ],
+            "expected_account_id": "100001",
+            "roster_storage": "per_product_cache",
+            "auto_accounts": false,
+            "include_videos": false,
+            "pause_when_empty": false
+          },
+          "created": 2000000000.0,
+          "started": 0
+        }
+      ],
+      "qc_workbench_batch_items": [
+        {
+          "batch": "seed",
+          "position": 0,
+          "account": "100001",
+          "product": "100002",
+          "name": "track",
+          "stage": "ready",
+          "plan": "",
+          "message": ""
+        }
+      ],
+      "qc_creations": [
+        {
+          "account": "100001",
+          "product": "100002",
+          "name": "api",
+          "plan": "200003",
+          "stage": "paused",
+          "pause": 0
+        }
+      ]
+    },
+    "actions": [
+      {
+        "kind": "publish",
+        "payload": {
+          "batch_id": "seed",
+          "advertiser_id": "100001"
+        }
+      }
+    ]
+  },
+  {
+    "name": "cross-api-paused-['sample_a']",
+    "seed": {
+      "qc_workbench_batches": [
+        {
+          "batch": "seed",
+          "account": "100001",
+          "config": {
+            "budget": "100",
+            "roi": "2",
+            "account_ids": [
+              "sample_a"
+            ],
+            "expected_account_id": "100001",
+            "roster_storage": "per_product_cache",
+            "auto_accounts": false,
+            "include_videos": false,
+            "pause_when_empty": false
+          },
+          "created": 2000000000.0,
+          "started": 0
+        }
+      ],
+      "qc_workbench_batch_items": [
+        {
+          "batch": "seed",
+          "position": 0,
+          "account": "100001",
+          "product": "100002",
+          "name": "track",
+          "stage": "ready",
+          "plan": "",
+          "message": ""
+        }
+      ],
+      "qc_creations": [
+        {
+          "account": "100001",
+          "product": "100002",
+          "name": "api",
+          "plan": "200003",
+          "stage": "paused",
+          "pause": 0
+        }
+      ],
+      "qc_api_creation_scopes": [
+        {
+          "account": "100001",
+          "product": "100002",
+          "actors": "",
+          "name": "api",
+          "plan": "200003",
+          "handles": [
+            "sample_a"
+          ]
+        }
+      ]
+    },
+    "actions": [
+      {
+        "kind": "publish",
+        "payload": {
+          "batch_id": "seed",
+          "advertiser_id": "100001"
+        }
+      }
+    ]
+  },
+  {
+    "name": "cross-api-paused-['sample_b']",
+    "seed": {
+      "qc_workbench_batches": [
+        {
+          "batch": "seed",
+          "account": "100001",
+          "config": {
+            "budget": "100",
+            "roi": "2",
+            "account_ids": [
+              "sample_a"
+            ],
+            "expected_account_id": "100001",
+            "roster_storage": "per_product_cache",
+            "auto_accounts": false,
+            "include_videos": false,
+            "pause_when_empty": false
+          },
+          "created": 2000000000.0,
+          "started": 0
+        }
+      ],
+      "qc_workbench_batch_items": [
+        {
+          "batch": "seed",
+          "position": 0,
+          "account": "100001",
+          "product": "100002",
+          "name": "track",
+          "stage": "ready",
+          "plan": "",
+          "message": ""
+        }
+      ],
+      "qc_creations": [
+        {
+          "account": "100001",
+          "product": "100002",
+          "name": "api",
+          "plan": "200003",
+          "stage": "paused",
+          "pause": 0
+        }
+      ],
+      "qc_api_creation_scopes": [
+        {
+          "account": "100001",
+          "product": "100002",
+          "actors": "",
+          "name": "api",
+          "plan": "200003",
+          "handles": [
+            "sample_b"
+          ]
+        }
+      ]
+    },
+    "actions": [
+      {
+        "kind": "publish",
+        "payload": {
+          "batch_id": "seed",
+          "advertiser_id": "100001"
+        }
+      }
+    ]
+  },
+  {
+    "name": "cross-api-pause_pending-None",
+    "seed": {
+      "qc_workbench_batches": [
+        {
+          "batch": "seed",
+          "account": "100001",
+          "config": {
+            "budget": "100",
+            "roi": "2",
+            "account_ids": [
+              "sample_a"
+            ],
+            "expected_account_id": "100001",
+            "roster_storage": "per_product_cache",
+            "auto_accounts": false,
+            "include_videos": false,
+            "pause_when_empty": false
+          },
+          "created": 2000000000.0,
+          "started": 0
+        }
+      ],
+      "qc_workbench_batch_items": [
+        {
+          "batch": "seed",
+          "position": 0,
+          "account": "100001",
+          "product": "100002",
+          "name": "track",
+          "stage": "ready",
+          "plan": "",
+          "message": ""
+        }
+      ],
+      "qc_creations": [
+        {
+          "account": "100001",
+          "product": "100002",
+          "name": "api",
+          "plan": "200003",
+          "stage": "pause_pending",
+          "pause": 0
+        }
+      ]
+    },
+    "actions": [
+      {
+        "kind": "publish",
+        "payload": {
+          "batch_id": "seed",
+          "advertiser_id": "100001"
+        }
+      }
+    ]
+  },
+  {
+    "name": "cross-api-pause_pending-['sample_a']",
+    "seed": {
+      "qc_workbench_batches": [
+        {
+          "batch": "seed",
+          "account": "100001",
+          "config": {
+            "budget": "100",
+            "roi": "2",
+            "account_ids": [
+              "sample_a"
+            ],
+            "expected_account_id": "100001",
+            "roster_storage": "per_product_cache",
+            "auto_accounts": false,
+            "include_videos": false,
+            "pause_when_empty": false
+          },
+          "created": 2000000000.0,
+          "started": 0
+        }
+      ],
+      "qc_workbench_batch_items": [
+        {
+          "batch": "seed",
+          "position": 0,
+          "account": "100001",
+          "product": "100002",
+          "name": "track",
+          "stage": "ready",
+          "plan": "",
+          "message": ""
+        }
+      ],
+      "qc_creations": [
+        {
+          "account": "100001",
+          "product": "100002",
+          "name": "api",
+          "plan": "200003",
+          "stage": "pause_pending",
+          "pause": 0
+        }
+      ],
+      "qc_api_creation_scopes": [
+        {
+          "account": "100001",
+          "product": "100002",
+          "actors": "",
+          "name": "api",
+          "plan": "200003",
+          "handles": [
+            "sample_a"
+          ]
+        }
+      ]
+    },
+    "actions": [
+      {
+        "kind": "publish",
+        "payload": {
+          "batch_id": "seed",
+          "advertiser_id": "100001"
+        }
+      }
+    ]
+  },
+  {
+    "name": "cross-api-pause_pending-['sample_b']",
+    "seed": {
+      "qc_workbench_batches": [
+        {
+          "batch": "seed",
+          "account": "100001",
+          "config": {
+            "budget": "100",
+            "roi": "2",
+            "account_ids": [
+              "sample_a"
+            ],
+            "expected_account_id": "100001",
+            "roster_storage": "per_product_cache",
+            "auto_accounts": false,
+            "include_videos": false,
+            "pause_when_empty": false
+          },
+          "created": 2000000000.0,
+          "started": 0
+        }
+      ],
+      "qc_workbench_batch_items": [
+        {
+          "batch": "seed",
+          "position": 0,
+          "account": "100001",
+          "product": "100002",
+          "name": "track",
+          "stage": "ready",
+          "plan": "",
+          "message": ""
+        }
+      ],
+      "qc_creations": [
+        {
+          "account": "100001",
+          "product": "100002",
+          "name": "api",
+          "plan": "200003",
+          "stage": "pause_pending",
+          "pause": 0
+        }
+      ],
+      "qc_api_creation_scopes": [
+        {
+          "account": "100001",
+          "product": "100002",
+          "actors": "",
+          "name": "api",
+          "plan": "200003",
+          "handles": [
+            "sample_b"
+          ]
+        }
+      ]
+    },
+    "actions": [
+      {
+        "kind": "publish",
+        "payload": {
+          "batch_id": "seed",
+          "advertiser_id": "100001"
+        }
+      }
+    ]
+  },
+  {
+    "name": "cross-loose-waiting-None",
+    "seed": {
+      "qc_workbench_batches": [
+        {
+          "batch": "seed",
+          "account": "100001",
+          "config": {
+            "budget": "100",
+            "roi": "2",
+            "account_ids": [
+              "sample_a"
+            ],
+            "expected_account_id": "100001",
+            "roster_storage": "per_product_cache",
+            "auto_accounts": false,
+            "include_videos": false,
+            "pause_when_empty": true
+          },
+          "created": 2000000000.0,
+          "started": 0
+        }
+      ],
+      "qc_workbench_batch_items": [
+        {
+          "batch": "seed",
+          "position": 0,
+          "account": "100001",
+          "product": "100002",
+          "name": "track",
+          "stage": "ready",
+          "plan": "",
+          "message": ""
+        }
+      ],
+      "qc_workbench_plan_names": [
+        {
+          "tracking": "track",
+          "display": "合成计划",
+          "submitted": null,
+          "official_id": null
+        },
+        {
+          "tracking": "loose",
+          "display": "合成计划",
+          "submitted": null,
+          "official_id": null
+        }
+      ],
+      "qc_workbench_receipts": [
+        {
+          "account": "100001",
+          "product": "100002",
+          "name": "loose",
+          "authors": [
+            "sample_a"
+          ],
+          "created": 1999999990.0,
+          "stage": "waiting",
+          "plan": null,
+          "message": ""
+        }
+      ]
+    },
+    "actions": [
+      {
+        "kind": "publish",
+        "payload": {
+          "batch_id": "seed",
+          "advertiser_id": "100001"
+        }
+      }
+    ]
+  },
+  {
+    "name": "cross-loose-waiting-2000000000.0",
+    "seed": {
+      "qc_workbench_batches": [
+        {
+          "batch": "seed",
+          "account": "100001",
+          "config": {
+            "budget": "100",
+            "roi": "2",
+            "account_ids": [
+              "sample_a"
+            ],
+            "expected_account_id": "100001",
+            "roster_storage": "per_product_cache",
+            "auto_accounts": false,
+            "include_videos": false,
+            "pause_when_empty": true
+          },
+          "created": 2000000000.0,
+          "started": 0
+        }
+      ],
+      "qc_workbench_batch_items": [
+        {
+          "batch": "seed",
+          "position": 0,
+          "account": "100001",
+          "product": "100002",
+          "name": "track",
+          "stage": "ready",
+          "plan": "",
+          "message": ""
+        }
+      ],
+      "qc_workbench_plan_names": [
+        {
+          "tracking": "track",
+          "display": "合成计划",
+          "submitted": null,
+          "official_id": null
+        },
+        {
+          "tracking": "loose",
+          "display": "合成计划",
+          "submitted": 2000000000.0,
+          "official_id": null
+        }
+      ],
+      "qc_workbench_receipts": [
+        {
+          "account": "100001",
+          "product": "100002",
+          "name": "loose",
+          "authors": [
+            "sample_a"
+          ],
+          "created": 1999999990.0,
+          "stage": "waiting",
+          "plan": null,
+          "message": ""
+        }
+      ]
+    },
+    "actions": [
+      {
+        "kind": "publish",
+        "payload": {
+          "batch_id": "seed",
+          "advertiser_id": "100001"
+        }
+      }
+    ]
+  },
+  {
+    "name": "cross-loose-paused-2000000000.0",
+    "seed": {
+      "qc_workbench_batches": [
+        {
+          "batch": "seed",
+          "account": "100001",
+          "config": {
+            "budget": "100",
+            "roi": "2",
+            "account_ids": [
+              "sample_a"
+            ],
+            "expected_account_id": "100001",
+            "roster_storage": "per_product_cache",
+            "auto_accounts": false,
+            "include_videos": false,
+            "pause_when_empty": true
+          },
+          "created": 2000000000.0,
+          "started": 0
+        }
+      ],
+      "qc_workbench_batch_items": [
+        {
+          "batch": "seed",
+          "position": 0,
+          "account": "100001",
+          "product": "100002",
+          "name": "track",
+          "stage": "ready",
+          "plan": "",
+          "message": ""
+        }
+      ],
+      "qc_workbench_plan_names": [
+        {
+          "tracking": "track",
+          "display": "合成计划",
+          "submitted": null,
+          "official_id": null
+        },
+        {
+          "tracking": "loose",
+          "display": "合成计划",
+          "submitted": 2000000000.0,
+          "official_id": null
+        }
+      ],
+      "qc_workbench_receipts": [
+        {
+          "account": "100001",
+          "product": "100002",
+          "name": "loose",
+          "authors": [
+            "sample_a"
+          ],
+          "created": 1999999990.0,
+          "stage": "paused",
+          "plan": "200003",
+          "message": ""
+        }
+      ]
+    },
+    "actions": [
+      {
+        "kind": "publish",
+        "payload": {
+          "batch_id": "seed",
+          "advertiser_id": "100001"
+        }
+      }
+    ]
+  },
+  {
+    "name": "before-claim-receipt",
+    "seed": {
+      "qc_workbench_batches": [
+        {
+          "batch": "seed",
+          "account": "100001",
+          "config": {
+            "budget": "100",
+            "roi": "2",
+            "account_ids": [
+              "sample_a"
+            ],
+            "expected_account_id": "100001",
+            "roster_storage": "per_product_cache",
+            "auto_accounts": false,
+            "include_videos": false,
+            "pause_when_empty": false
+          },
+          "created": 2000000000.0,
+          "started": 0
+        }
+      ],
+      "qc_workbench_batch_items": [
+        {
+          "batch": "seed",
+          "position": 0,
+          "account": "100001",
+          "product": "100002",
+          "name": "track",
+          "stage": "ready",
+          "plan": "",
+          "message": ""
+        }
+      ],
+      "qc_workbench_plan_names": [
+        {
+          "tracking": "track",
+          "display": "合成计划",
+          "submitted": null,
+          "official_id": null
+        }
+      ]
+    },
+    "actions": [
+      {
+        "kind": "publish",
+        "payload": {
+          "batch_id": "seed",
+          "advertiser_id": "100001"
+        }
+      }
+    ],
+    "io": {
+      "interference": "receipt"
+    }
+  },
+  {
+    "name": "before-claim-submitted",
+    "seed": {
+      "qc_workbench_batches": [
+        {
+          "batch": "seed",
+          "account": "100001",
+          "config": {
+            "budget": "100",
+            "roi": "2",
+            "account_ids": [
+              "sample_a"
+            ],
+            "expected_account_id": "100001",
+            "roster_storage": "per_product_cache",
+            "auto_accounts": false,
+            "include_videos": false,
+            "pause_when_empty": false
+          },
+          "created": 2000000000.0,
+          "started": 0
+        }
+      ],
+      "qc_workbench_batch_items": [
+        {
+          "batch": "seed",
+          "position": 0,
+          "account": "100001",
+          "product": "100002",
+          "name": "track",
+          "stage": "ready",
+          "plan": "",
+          "message": ""
+        }
+      ],
+      "qc_workbench_plan_names": [
+        {
+          "tracking": "track",
+          "display": "合成计划",
+          "submitted": null,
+          "official_id": null
+        }
+      ]
+    },
+    "actions": [
+      {
+        "kind": "publish",
+        "payload": {
+          "batch_id": "seed",
+          "advertiser_id": "100001"
+        }
+      }
+    ],
+    "io": {
+      "interference": "submitted"
+    }
+  },
+  {
+    "name": "before-claim-excluded",
+    "seed": {
+      "qc_workbench_batches": [
+        {
+          "batch": "seed",
+          "account": "100001",
+          "config": {
+            "budget": "100",
+            "roi": "2",
+            "account_ids": [
+              "sample_a"
+            ],
+            "expected_account_id": "100001",
+            "roster_storage": "per_product_cache",
+            "auto_accounts": false,
+            "include_videos": false,
+            "pause_when_empty": false
+          },
+          "created": 2000000000.0,
+          "started": 0
+        }
+      ],
+      "qc_workbench_batch_items": [
+        {
+          "batch": "seed",
+          "position": 0,
+          "account": "100001",
+          "product": "100002",
+          "name": "track",
+          "stage": "ready",
+          "plan": "",
+          "message": ""
+        }
+      ],
+      "qc_workbench_plan_names": [
+        {
+          "tracking": "track",
+          "display": "合成计划",
+          "submitted": null,
+          "official_id": null
+        }
+      ]
+    },
+    "actions": [
+      {
+        "kind": "publish",
+        "payload": {
+          "batch_id": "seed",
+          "advertiser_id": "100001"
+        }
+      }
+    ],
+    "io": {
+      "interference": "excluded"
+    }
+  },
+  {
+    "name": "before-claim-archive",
+    "seed": {
+      "qc_workbench_batches": [
+        {
+          "batch": "seed",
+          "account": "100001",
+          "config": {
+            "budget": "100",
+            "roi": "2",
+            "account_ids": [
+              "sample_a"
+            ],
+            "expected_account_id": "100001",
+            "roster_storage": "per_product_cache",
+            "auto_accounts": false,
+            "include_videos": false,
+            "pause_when_empty": false
+          },
+          "created": 2000000000.0,
+          "started": 0
+        }
+      ],
+      "qc_workbench_batch_items": [
+        {
+          "batch": "seed",
+          "position": 0,
+          "account": "100001",
+          "product": "100002",
+          "name": "track",
+          "stage": "ready",
+          "plan": "",
+          "message": ""
+        }
+      ],
+      "qc_workbench_plan_names": [
+        {
+          "tracking": "track",
+          "display": "合成计划",
+          "submitted": null,
+          "official_id": null
+        }
+      ]
+    },
+    "actions": [
+      {
+        "kind": "publish",
+        "payload": {
+          "batch_id": "seed",
+          "advertiser_id": "100001"
+        }
+      }
+    ],
+    "io": {
+      "interference": "archive"
+    }
+  },
+  {
+    "name": "before-claim-stage-change",
+    "seed": {
+      "qc_workbench_batches": [
+        {
+          "batch": "seed",
+          "account": "100001",
+          "config": {
+            "budget": "100",
+            "roi": "2",
+            "account_ids": [
+              "sample_a"
+            ],
+            "expected_account_id": "100001",
+            "roster_storage": "per_product_cache",
+            "auto_accounts": false,
+            "include_videos": false,
+            "pause_when_empty": false
+          },
+          "created": 2000000000.0,
+          "started": 0
+        }
+      ],
+      "qc_workbench_batch_items": [
+        {
+          "batch": "seed",
+          "position": 0,
+          "account": "100001",
+          "product": "100002",
+          "name": "track",
+          "stage": "ready",
+          "plan": "",
+          "message": ""
+        }
+      ],
+      "qc_workbench_plan_names": [
+        {
+          "tracking": "track",
+          "display": "合成计划",
+          "submitted": null,
+          "official_id": null
+        }
+      ]
+    },
+    "actions": [
+      {
+        "kind": "publish",
+        "payload": {
+          "batch_id": "seed",
+          "advertiser_id": "100001"
+        }
+      }
+    ],
+    "io": {
+      "interference": "stage-change"
+    }
+  },
+  {
+    "name": "preflight-insert-rolls-back-claim",
+    "seed": {
+      "qc_workbench_batches": [
+        {
+          "batch": "seed",
+          "account": "100001",
+          "config": {
+            "budget": "100",
+            "roi": "2",
+            "account_ids": [
+              "sample_a",
+              "sample_b"
+            ],
+            "expected_account_id": "100001",
+            "roster_storage": "per_product_cache",
+            "auto_accounts": false,
+            "include_videos": false,
+            "pause_when_empty": false
+          },
+          "created": 2000000000.0,
+          "started": 0
+        }
+      ],
+      "qc_workbench_batch_items": [
+        {
+          "batch": "seed",
+          "position": 0,
+          "account": "100001",
+          "product": "100002",
+          "name": "track",
+          "stage": "ready",
+          "plan": "",
+          "message": ""
+        }
+      ],
+      "qc_workbench_plan_names": [
+        {
+          "tracking": "track",
+          "display": "合成计划",
+          "submitted": null,
+          "official_id": null
+        }
+      ],
+      "qc_workbench_preflight": [
+        {
+          "tracking": "track",
+          "proof": {}
+        }
+      ]
+    },
+    "actions": [
+      {
+        "kind": "publish",
+        "payload": {
+          "batch_id": "seed",
+          "advertiser_id": "100001"
+        }
+      }
+    ]
+  },
+  {
+    "name": "fallback-prepare-error-137",
+    "seed": {
+      "qc_workbench_batches": [
+        {
+          "batch": "seed",
+          "account": "100001",
+          "config": {
+            "budget": "100",
+            "roi": "2",
+            "account_ids": [
+              "sample_a",
+              "sample_b"
+            ],
+            "expected_account_id": "100001",
+            "roster_storage": "per_product_cache",
+            "auto_accounts": false,
+            "include_videos": false,
+            "pause_when_empty": false
+          },
+          "created": 2000000000.0,
+          "started": 0
+        }
+      ],
+      "qc_workbench_batch_items": [
+        {
+          "batch": "seed",
+          "position": 0,
+          "account": "100001",
+          "product": "100002",
+          "name": "track",
+          "stage": "ready",
+          "plan": "",
+          "message": ""
+        }
+      ],
+      "qc_workbench_plan_names": [
+        {
+          "tracking": "track",
+          "display": "合成计划",
+          "submitted": null,
+          "official_id": null
+        }
+      ]
+    },
+    "actions": [
+      {
+        "kind": "publish",
+        "payload": {
+          "batch_id": "seed",
+          "advertiser_id": "100001"
+        }
+      }
+    ],
+    "io": {
+      "mode": "prepare-error",
+      "error_message": "English only"
+    }
+  },
+  {
+    "name": "fallback-prepare-error-138",
+    "seed": {
+      "qc_workbench_batches": [
+        {
+          "batch": "seed",
+          "account": "100001",
+          "config": {
+            "budget": "100",
+            "roi": "2",
+            "account_ids": [
+              "sample_a",
+              "sample_b"
+            ],
+            "expected_account_id": "100001",
+            "roster_storage": "per_product_cache",
+            "auto_accounts": false,
+            "include_videos": false,
+            "pause_when_empty": false
+          },
+          "created": 2000000000.0,
+          "started": 0
+        }
+      ],
+      "qc_workbench_batch_items": [
+        {
+          "batch": "seed",
+          "position": 0,
+          "account": "100001",
+          "product": "100002",
+          "name": "track",
+          "stage": "ready",
+          "plan": "",
+          "message": ""
+        }
+      ],
+      "qc_workbench_plan_names": [
+        {
+          "tracking": "track",
+          "display": "合成计划",
+          "submitted": null,
+          "official_id": null
+        }
+      ]
+    },
+    "actions": [
+      {
+        "kind": "publish",
+        "payload": {
+          "batch_id": "seed",
+          "advertiser_id": "100001"
+        }
+      }
+    ],
+    "io": {
+      "mode": "prepare-error",
+      "error_message": "[链接]"
+    }
+  },
+  {
+    "name": "fallback-prepare-error-139",
+    "seed": {
+      "qc_workbench_batches": [
+        {
+          "batch": "seed",
+          "account": "100001",
+          "config": {
+            "budget": "100",
+            "roi": "2",
+            "account_ids": [
+              "sample_a",
+              "sample_b"
+            ],
+            "expected_account_id": "100001",
+            "roster_storage": "per_product_cache",
+            "auto_accounts": false,
+            "include_videos": false,
+            "pause_when_empty": false
+          },
+          "created": 2000000000.0,
+          "started": 0
+        }
+      ],
+      "qc_workbench_batch_items": [
+        {
+          "batch": "seed",
+          "position": 0,
+          "account": "100001",
+          "product": "100002",
+          "name": "track",
+          "stage": "ready",
+          "plan": "",
+          "message": ""
+        }
+      ],
+      "qc_workbench_plan_names": [
+        {
+          "tracking": "track",
+          "display": "合成计划",
+          "submitted": null,
+          "official_id": null
+        }
+      ]
+    },
+    "actions": [
+      {
+        "kind": "publish",
+        "payload": {
+          "batch_id": "seed",
+          "advertiser_id": "100001"
+        }
+      }
+    ],
+    "io": {
+      "mode": "prepare-error",
+      "error_message": "当前步骤未取得可核实的结果。"
+    }
+  },
+  {
+    "name": "fallback-prepare-error-140",
+    "seed": {
+      "qc_workbench_batches": [
+        {
+          "batch": "seed",
+          "account": "100001",
+          "config": {
+            "budget": "100",
+            "roi": "2",
+            "account_ids": [
+              "sample_a",
+              "sample_b"
+            ],
+            "expected_account_id": "100001",
+            "roster_storage": "per_product_cache",
+            "auto_accounts": false,
+            "include_videos": false,
+            "pause_when_empty": false
+          },
+          "created": 2000000000.0,
+          "started": 0
+        }
+      ],
+      "qc_workbench_batch_items": [
+        {
+          "batch": "seed",
+          "position": 0,
+          "account": "100001",
+          "product": "100002",
+          "name": "track",
+          "stage": "ready",
+          "plan": "",
+          "message": ""
+        }
+      ],
+      "qc_workbench_plan_names": [
+        {
+          "tracking": "track",
+          "display": "合成计划",
+          "submitted": null,
+          "official_id": null
+        }
+      ]
+    },
+    "actions": [
+      {
+        "kind": "publish",
+        "payload": {
+          "batch_id": "seed",
+          "advertiser_id": "100001"
+        }
+      }
+    ],
+    "io": {
+      "mode": "prepare-error",
+      "error_message": "&#24403;前步骤未取得可核实的结果。"
+    }
+  },
+  {
+    "name": "fallback-submit-error-141",
+    "seed": {
+      "qc_workbench_batches": [
+        {
+          "batch": "seed",
+          "account": "100001",
+          "config": {
+            "budget": "100",
+            "roi": "2",
+            "account_ids": [
+              "sample_a",
+              "sample_b"
+            ],
+            "expected_account_id": "100001",
+            "roster_storage": "per_product_cache",
+            "auto_accounts": false,
+            "include_videos": false,
+            "pause_when_empty": false
+          },
+          "created": 2000000000.0,
+          "started": 0
+        }
+      ],
+      "qc_workbench_batch_items": [
+        {
+          "batch": "seed",
+          "position": 0,
+          "account": "100001",
+          "product": "100002",
+          "name": "track",
+          "stage": "ready",
+          "plan": "",
+          "message": ""
+        }
+      ],
+      "qc_workbench_plan_names": [
+        {
+          "tracking": "track",
+          "display": "合成计划",
+          "submitted": null,
+          "official_id": null
+        }
+      ]
+    },
+    "actions": [
+      {
+        "kind": "publish",
+        "payload": {
+          "batch_id": "seed",
+          "advertiser_id": "100001"
+        }
+      }
+    ],
+    "io": {
+      "mode": "submit-error",
+      "error_message": "English only"
+    }
+  },
+  {
+    "name": "fallback-submit-error-142",
+    "seed": {
+      "qc_workbench_batches": [
+        {
+          "batch": "seed",
+          "account": "100001",
+          "config": {
+            "budget": "100",
+            "roi": "2",
+            "account_ids": [
+              "sample_a",
+              "sample_b"
+            ],
+            "expected_account_id": "100001",
+            "roster_storage": "per_product_cache",
+            "auto_accounts": false,
+            "include_videos": false,
+            "pause_when_empty": false
+          },
+          "created": 2000000000.0,
+          "started": 0
+        }
+      ],
+      "qc_workbench_batch_items": [
+        {
+          "batch": "seed",
+          "position": 0,
+          "account": "100001",
+          "product": "100002",
+          "name": "track",
+          "stage": "ready",
+          "plan": "",
+          "message": ""
+        }
+      ],
+      "qc_workbench_plan_names": [
+        {
+          "tracking": "track",
+          "display": "合成计划",
+          "submitted": null,
+          "official_id": null
+        }
+      ]
+    },
+    "actions": [
+      {
+        "kind": "publish",
+        "payload": {
+          "batch_id": "seed",
+          "advertiser_id": "100001"
+        }
+      }
+    ],
+    "io": {
+      "mode": "submit-error",
+      "error_message": "[链接]"
+    }
+  },
+  {
+    "name": "fallback-submit-error-143",
+    "seed": {
+      "qc_workbench_batches": [
+        {
+          "batch": "seed",
+          "account": "100001",
+          "config": {
+            "budget": "100",
+            "roi": "2",
+            "account_ids": [
+              "sample_a",
+              "sample_b"
+            ],
+            "expected_account_id": "100001",
+            "roster_storage": "per_product_cache",
+            "auto_accounts": false,
+            "include_videos": false,
+            "pause_when_empty": false
+          },
+          "created": 2000000000.0,
+          "started": 0
+        }
+      ],
+      "qc_workbench_batch_items": [
+        {
+          "batch": "seed",
+          "position": 0,
+          "account": "100001",
+          "product": "100002",
+          "name": "track",
+          "stage": "ready",
+          "plan": "",
+          "message": ""
+        }
+      ],
+      "qc_workbench_plan_names": [
+        {
+          "tracking": "track",
+          "display": "合成计划",
+          "submitted": null,
+          "official_id": null
+        }
+      ]
+    },
+    "actions": [
+      {
+        "kind": "publish",
+        "payload": {
+          "batch_id": "seed",
+          "advertiser_id": "100001"
+        }
+      }
+    ],
+    "io": {
+      "mode": "submit-error",
+      "error_message": "当前步骤未取得可核实的结果。"
+    }
+  },
+  {
+    "name": "fallback-submit-error-144",
+    "seed": {
+      "qc_workbench_batches": [
+        {
+          "batch": "seed",
+          "account": "100001",
+          "config": {
+            "budget": "100",
+            "roi": "2",
+            "account_ids": [
+              "sample_a",
+              "sample_b"
+            ],
+            "expected_account_id": "100001",
+            "roster_storage": "per_product_cache",
+            "auto_accounts": false,
+            "include_videos": false,
+            "pause_when_empty": false
+          },
+          "created": 2000000000.0,
+          "started": 0
+        }
+      ],
+      "qc_workbench_batch_items": [
+        {
+          "batch": "seed",
+          "position": 0,
+          "account": "100001",
+          "product": "100002",
+          "name": "track",
+          "stage": "ready",
+          "plan": "",
+          "message": ""
+        }
+      ],
+      "qc_workbench_plan_names": [
+        {
+          "tracking": "track",
+          "display": "合成计划",
+          "submitted": null,
+          "official_id": null
+        }
+      ]
+    },
+    "actions": [
+      {
+        "kind": "publish",
+        "payload": {
+          "batch_id": "seed",
+          "advertiser_id": "100001"
+        }
+      }
+    ],
+    "io": {
+      "mode": "submit-error",
+      "error_message": "&#24403;前步骤未取得可核实的结果。"
+    }
+  },
+  {
+    "name": "pause-just-created-confirmed",
+    "seed": {
+      "qc_workbench_batches": [
+        {
+          "batch": "seed",
+          "account": "100001",
+          "config": {
+            "budget": "100",
+            "roi": "2",
+            "account_ids": [
+              "sample_a"
+            ],
+            "expected_account_id": "100001",
+            "roster_storage": "per_product_cache",
+            "auto_accounts": false,
+            "include_videos": false,
+            "pause_when_empty": true
+          },
+          "created": 2000000000.0,
+          "started": 0
+        }
+      ],
+      "qc_workbench_batch_items": [
+        {
+          "batch": "seed",
+          "position": 0,
+          "account": "100001",
+          "product": "100002",
+          "name": "track",
+          "stage": "ready",
+          "plan": "",
+          "message": ""
+        }
+      ],
+      "qc_workbench_plan_names": [
+        {
+          "tracking": "track",
+          "display": "合成计划",
+          "submitted": null,
+          "official_id": null
+        }
+      ]
+    },
+    "actions": [
+      {
+        "kind": "publish",
+        "payload": {
+          "batch_id": "seed",
+          "advertiser_id": "100001"
+        }
+      }
+    ],
+    "io": {
+      "mode": "pause-confirmed"
+    }
+  }
+]

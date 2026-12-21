@@ -1,0 +1,9 @@
+{
+  "name": "@stylexjs/stylex",
+  "version": "0.17.5",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/facebook/stylex.git"
+  }
+}

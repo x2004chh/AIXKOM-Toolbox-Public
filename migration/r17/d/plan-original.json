@@ -1,0 +1,506 @@
+[
+  {
+    "name": "empty-False",
+    "reply": {
+      "ok": true,
+      "data": {
+        "100002": "new"
+      }
+    }
+  },
+  {
+    "name": "advertiser_id-1",
+    "reply": {
+      "ok": false,
+      "error": "计划视图的账户与当前批次不同。",
+      "code": "",
+      "kind": "",
+      "retryable": false,
+      "item_read": false
+    }
+  },
+  {
+    "name": "complete-2",
+    "reply": {
+      "ok": true,
+      "data": {
+        "100002": "review"
+      }
+    }
+  },
+  {
+    "name": "scope_verified-3",
+    "reply": {
+      "ok": true,
+      "data": {
+        "100002": {
+          "action": "review",
+          "reason": "未能完整核实本次登录态查询的计划范围、条数或快照。"
+        }
+      }
+    }
+  },
+  {
+    "name": "captured_at-4",
+    "reply": {
+      "ok": true,
+      "data": {
+        "100002": "new"
+      }
+    }
+  },
+  {
+    "name": "captured_at-5",
+    "reply": {
+      "ok": true,
+      "data": {
+        "100002": "new"
+      }
+    }
+  },
+  {
+    "name": "captured_at-6",
+    "reply": {
+      "ok": true,
+      "data": {
+        "100002": "new"
+      }
+    }
+  },
+  {
+    "name": "lookup-7",
+    "reply": {
+      "ok": true,
+      "data": {
+        "100002": "new"
+      }
+    }
+  },
+  {
+    "name": "filter_product_ids-8",
+    "reply": {
+      "ok": true,
+      "data": {
+        "100002": "review"
+      }
+    }
+  },
+  {
+    "name": "total-9",
+    "reply": {
+      "ok": true,
+      "data": {
+        "100002": {
+          "action": "review",
+          "reason": "未能完整核实本次登录态查询的计划范围、条数或快照。"
+        }
+      }
+    }
+  },
+  {
+    "name": "read_count-10",
+    "reply": {
+      "ok": true,
+      "data": {
+        "100002": {
+          "action": "review",
+          "reason": "未能完整核实本次登录态查询的计划范围、条数或快照。"
+        }
+      }
+    }
+  },
+  {
+    "name": "exact_search_error-11",
+    "reply": {
+      "ok": true,
+      "data": {
+        "100002": "new"
+      }
+    }
+  },
+  {
+    "name": "existing-sample_a-False-False",
+    "reply": {
+      "ok": true,
+      "data": {
+        "100002": "skip"
+      }
+    }
+  },
+  {
+    "name": "existing-sample_a-True-False",
+    "reply": {
+      "ok": true,
+      "data": {
+        "100002": "skip"
+      }
+    }
+  },
+  {
+    "name": "existing-sample_b-False-False",
+    "reply": {
+      "ok": true,
+      "data": {
+        "100002": "repair"
+      }
+    }
+  },
+  {
+    "name": "existing-sample_b-True-False",
+    "reply": {
+      "ok": true,
+      "data": {
+        "100002": "new"
+      }
+    }
+  },
+  {
+    "name": "error-ordinary-False",
+    "reply": {
+      "ok": false,
+      "error": "合成读取失败。",
+      "code": "",
+      "kind": "",
+      "retryable": false,
+      "item_read": false
+    }
+  },
+  {
+    "name": "error-unavailable-False",
+    "reply": {
+      "ok": false,
+      "error": "合成筛选不可用。",
+      "code": "",
+      "kind": "",
+      "retryable": false,
+      "item_read": false
+    }
+  },
+  {
+    "name": "error-unverified-False",
+    "reply": {
+      "ok": false,
+      "error": "合成范围未核实。",
+      "code": "",
+      "kind": "",
+      "retryable": true,
+      "item_read": false
+    }
+  },
+  {
+    "name": "error-incomplete-False",
+    "reply": {
+      "ok": false,
+      "error": "计划视图未确认商品 100002 的搜索结果。合成未读完。",
+      "code": "",
+      "kind": "",
+      "retryable": true,
+      "item_read": true
+    }
+  },
+  {
+    "name": "error-incomplete-other-owner-False",
+    "reply": {
+      "ok": false,
+      "error": "计划视图未确认商品 100002 的搜索结果。合成未读完。",
+      "code": "",
+      "kind": "",
+      "retryable": true,
+      "item_read": true
+    }
+  },
+  {
+    "name": "error-session-False",
+    "reply": {
+      "ok": false,
+      "error": "合成账户失效。",
+      "code": "account_mismatch",
+      "kind": "qianchuan",
+      "retryable": false,
+      "item_read": false
+    }
+  },
+  {
+    "name": "empty-True",
+    "reply": {
+      "ok": true,
+      "data": {
+        "100002": {
+          "action": "new",
+          "preflight_zero": {
+            "account_id": "100001",
+            "product_id": "100002",
+            "account_ids": [
+              "sample_a"
+            ],
+            "source": "web_product_filter",
+            "complete": true,
+            "total": 0,
+            "checked_at": 2000000000.0
+          }
+        }
+      }
+    }
+  },
+  {
+    "name": "advertiser_id-23",
+    "reply": {
+      "ok": false,
+      "error": "计划视图的广告账户与本批不同。",
+      "code": "account_mismatch",
+      "kind": "qianchuan",
+      "retryable": false,
+      "item_read": false
+    }
+  },
+  {
+    "name": "complete-24",
+    "reply": {
+      "ok": true,
+      "data": {
+        "100002": {
+          "action": "review",
+          "reason": "本次未读全该商品的计划范围。"
+        }
+      }
+    }
+  },
+  {
+    "name": "scope_verified-25",
+    "reply": {
+      "ok": true,
+      "data": {
+        "100002": {
+          "action": "review",
+          "reason": "本次未读全该商品的计划范围。 未能完整核实本次登录态查询的计划范围、条数或快照。"
+        }
+      }
+    }
+  },
+  {
+    "name": "captured_at-26",
+    "reply": {
+      "ok": true,
+      "data": {
+        "100002": {
+          "action": "new",
+          "preflight_zero": {
+            "account_id": "100001",
+            "product_id": "100002",
+            "account_ids": [
+              "sample_a"
+            ],
+            "source": "web_product_filter",
+            "complete": true,
+            "total": 0,
+            "checked_at": 1999999940.0
+          }
+        }
+      }
+    }
+  },
+  {
+    "name": "captured_at-27",
+    "reply": {
+      "ok": true,
+      "data": {
+        "100002": "new"
+      }
+    }
+  },
+  {
+    "name": "captured_at-28",
+    "reply": {
+      "ok": true,
+      "data": {
+        "100002": "new"
+      }
+    }
+  },
+  {
+    "name": "lookup-29",
+    "reply": {
+      "ok": false,
+      "error": "计划视图未返回本款商品 ID 的搜索结果。",
+      "code": "",
+      "kind": "",
+      "retryable": false,
+      "item_read": false
+    }
+  },
+  {
+    "name": "filter_product_ids-30",
+    "reply": {
+      "ok": false,
+      "error": "计划视图未返回本款商品 ID 的搜索结果。",
+      "code": "",
+      "kind": "",
+      "retryable": false,
+      "item_read": false
+    }
+  },
+  {
+    "name": "total-31",
+    "reply": {
+      "ok": true,
+      "data": {
+        "100002": {
+          "action": "review",
+          "reason": "本次未读全该商品的计划范围。 未能完整核实本次登录态查询的计划范围、条数或快照。"
+        }
+      }
+    }
+  },
+  {
+    "name": "read_count-32",
+    "reply": {
+      "ok": true,
+      "data": {
+        "100002": {
+          "action": "review",
+          "reason": "本次未读全该商品的计划范围。 未能完整核实本次登录态查询的计划范围、条数或快照。"
+        }
+      }
+    }
+  },
+  {
+    "name": "exact_search_error-33",
+    "reply": {
+      "ok": true,
+      "data": {
+        "100002": {
+          "action": "new",
+          "preflight_zero": {
+            "account_id": "100001",
+            "product_id": "100002",
+            "account_ids": [
+              "sample_a"
+            ],
+            "source": "web_product_filter",
+            "complete": true,
+            "total": 0,
+            "checked_at": 2000000000.0
+          }
+        }
+      }
+    }
+  },
+  {
+    "name": "existing-sample_a-False-True",
+    "reply": {
+      "ok": true,
+      "data": {
+        "100002": "skip"
+      }
+    }
+  },
+  {
+    "name": "existing-sample_a-True-True",
+    "reply": {
+      "ok": true,
+      "data": {
+        "100002": "skip"
+      }
+    }
+  },
+  {
+    "name": "existing-sample_b-False-True",
+    "reply": {
+      "ok": true,
+      "data": {
+        "100002": "repair"
+      }
+    }
+  },
+  {
+    "name": "existing-sample_b-True-True",
+    "reply": {
+      "ok": true,
+      "data": {
+        "100002": {
+          "action": "new",
+          "preflight_zero": {
+            "account_id": "100001",
+            "product_id": "100002",
+            "account_ids": [
+              "sample_a"
+            ],
+            "source": "web_product_filter",
+            "complete": true,
+            "total": 1,
+            "checked_at": 2000000000.0,
+            "prior_plan_ids": [
+              "200001"
+            ]
+          }
+        }
+      }
+    }
+  },
+  {
+    "name": "error-ordinary-True",
+    "reply": {
+      "ok": false,
+      "error": "合成读取失败。",
+      "code": "",
+      "kind": "",
+      "retryable": false,
+      "item_read": false
+    }
+  },
+  {
+    "name": "error-unavailable-True",
+    "reply": {
+      "ok": false,
+      "error": "合成筛选不可用。",
+      "code": "",
+      "kind": "",
+      "retryable": false,
+      "item_read": false
+    }
+  },
+  {
+    "name": "error-unverified-True",
+    "reply": {
+      "ok": false,
+      "error": "合成范围未核实。",
+      "code": "",
+      "kind": "",
+      "retryable": true,
+      "item_read": false
+    }
+  },
+  {
+    "name": "error-incomplete-True",
+    "reply": {
+      "ok": false,
+      "error": "计划视图未确认商品 100002 的搜索结果。合成未读完。",
+      "code": "",
+      "kind": "",
+      "retryable": true,
+      "item_read": true
+    }
+  },
+  {
+    "name": "error-incomplete-other-owner-True",
+    "reply": {
+      "ok": false,
+      "error": "计划视图未确认商品 100002 的搜索结果。合成未读完。",
+      "code": "",
+      "kind": "",
+      "retryable": false,
+      "item_read": false
+    }
+  },
+  {
+    "name": "error-session-True",
+    "reply": {
+      "ok": false,
+      "error": "合成账户失效。",
+      "code": "account_mismatch",
+      "kind": "qianchuan",
+      "retryable": false,
+      "item_read": false
+    }
+  }
+]

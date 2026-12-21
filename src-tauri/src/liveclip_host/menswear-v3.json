@@ -1,0 +1,37 @@
+{
+  "products": [
+    {
+      "id": "demo-shirt",
+      "name": "衬衫",
+      "sku": "",
+      "aliases": [
+        "长袖衬衣"
+      ]
+    },
+    {
+      "id": "demo-coat",
+      "name": "外套",
+      "sku": "",
+      "aliases": [
+        "夹克"
+      ]
+    }
+  ],
+  "keep": [
+    "面料",
+    "尺码",
+    "版型"
+  ],
+  "exclude": [
+    "手机号",
+    "联系方式"
+  ],
+  "downrank": [
+    "欢迎进来"
+  ],
+  "conflicts": [],
+  "excluded_ids": [],
+  "min_duration_ms": 10000,
+  "max_duration_ms": 90000,
+  "merge_gap_ms": 3000
+}

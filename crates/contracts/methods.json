@@ -1,0 +1,516 @@
+[
+  {
+    "name": "read_doudian_workbench",
+    "params": [
+      "quiet_success"
+    ],
+    "required_args": 0,
+    "domain": "doudian",
+    "status": "migrated",
+    "owner_task": "R9"
+  },
+  {
+    "name": "qianchuan",
+    "params": [
+      "action",
+      "payload"
+    ],
+    "required_args": 1,
+    "domain": "qianchuan",
+    "status": "migrated",
+    "owner_task": "R9"
+  },
+  {
+    "name": "qianchuan_lookup_settings",
+    "params": [
+      "action",
+      "payload"
+    ],
+    "required_args": 2,
+    "domain": "qianchuan",
+    "status": "migrated",
+    "owner_task": "R10"
+  },
+  {
+    "name": "choose_qianchuan_product_file",
+    "params": [],
+    "required_args": 0,
+    "domain": "qianchuan",
+    "status": "migrated",
+    "owner_task": "R10"
+  },
+  {
+    "name": "compare_qianchuan_plan_file",
+    "params": [
+      "payload"
+    ],
+    "required_args": 1,
+    "domain": "qianchuan",
+    "status": "migrated",
+    "owner_task": "R10"
+  },
+  {
+    "name": "read_qianchuan_product_view",
+    "params": [
+      "payload"
+    ],
+    "required_args": 1,
+    "domain": "qianchuan",
+    "status": "migrated",
+    "owner_task": "R15"
+  },
+  {
+    "name": "qianchuan_workbench_lookup",
+    "params": [
+      "action",
+      "payload"
+    ],
+    "required_args": 1,
+    "domain": "qianchuan",
+    "status": "migrated",
+    "owner_task": "R15"
+  },
+  {
+    "name": "qianchuan_batch_accounts",
+    "params": [
+      "action",
+      "payload"
+    ],
+    "required_args": 1,
+    "domain": "qianchuan",
+    "status": "migrated",
+    "owner_task": "R9"
+  },
+  {
+    "name": "qianchuan_local_oauth",
+    "params": [
+      "action",
+      "payload"
+    ],
+    "required_args": 1,
+    "domain": "qianchuan",
+    "status": "migrated",
+    "owner_task": "R16"
+  },
+  {
+    "name": "qianchuan_background_session",
+    "params": [
+      "action",
+      "payload"
+    ],
+    "required_args": 1,
+    "domain": "qianchuan",
+    "status": "migrated",
+    "owner_task": "R16"
+  },
+  {
+    "name": "qianchuan_background_window",
+    "params": [
+      "action",
+      "payload"
+    ],
+    "required_args": 1,
+    "domain": "qianchuan",
+    "status": "migrated",
+    "owner_task": "R15"
+  },
+  {
+    "name": "qianchuan_existing_plan",
+    "params": [
+      "action",
+      "payload"
+    ],
+    "required_args": 1,
+    "domain": "qianchuan",
+    "status": "migrated",
+    "owner_task": "R17"
+  },
+  {
+    "name": "prepare_qianchuan_form",
+    "params": [
+      "payload"
+    ],
+    "required_args": 1,
+    "domain": "qianchuan",
+    "status": "migrated",
+    "owner_task": "R17"
+  },
+  {
+    "name": "qianchuan_workbench_roi",
+    "params": [
+      "action",
+      "payload"
+    ],
+    "required_args": 1,
+    "domain": "qianchuan",
+    "status": "migrated",
+    "owner_task": "R15"
+  },
+  {
+    "name": "qianchuan_workbench_receipt",
+    "params": [
+      "action",
+      "payload"
+    ],
+    "required_args": 1,
+    "domain": "qianchuan",
+    "status": "migrated",
+    "owner_task": "R17"
+  },
+  {
+    "name": "qianchuan_workbench_batch",
+    "params": [
+      "action",
+      "payload"
+    ],
+    "required_args": 1,
+    "domain": "qianchuan",
+    "status": "migrated",
+    "owner_task": "R17"
+  },
+  {
+    "name": "bootstrap",
+    "params": [],
+    "required_args": 0,
+    "domain": "desktop",
+    "status": "migrated",
+    "owner_task": "R8"
+  },
+  {
+    "name": "query_uid",
+    "params": [
+      "value"
+    ],
+    "required_args": 1,
+    "domain": "uid",
+    "status": "migrated",
+    "owner_task": "R9"
+  },
+  {
+    "name": "copy_uid",
+    "params": [
+      "uid"
+    ],
+    "required_args": 1,
+    "domain": "uid",
+    "status": "migrated",
+    "owner_task": "R9"
+  },
+  {
+    "name": "grade_preview",
+    "params": [
+      "item_id",
+      "settings",
+      "long_edge",
+      "high_quality"
+    ],
+    "required_args": 2,
+    "domain": "grade",
+    "status": "migrated",
+    "owner_task": "R7"
+  },
+  {
+    "name": "grade_stage",
+    "params": [
+      "item_id",
+      "settings"
+    ],
+    "required_args": 2,
+    "domain": "grade",
+    "status": "migrated",
+    "owner_task": "R7"
+  },
+  {
+    "name": "add_files",
+    "params": [],
+    "required_args": 0,
+    "domain": "assets",
+    "status": "migrated",
+    "owner_task": "R5"
+  },
+  {
+    "name": "add_folder",
+    "params": [
+      "include_subfolders"
+    ],
+    "required_args": 0,
+    "domain": "assets",
+    "status": "migrated",
+    "owner_task": "R5"
+  },
+  {
+    "name": "import_paths",
+    "params": [
+      "paths",
+      "include_subfolders"
+    ],
+    "required_args": 1,
+    "domain": "assets",
+    "status": "migrated",
+    "owner_task": "R5"
+  },
+  {
+    "name": "update_item_notes",
+    "params": [
+      "ids",
+      "category"
+    ],
+    "required_args": 2,
+    "domain": "assets",
+    "status": "migrated",
+    "owner_task": "R5"
+  },
+  {
+    "name": "thumbnails",
+    "params": [
+      "ids",
+      "size"
+    ],
+    "required_args": 1,
+    "domain": "assets",
+    "status": "migrated",
+    "owner_task": "R5"
+  },
+  {
+    "name": "add_watermark",
+    "params": [
+      "name"
+    ],
+    "required_args": 0,
+    "domain": "watermark",
+    "status": "migrated",
+    "owner_task": "R4"
+  },
+  {
+    "name": "rename_watermark",
+    "params": [
+      "watermark_id",
+      "name"
+    ],
+    "required_args": 2,
+    "domain": "watermark",
+    "status": "migrated",
+    "owner_task": "R4"
+  },
+  {
+    "name": "save_preset",
+    "params": [
+      "name",
+      "config",
+      "preset_id"
+    ],
+    "required_args": 2,
+    "domain": "desktop",
+    "status": "migrated",
+    "owner_task": "R8"
+  },
+  {
+    "name": "delete_preset",
+    "params": [
+      "preset_id"
+    ],
+    "required_args": 1,
+    "domain": "desktop",
+    "status": "migrated",
+    "owner_task": "R8"
+  },
+  {
+    "name": "rename_preset",
+    "params": [
+      "preset_id",
+      "name"
+    ],
+    "required_args": 2,
+    "domain": "desktop",
+    "status": "migrated",
+    "owner_task": "R8"
+  },
+  {
+    "name": "clear_files",
+    "params": [],
+    "required_args": 0,
+    "domain": "assets",
+    "status": "migrated",
+    "owner_task": "R5"
+  },
+  {
+    "name": "choose_watermark",
+    "params": [],
+    "required_args": 0,
+    "domain": "watermark",
+    "status": "migrated",
+    "owner_task": "R4"
+  },
+  {
+    "name": "choose_output",
+    "params": [],
+    "required_args": 0,
+    "domain": "desktop",
+    "status": "migrated",
+    "owner_task": "R5"
+  },
+  {
+    "name": "watermark_preview_source",
+    "params": [
+      "config"
+    ],
+    "required_args": 1,
+    "domain": "watermark",
+    "status": "migrated",
+    "owner_task": "R4"
+  },
+  {
+    "name": "preview",
+    "params": [
+      "item_id",
+      "tool",
+      "config"
+    ],
+    "required_args": 3,
+    "domain": "image_jobs",
+    "status": "migrated",
+    "owner_task": "R4"
+  },
+  {
+    "name": "compression_estimate",
+    "params": [
+      "config"
+    ],
+    "required_args": 1,
+    "domain": "compression",
+    "status": "migrated",
+    "owner_task": "R6"
+  },
+  {
+    "name": "start_export",
+    "params": [
+      "tool",
+      "config",
+      "output"
+    ],
+    "required_args": 3,
+    "domain": "image_jobs",
+    "status": "migrated",
+    "owner_task": "R4"
+  },
+  {
+    "name": "progress",
+    "params": [
+      "summary_while_running"
+    ],
+    "required_args": 0,
+    "domain": "image_jobs",
+    "status": "migrated",
+    "owner_task": "R4"
+  },
+  {
+    "name": "stop_export",
+    "params": [],
+    "required_args": 0,
+    "domain": "image_jobs",
+    "status": "migrated",
+    "owner_task": "R4"
+  },
+  {
+    "name": "retry_failed",
+    "params": [],
+    "required_args": 0,
+    "domain": "image_jobs",
+    "status": "migrated",
+    "owner_task": "R4"
+  },
+  {
+    "name": "liveclip_status",
+    "params": [],
+    "required_args": 0,
+    "domain": "liveclip",
+    "status": "migrated",
+    "owner_task": "R11"
+  },
+  {
+    "name": "launch_liveclip",
+    "params": [],
+    "required_args": 0,
+    "domain": "liveclip",
+    "status": "migrated",
+    "owner_task": "R11"
+  },
+  {
+    "name": "open_liveclip_videos",
+    "params": [],
+    "required_args": 0,
+    "domain": "liveclip",
+    "status": "migrated",
+    "owner_task": "R13"
+  },
+  {
+    "name": "open_output",
+    "params": [
+      "path"
+    ],
+    "required_args": 0,
+    "domain": "desktop",
+    "status": "migrated",
+    "owner_task": "R5"
+  },
+  {
+    "name": "history",
+    "params": [],
+    "required_args": 0,
+    "domain": "desktop",
+    "status": "migrated",
+    "owner_task": "R8"
+  },
+  {
+    "name": "update_preferences",
+    "params": [
+      "prefs"
+    ],
+    "required_args": 1,
+    "domain": "desktop",
+    "status": "migrated",
+    "owner_task": "R8"
+  },
+  {
+    "name": "save_session",
+    "params": [
+      "session"
+    ],
+    "required_args": 1,
+    "domain": "desktop",
+    "status": "migrated",
+    "owner_task": "R8"
+  },
+  {
+    "name": "update_rule",
+    "params": [
+      "key",
+      "width",
+      "height",
+      "max_kb"
+    ],
+    "required_args": 4,
+    "domain": "compression",
+    "status": "migrated",
+    "owner_task": "R6"
+  },
+  {
+    "name": "save_template",
+    "params": [
+      "tool",
+      "config"
+    ],
+    "required_args": 2,
+    "domain": "desktop",
+    "status": "migrated",
+    "owner_task": "R8"
+  },
+  {
+    "name": "load_template",
+    "params": [],
+    "required_args": 0,
+    "domain": "desktop",
+    "status": "migrated",
+    "owner_task": "R8"
+  }
+]

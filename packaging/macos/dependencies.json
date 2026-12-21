@@ -1,0 +1,126 @@
+[
+  {
+    "name": "apple-codesign-0.29.0-x86_64-pc-windows-msvc.zip",
+    "arch": "windows-builder",
+    "url": "https://github.com/indygreg/apple-platform-rs/releases/download/apple-codesign%2F0.29.0/apple-codesign-0.29.0-x86_64-pc-windows-msvc.zip",
+    "sha256": "54bb500e2da7a8de02fcae0f331d1cac6e6d7173b4281042ff9c528ba3159aaa",
+    "kind": "signer"
+  },
+  {
+    "name": "py2app-0.28.10-py3-none-any.whl",
+    "arch": "all",
+    "url": "https://files.pythonhosted.org/packages/be/d8/a04a88b182613370a262f674929f0e284ea04e1803f2d38fc5639fbec2d7/py2app-0.28.10-py3-none-any.whl",
+    "sha256": "bdb0cd2cbfa5160b5b11b8d612f6eb92d484a0282801e85b159f1930cd834714",
+    "kind": "launcher"
+  },
+  {
+    "name": "pillow-13.0.0-cp312-cp312-macosx_10_13_x86_64.whl",
+    "arch": "x64",
+    "url": "https://files.pythonhosted.org/packages/7a/b8/58d79332229482eb0d27c82973850808c19d37e5bdc14443d3417bd373f5/pillow-13.0.0-cp312-cp312-macosx_10_13_x86_64.whl",
+    "sha256": "67c8d44ad89fa7eb88de5d6ef6199b1e03dd24974f85a67639fc8badb801fe79",
+    "size": 5568643,
+    "kind": "wheel"
+  },
+  {
+    "name": "pillow-13.0.0-cp312-cp312-macosx_11_0_arm64.whl",
+    "arch": "arm64",
+    "url": "https://files.pythonhosted.org/packages/39/4b/f2ed53d83aa44ac19599ac0a54897f867fafb95f406980d1e24083f8cbe3/pillow-13.0.0-cp312-cp312-macosx_11_0_arm64.whl",
+    "sha256": "fc481f742ccda20e9ed760b8f978dff50f2a4e9bc253ac167fb0a05b0783ef52",
+    "size": 4852329,
+    "kind": "wheel"
+  },
+  {
+    "name": "pywebview-6.2.1-py3-none-any.whl",
+    "arch": "all",
+    "url": "https://files.pythonhosted.org/packages/3d/25/9491695c22c4842c5b3903b4dc172e0eecf67a27c0af34a71512c9b76a0a/pywebview-6.2.1-py3-none-any.whl",
+    "sha256": "9d07275f53894ab4d5e2e0e996227193e7187dec276d9b624dccbce029216b46",
+    "size": 525463,
+    "kind": "wheel"
+  },
+  {
+    "name": "bottle-0.13.4-py2.py3-none-any.whl",
+    "arch": "all",
+    "url": "https://files.pythonhosted.org/packages/83/f6/b55ec74cfe68c6584163faa311503c20b0da4c09883a41e8e00d6726c954/bottle-0.13.4-py2.py3-none-any.whl",
+    "sha256": "045684fbd2764eac9cdeb824861d1551d113e8b683d8d26e296898d3dd99a12e",
+    "size": 103807,
+    "kind": "wheel"
+  },
+  {
+    "name": "typing_extensions-4.16.0-py3-none-any.whl",
+    "arch": "all",
+    "url": "https://files.pythonhosted.org/packages/49/d3/b8441a820a491ddfc024b0b0cf0393375b75ea13866d9c66727e54c2fc80/typing_extensions-4.16.0-py3-none-any.whl",
+    "sha256": "481caa481374e813c1b176ada14e97f1f67a4539ce9cfeb3f350d78d6370c2e8",
+    "size": 45571,
+    "kind": "wheel"
+  },
+  {
+    "name": "proxy_tools-0.1.0.tar.gz",
+    "arch": "all",
+    "url": "https://files.pythonhosted.org/packages/f2/cf/77d3e19b7fabd03895caca7857ef51e4c409e0ca6b37ee6e9f7daa50b642/proxy_tools-0.1.0.tar.gz",
+    "sha256": "ccb3751f529c047e2d8a58440d86b205303cf0fe8146f784d1cbcd94f0a28010",
+    "size": 2978,
+    "kind": "source"
+  },
+  {
+    "name": "pyobjc_core-13.1-cp312-cp312-macosx_10_13_universal2.whl",
+    "arch": "all",
+    "url": "https://files.pythonhosted.org/packages/22/52/f8e991a89c6795045a608dcb04486efb1a0bb5b6ac7440b3d6be9414d746/pyobjc_core-13.1-cp312-cp312-macosx_10_13_universal2.whl",
+    "sha256": "0882594c79adee620a30dcb9ef370dcc2d40c43d5039aa44432b2d36b5af00ff",
+    "size": 770376,
+    "kind": "wheel"
+  },
+  {
+    "name": "pyobjc_framework_cocoa-13.1-cp312-cp312-macosx_10_13_universal2.whl",
+    "arch": "all",
+    "url": "https://files.pythonhosted.org/packages/4a/87/1d78863d3fbbaba5b3b04dc7316c598c95948eeced8c4acc3bb59e0bd9b0/pyobjc_framework_cocoa-13.1-cp312-cp312-macosx_10_13_universal2.whl",
+    "sha256": "97c0be3d7142597a7d895fe5e79721e9d2500a472136c017f0cbf27b18d3dda1",
+    "size": 391700,
+    "kind": "wheel"
+  },
+  {
+    "name": "pyobjc_framework_quartz-13.1-cp312-cp312-macosx_10_13_universal2.whl",
+    "arch": "all",
+    "url": "https://files.pythonhosted.org/packages/a5/14/465bf0460f8f82d36d4dffe0abea6de9f95d0e2088fc6a6cc0345bae2336/pyobjc_framework_quartz-13.1-cp312-cp312-macosx_10_13_universal2.whl",
+    "sha256": "c7806ed9f79778b2668c79ce8dc1bc540bfc1de0f77a143eea289dcc078ffb77",
+    "size": 212534,
+    "kind": "wheel"
+  },
+  {
+    "name": "pyobjc_framework_webkit-13.1-cp312-cp312-macosx_10_13_universal2.whl",
+    "arch": "all",
+    "url": "https://files.pythonhosted.org/packages/5a/1c/b63723f331800828bda26088e87d09c0400480c4ba98c6ebbffd02bcb956/pyobjc_framework_webkit-13.1-cp312-cp312-macosx_10_13_universal2.whl",
+    "sha256": "8e3b7ad228dfe609b8d608d7c26512f1fd06333b3ce4e93453fd1d4b9c038b7a",
+    "size": 51151,
+    "kind": "wheel"
+  },
+  {
+    "name": "pyobjc_framework_security-13.1-cp312-cp312-macosx_10_13_universal2.whl",
+    "arch": "all",
+    "url": "https://files.pythonhosted.org/packages/27/23/a54e654f681248a0c9e68486af5bee6189f712d08227f51b16795bc0005c/pyobjc_framework_security-13.1-cp312-cp312-macosx_10_13_universal2.whl",
+    "sha256": "9040f43f0ebda725f120b9d9aa435d875a42069e619a831304807530827af1d9",
+    "size": 44400,
+    "kind": "wheel"
+  },
+  {
+    "name": "pyobjc_framework_uniformtypeidentifiers-13.1-py2.py3-none-any.whl",
+    "arch": "all",
+    "url": "https://files.pythonhosted.org/packages/87/cc/22067a1a750e94a361019a2bb8f2c09a7b4ecc6bf50a72bedced060042f7/pyobjc_framework_uniformtypeidentifiers-13.1-py2.py3-none-any.whl",
+    "sha256": "ce86daab419e96faece6dc6a707f4173cc4823ccdd7649e17fc36d08b8e632c6",
+    "size": 5042,
+    "kind": "wheel"
+  },
+  {
+    "name": "cpython-3.12.16+20261124-aarch64-apple-darwin-install_only_stripped.tar.gz",
+    "arch": "arm64",
+    "url": "https://github.com/astral-sh/python-build-standalone/releases/download/20261124/cpython-3.12.16+20261124-aarch64-apple-darwin-install_only_stripped.tar.gz",
+    "sha256": "9d6d9d0d85feda3f9cb4eb3e048f0fed21ed280feda087927eaa4fbc7124826f",
+    "kind": "runtime"
+  },
+  {
+    "name": "cpython-3.12.16+20261124-x86_64-apple-darwin-install_only_stripped.tar.gz",
+    "arch": "x64",
+    "url": "https://github.com/astral-sh/python-build-standalone/releases/download/20261124/cpython-3.12.16+20261124-x86_64-apple-darwin-install_only_stripped.tar.gz",
+    "sha256": "6d7ef4efa1adf65f312e6e865040ce03ef8a4bd7e1b45415193295c9ffc0dbdd",
+    "kind": "runtime"
+  }
+]

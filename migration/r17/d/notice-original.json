@@ -1,0 +1,987 @@
+[
+  {
+    "name": "publish-done",
+    "reply": {
+      "ok": true,
+      "data": {
+        "activity": null,
+        "archived": false,
+        "counts": {
+          "published": 1,
+          "skipped": 1
+        },
+        "rows": [
+          {
+            "item_id": "track",
+            "status": "skipped",
+            "message": "合成停止。"
+          }
+        ],
+        "last_stop_item_id": null,
+        "receipt_pending_count": 0,
+        "conflict_count": 0,
+        "failed_count": 0,
+        "wait_state": "idle",
+        "wait_seconds": 0
+      }
+    },
+    "notifications": [
+      [
+        "本轮商品已处理完",
+        "本批已发布 1 条，跳过 1 条，互斥 0 条，失败 0 条。"
+      ]
+    ]
+  },
+  {
+    "name": "publish-pending",
+    "reply": {
+      "ok": true,
+      "data": {
+        "activity": null,
+        "archived": false,
+        "counts": {
+          "published": 1,
+          "skipped": 1
+        },
+        "rows": [
+          {
+            "item_id": "track",
+            "status": "skipped",
+            "message": "合成停止。"
+          }
+        ],
+        "last_stop_item_id": "track",
+        "receipt_pending_count": 1,
+        "conflict_count": 0,
+        "failed_count": 0,
+        "wait_state": "idle",
+        "wait_seconds": 0
+      }
+    },
+    "notifications": [
+      [
+        "发布批次已暂停",
+        "本批已发布 1 条，跳过 1 条，互斥 0 条，失败 0 条。待核对回执 1 条。"
+      ]
+    ]
+  },
+  {
+    "name": "publish-archived",
+    "reply": {
+      "ok": true,
+      "data": {
+        "activity": null,
+        "archived": true,
+        "counts": {
+          "published": 1,
+          "skipped": 1
+        },
+        "rows": [
+          {
+            "item_id": "track",
+            "status": "skipped",
+            "message": "合成停止。"
+          }
+        ],
+        "last_stop_item_id": null,
+        "receipt_pending_count": 0,
+        "conflict_count": 0,
+        "failed_count": 0,
+        "wait_state": "idle",
+        "wait_seconds": 0
+      }
+    },
+    "notifications": [
+      [
+        "批次已暂停并存档",
+        "本批已发布 1 条，跳过 1 条，互斥 0 条，失败 0 条。本批已存档，可稍后恢复并继续。"
+      ]
+    ]
+  },
+  {
+    "name": "publish-busy",
+    "reply": {
+      "ok": true,
+      "data": {
+        "activity": {
+          "phase": "checking_receipt",
+          "product_id": "100002",
+          "item_id": "track",
+          "updated_at": 2000000000.0,
+          "started_at": 2000000000.0,
+          "wait_state": "waiting_platform",
+          "wait_seconds": 0
+        },
+        "archived": false,
+        "counts": {
+          "published": 1,
+          "skipped": 1
+        },
+        "rows": [
+          {
+            "item_id": "track",
+            "status": "skipped",
+            "message": "合成停止。"
+          }
+        ],
+        "last_stop_item_id": null,
+        "receipt_pending_count": 0,
+        "conflict_count": 0,
+        "failed_count": 0,
+        "wait_state": "waiting_platform",
+        "wait_seconds": 0
+      }
+    },
+    "notifications": []
+  },
+  {
+    "name": "publish-no-permission",
+    "reply": {
+      "ok": true,
+      "data": {
+        "activity": null,
+        "archived": false,
+        "counts": {
+          "published": 1,
+          "skipped": 1
+        },
+        "rows": [
+          {
+            "item_id": "track",
+            "status": "skipped",
+            "message": "合成停止。"
+          }
+        ],
+        "last_stop_item_id": null,
+        "receipt_pending_count": 0,
+        "conflict_count": 0,
+        "failed_count": 0,
+        "wait_state": "idle",
+        "wait_seconds": 0
+      }
+    },
+    "notifications": []
+  },
+  {
+    "name": "publish-already-archived",
+    "reply": {
+      "ok": true,
+      "data": {
+        "activity": null,
+        "archived": true,
+        "counts": {
+          "published": 1,
+          "skipped": 1
+        },
+        "rows": [
+          {
+            "item_id": "track",
+            "status": "skipped",
+            "message": "合成停止。"
+          }
+        ],
+        "last_stop_item_id": null,
+        "receipt_pending_count": 0,
+        "conflict_count": 0,
+        "failed_count": 0,
+        "can_publish": true,
+        "wait_state": "idle",
+        "wait_seconds": 0
+      }
+    },
+    "notifications": [
+      [
+        "批次已暂停并存档",
+        "本批已发布 1 条，跳过 1 条，互斥 0 条，失败 0 条。本批已存档，可稍后恢复并继续。"
+      ]
+    ]
+  },
+  {
+    "name": "resume-done",
+    "reply": {
+      "ok": true,
+      "data": {
+        "activity": null,
+        "archived": false,
+        "counts": {
+          "published": 1,
+          "skipped": 1
+        },
+        "rows": [
+          {
+            "item_id": "track",
+            "status": "skipped",
+            "message": "合成停止。"
+          }
+        ],
+        "last_stop_item_id": null,
+        "receipt_pending_count": 0,
+        "conflict_count": 0,
+        "failed_count": 0,
+        "wait_state": "idle",
+        "wait_seconds": 0
+      }
+    },
+    "notifications": [
+      [
+        "本轮商品已处理完",
+        "本批已发布 1 条，跳过 1 条，互斥 0 条，失败 0 条。"
+      ]
+    ]
+  },
+  {
+    "name": "resume-pending",
+    "reply": {
+      "ok": true,
+      "data": {
+        "activity": null,
+        "archived": false,
+        "counts": {
+          "published": 1,
+          "skipped": 1
+        },
+        "rows": [
+          {
+            "item_id": "track",
+            "status": "skipped",
+            "message": "合成停止。"
+          }
+        ],
+        "last_stop_item_id": "track",
+        "receipt_pending_count": 1,
+        "conflict_count": 0,
+        "failed_count": 0,
+        "wait_state": "idle",
+        "wait_seconds": 0
+      }
+    },
+    "notifications": [
+      [
+        "发布批次已暂停",
+        "本批已发布 1 条，跳过 1 条，互斥 0 条，失败 0 条。待核对回执 1 条。"
+      ]
+    ]
+  },
+  {
+    "name": "resume-archived",
+    "reply": {
+      "ok": true,
+      "data": {
+        "activity": null,
+        "archived": true,
+        "counts": {
+          "published": 1,
+          "skipped": 1
+        },
+        "rows": [
+          {
+            "item_id": "track",
+            "status": "skipped",
+            "message": "合成停止。"
+          }
+        ],
+        "last_stop_item_id": null,
+        "receipt_pending_count": 0,
+        "conflict_count": 0,
+        "failed_count": 0,
+        "wait_state": "idle",
+        "wait_seconds": 0
+      }
+    },
+    "notifications": [
+      [
+        "批次已暂停并存档",
+        "本批已发布 1 条，跳过 1 条，互斥 0 条，失败 0 条。本批已存档，可稍后恢复并继续。"
+      ]
+    ]
+  },
+  {
+    "name": "resume-busy",
+    "reply": {
+      "ok": true,
+      "data": {
+        "activity": {
+          "phase": "checking_receipt",
+          "product_id": "100002",
+          "item_id": "track",
+          "updated_at": 2000000000.0,
+          "started_at": 2000000000.0,
+          "wait_state": "waiting_platform",
+          "wait_seconds": 0
+        },
+        "archived": false,
+        "counts": {
+          "published": 1,
+          "skipped": 1
+        },
+        "rows": [
+          {
+            "item_id": "track",
+            "status": "skipped",
+            "message": "合成停止。"
+          }
+        ],
+        "last_stop_item_id": null,
+        "receipt_pending_count": 0,
+        "conflict_count": 0,
+        "failed_count": 0,
+        "wait_state": "waiting_platform",
+        "wait_seconds": 0
+      }
+    },
+    "notifications": []
+  },
+  {
+    "name": "resume-no-permission",
+    "reply": {
+      "ok": true,
+      "data": {
+        "activity": null,
+        "archived": false,
+        "counts": {
+          "published": 1,
+          "skipped": 1
+        },
+        "rows": [
+          {
+            "item_id": "track",
+            "status": "skipped",
+            "message": "合成停止。"
+          }
+        ],
+        "last_stop_item_id": null,
+        "receipt_pending_count": 0,
+        "conflict_count": 0,
+        "failed_count": 0,
+        "wait_state": "idle",
+        "wait_seconds": 0
+      }
+    },
+    "notifications": []
+  },
+  {
+    "name": "resume-already-archived",
+    "reply": {
+      "ok": true,
+      "data": {
+        "activity": null,
+        "archived": true,
+        "counts": {
+          "published": 1,
+          "skipped": 1
+        },
+        "rows": [
+          {
+            "item_id": "track",
+            "status": "skipped",
+            "message": "合成停止。"
+          }
+        ],
+        "last_stop_item_id": null,
+        "receipt_pending_count": 0,
+        "conflict_count": 0,
+        "failed_count": 0,
+        "can_resume": true,
+        "wait_state": "idle",
+        "wait_seconds": 0
+      }
+    },
+    "notifications": [
+      [
+        "批次已暂停并存档",
+        "本批已发布 1 条，跳过 1 条，互斥 0 条，失败 0 条。本批已存档，可稍后恢复并继续。"
+      ]
+    ]
+  },
+  {
+    "name": "retry_failed-done",
+    "reply": {
+      "ok": true,
+      "data": {
+        "activity": null,
+        "archived": false,
+        "counts": {
+          "published": 1,
+          "skipped": 1
+        },
+        "rows": [
+          {
+            "item_id": "track",
+            "status": "skipped",
+            "message": "合成停止。"
+          }
+        ],
+        "last_stop_item_id": null,
+        "receipt_pending_count": 0,
+        "conflict_count": 0,
+        "failed_count": 0,
+        "wait_state": "idle",
+        "wait_seconds": 0
+      }
+    },
+    "notifications": [
+      [
+        "本轮商品已处理完",
+        "本批已发布 1 条，跳过 1 条，互斥 0 条，失败 0 条。"
+      ]
+    ]
+  },
+  {
+    "name": "retry_failed-pending",
+    "reply": {
+      "ok": true,
+      "data": {
+        "activity": null,
+        "archived": false,
+        "counts": {
+          "published": 1,
+          "skipped": 1
+        },
+        "rows": [
+          {
+            "item_id": "track",
+            "status": "skipped",
+            "message": "合成停止。"
+          }
+        ],
+        "last_stop_item_id": "track",
+        "receipt_pending_count": 1,
+        "conflict_count": 0,
+        "failed_count": 0,
+        "wait_state": "idle",
+        "wait_seconds": 0
+      }
+    },
+    "notifications": [
+      [
+        "发布批次已暂停",
+        "本批已发布 1 条，跳过 1 条，互斥 0 条，失败 0 条。待核对回执 1 条。"
+      ]
+    ]
+  },
+  {
+    "name": "retry_failed-archived",
+    "reply": {
+      "ok": true,
+      "data": {
+        "activity": null,
+        "archived": true,
+        "counts": {
+          "published": 1,
+          "skipped": 1
+        },
+        "rows": [
+          {
+            "item_id": "track",
+            "status": "skipped",
+            "message": "合成停止。"
+          }
+        ],
+        "last_stop_item_id": null,
+        "receipt_pending_count": 0,
+        "conflict_count": 0,
+        "failed_count": 0,
+        "wait_state": "idle",
+        "wait_seconds": 0
+      }
+    },
+    "notifications": [
+      [
+        "批次已暂停并存档",
+        "本批已发布 1 条，跳过 1 条，互斥 0 条，失败 0 条。本批已存档，可稍后恢复并继续。"
+      ]
+    ]
+  },
+  {
+    "name": "retry_failed-busy",
+    "reply": {
+      "ok": true,
+      "data": {
+        "activity": {
+          "phase": "checking_receipt",
+          "product_id": "100002",
+          "item_id": "track",
+          "updated_at": 2000000000.0,
+          "started_at": 2000000000.0,
+          "wait_state": "waiting_platform",
+          "wait_seconds": 0
+        },
+        "archived": false,
+        "counts": {
+          "published": 1,
+          "skipped": 1
+        },
+        "rows": [
+          {
+            "item_id": "track",
+            "status": "skipped",
+            "message": "合成停止。"
+          }
+        ],
+        "last_stop_item_id": null,
+        "receipt_pending_count": 0,
+        "conflict_count": 0,
+        "failed_count": 0,
+        "wait_state": "waiting_platform",
+        "wait_seconds": 0
+      }
+    },
+    "notifications": []
+  },
+  {
+    "name": "retry_failed-no-permission",
+    "reply": {
+      "ok": true,
+      "data": {
+        "activity": null,
+        "archived": false,
+        "counts": {
+          "published": 1,
+          "skipped": 1
+        },
+        "rows": [
+          {
+            "item_id": "track",
+            "status": "skipped",
+            "message": "合成停止。"
+          }
+        ],
+        "last_stop_item_id": null,
+        "receipt_pending_count": 0,
+        "conflict_count": 0,
+        "failed_count": 0,
+        "wait_state": "idle",
+        "wait_seconds": 0
+      }
+    },
+    "notifications": []
+  },
+  {
+    "name": "retry_failed-already-archived",
+    "reply": {
+      "ok": true,
+      "data": {
+        "activity": null,
+        "archived": true,
+        "counts": {
+          "published": 1,
+          "skipped": 1
+        },
+        "rows": [
+          {
+            "item_id": "track",
+            "status": "skipped",
+            "message": "合成停止。"
+          }
+        ],
+        "last_stop_item_id": null,
+        "receipt_pending_count": 0,
+        "conflict_count": 0,
+        "failed_count": 0,
+        "can_retry_failed": true,
+        "wait_state": "idle",
+        "wait_seconds": 0
+      }
+    },
+    "notifications": [
+      [
+        "批次已暂停并存档",
+        "本批已发布 1 条，跳过 1 条，互斥 0 条，失败 0 条。本批已存档，可稍后恢复并继续。"
+      ]
+    ]
+  },
+  {
+    "name": "resolve_conflicts-done",
+    "reply": {
+      "ok": true,
+      "data": {
+        "activity": null,
+        "archived": false,
+        "counts": {
+          "published": 1,
+          "skipped": 1
+        },
+        "rows": [
+          {
+            "item_id": "track",
+            "status": "skipped",
+            "message": "合成停止。"
+          }
+        ],
+        "last_stop_item_id": null,
+        "receipt_pending_count": 0,
+        "conflict_count": 0,
+        "failed_count": 0,
+        "wait_state": "idle",
+        "wait_seconds": 0
+      }
+    },
+    "notifications": [
+      [
+        "本轮商品已处理完",
+        "本批已发布 1 条，跳过 1 条，互斥 0 条，失败 0 条。"
+      ]
+    ]
+  },
+  {
+    "name": "resolve_conflicts-pending",
+    "reply": {
+      "ok": true,
+      "data": {
+        "activity": null,
+        "archived": false,
+        "counts": {
+          "published": 1,
+          "skipped": 1
+        },
+        "rows": [
+          {
+            "item_id": "track",
+            "status": "skipped",
+            "message": "合成停止。"
+          }
+        ],
+        "last_stop_item_id": "track",
+        "receipt_pending_count": 1,
+        "conflict_count": 0,
+        "failed_count": 0,
+        "wait_state": "idle",
+        "wait_seconds": 0
+      }
+    },
+    "notifications": [
+      [
+        "发布批次已暂停",
+        "本批已发布 1 条，跳过 1 条，互斥 0 条，失败 0 条。待核对回执 1 条。"
+      ]
+    ]
+  },
+  {
+    "name": "resolve_conflicts-archived",
+    "reply": {
+      "ok": true,
+      "data": {
+        "activity": null,
+        "archived": true,
+        "counts": {
+          "published": 1,
+          "skipped": 1
+        },
+        "rows": [
+          {
+            "item_id": "track",
+            "status": "skipped",
+            "message": "合成停止。"
+          }
+        ],
+        "last_stop_item_id": null,
+        "receipt_pending_count": 0,
+        "conflict_count": 0,
+        "failed_count": 0,
+        "wait_state": "idle",
+        "wait_seconds": 0
+      }
+    },
+    "notifications": [
+      [
+        "批次已暂停并存档",
+        "本批已发布 1 条，跳过 1 条，互斥 0 条，失败 0 条。本批已存档，可稍后恢复并继续。"
+      ]
+    ]
+  },
+  {
+    "name": "resolve_conflicts-busy",
+    "reply": {
+      "ok": true,
+      "data": {
+        "activity": {
+          "phase": "checking_receipt",
+          "product_id": "100002",
+          "item_id": "track",
+          "updated_at": 2000000000.0,
+          "started_at": 2000000000.0,
+          "wait_state": "waiting_platform",
+          "wait_seconds": 0
+        },
+        "archived": false,
+        "counts": {
+          "published": 1,
+          "skipped": 1
+        },
+        "rows": [
+          {
+            "item_id": "track",
+            "status": "skipped",
+            "message": "合成停止。"
+          }
+        ],
+        "last_stop_item_id": null,
+        "receipt_pending_count": 0,
+        "conflict_count": 0,
+        "failed_count": 0,
+        "wait_state": "waiting_platform",
+        "wait_seconds": 0
+      }
+    },
+    "notifications": []
+  },
+  {
+    "name": "resolve_conflicts-no-permission",
+    "reply": {
+      "ok": true,
+      "data": {
+        "activity": null,
+        "archived": false,
+        "counts": {
+          "published": 1,
+          "skipped": 1
+        },
+        "rows": [
+          {
+            "item_id": "track",
+            "status": "skipped",
+            "message": "合成停止。"
+          }
+        ],
+        "last_stop_item_id": null,
+        "receipt_pending_count": 0,
+        "conflict_count": 0,
+        "failed_count": 0,
+        "wait_state": "idle",
+        "wait_seconds": 0
+      }
+    },
+    "notifications": []
+  },
+  {
+    "name": "resolve_conflicts-already-archived",
+    "reply": {
+      "ok": true,
+      "data": {
+        "activity": null,
+        "archived": true,
+        "counts": {
+          "published": 1,
+          "skipped": 1
+        },
+        "rows": [
+          {
+            "item_id": "track",
+            "status": "skipped",
+            "message": "合成停止。"
+          }
+        ],
+        "last_stop_item_id": null,
+        "receipt_pending_count": 0,
+        "conflict_count": 0,
+        "failed_count": 0,
+        "can_resolve_conflicts": true,
+        "wait_state": "idle",
+        "wait_seconds": 0
+      }
+    },
+    "notifications": [
+      [
+        "批次已暂停并存档",
+        "本批已发布 1 条，跳过 1 条，互斥 0 条，失败 0 条。本批已存档，可稍后恢复并继续。"
+      ]
+    ]
+  },
+  {
+    "name": "publish_remaining-done",
+    "reply": {
+      "ok": true,
+      "data": {
+        "activity": null,
+        "archived": false,
+        "counts": {
+          "published": 1,
+          "skipped": 1
+        },
+        "rows": [
+          {
+            "item_id": "track",
+            "status": "skipped",
+            "message": "合成停止。"
+          }
+        ],
+        "last_stop_item_id": null,
+        "receipt_pending_count": 0,
+        "conflict_count": 0,
+        "failed_count": 0,
+        "wait_state": "idle",
+        "wait_seconds": 0
+      }
+    },
+    "notifications": [
+      [
+        "本轮商品已处理完",
+        "本批已发布 1 条，跳过 1 条，互斥 0 条，失败 0 条。"
+      ]
+    ]
+  },
+  {
+    "name": "publish_remaining-pending",
+    "reply": {
+      "ok": true,
+      "data": {
+        "activity": null,
+        "archived": false,
+        "counts": {
+          "published": 1,
+          "skipped": 1
+        },
+        "rows": [
+          {
+            "item_id": "track",
+            "status": "skipped",
+            "message": "合成停止。"
+          }
+        ],
+        "last_stop_item_id": "track",
+        "receipt_pending_count": 1,
+        "conflict_count": 0,
+        "failed_count": 0,
+        "wait_state": "idle",
+        "wait_seconds": 0
+      }
+    },
+    "notifications": [
+      [
+        "发布批次已暂停",
+        "本批已发布 1 条，跳过 1 条，互斥 0 条，失败 0 条。待核对回执 1 条。"
+      ]
+    ]
+  },
+  {
+    "name": "publish_remaining-archived",
+    "reply": {
+      "ok": true,
+      "data": {
+        "activity": null,
+        "archived": true,
+        "counts": {
+          "published": 1,
+          "skipped": 1
+        },
+        "rows": [
+          {
+            "item_id": "track",
+            "status": "skipped",
+            "message": "合成停止。"
+          }
+        ],
+        "last_stop_item_id": null,
+        "receipt_pending_count": 0,
+        "conflict_count": 0,
+        "failed_count": 0,
+        "wait_state": "idle",
+        "wait_seconds": 0
+      }
+    },
+    "notifications": [
+      [
+        "批次已暂停并存档",
+        "本批已发布 1 条，跳过 1 条，互斥 0 条，失败 0 条。本批已存档，可稍后恢复并继续。"
+      ]
+    ]
+  },
+  {
+    "name": "publish_remaining-busy",
+    "reply": {
+      "ok": true,
+      "data": {
+        "activity": {
+          "phase": "checking_receipt",
+          "product_id": "100002",
+          "item_id": "track",
+          "updated_at": 2000000000.0,
+          "started_at": 2000000000.0,
+          "wait_state": "waiting_platform",
+          "wait_seconds": 0
+        },
+        "archived": false,
+        "counts": {
+          "published": 1,
+          "skipped": 1
+        },
+        "rows": [
+          {
+            "item_id": "track",
+            "status": "skipped",
+            "message": "合成停止。"
+          }
+        ],
+        "last_stop_item_id": null,
+        "receipt_pending_count": 0,
+        "conflict_count": 0,
+        "failed_count": 0,
+        "wait_state": "waiting_platform",
+        "wait_seconds": 0
+      }
+    },
+    "notifications": []
+  },
+  {
+    "name": "publish_remaining-no-permission",
+    "reply": {
+      "ok": true,
+      "data": {
+        "activity": null,
+        "archived": false,
+        "counts": {
+          "published": 1,
+          "skipped": 1
+        },
+        "rows": [
+          {
+            "item_id": "track",
+            "status": "skipped",
+            "message": "合成停止。"
+          }
+        ],
+        "last_stop_item_id": null,
+        "receipt_pending_count": 0,
+        "conflict_count": 0,
+        "failed_count": 0,
+        "wait_state": "idle",
+        "wait_seconds": 0
+      }
+    },
+    "notifications": []
+  },
+  {
+    "name": "publish_remaining-already-archived",
+    "reply": {
+      "ok": true,
+      "data": {
+        "activity": null,
+        "archived": true,
+        "counts": {
+          "published": 1,
+          "skipped": 1
+        },
+        "rows": [
+          {
+            "item_id": "track",
+            "status": "skipped",
+            "message": "合成停止。"
+          }
+        ],
+        "last_stop_item_id": null,
+        "receipt_pending_count": 0,
+        "conflict_count": 0,
+        "failed_count": 0,
+        "can_publish_remaining": true,
+        "wait_state": "idle",
+        "wait_seconds": 0
+      }
+    },
+    "notifications": [
+      [
+        "批次已暂停并存档",
+        "本批已发布 1 条，跳过 1 条，互斥 0 条，失败 0 条。本批已存档，可稍后恢复并继续。"
+      ]
+    ]
+  }
+]
