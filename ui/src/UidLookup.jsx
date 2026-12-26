@@ -1,3 +1,5 @@
+import Feedback from './Feedback.jsx';
+import {useFeedback, ERROR_MS} from './useFeedback.js';
 import React, {useRef, useState} from 'react';
 import {Check, ContactRound, Copy, LoaderCircle, Search} from 'lucide-react';
 import {Button} from '@astryxdesign/core/Button';
@@ -7,7 +9,7 @@ export default function UidLookup({ready, call}) {
   const [busy, setBusy] = useState(false);
   const [result, setResult] = useState(null);
   const [error, setError] = useState('');
-  const [copyStatus, setCopyStatus] = useState('');
+  const [copyStatus, setCopyStatus, dismissCopy] = useFeedback('', undefined, '达人 UID 查询');
   const pending = useRef(false);
   const revision = useRef(0);
   const uidField = useRef(null);
@@ -48,7 +50,7 @@ export default function UidLookup({ready, call}) {
     } catch (err) {
       if (current !== revision.current) return;
       uidField.current?.select();
-      setCopyStatus(err.message);
+      setCopyStatus(err.message, ERROR_MS);
     }
   }
 
@@ -88,7 +90,7 @@ export default function UidLookup({ready, call}) {
                 onClick={copy} icon={copyStatus === '已复制' ? <Check size={15}/> : <Copy size={15}/>}/>
             </div> : <p className="uid-unavailable">已找到账号，公开资料未返回数字 UID。</p>}
             <p className="uid-note">{result.uid ? '来源：' + result.source + '。请在精选联盟核对识别出的账号。' : '可在精选联盟后台核验该达人。'}</p>
-            {copyStatus && <span className="uid-copy-status" role="status">{copyStatus === '已复制' ? 'UID 已复制到剪贴板。' : copyStatus}</span>}
+            {copyStatus && <span className="uid-copy-status" role="status"><Feedback dismiss={dismissCopy}>{copyStatus === '已复制' ? 'UID 已复制到剪贴板。' : copyStatus}</Feedback></span>}
           </> :
           <p className="uid-empty">{busy ? '正在向抖音查询账号信息…' : '查询后可在这里核对昵称、抖音号和数字 UID。'}</p>}
       </section>

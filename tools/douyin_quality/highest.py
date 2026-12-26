@@ -13,13 +13,15 @@ import threading
 import time
 from urllib.parse import urlsplit
 
+from . import policy
 from .base import check_recording_cancelled
 
 
 _RANK = {"4K": 7, "OD": 6, "UHD": 5, "HD": 4, "SD": 3, "LD": 2, "player": 1}
 _TOTAL = 3.2
 _PER_URL = 1.45
-_TOP_URL = 2.75
+_TOP_URL = 4.25
+_STARTUP_TOTAL = 4.8
 _LIMIT = 4
 _SLOTS = threading.BoundedSemaphore(_LIMIT)  # shared across simultaneous rooms
 _RECHECK = ContextVar("douyin_quality_recheck", default=False)
@@ -176,7 +178,7 @@ class Measurement:
     def score(self):
         # When several tracks are available, keep a usable soundtrack for ASR.
         # A sole video-only stream still records, even when its audio is missing.
-        return self.has_audio, self.width * self.height, self.fps_class(), self.kbps or 0
+        return (policy.score(policy.track(self)),)
 
 
 def _measure(raw, master):
@@ -222,7 +224,7 @@ def _start(ffprobe, item):
     return subprocess.Popen([
         str(ffprobe), "-v", "error", "-protocol_whitelist", "https,http,tls,tcp",
         "-format_whitelist", "flv,hls,mpegts,mov,aac", "-max_redirects", "0",
-        "-rw_timeout", "5200000" if background else "2400000",
+        "-rw_timeout", "5200000" if background else "4000000",
         "-analyzeduration", "2000000" if background else "1000000",
         "-probesize", "2097152" if background else "524288",
         "-max_streams", "64", "-referer", "https://live.douyin.com/",
@@ -271,7 +273,10 @@ def _probes(items, ffprobe, automatic):
     pending = iter(items)
     more = True
     background = automatic and is_rechecking()
-    deadline = time.monotonic() + (_RECHECK_TOTAL if background else _TOTAL)
+    # Only extend the initial budget when there are original/blue-ray candidates.
+    top = automatic and any(_rank(c) >= _RANK["UHD"] for c in items)
+    deadline = time.monotonic() + (_RECHECK_TOTAL if background else
+                                   _STARTUP_TOTAL if top else _TOTAL)
     try:
         while (more or active) and time.monotonic() < deadline:
             check_recording_cancelled()
@@ -390,45 +395,13 @@ def _observed(info):
 
 
 def faster_same_size(old, new):
-    """Prefer a real cadence change, never small probe/clock differences."""
-    if (old.width, old.height) != (new.width, new.height):
-        return False
-    before, after = old.fps_class(), new.fps_class()
-    if not before or after - before < max(5, before * .20):
-        return False
-    # 30 fps can cost less than a 22 fps rendition on another codec or CDN.
-    # Keep the old protection against severe compression at high frame rates.
-    return after <= 30 or not (old.kbps and new.kbps and new.kbps < old.kbps * .85)
+    return policy.faster(policy.track(old), policy.track(new))
 
 
 def is_upgrade(current, candidate):
-    """Compare measurements after the caller has verified the broadcast identity.
-
-    Run this again on the two local recordings before committing a handoff.
-    Metadata labels and signed URL changes are never a reason to switch.
-    """
     old, new = _observed(current), _observed(candidate)
-    if not isinstance(old, Measurement) or not isinstance(new, Measurement) or not new.has_audio:
-        return False
-    if min(old.width, old.height, new.width, new.height) <= 0:
-        return False
-    if new.width < old.width or new.height < old.height:
-        return False
-    if old.fps and new.fps and new.fps < old.fps * 0.8:
-        return False
-    if new.width * new.height >= old.width * old.height * 1.15:
-        return True
-    if (new.width, new.height) != (old.width, old.height):
-        return False
-    if not old.has_audio:
-        return True
-    if not old.fps_class() or not new.fps_class():
-        return False
-    if faster_same_size(old, new):
-        return True
-    # Only compare bitrates inside the same cadence class.
-    return bool(new.fps_class() == old.fps_class() and old.kbps and new.kbps
-                and new.kbps >= max(old.kbps + 700, old.kbps * 1.7))
+    return (isinstance(old, Measurement) and isinstance(new, Measurement)
+            and policy.upgrade(policy.track(old), policy.track(new)))
 
 
 def _local_packets(raw):

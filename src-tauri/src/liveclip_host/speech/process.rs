@@ -22,7 +22,7 @@ use std::{
 };
 
 const PCM_LIMIT: u64 = MAX_WINDOW_MS * RATE * 2 / 1000;
-const JSON_LIMIT: u64 = 8 * 1024 * 1024;
+pub(super) const JSON_LIMIT: u64 = 8 * 1024 * 1024;
 const SEGMENT_LIMIT: usize = 65_536;
 const PROBE_LIMIT: usize = 256 * 1024;
 // A 48 kHz live replay uses about 4.7 MiB of compact packet timestamps
@@ -111,26 +111,20 @@ fn aac_tail_allowance_never_hides_a_missing_middle_window() {
 pub(super) struct SpeechAdapter<'a> {
     ffmpeg: &'a Path,
     ffprobe: &'a Path,
-    worker: &'a Path,
-    model: &'a Path,
     scratch: &'a Path,
     owner: &'a TaskFence,
     origin: ContainerOrigin,
     container: SealedContainer,
-    threads: u8,
     stop: &'a (dyn Fn() -> TaskResult<()> + Sync),
     source: Mutex<Option<(PathBuf, FileGuard)>>,
     // This adapter holds one pinned source for one task. Only scan its packets once.
     timeline: OnceLock<TaskResult<Option<AudioTimeline>>>,
-    accelerator: Option<PathBuf>,
     pub(super) previous: Vec<(
         u64,
         &'a liveclip_service::LiveclipStore,
         liveclip_service::SpeechTrackInput,
     )>,
-    fallback: std::sync::atomic::AtomicBool,
-    #[cfg(test)]
-    fixture: Option<FixtureWorker>,
+    engine: Inference<'a>,
 }
 
 impl<'a> SpeechAdapter<'a> {
@@ -151,28 +145,22 @@ impl<'a> SpeechAdapter<'a> {
         Ok(Self {
             ffmpeg: path(ArtifactKind::Ffmpeg)?,
             ffprobe: path(ArtifactKind::Ffprobe)?,
-            worker: path(ArtifactKind::SpeechWorker)?,
-            model: path(ArtifactKind::SpeechModel)?,
+            engine: Inference::new(resources, threads, stop)?,
             scratch,
             owner,
             origin,
             container,
-            threads,
             stop,
             source: Mutex::default(),
             timeline: OnceLock::new(),
-            accelerator: gpu::verified(path(ArtifactKind::SpeechWorker)?),
             previous: Vec::new(),
-            fallback: false.into(),
-            #[cfg(test)]
-            fixture: None,
         })
     }
 
     #[cfg(test)]
     pub(super) fn fixture(&mut self, fixture: FixtureWorker) {
-        self.accelerator = None;
-        self.fixture = Some(fixture);
+        self.engine.accelerator = None;
+        self.engine.fixture = Some(fixture);
     }
     fn transcribe(
         &self,
@@ -202,6 +190,7 @@ impl<'a> SpeechAdapter<'a> {
         let ffprobe = self.ffprobe;
         #[cfg(test)]
         let ffprobe = self
+            .engine
             .fixture
             .as_ref()
             .map_or(ffprobe, |fixture| fixture.tools.ffprobe.as_path());
@@ -220,7 +209,9 @@ impl<'a> SpeechAdapter<'a> {
                 "json",
             ])
             .arg(source);
-        let output = self.run_command(session, &mut probe, control, PROBE_TIME, None)?;
+        let output = self
+            .engine
+            .run_command(session, &mut probe, control, PROBE_TIME, None)?;
         if !output.status.success() || output.stdout.len() > PROBE_LIMIT {
             return Err(invalid_output("liveclip_speech_probe_failed"));
         }
@@ -257,7 +248,7 @@ impl<'a> SpeechAdapter<'a> {
             ])
             .arg(&packet_report)
             .arg(source);
-        let out = self.run_command(
+        let out = self.engine.run_command(
             session,
             &mut packets,
             control,
@@ -341,6 +332,7 @@ impl<'a> SpeechAdapter<'a> {
         let ffmpeg = self.ffmpeg;
         #[cfg(test)]
         let ffmpeg = self
+            .engine
             .fixture
             .as_ref()
             .map_or(ffmpeg, |fixture| fixture.tools.ffmpeg.as_path());
@@ -356,6 +348,11 @@ impl<'a> SpeechAdapter<'a> {
         let mut filter = format!(
             "aresample={RATE},atrim=start_pts={start}:end_pts={end},asetpts=PTS-({start}),aresample={RATE}:async=1:first_pts=0"
         );
+        let seek_ts=self.container.demuxer()=="mpegts" && window.decode.start_ms>10000;
+        if seek_ts {
+            // Refuse late seeks. Otherwise first_pts would silently pad missing speech.
+            filter=filter.replacen(",atrim=", &format!(",aselect='if(isnan(prev_selected_pts),lte(pts,{start}),1)',atrim="),1);
+        }
         if timeline.aac_end_us.is_some() {
             // Retain the wall clock across tiny duplicated packets and short
             // silences. Do not add samples after the last audio packet.
@@ -379,7 +376,9 @@ impl<'a> SpeechAdapter<'a> {
             "-format_whitelist",
             self.container.demuxer(),
         ]);
-        if timeline.aac_end_us.is_some() && window.decode.start_ms > 5000 {
+        if seek_ts {
+            decode.args(["-ss",&format!("{}ms", window.decode.start_ms-10000)]);
+        } else if timeline.aac_end_us.is_some() && window.decode.start_ms > 5000 {
             // Seek with preroll, then trim in the original clock (-copyts).
             // Avoid decoding the whole preceding programme in every window.
             decode.args(["-ss", &format!("{}ms", window.decode.start_ms - 5000)]);
@@ -404,7 +403,7 @@ impl<'a> SpeechAdapter<'a> {
                 &(limit + 1).to_string(),
             ])
             .arg(&pcm_path);
-        let output = self.run_command(
+        let output = self.engine.run_command(
             session,
             &mut decode,
             control,
@@ -417,6 +416,7 @@ impl<'a> SpeechAdapter<'a> {
         let pcm = FileGuard::open(&pcm_path)
             .map_err(|_| invalid_output("liveclip_speech_pcm_invalid"))?;
         let bytes = read_bounded(&pcm, limit, "liveclip_speech_pcm_limit")?;
+        if seek_ts && bytes.len() as u64 != limit {return Err(pts::unproven());}
         timeline.check_samples(window, (limit - bytes.len() as u64) / 2)?;
         if !bytes.len().is_multiple_of(2) {
             return Err(invalid_output("liveclip_speech_pcm_invalid"));
@@ -447,7 +447,7 @@ impl<'a> SpeechAdapter<'a> {
         }
         let raw = match cached {
             Some(existing) => existing,
-            None => self.infer(
+            None => self.engine.infer(
                 session,
                 control,
                 directory,
@@ -471,7 +471,10 @@ impl<'a> SpeechAdapter<'a> {
                 .and_then(|mut f| f.write_all(sub))
                 .map_err(|_| storage_error("liveclip_speech_scratch_create_failed"))?;
             let hash = format!("{:x}", Sha256::digest(sub));
-            match self.infer(session, control, &dir, scope, &path, sub, &hash)? {
+            match self
+                .engine
+                .infer(session, control, &dir, scope, &path, sub, &hash)?
+            {
                 WindowOutput::Segments { segments, .. } => Ok(segments),
                 WindowOutput::NoAudio => Ok(Vec::new()),
             }
@@ -486,7 +489,41 @@ impl<'a> SpeechAdapter<'a> {
             super::coverage::recover(masked, window, &bytes, |seq, w, b| listen(100 + seq, w, b))?;
         Ok(mask_gaps(verified, timeline, window))
     }
+}
 
+struct Inference<'a> {
+    worker: &'a Path,
+    model: &'a Path,
+    threads: u8,
+    stop: &'a (dyn Fn() -> TaskResult<()> + Sync),
+    accelerator: Option<PathBuf>,
+    fallback: std::sync::atomic::AtomicBool,
+    #[cfg(test)]
+    fixture: Option<FixtureWorker>,
+}
+impl<'a> Inference<'a> {
+    fn new(
+        resources: &'a Resources,
+        threads: u8,
+        stop: &'a (dyn Fn() -> TaskResult<()> + Sync),
+    ) -> TaskResult<Self> {
+        let path = |artifact| {
+            resources
+                .path(artifact)
+                .map_err(|reason| resource_error(ResourceIssue { artifact, reason }))
+        };
+        let worker = path(ArtifactKind::SpeechWorker)?;
+        Ok(Self {
+            worker,
+            model: path(ArtifactKind::SpeechModel)?,
+            threads,
+            stop,
+            accelerator: gpu::verified(worker),
+            fallback: false.into(),
+            #[cfg(test)]
+            fixture: None,
+        })
+    }
     #[allow(clippy::too_many_arguments)]
     fn infer(
         &self,
@@ -498,40 +535,27 @@ impl<'a> SpeechAdapter<'a> {
         bytes: &[u8],
         pcm_sha256: &str,
     ) -> TaskResult<WindowOutput> {
+        let _slot = crate::inference_queue::acquire(|| {
+            control.heartbeat()?;
+            (self.stop)()
+        })?;
         let result_path = directory.join("worker.json");
         let samples = bytes.len() / 2;
         if let Some(exe) = self.accelerator.as_ref()
             && !self.fallback.load(std::sync::atomic::Ordering::Acquire)
-            && let Some((mut cmd, line)) = gpu::prepare(exe, self.model, directory, bytes)
         {
             let cap = worker_time(samples as u64, 4).min(Duration::from_secs(480));
-            let output = self.run_input(session, &mut cmd, control, cap, None, &line);
-            match output {
-                Ok(out) if out.status.success() => {
-                    if let Some((backend, cues)) = gpu::decode(&out.stdout, samples) {
-                        let segments = cues
-                            .into_iter()
-                            .map(|(start_tick, end_tick, text)| WorkerSegment {
-                                start_tick,
-                                end_tick,
-                                text,
-                            })
-                            .collect();
-                        return convert(segments, window, samples, pcm_sha256, &backend);
-                    }
-                }
-                Err(e)
-                    if !matches!(
-                        e.message.as_str(),
-                        "liveclip_speech_command_timeout" | "liveclip_speech_command_failed"
-                    ) =>
-                {
-                    return Err(e);
-                }
-                _ => {}
+            if let Some(data) =
+                super::resident::infer(exe, self.model, bytes, self.threads, cap, || {
+                    control.heartbeat()?;
+                    (self.stop)()
+                })?
+                && let Ok(output) =
+                    parse_bound(&data, window, samples, self.threads, pcm_sha256, "Cuda")
+            {
+                return Ok(output);
             }
-            // A timed out job cannot admit another child. Close and drain its
-            // writer scope first. Only this file falls back to the CPU worker.
+            super::resident::release();
             self.fallback
                 .store(true, std::sync::atomic::Ordering::Release);
             return Err(invalid_output("liveclip_speech_retry_cpu"));
@@ -996,6 +1020,17 @@ pub(super) fn parse_result(
     threads: u8,
     pcm_sha256: &str,
 ) -> TaskResult<WindowOutput> {
+    parse_bound(bytes, window, samples, threads, pcm_sha256, "Cpu")
+}
+
+fn parse_bound(
+    bytes: &[u8],
+    window: &AsrWindow,
+    samples: usize,
+    threads: u8,
+    pcm_sha256: &str,
+    backend: &str,
+) -> TaskResult<WindowOutput> {
     if bytes.len() as u64 > JSON_LIMIT {
         return Err(invalid_output("liveclip_speech_json_limit"));
     }
@@ -1010,7 +1045,7 @@ pub(super) fn parse_result(
     {
         return Err(invalid_output("liveclip_speech_json_binding_invalid"));
     }
-    convert(output.segments, window, samples, pcm_sha256, "Cpu")
+    convert(output.segments, window, samples, pcm_sha256, backend)
 }
 
 fn convert(
@@ -1099,4 +1134,203 @@ pub(super) struct FixtureWorker {
     pub mode: &'static str,
     pub ready: std::path::PathBuf,
     pub time: Duration,
+}
+
+// The publish library accepts MOV and WebM in addition to the editor's sealed
+// formats. Decode directly from the selected file; never create a second import.
+struct PublishControl;
+impl JobControl for PublishControl {
+    fn heartbeat(&self) -> TaskResult<()> {
+        Ok(())
+    }
+    fn checkpoint(
+        &self,
+        _: &liveclip_service::Checkpoint,
+    ) -> TaskResult<liveclip_service::CheckpointDecision> {
+        Ok(liveclip_service::CheckpointDecision::Continue)
+    }
+}
+fn publish_resources() -> TaskResult<&'static Resources> {
+    use crate::liveclip_host::resources::ResourceManifest;
+    static RES: OnceLock<Resources> = OnceLock::new();
+    let exe = std::env::current_exe().map_err(|_| invalid("speech_install_missing"))?;
+    let root = exe
+        .parent()
+        .ok_or_else(|| invalid("speech_install_missing"))?;
+    let res = RES.get_or_init(|| Resources::verify(root, &ResourceManifest::release()));
+    res.prepare_speech(true).map_err(resource_error)?;
+    Ok(res)
+}
+
+pub(crate) fn transcribe_publish(
+    path: &Path,
+    duration_ms: u64,
+    scratch: &Path,
+    resume: u64,
+    mut status: impl FnMut(u64, u64, &str),
+    mut checkpoint: impl FnMut(u64, String, &str) -> TaskResult<()>,
+) -> TaskResult<()> {
+    let resources = publish_resources()?;
+    let ffmpeg = resources.path(ArtifactKind::Ffmpeg).map_err(|reason| {
+        resource_error(ResourceIssue {
+            artifact: ArtifactKind::Ffmpeg,
+            reason,
+        })
+    })?;
+    let engine = Inference::new(resources, 2, &|| Ok(()))?;
+    let windows = super::windows(duration_ms)?;
+    let total = windows.len() as u64;
+    if resume > total {
+        return Err(invalid("publish_window_mismatch"));
+    }
+    let fence = TaskFence {
+        task_id: uuid::Uuid::new_v4().to_string(),
+        owner_id: uuid::Uuid::new_v4().to_string(),
+        generation: 1,
+        fence: uuid::Uuid::new_v4().to_string(),
+    };
+    let _pin = FileGuard::open(path).map_err(|_| invalid("publish_file_busy"))?;
+    for window in windows.iter().skip(resume as usize) {
+        let n = window.number + 1;
+        for attempt in 0..2 {
+            let gpu = engine.accelerator.is_some()
+                && !engine.fallback.load(std::sync::atomic::Ordering::Acquire);
+            status(
+                n,
+                total,
+                if gpu {
+                    "GPU 优先"
+                } else if attempt > 0 {
+                    "GPU 不可用，转 CPU"
+                } else {
+                    "CPU"
+                },
+            );
+            let dir = tempfile::Builder::new()
+                .prefix("speech-")
+                .tempdir_in(scratch)
+                .map_err(|_| storage_error("liveclip_speech_scratch_create_failed"))?;
+            let result = engine.publish_window(ffmpeg, path, dir.path(), window, &fence);
+            if result
+                .as_ref()
+                .is_err_and(|e| e.code == ErrorCode::WriterUnverified)
+            {
+                let _retained = dir.keep();
+            } else {
+                dir.close()
+                    .map_err(|_| storage_error("liveclip_speech_scratch_cleanup_failed"))?;
+            }
+            if attempt == 0
+                && result
+                    .as_ref()
+                    .is_err_and(|e| e.message == "liveclip_speech_retry_cpu")
+            {
+                continue;
+            }
+            let WindowOutput::Segments {
+                segments,
+                engine_result,
+            } = result?
+            else {
+                return Err(invalid("publish_missing_audio"));
+            };
+            // Consecutive decode ranges overlap. Attribute each cue to one core.
+            let mut text = String::new();
+            for seg in segments {
+                let mid = seg.time.start_ms + (seg.time.end_ms - seg.time.start_ms) / 2;
+                if (window.core.start_ms..window.core.end_ms).contains(&mid) {
+                    text.push_str(seg.text.trim())
+                }
+            }
+            checkpoint(n, text, engine_result["backend"].as_str().unwrap_or("静音"))?;
+            break;
+        }
+    }
+    Ok(())
+}
+
+impl Inference<'_> {
+    fn publish_window(
+        &self,
+        ffmpeg: &Path,
+        path: &Path,
+        dir: &Path,
+        w: &AsrWindow,
+        fence: &TaskFence,
+    ) -> TaskResult<WindowOutput> {
+        let scope = WriterScope::initialize(dir, *uuid::Uuid::new_v4().as_bytes())
+            .map_err(|_| ownership::unverified())?;
+        let mut guard = ownership::acquire(&scope)?;
+        let mut session = guard
+            .begin_writer_session(ownership::writer_identity(fence), None)
+            .map_err(|_| ownership::unverified())?;
+        let result = (|| {
+            let pcm = dir.join("audio.pcm");
+            let limit = window_bytes(w)?;
+            let mut decode = command(ffmpeg);
+            decode
+                .args([
+                    "-nostdin",
+                    "-v",
+                    "error",
+                    "-threads",
+                    "1",
+                    "-protocol_whitelist",
+                    "file",
+                    "-format_whitelist",
+                    "mov,matroska,webm",
+                    "-ss",
+                    &format!("{}ms", w.decode.start_ms),
+                    "-i",
+                ])
+                .arg(path)
+                .args([
+                    "-map",
+                    "0:a:0",
+                    "-vn",
+                    "-t",
+                    &format!("{}ms", w.decode.end_ms - w.decode.start_ms),
+                    "-ac",
+                    "1",
+                    "-ar",
+                    "16000",
+                    "-f",
+                    "s16le",
+                ])
+                .arg(&pcm);
+            let out = self.run_command(
+                &mut session,
+                &mut decode,
+                &PublishControl,
+                DECODE_TIME,
+                Some((&pcm, limit, "liveclip_speech_pcm_limit")),
+            )?;
+            if !out.status.success() {
+                return Err(invalid_output("liveclip_speech_decode_failed"));
+            }
+            let audio =
+                FileGuard::open(&pcm).map_err(|_| invalid_output("liveclip_speech_pcm_invalid"))?;
+            let bytes = read_bounded(&audio, limit, "liveclip_speech_pcm_limit")?;
+            if bytes.is_empty() || !bytes.len().is_multiple_of(2) {
+                return Err(invalid_output("liveclip_speech_pcm_invalid"));
+            }
+            if bytes.iter().all(|&b| b == 0) {
+                return Ok(WindowOutput::Segments {
+                    segments: vec![],
+                    engine_result: json!({"silence":true}),
+                });
+            }
+            self.infer(
+                &mut session,
+                &PublishControl,
+                dir,
+                w,
+                &pcm,
+                &bytes,
+                &format!("{:x}", Sha256::digest(&bytes)),
+            )
+        })();
+        session.finish().map_err(|_| ownership::unverified())?;
+        result
+    }
 }

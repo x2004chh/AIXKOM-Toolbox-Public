@@ -53,7 +53,14 @@ pub(crate) fn write(path: &Path, data: &Value) -> io::Result<()> {
     Ok(())
 }
 pub(super) fn history(root: &Path) -> Value {
-    read(&root.join("history.json"), json!([]))
+    let mut rows=read(&root.join("history.pending.json"),json!([]));
+    let old=read(&root.join("history.json"),json!([]));
+    if let Some(r)=rows.as_array_mut(){
+        let pending=r.iter().filter_map(|v|v["id"].as_str().map(str::to_string)).collect::<std::collections::HashSet<_>>();
+        r.extend(old.as_array().into_iter().flatten().filter(|v|v["id"].as_str().is_none_or(|id|!pending.contains(id))).cloned());
+        return rows
+    }
+    if old.is_array(){old}else{json!([])}
 }
 pub(super) fn preferences(root: &Path) -> Value {
     read(

@@ -1,3 +1,6 @@
+import Feedback from './Feedback.jsx';
+import {useFeedback} from './useFeedback.js';
+import {useRecords,records,earlier} from './Records.jsx';
 import React,{useEffect,useRef,useState} from 'react';
 import {Archive,FilePlus2,Pause,X} from 'lucide-react';
 import {bridgeError} from './QianchuanDiagnostic';
@@ -25,7 +28,7 @@ function numbers(row){
 export default function QianchuanTaskArchive({owner,ready,working,busy,batch,selectedId,call,onNew,onRestore,onUpdate,onConnect,onLock,accountNames}){
   const [open,setOpen]=useState(false),[list,setList]=useState(null),[view,setView]=useState(null);
   const [query,setQuery]=useState(''),[ownerFilter,setOwnerFilter]=useState(''),[edit,setEdit]=useState(null);
-  const [pending,setPending]=useState(''),[error,setError]=useState(''),[notice,setNotice]=useState('');
+  const [pending,setPending]=useState(''),[error,setError]=useState(''),[notice,setNotice,dismissNotice]=useFeedback('', undefined, '千川乘方');
   const dialog=useRef(null),sequence=useRef(0),acting=useRef(false),mounted=useRef(true);
   const ownerRef=useRef(owner),current=useRef(null);
   ownerRef.current=owner;current.current={batch,working,busy};
@@ -84,7 +87,19 @@ export default function QianchuanTaskArchive({owner,ready,working,busy,batch,sel
     if(batch && !batch.archived){void change('new',batch);return;}
     setError('');setNotice('正在准备新任务。');onNew();
   }
-  const visible=(list || []).filter(r=>(!ownerFilter || r.account_id===ownerFilter) &&
+  const cfg=useRecords(),[section,setSection]=useState('main');
+  const keyOf=r=>'qc:'+r.account_id+':'+r.batch_id;
+  const done=r=>{
+    const n=numbers(r);
+    return !r.activity && !r.pause_requested && !n.receipt && !n.remaining && !n.failed && !r.conflict_count && n.total>0 && n.published>=n.total;
+  };
+  const group=r=>{
+    if (!done(r)) return 'main';
+    const stamp=cfg.removed[keyOf(r)];
+    if(stamp)return earlier(cfg,stamp)?'old':'bin';
+    return cfg.auto||cfg.archive[keyOf(r)]?'history':'main';
+  };
+  const visible=(list || []).filter(r=>(section==='all'||group(r)===section) && (!ownerFilter || r.account_id===ownerFilter) &&
     [title(r),r.account_id,r.batch_id,...(r.account_ids || [])].join(' ').toLowerCase().includes(query.trim().toLowerCase()));
   const people=row=>(row.account_ids || []).map(id=>row.account_id===owner && accountNames?.get(id) || id).join('、') || '未记录抖音号';
   const saving=!!pending && pending!=='view';
@@ -98,7 +113,7 @@ export default function QianchuanTaskArchive({owner,ready,working,busy,batch,sel
       {batch?.archived && <button type="button" disabled={!ready || saving || !canLeave || !!batch.pause_requested} onClick={()=>change('restore',batch)}>恢复当前任务</button>}
       <button type="button" disabled={!ready || !owner || !canLeave || saving} onClick={fresh}><FilePlus2 size={15}/>新建任务</button></div>
     {batch && <p className="qc-help">{batch.pause_requested?'正在完成当前商品，随后暂停本地队列。':batch.archived?'未建部分已存入此任务。':'暂停只停止本地队列。'}已建计划保持原状态。</p>}
-    {!open && (error || notice) && <p className={error?'qc-alert error':'qc-help'} role={error?'alert':'status'}>{error || notice}</p>}
+    {!open && (error || notice) && <p className={error?'qc-alert error':'qc-help'} role={error?'alert':'status'}>{error || <Feedback dismiss={dismissNotice}>{notice}</Feedback>}</p>}
     {open && <dialog className="qc-catalog-dialog qc-task-dialog" data-detail={!!view || undefined} ref={dialog} onCancel={e=>{e.preventDefault();close();}} aria-label="任务存档">
       <header className="qc-catalog-heading"><div><h2>任务存档</h2><small>{view?'已保存的任务详情':'本机各投放户的批次与处理进度'}</small></div>
         <button type="button" disabled={saving} aria-label="关闭任务存档" onClick={close}><X size={18}/></button></header>
@@ -112,10 +127,15 @@ export default function QianchuanTaskArchive({owner,ready,working,busy,batch,sel
             <td>{r.blocked_by_receipt?'同商品暂缓':stateNames[r.status] || r.status}{r.plan_id && <small>{r.plan_id}</small>}</td><td>{r.message}<QianchuanTaskGuidance row={r}/></td></tr>)}</tbody></table></div>
         {view.account_id===owner?<div className="qc-controls"><button type="button" className="qc-primary" disabled={saving || !canLeave || !!view.activity} onClick={()=>change('restore',view)}>恢复此任务</button></div>:
           <p className="qc-help">切回投放户 {view.account_id} 后可恢复此任务。{onConnect && <button type="button" className="qc-link" disabled={!canLeave} onClick={()=>{close();onConnect();}}>切换投放户</button>}</p>}</>:
-        <><div className="qc-controls qc-task-filters"><label>搜索任务<input type="search" placeholder="任务名称、抖音号或投放户" value={query} onChange={e=>setQuery(e.target.value)}/></label>
+        <><div className="qc-controls qc-task-filters"><label>记录范围<select value={section} onChange={e=>setSection(e.target.value)}>
+          <option value="main">当前与待处理</option><option value="history">已完成</option>
+          <option value="bin">已移除</option><option value="old">较早移除</option><option value="all">全部批次</option>
+          </select></label><label>搜索任务<input type="search" placeholder="任务名称、抖音号或投放户" value={query} onChange={e=>setQuery(e.target.value)}/></label>
           <label>投放户<select aria-label="按投放户筛选" value={ownerFilter} onChange={e=>setOwnerFilter(e.target.value)}><option value="">全部投放户</option>
             {[...new Set((list || []).map(r=>r.account_id))].map(id=><option key={id} value={id}>{id}</option>)}</select></label>
           <button type="button" disabled={saving} onClick={load}>刷新存档</button></div>
+        {cfg.error&&<p role="alert">{cfg.error}</p>}
+        <p className="qc-help">移除只整理本地列表。投放计划与操作回执保留，待回执批次始终可见。</p>
         {list===null?<p role="status">{error?'暂未取得任务列表。':'正在读取本机任务…'}</p>:!visible.length?<p>没有符合条件的任务。</p>:
           <ul className="qc-task-list">{visible.map(row=>{
             const n=numbers(row),mine=row.account_id===owner,isEdit=same(edit?.row,row);
@@ -124,6 +144,7 @@ export default function QianchuanTaskArchive({owner,ready,working,busy,batch,sel
                 <span>投放户 {row.account_id} · {people(row)}</span>
                 <span>已发布 {n.published} / {n.total} · 失败 {n.failed} · 待回执 {n.receipt} · 剩余可处理 {n.remaining}{row.conflict_count>0 && ' · 互斥 '+row.conflict_count}</span></div>
               <div className="qc-controls"><button type="button" disabled={!!pending} onClick={()=>inspect(row)}>查看</button>
+                {done(row)&&<button type="button" disabled={saving} onClick={()=>records(cfg.removed[keyOf(row)]?'restore':'remove',{keys:[keyOf(row)]})}>{cfg.removed[keyOf(row)]?'放回列表':'移除记录'}</button>}
                 {mine && <><button type="button" disabled={!!pending || !canLeave || !!row.activity} onClick={()=>change('restore',row)}>恢复</button>
                   <button type="button" disabled={!!pending || !canLeave || !!row.activity} onClick={()=>setEdit({row,name:title(row)})}>改名</button></>}</div>
               {isEdit && <form className="qc-controls" onSubmit={e=>{e.preventDefault();const value=edit.name.trim();if(value)void change('rename_archive',row,value);}}>

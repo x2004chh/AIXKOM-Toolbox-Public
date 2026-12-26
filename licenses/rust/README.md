@@ -2,7 +2,7 @@
 
 本目录由 `migration/l11b/collect_rust_licenses.py` 离线生成（L11b-1），不要手改；依赖变化时重跑脚本。
 
-- Cargo.lock SHA-256：`366A9BF3A26C59641F2F2D6FC9D97BDCA4F7F4666CEE9BE91C89F215287DAD46`
+- Cargo.lock SHA-256：`CC0450D53051C7B7341C2D2EF29F9775FEAF9B878CDB449DEFCA0A4E03155074`
 - 工具链：`cargo 1.100.1 (3acc79c0c 2026-11-05)`，目标 `x86_64-pc-windows-msvc`
 - 依赖图：`cargo tree --offline --locked -e normal,build --target x86_64-pc-windows-msvc -p <制品>`；“链接”取自 `-e normal,no-proc-macro`，其余为“构建期”（build 脚本依赖与过程宏及其依赖）。不含 dev-dependencies。
 - 原文来源：`cargo metadata` 给出的 `manifest_path` 所在目录（本机 registry 缓存），文件逐字节复制，未改写。
@@ -14,29 +14,30 @@
 
 | 制品 | 第三方包 | 链接进二进制 | 仅构建期 | 第一方 crate |
 |---|---|---|---|---|
-| `aixkom-toolbox-rustdev` | 322 | 242 | 80 | 51 |
+| `aixkom-toolbox-rustdev` | 327 | 245 | 82 | 51 |
 | `liveclip-asr-worker` | 28 | 18 | 10 | 1 |
 
-两个制品合计不同的第三方包 322 个，已复制原文的包 314 个，文件 576 个。
+两个制品合计不同的第三方包 327 个，已复制原文的包 319 个，文件 586 个。
 
 ### `aixkom-toolbox-rustdev` 许可表达式分布
 
 | 表达式 | 链接 | 构建期 |
 |---|---|---|
-| `MIT OR Apache-2.0` | 122 | 34 |
-| `MIT` | 37 | 24 |
-| `Apache-2.0 OR MIT` | 20 | 10 |
+| `MIT OR Apache-2.0` | 123 | 35 |
+| `MIT` | 38 | 23 |
+| `Apache-2.0 OR MIT` | 20 | 11 |
 | `Unicode-3.0` | 15 | 3 |
 | `MIT/Apache-2.0` | 6 | 3 |
-| `Unlicense OR MIT` | 6 | 0 |
+| `Unlicense OR MIT` | 5 | 1 |
 | `MPL-2.0` | 1 | 4 |
 | `MIT OR Apache-2.0 OR Zlib` | 3 | 1 |
+| `Apache-2.0` | 3 | 0 |
 | `BSD-3-Clause` | 3 | 0 |
-| `Apache-2.0` | 2 | 0 |
 | `Apache-2.0 OR ISC OR MIT` | 2 | 0 |
 | `BSD-2-Clause` | 2 | 0 |
 | `BSD-3-Clause OR Apache-2.0` | 2 | 0 |
 | `BSL-1.0` | 2 | 0 |
+| `CC0-1.0 OR MIT-0 OR Apache-2.0` | 2 | 0 |
 | `ISC` | 2 | 0 |
 | `MIT OR Zlib OR Apache-2.0` | 2 | 0 |
 | `Unlicense/MIT` | 2 | 0 |
@@ -50,7 +51,6 @@
 | `Apache-2.0 OR BSL-1.0` | 1 | 0 |
 | `BSD-3-Clause AND MIT` | 1 | 0 |
 | `BSD-3-Clause/MIT` | 1 | 0 |
-| `CC0-1.0 OR MIT-0 OR Apache-2.0` | 1 | 0 |
 | `CDLA-Permissive-2.0` | 1 | 0 |
 | `Zlib OR Apache-2.0 OR MIT` | 1 | 0 |
 
@@ -141,7 +141,7 @@
 | 包 | 主 EXE | worker | links | C/汇编文件 | 预编译库 | 子目录许可文件 | 条件目录（未复制） |
 |---|---|---|---|---|---|---|---|
 | `freetype-sys-nopng 0.24.0` | linked | — | freetype | 490 | — | freetype2/LICENSE.TXT<br>freetype2/docs/FTL.TXT<br>freetype2/docs/GPLv2.TXT | — |
-| `libsqlite3-sys 0.35.0` | linked | — | sqlite3 | 6 | — | — | sqlcipher/LICENSE |
+| `libsqlite3-sys 0.41.0` | linked | — | sqlite3 | 6 | — | — | — |
 | `libwebp-sys 0.9.6` | linked | — | — | 207 | — | vendor/AUTHORS<br>vendor/COPYING<br>vendor/PATENTS | — |
 | `ring 0.17.14` | linked | — | ring_core_0_17_14_ | 135 | pregenerated/aes-gcm-avx2-x86_64-nasm.o<br>pregenerated/aesni-gcm-x86_64-nasm.o<br>pregenerated/aesni-x86-win32n.o<br>pregenerated/aesni-x86_64-nasm.o<br>pregenerated/chacha-x86-win32n.o<br>pregenerated/chacha-x86_64-nasm.o<br>pregenerated/chacha20_poly1305_x86_64-nasm.o<br>pregenerated/ghash-x86-win32n.o<br>pregenerated/ghash-x86_64-nasm.o<br>pregenerated/p256-x86_64-asm-nasm.o<br>pregenerated/sha256-x86_64-nasm.o<br>pregenerated/sha512-x86_64-nasm.o<br>pregenerated/vpaes-x86-win32n.o<br>pregenerated/vpaes-x86_64-nasm.o<br>pregenerated/x86-mont-win32n.o<br>pregenerated/x86_64-mont-nasm.o<br>pregenerated/x86_64-mont5-nasm.o | src/polyfill/once_cell/LICENSE-APACHE<br>src/polyfill/once_cell/LICENSE-MIT<br>third_party/fiat/LICENSE | — |
 | `turbojpeg-sys 1.2.0` | linked | — | turbojpeg | 288 | — | libjpeg-turbo/LICENSE.md<br>libjpeg-turbo/README.ijg<br>libjpeg-turbo/release/License.rtf | — |
@@ -177,8 +177,9 @@
 | `block-buffer` | 0.12.2 | `MIT OR Apache-2.0` | linked | — | LICENSE-APACHE、LICENSE-MIT |
 | `brotli` | 9.1.5 | `BSD-3-Clause AND MIT` | linked | — | LICENSE.BSD-3-Clause、LICENSE.MIT |
 | `brotli-decompressor` | 6.4.2 | `BSD-3-Clause/MIT` | linked | — | LICENSE |
+| `bumpalo` | 3.20.4 | `MIT OR Apache-2.0` | linked | — | LICENSE-APACHE、LICENSE-MIT |
 | `bytemuck` | 1.25.2 | `Zlib OR Apache-2.0 OR MIT` | linked | — | LICENSE-APACHE、LICENSE-MIT、LICENSE-ZLIB |
-| `byteorder` | 1.5.1 | `Unlicense OR MIT` | linked | — | COPYING、LICENSE-MIT、UNLICENSE |
+| `byteorder` | 1.5.1 | `Unlicense OR MIT` | build-time | — | COPYING、LICENSE-MIT、UNLICENSE |
 | `byteorder-lite` | 0.1.0 | `Unlicense OR MIT` | linked | — | LICENSE-MIT、UNLICENSE |
 | `bytes` | 1.12.2 | `MIT` | linked | — | LICENSE |
 | `camino` | 1.2.6 | `MIT OR Apache-2.0` | build-time | — | LICENSE-APACHE、LICENSE-MIT |
@@ -193,6 +194,7 @@
 | `cmake` | 0.1.58 | `MIT OR Apache-2.0` | build-time | build-time | LICENSE-APACHE、LICENSE-MIT |
 | `color_quant` | 1.1.0 | `MIT` | linked | — | LICENSE |
 | `const-oid` | 0.10.3 | `Apache-2.0 OR MIT` | linked | — | LICENSE-APACHE、LICENSE-MIT |
+| `constant_time_eq` | 0.6.2 | `CC0-1.0 OR MIT-0 OR Apache-2.0` | linked | — | LICENSE-APACHE、LICENSE-CC0、LICENSE-MIT0 |
 | `cookie` | 0.18.3 | `MIT OR Apache-2.0` | linked | — | LICENSE-APACHE、LICENSE-MIT |
 | `cpufeatures` | 0.2.17 | `MIT OR Apache-2.0` | linked | linked | LICENSE-APACHE、LICENSE-MIT |
 | `cpufeatures` | 0.3.2 | `MIT OR Apache-2.0` | linked | — | LICENSE-APACHE、LICENSE-MIT |
@@ -233,7 +235,6 @@
 | `find-msvc-tools` | 0.1.18 | `MIT OR Apache-2.0` | build-time | build-time | LICENSE-APACHE、LICENSE-MIT |
 | `flate2` | 1.1.11 | `MIT OR Apache-2.0` | linked | — | LICENSE-APACHE、LICENSE-MIT |
 | `fnv` | 1.0.7 | `Apache-2.0 / MIT` | linked | — | LICENSE-APACHE、LICENSE-MIT |
-| `foldhash` | 0.1.5 | `Zlib` | linked | — | LICENSE |
 | `foldhash` | 0.2.0 | `Zlib` | linked | linked | LICENSE |
 | `form_urlencoded` | 1.2.3 | `MIT OR Apache-2.0` | linked | — | LICENSE-APACHE、LICENSE-MIT |
 | `freetype-sys-nopng` | 0.24.0 | `MIT` | linked | — | LICENSE、freetype2/docs/FTL.TXT、freetype2/docs/GPLv2.TXT、freetype2/LICENSE.TXT |
@@ -250,9 +251,8 @@
 | `gif` | 0.14.2 | `MIT OR Apache-2.0` | linked | — | LICENSE-APACHE、LICENSE-MIT |
 | `glob` | 0.3.4 | `MIT OR Apache-2.0` | linked | — | LICENSE-APACHE、LICENSE-MIT |
 | `hashbrown` | 0.12.3 | `MIT OR Apache-2.0` | build-time | — | LICENSE-APACHE、LICENSE-MIT |
-| `hashbrown` | 0.15.5 | `MIT OR Apache-2.0` | linked | — | LICENSE-APACHE、LICENSE-MIT |
 | `hashbrown` | 0.17.2 | `MIT OR Apache-2.0` | linked | linked | LICENSE-APACHE、LICENSE-MIT |
-| `hashlink` | 0.10.0 | `MIT OR Apache-2.0` | linked | — | LICENSE-APACHE、LICENSE-MIT |
+| `hashlink` | 0.12.3 | `MIT OR Apache-2.0` | linked | — | LICENSE-APACHE、LICENSE-MIT |
 | `heck` | 0.5.0 | `MIT OR Apache-2.0` | build-time | — | LICENSE-APACHE、LICENSE-MIT |
 | `hmac` | 0.12.1 | `MIT OR Apache-2.0` | linked | — | LICENSE-APACHE、LICENSE-MIT |
 | `html-escape` | 0.2.15 | `MIT` | linked | — | LICENSE |
@@ -290,7 +290,7 @@
 | `kamadak-exif` | 0.6.2 | `BSD-2-Clause` | linked | — | LICENSE |
 | `keyboard-types` | 0.8.3 | `MIT OR Apache-2.0` | linked | — | LICENSE-APACHE、LICENSE-MIT |
 | `libc` | 0.2.191 | `MIT OR Apache-2.0` | linked | — | LICENSE-APACHE、LICENSE-MIT |
-| `libsqlite3-sys` | 0.35.0 | `MIT` | linked | — | LICENSE |
+| `libsqlite3-sys` | 0.41.0 | `MIT` | linked | — | LICENSE |
 | `libwebp-sys` | 0.9.6 | `MIT` | linked | — | vendor/AUTHORS、vendor/COPYING、vendor/PATENTS |
 | `litemap` | 0.8.3 | `Unicode-3.0` | linked | — | LICENSE |
 | `lock_api` | 0.4.14 | `MIT OR Apache-2.0` | linked | — | LICENSE-APACHE、LICENSE-MIT |
@@ -338,12 +338,13 @@
 | `reqwest` | 0.12.28 | `MIT OR Apache-2.0` | linked | — | LICENSE-APACHE、LICENSE-MIT |
 | `rfd` | 0.16.1 | `MIT` | linked | — | LICENSE |
 | `ring` | 0.17.14 | `Apache-2.0 AND ISC` | linked | — | LICENSE、LICENSE-BoringSSL、LICENSE-other-bits、src/polyfill/once_cell/LICENSE-APACHE、src/polyfill/once_cell/LICENSE-MIT、third_party/fiat/LICENSE |
-| `rusqlite` | 0.37.0 | `MIT` | linked | — | LICENSE |
+| `rusqlite` | 0.44.0 | `MIT` | linked | — | LICENSE |
 | `rustc-hash` | 2.1.4 | `Apache-2.0 OR MIT` | build-time | — | LICENSE-APACHE、LICENSE-MIT |
 | `rustc_version` | 0.4.1 | `MIT OR Apache-2.0` | build-time | — | LICENSE-APACHE、LICENSE-MIT |
 | `rustls` | 0.23.48 | `Apache-2.0 OR ISC OR MIT` | linked | — | LICENSE-APACHE、LICENSE-ISC、LICENSE-MIT |
 | `rustls-pki-types` | 1.16.0 | `MIT OR Apache-2.0` | linked | — | LICENSE-APACHE、LICENSE-MIT |
 | `rustls-webpki` | 0.103.17 | `ISC` | linked | — | LICENSE |
+| `rustversion` | 1.0.23 | `MIT OR Apache-2.0` | build-time | — | LICENSE-APACHE、LICENSE-MIT |
 | `ryu` | 1.0.23 | `Apache-2.0 OR BSL-1.0` | linked | — | LICENSE-APACHE、LICENSE-BOOST |
 | `same-file` | 1.0.6 | `Unlicense/MIT` | linked | — | COPYING、LICENSE-MIT、UNLICENSE |
 | `schemars` | 0.8.22 | `MIT` | build-time | — | LICENSE |
@@ -418,6 +419,7 @@
 | `tracing-core` | 0.1.36 | `MIT` | linked | — | LICENSE |
 | `try-lock` | 0.2.5 | `MIT` | linked | — | LICENSE |
 | `turbojpeg-sys` | 1.2.0 | `Unlicense OR MIT` | linked | — | libjpeg-turbo/LICENSE.md、libjpeg-turbo/README.ijg、libjpeg-turbo/release/License.rtf |
+| `typed-path` | 0.13.0 | `MIT OR Apache-2.0` | linked | — | LICENSE-APACHE、LICENSE-MIT |
 | `typeid` | 1.0.3 | `MIT OR Apache-2.0` | linked | — | LICENSE-APACHE、LICENSE-MIT |
 | `typenum` | 1.20.1 | `MIT OR Apache-2.0` | linked | linked | LICENSE、LICENSE-APACHE、LICENSE-MIT |
 | `unicode-casefold` | 0.2.0 | `MIT/Apache-2.0` | linked | — | **缺** |
@@ -467,7 +469,7 @@
 | `windows-version` | 0.1.7 | `MIT OR Apache-2.0` | linked | — | license-apache-2.0、license-mit |
 | `windows_x86_64_msvc` | 0.53.1 | `MIT OR Apache-2.0` | linked | — | license-apache-2.0、license-mit |
 | `winnow` | 1.0.5 | `MIT` | linked | — | LICENSE-MIT |
-| `winreg` | 0.56.0 | `MIT` | build-time | — | LICENSE |
+| `winreg` | 0.56.0 | `MIT` | linked | — | LICENSE |
 | `writeable` | 0.6.4 | `Unicode-3.0` | linked | — | LICENSE |
 | `wry` | 0.58.2 | `Apache-2.0 OR MIT` | linked | — | LICENSE-APACHE、LICENSE-MIT、LICENSE.spdx |
 | `yoke` | 0.8.4 | `Unicode-3.0` | linked | — | LICENSE |
@@ -475,10 +477,13 @@
 | `zerofrom` | 0.1.8 | `Unicode-3.0` | linked | — | LICENSE |
 | `zerofrom-derive` | 0.1.8 | `Unicode-3.0` | build-time | — | LICENSE |
 | `zeroize` | 1.9.2 | `Apache-2.0 OR MIT` | linked | — | LICENSE-APACHE、LICENSE-MIT |
+| `zeroize_derive` | 1.5.0 | `Apache-2.0 OR MIT` | build-time | — | LICENSE-APACHE、LICENSE-MIT |
 | `zerotrie` | 0.2.5 | `Unicode-3.0` | linked | — | LICENSE |
 | `zerovec` | 0.11.9 | `Unicode-3.0` | linked | — | LICENSE |
 | `zerovec-derive` | 0.11.7 | `Unicode-3.0` | build-time | — | LICENSE |
-| `zip` | 0.6.6 | `MIT` | linked | — | LICENSE |
+| `zip` | 9.10.1 | `MIT` | linked | — | LICENSE |
+| `zlib-rs` | 0.6.9 | `Zlib` | linked | — | LICENSE |
 | `zmij` | 1.0.23 | `MIT` | linked | linked | LICENSE-MIT |
+| `zopfli` | 0.8.4 | `Apache-2.0` | linked | — | COPYING |
 | `zune-core` | 0.5.4 | `MIT OR Apache-2.0 OR Zlib` | linked | — | LICENSE-APACHE、LICENSE-MIT、LICENSE-ZLIB |
 | `zune-jpeg` | 0.5.15 | `MIT OR Apache-2.0 OR Zlib` | linked | — | LICENSE-APACHE、LICENSE-MIT、LICENSE-ZLIB |

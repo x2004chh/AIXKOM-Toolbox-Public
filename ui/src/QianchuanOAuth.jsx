@@ -1,3 +1,5 @@
+import Feedback from './Feedback.jsx';
+import {useFeedback} from './useFeedback.js';
 import React, {useEffect, useRef, useState} from 'react';
 import {Copy, ExternalLink, RefreshCw} from 'lucide-react';
 import {webConnectionLabel} from './qianchuanSessionStatus';
@@ -6,7 +8,7 @@ const callbackUrl='http://127.0.0.1:17645/oauth/qianchuan/callback';
 
 function CallbackAddress() {
   const input=useRef(null);
-  const [copied,setCopied]=useState('');
+  const [copied,setCopied,dismissCopy]=useFeedback('', undefined, '千川乘方');
   async function copy() {
     try {
       if (!navigator.clipboard?.writeText) throw Error();
@@ -23,7 +25,7 @@ function CallbackAddress() {
   return <div className="qc-oauth-callback">
     <label>本机回调地址<input ref={input} value={callbackUrl} readOnly spellCheck={false}/></label>
     <button type="button" onClick={copy}><Copy size={14}/>复制回调地址</button>
-    {copied && <small role="status">{copied}</small>}
+    {copied && <small role="status"><Feedback dismiss={dismissCopy}>{copied}</Feedback></small>}
   </div>;
 }
 

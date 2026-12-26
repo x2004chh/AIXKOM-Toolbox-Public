@@ -208,7 +208,7 @@ fn delimited(text: &str, start: usize, term: &str) -> bool {
 }
 
 // A semantic highlight may contain only a detail ("领子可以立起来").
-fn switch(s: &str) -> bool {
+pub(super) fn switch(s: &str) -> bool {
     [
         "下一款",
         "上一款",

@@ -16,7 +16,7 @@ fn wait_until(mut ready: impl FnMut() -> bool) {
 }
 
 #[test]
-#[ignore = "requires AIXKOM_DY_INSTALL and a synthetic 6-second AIXKOM_CUT_SAMPLE MP4"]
+#[ignore = "requires AIXKOM_DY_INSTALL and a synthetic 96-second AIXKOM_CUT_SAMPLE MP4"]
 fn four_step_trial() {
     let install = PathBuf::from(std::env::var_os("AIXKOM_DY_INSTALL").unwrap());
     let sample = PathBuf::from(std::env::var_os("AIXKOM_CUT_SAMPLE").unwrap());
@@ -79,7 +79,7 @@ fn four_step_trial() {
     };
     let track = service.import_srt(
         &revision("trial-track"), media_id,
-        "1\n00:00:00,200 --> 00:00:02,200\n这款夹克很保暖\n\n2\n00:00:03,000 --> 00:00:05,000\n这条长裤很显瘦\n",
+        "1\n00:00:00,200 --> 00:00:26,200\n这款夹克很保暖。\n\n2\n00:00:30,000 --> 00:01:33,000\n这条长裤很显瘦。\n",
     ).unwrap();
 
     let run = |request: Value| {
@@ -157,7 +157,14 @@ fn four_step_trial() {
         assert!(entries.next().is_none());
         assert_eq!(path.extension().unwrap(), "mp4");
         let media = tools.validate(&path).unwrap();
-        assert!(media.has_video && media.duration_ms.abs_diff(2000) <= 250);
+        assert!(
+            media.has_video
+                && media.duration_ms.abs_diff(if product == "短款夹克" {
+                    26_000
+                } else {
+                    63_000
+                }) <= 250
+        );
         println!(
             "冬装直播试录/{product} · {} ms · audio={}",
             media.duration_ms, media.has_audio

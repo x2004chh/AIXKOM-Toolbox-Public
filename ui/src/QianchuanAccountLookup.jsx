@@ -1,3 +1,5 @@
+import Feedback from './Feedback.jsx';
+import {useFeedback} from './useFeedback.js';
 import {checkedReply, staleReply} from './qianchuanReply';
 import React,{useEffect,useMemo,useRef,useState} from 'react';
 import {repairOptions,RepairChoice,RepairReceipt} from './QianchuanExistingPlan';
@@ -43,7 +45,7 @@ export default function QianchuanAccountLookup({active,scope,owner,apiAccount,ch
     return ()=>{if(liveAccountScope.current===accountScope)liveAccountScope.current=null;};
   },[accountScope]);
   const [directory,setDirectory]=useState(null),[retry,setRetry]=useState(0);
-  const [editorScope,setEditorScope]=useState(null),[saving,setSaving]=useState(null),[accountNotice,setAccountNotice]=useState(null);
+  const [editorScope,setEditorScope]=useState(null),[saving,setSaving]=useState(null),[accountNotice,setAccountNotice,dismissAccount]=useFeedback(null, undefined, '千川乘方');
   const entries=directory?.scope===accountScope?directory:null;
   const accounts=entries?.rows || emptyAccounts,loaded=!!entries?.rows,loadError=entries?.error || '';
   const savingAccounts=saving===accountScope,editingAccounts=editorScope===accountScope;
@@ -55,7 +57,7 @@ export default function QianchuanAccountLookup({active,scope,owner,apiAccount,ch
   useEffect(()=>{if(library.catalog){setText(library.product_ids.join('\n'));setSpecific(library.product_ids.length>0);}},[library.catalog]);
   const [filter,setFilter]=useState('all'),[page,setPage]=useState(0);
   const [localStep,setLocalStep]=useState('lookup'),[selection,setSelection]=useState(null);
-  const [exclusion,setExclusion]=useState(null),excluding=useRef(false);
+  const [exclusion,setExclusion]=useState(null),[exclusionMessage,showExclusion,dismissExclusion]=useFeedback('', undefined, '千川乘方'),excluding=useRef(false);
   const notifyStep=useRef(onWorkflowStep),restoredStep=useRef(false),requestNumber=useRef(0);
   notifyStep.current=onWorkflowStep;
   function goStep(step){setLocalStep(step);notifyStep.current?.(step);}
@@ -139,13 +141,14 @@ export default function QianchuanAccountLookup({active,scope,owner,apiAccount,ch
     const rowIds=new Set(findings.map(row=>row.id));
     const ids=[...new Set(requested)].filter(id=>rowIds.has(id) && !library.excluded.has(id));
     if(!ids.length)return false;
-    excluding.current=true;setExclusion({working:true});
+    excluding.current=true;dismissExclusion();setExclusion({working:true});
     try{
       await onExclude(ids);
       if(liveAccountScope.current!==accountScope)return false;
       const removed=new Set(ids);
       setSelection(before=>before && new Set([...before].filter(id=>!removed.has(id))));
-      setExclusion({message:'已排除 '+ids.length+' 款。下次更新在售清单时仍会跳过，可在商品清单中恢复。'});
+      setExclusion({done:true});
+      showExclusion('已排除 '+ids.length+' 款。下次更新在售清单时仍会跳过，可在商品清单中恢复。');
       return true;
     }catch(err){
       if(liveAccountScope.current===accountScope)setExclusion({error:err?.message || '排除未保存，请重试。'});
@@ -340,7 +343,7 @@ export default function QianchuanAccountLookup({active,scope,owner,apiAccount,ch
     }}/><span>{a.name}{a.name!==a.id && <small>{a.id}</small>}</span></label>)}
     {loaded && !accounts.length && !editingAccounts && <span className="qc-help">当前列表为空，可在「管理抖音号」中添加。</span>}
     {loadError && <><span role="alert">{loadError}</span><button disabled={!ready || busy} onClick={()=>setRetry(retry+1)}>重读本店抖音号</button></>}</div>
-    {accountNotice?.scope===accountScope && <p className="qc-help" role="status">{accountNotice.text}</p>}
+    {accountNotice?.scope===accountScope && <p className="qc-help" role="status"><Feedback dismiss={dismissAccount}>{accountNotice.text}</Feedback></p>}
     {accounts.length>maxLookupSelection && <p className="qc-help">每批最多选 {maxLookupSelection} 个号，当前已选 {ids.length} 个。</p>}
     <QianchuanPlanGrouping accounts={selected} independentIds={independentIds} onChange={onIndependent} disabled={accountBusy}/>
     {channel!=='api' && !webReady && login}</div></div>
@@ -360,7 +363,7 @@ export default function QianchuanAccountLookup({active,scope,owner,apiAccount,ch
       onContinue={()=>{setSavedOpen(false);goStep('products');}} onClose={()=>setSavedOpen(false)}/>}
     {productsStep && <QianchuanLookupResults resultRef={resultBox} findings={findings} authors={selected} draft={unscoped?null:draft}
       selection={selection} onSelection={setSelection} busy={accountBusy || exclusion?.working} onPrepare={onPrepare} onBack={()=>goStep('lookup')}
-      onExclude={onExclude?excludeProducts:null} exclusion={exclusion}
+      onExclude={onExclude?excludeProducts:null} exclusion={exclusion?.done ? {message:exclusionMessage,dismiss:dismissExclusion} : exclusion}
       result={current} saved={!current} filter={filter} onFilter={showFilter} page={page} onPage={setPage} renderRepair={renderRepair}
       onRetry={enabled && channelReady && !unscoped?()=>check(route,true):null}
       onReadRepairs={enabled && channelReady && canRepairHere && !unscoped?()=>{showFilter('repair');check(route,false,missingRepairIds,true);}:null}

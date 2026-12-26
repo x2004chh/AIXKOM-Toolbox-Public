@@ -173,7 +173,8 @@ pub fn load_accounts(db: &ReadSnapshot<'_>, owner: &Value) -> Result<Value> {
         None => defaults.clone(),
         Some(s) => serde_json::from_str(&s).unwrap_or(Value::Null),
     };
-    qianchuan_domain::registry::entries(&rows, array(&defaults)).map_err(|_| {
+    let known=array(&rows).iter().filter(|v|v["verified_name"]==true&&v["official_name"].as_str().is_some_and(|s|!s.trim().is_empty())).cloned().collect::<Vec<_>>();
+    qianchuan_domain::registry::entries(&rows, &known).map_err(|_| {
         aixkom_store::Error::Invalid("本机抖音号列表未能读取，请在「管理抖音号」中重新保存。")
     })
 }

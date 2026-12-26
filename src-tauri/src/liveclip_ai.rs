@@ -14,6 +14,10 @@ pub(crate) async fn liveclip_ai(
     if window.label() != "main" || crate::liveclip_entry::runtime(&state).is_none() {
         return Err("AI 接口仅供本机剪辑工作台使用。".into());
     }
+    if request["action"]=="preview" {
+        let instance=crate::liveclip_entry::runtime(&state).and_then(|r|r.host.entered().ok().flatten()).ok_or("请先打开剪辑工作台")?;
+        return tauri::async_runtime::spawn_blocking(move||instance.preview_ai(request)).await.map_err(|_|"预览失败")?;
+    }
     let root = state.info.data_root.clone();
     tauri::async_runtime::spawn_blocking(move || {
         let action = request["action"].as_str().ok_or("模型设置请求无效。")?;
@@ -335,6 +339,10 @@ impl Session {
         serde_json::from_slice(&bytes).map_err(|_| INVALID_RESPONSE.into())
     }
 
+    pub(crate) fn publisher_model(&self) -> AiResult<String> {
+        if !self.local || !self.models()?.contains(&self.config.model){return Err("未检测到已配置的本机模型".into());}
+        Ok(self.config.model.clone())
+    }
     fn models(&self) -> AiResult<Vec<String>> {
         let request = self
             .client

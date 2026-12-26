@@ -44,7 +44,7 @@ impl Drops {
         id
     }
 
-    fn take(&self, id: &str) -> Result<Vec<PathBuf>, String> {
+    pub(crate) fn take(&self, id: &str) -> Result<Vec<PathBuf>, String> {
         let mut pending = self.0.lock().map_err(|_| EXPIRED)?;
         let now = Instant::now();
         pending.retain(|batch| batch.expires > now);

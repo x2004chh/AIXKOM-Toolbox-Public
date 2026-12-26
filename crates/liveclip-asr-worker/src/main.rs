@@ -52,6 +52,11 @@ fn main() -> ExitCode {
 
 fn run() -> WorkerResult<()> {
     let args = env::args_os().skip(1).collect::<Vec<_>>();
+    if let [flag, model] = args.as_slice()
+        && flag == "--resident"
+    {
+        return resident(Path::new(model));
+    }
     let [model, pcm, output, language, threads] = args.as_slice() else {
         return Err(error(
             USAGE,
@@ -90,40 +95,21 @@ fn run() -> WorkerResult<()> {
     let load_total_ms = load_started.elapsed().as_millis();
     drop(model_guard);
 
-    let infer_started = Instant::now();
-    context
-        .infer(&samples, c"zh", threads)
-        .map_err(|problem| error(INFERENCE_ERROR, problem))?;
-    let inference_ms = infer_started.elapsed().as_millis();
-    let segments = context
-        .segments()
-        .map_err(|problem| error(INFERENCE_ERROR, problem))?;
-    let system_info = ffi::system_info()
-        .ok_or_else(|| error(INFERENCE_ERROR, "Whisper system info unavailable"))?;
-
+    let result = recognize(
+        &mut context,
+        &samples,
+        threads,
+        sha256_ms,
+        model_init_ms,
+        load_total_ms,
+    )?;
     let output_file = OpenOptions::new()
         .write(true)
         .create_new(true)
         .open(output)
         .map_err(|problem| error(OUTPUT_ERROR, problem))?;
     let mut writer = BufWriter::new(output_file);
-    serde_json::to_writer(
-        &mut writer,
-        &Output {
-            abi_version: ffi::abi_version(),
-            language: "zh",
-            sample_rate_hz: 16_000,
-            samples: samples.len(),
-            threads,
-            sha256_ms,
-            model_init_ms,
-            load_total_ms,
-            inference_ms,
-            system_info,
-            segments,
-        },
-    )
-    .map_err(|problem| error(OUTPUT_ERROR, problem))?;
+    serde_json::to_writer(&mut writer, &result).map_err(|problem| error(OUTPUT_ERROR, problem))?;
     writer
         .flush()
         .map_err(|problem| error(OUTPUT_ERROR, problem))
@@ -174,14 +160,103 @@ fn read_pcm(path: &Path) -> WorkerResult<Vec<f32>> {
     if bytes.is_empty() || bytes.len() as u64 > MAX_PCM_BYTES || !bytes.len().is_multiple_of(2) {
         return Err(error(PCM_ERROR, "invalid 16 kHz mono s16le PCM byte count"));
     }
-    Ok(bytes
+    Ok(decode(&bytes))
+}
+fn decode(bytes: &[u8]) -> Vec<f32> {
+    bytes
         .as_chunks::<2>()
         .0
         .iter()
         .map(|chunk| f32::from(i16::from_le_bytes(*chunk)) / 32_768.0)
-        .collect())
+        .collect()
 }
 
 fn error(code: u8, message: impl ToString) -> (u8, String) {
     (code, message.to_string())
+}
+
+fn recognize(
+    context: &mut ffi::Context,
+    samples: &[f32],
+    threads: i32,
+    sha256_ms: u128,
+    model_init_ms: u128,
+    load_total_ms: u128,
+) -> WorkerResult<Output> {
+    let infer_started = Instant::now();
+    context
+        .infer(samples, c"zh", threads)
+        .map_err(|problem| error(INFERENCE_ERROR, problem))?;
+    let inference_ms = infer_started.elapsed().as_millis();
+    let segments = context
+        .segments()
+        .map_err(|problem| error(INFERENCE_ERROR, problem))?;
+    let system_info = ffi::system_info()
+        .ok_or_else(|| error(INFERENCE_ERROR, "Whisper system info unavailable"))?;
+
+    Ok(Output {
+        abi_version: ffi::abi_version(),
+        language: "zh",
+        sample_rate_hz: 16_000,
+        samples: samples.len(),
+        threads,
+        sha256_ms,
+        model_init_ms,
+        load_total_ms,
+        inference_ms,
+        system_info,
+        segments,
+    })
+}
+
+// The only IPC is an inherited pipe. No paths or commands from incoming frames.
+fn resident(model: &Path) -> WorkerResult<()> {
+    let started = Instant::now();
+    let path = model.canonicalize().map_err(|e| model_open_error(&e))?;
+    let _guard = verify_model(&path)?;
+    let sha = started.elapsed().as_millis();
+    let init = Instant::now();
+    let mut ctx = ffi::Context::load(&path).map_err(|e| error(MODEL_FORMAT, e))?;
+    let mut costs = (
+        sha,
+        init.elapsed().as_millis(),
+        started.elapsed().as_millis(),
+    );
+    let mut input = io::stdin().lock();
+    let mut out = io::stdout().lock();
+    loop {
+        let mut header = [0u8; 5];
+        if let Err(e) = input.read_exact(&mut header) {
+            if e.kind() == io::ErrorKind::UnexpectedEof {
+                return Ok(());
+            }
+            return Err(error(PCM_ERROR, e));
+        }
+        let n = u32::from_le_bytes(header[..4].try_into().unwrap()) as usize;
+        if n == 0 || n as u64 > MAX_PCM_BYTES || n % 2 != 0 || !(1..=4).contains(&header[4]) {
+            return Err(error(PCM_ERROR, "bad frame"));
+        }
+        let mut bytes = vec![0; n];
+        input
+            .read_exact(&mut bytes)
+            .map_err(|e| error(PCM_ERROR, e))?;
+        let pcm = decode(&bytes);
+        let result = recognize(
+            &mut ctx,
+            &pcm,
+            i32::from(header[4]),
+            costs.0,
+            costs.1,
+            costs.2,
+        )?;
+        costs = (0, 0, 0);
+        let data = serde_json::to_vec(&result).map_err(|e| error(OUTPUT_ERROR, e))?;
+        if data.len() > 8 * 1024 * 1024 {
+            return Err(error(OUTPUT_ERROR, "oversize"));
+        }
+        out.write_all(&(data.len() as u32).to_le_bytes())
+            .and_then(|_| out.write_all(&data))
+            .and_then(|_| out.flush())
+            .map_err(|e| error(OUTPUT_ERROR, e))?;
+    }
 }

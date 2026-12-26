@@ -18,7 +18,7 @@ import shutil
 import subprocess
 
 ROOT = Path(__file__).resolve().parents[2]
-LOCK_SHA256 = '366A9BF3A26C59641F2F2D6FC9D97BDCA4F7F4666CEE9BE91C89F215287DAD46'
+LOCK_SHA256 = 'CC0450D53051C7B7341C2D2EF29F9775FEAF9B878CDB449DEFCA0A4E03155074'
 TARGET = 'x86_64-pc-windows-msvc'
 HOST = 'aixkom-toolbox-rustdev'
 WORKER = 'liveclip-asr-worker'

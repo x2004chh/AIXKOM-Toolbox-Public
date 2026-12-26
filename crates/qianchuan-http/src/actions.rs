@@ -80,6 +80,7 @@ impl Ctx {
                 let ticket = state.ticket("roi", json!([rows, target]));
                 Ok(json!({"preview_id":ticket,"rows":rows}))
             }
+            "local_receipts"=>Progress::latest(self,p),
             "roi_apply" => roi_apply(self, &mut state, p),
             "pause_retry" => {
                 let plan = identifier(&p["plan_id"])?;
@@ -419,6 +420,47 @@ fn roi_rows(ctx: &Ctx, ids: &[String], target: f64) -> Result<Vec<Value>, Error>
     }
     Ok(rows)
 }
+// Independent recovery file. Never replay a write from this journal.
+struct Progress { path: std::path::PathBuf, rows: Vec<Value> }
+impl Progress {
+    fn latest(ctx:&Ctx,p:&Value)->Result<Value,Error>{
+        let kind=match p["kind"].as_str(){Some("build")=>"create",Some("roi")=>"roi",_=>return Err(Error::local("回执类型错误"))};
+        let dir=ctx.store.root().join("qc-progress");
+        let empty=||Ok(json!({"rows":[]}));
+        if !dir.exists(){return empty()}
+        let invalid=||Error::local("本机回执不可读，请先核对平台");
+        if dir.canonicalize().map_err(|_|invalid())?.parent()!=Some(ctx.store.root().canonicalize().map_err(|_|invalid())?.as_path()){return Err(invalid())}
+        let mut files=Vec::new();
+        for entry in std::fs::read_dir(dir).map_err(|_|invalid())?{
+            let e=entry.map_err(|_|invalid())?;
+            let name=e.file_name();
+            let s=name.to_string_lossy();
+            if s.starts_with(&format!("{kind}-"))&&s.ends_with(".json")&&e.file_type().is_ok_and(|t|t.is_file()){
+                let m=e.metadata().map_err(|_|invalid())?;
+                if m.len()<=16*1024*1024{files.push((m.modified().map_err(|_|invalid())?,e.path()));}
+            }
+        }
+        files.sort_unstable();
+        for (_,file) in files.into_iter().rev(){
+            let v:Value=serde_json::from_slice(&std::fs::read(file).map_err(|_|invalid())?).map_err(|_|invalid())?;
+            if v["account"]==ctx.advertiser(){return Ok(v)}
+        }
+        empty()
+    }
+    fn start(ctx:&Ctx, kind:&str, rows:&[Value])->Result<Self,Error>{
+        let path=format!("qc-progress/{}-{}.json",kind,uuid::Uuid::new_v4()).into();
+        let this=Self{path,rows:rows.iter().map(|r|json!({"id":r["id"],"name":r["name"],"status":"skipped","message":"未开始"})).collect()};
+        this.flush(ctx)?;
+        Ok(this)
+    }
+    fn flush(&self,ctx:&Ctx)->Result<(),Error>{
+        ctx.store.atomic_write(&self.path,&serde_json::to_vec(&json!({"account":ctx.advertiser(),"rows":self.rows})).unwrap()).map_err(db_error)
+    }
+    fn save(&mut self,ctx:&Ctx,i:usize,r:&Value)->Result<(),Error>{
+        self.rows[i]=r.clone();
+        self.flush(ctx)
+    }
+}
 fn roi_apply(ctx: &Ctx, state: &mut State, p: &Value) -> Result<Value, Error> {
     let ticket = state.consume(p, "roi")?;
     let before = ticket[0].as_array().unwrap();
@@ -429,11 +471,16 @@ fn roi_apply(ctx: &Ctx, state: &mut State, p: &Value) -> Result<Value, Error> {
         .collect::<Vec<_>>();
     let current = roi_rows(ctx, &selected, target)?;
     let mut results = Vec::new();
+    let mut log=Progress::start(ctx,"roi",before)?;
+    let mut stop=false;
     for prior in before {
         let pid = prior["id"].as_str().unwrap();
         let row = current.iter().find(|r| r["id"] == pid).unwrap();
         let mut receipt =
             json!({"id":pid,"name":prior["name"],"status":"skipped","message":prior["reason"]});
+        if stop {receipt["message"]=json!("本机回执异常，未开始");results.push(receipt);continue;}
+        let i=results.len();
+        let result=(|| -> Result<(),Error>{
         if prior["action"] == "change" {
             if row["action"] != "change" || row["old"] != prior["old"] {
                 receipt["message"] = if row["action"] == "skip" {
@@ -464,8 +511,15 @@ fn roi_apply(ctx: &Ctx, state: &mut State, p: &Value) -> Result<Value, Error> {
                 if locked == 0 {
                     receipt["message"] = json!("其他任务已锁定该计划");
                 } else {
+                    receipt["status"]=json!("unknown");
+                    receipt["message"]=json!("平台修改待核实，请勿重复操作");
+                    log.save(ctx,i,&receipt)?;
                     match ctx.writer().update_roi(&json!(pid), &json!(target)) {
                         Ok(()) => {
+                            receipt["platform"]="updated".into();
+                            receipt["status"]=json!("partial");
+                            receipt["message"]=json!("平台已修改，本机记录待核对，请勿重复操作");
+                            log.save(ctx,i,&receipt)?;
                             ctx.store
                                 .batch_transaction(|tx| {
                                     tx.finish_api_roi(key, ctx.action_now(), target)
@@ -490,6 +544,12 @@ fn roi_apply(ctx: &Ctx, state: &mut State, p: &Value) -> Result<Value, Error> {
                 }
             }
         }
+        Ok(())})();
+        if let Err(e)=result {
+            stop=true;
+            if receipt["status"]=="skipped"{receipt["message"]=json!(format!("未开始，{}",e.message));}
+        }
+        if log.save(ctx,i,&receipt).is_err(){stop=true;receipt["journal_error"]=json!(true);}
         results.push(receipt);
     }
     Ok(json!({"rows":results}))
@@ -500,9 +560,9 @@ fn pause(ctx: &Ctx, plan: &str) -> Result<Value, Error> {
             json!({"status":"pause_pending","message":format!("已建，暂停尚未确认，请重试暂停。{}",e.message)}),
         ),
         Ok(()) => {
-            ctx.store
-                .batch_transaction(|tx| tx.pause_api_plan(ctx.advertiser(), plan))
-                .map_err(db_error)?;
+            if ctx.store.batch_transaction(|tx| tx.pause_api_plan(ctx.advertiser(), plan)).is_err(){
+                return Ok(json!({"plan_id":plan,"status":"partial","pause_accepted":true,"message":"平台已接受暂停，本机记录待核对，请勿重复操作"}))
+            }
             Ok(json!({"status":"paused","message":"已建，平台已接受暂停"}))
         }
     }

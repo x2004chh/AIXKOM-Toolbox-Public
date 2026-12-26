@@ -12,6 +12,8 @@ fn main() {
             "liveclip_quick_cut",
             "liveclip_task_history",
             "liveclip_ai",
+            "douyin_publish",
+            "record_center",
             "liveclip_force_exit",
         ]),
     ))

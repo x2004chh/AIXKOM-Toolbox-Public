@@ -1,6 +1,7 @@
 //! Douyin rooms use the same local supervisor as LiveClip Studio. Native room records
 //! remain the catalog. Only a positive action in this tool can arm a room.
 mod avatars;
+pub(crate) mod background;
 mod engine;
 pub(crate) use engine::recorder_digest as bundled_tree_digest;
 mod library;
@@ -319,10 +320,15 @@ fn display(room: &MonitorRoom, row: Option<&Value>, armed: bool, library: Option
 #[derive(Default)]
 struct Snapshot {
     ready: bool,
+    refreshed: Option<std::time::Instant>,
     rows: Vec<Value>,
     avatars: BTreeMap<String, String>,
     library: BTreeMap<String, Value>,
     logged_in: bool,
+    saved_at:u64,
+    protected:bool,
+    checked_at:u64,
+    verdict:String,
     issue: String,
 }
 pub(crate) struct Recorder {
@@ -363,7 +369,13 @@ impl Recorder {
         self.root.join("monitors.json")
     }
     pub(crate) fn initialized(&self) -> bool {
-        self.path().is_file() || self.wechat.configured()
+        self.path().is_file()
+            || self.wechat.configured()
+            || self.root.join("monitor-v1.dpapi").is_file()
+    }
+    pub(crate) fn remote(&self, request: Value) -> Reply {
+        self.active.store(true, Ordering::Release);
+        background::call(self.root.parent().ok_or(OFFLINE)?, request)
     }
     pub(crate) fn active(&self) -> bool {
         self.active.load(Ordering::Acquire)
@@ -448,9 +460,22 @@ impl Recorder {
                 result.push(room_view);
             }
         }
-        Ok(json!({"rooms":result,"logged_in":snap.logged_in,"root":self.videos,"issue":snap.issue}))
+        Ok(
+            json!({"background":background::enabled(),"owner":std::process::id(),"rooms":result,"logged_in":snap.logged_in,"saved_at":snap.saved_at,"protected":snap.protected,
+             "checked_at":snap.checked_at,"verdict":snap.verdict,"root":self.videos,"issue":snap.issue}),
+        )
     }
 
+    fn verify_login(&self)->Option<Value>{
+        let saved=self.snapshot().saved_at;
+        let result=self.engine.verify_douyin_login().ok();
+        let mut snap=self.snapshot();
+        if saved==snap.saved_at {
+            snap.checked_at=crate::records::now();
+            snap.verdict=result.as_ref().map(|v| text(v,"status")).unwrap_or("unknown").into();
+        }
+        result
+    }
     fn start_monitor(&self, room: &MonitorRoom, bindings: &mut Bindings) -> Reply {
         let url = page(room).ok_or(INVALID)?;
         if room.armed {
@@ -528,7 +553,10 @@ impl Recorder {
             .call(route, Some(json!({"session_id":session})))?;
         let logged = info["loggedIn"] == true;
         if logged {
-            self.snapshot().logged_in = true
+            let mut snap=self.snapshot();
+            snap.verdict.clear();
+            snap.checked_at=0;
+            snap.logged_in = true
         }
         let msg = if logged {
             "已保存抖音登录状态"
@@ -544,9 +572,10 @@ impl Recorder {
         )
     }
     pub(crate) fn command(self: &Arc<Self>, host: Arc<LiveclipInstance>, request: Value) -> Reply {
-        if self.closing.load(Ordering::Acquire) {
-            return Err(OFFLINE.into());
-        }
+        self.authorized_command(host,request,None)
+    }
+    fn authorized_command(self:&Arc<Self>,host:Arc<LiveclipInstance>,request:Value,epoch:Option<u64>)->Reply{
+        if self.closing.load(Ordering::Acquire){return Err(OFFLINE.into())}
         let action = text(&request, "action");
         if action == "folder" {
             fs::create_dir_all(&self.videos).map_err(|_| "无法创建录像目录")?;
@@ -567,8 +596,13 @@ impl Recorder {
             return self.wechat.local_login(self, action, &request);
         }
         let _control = self.control.lock().map_err(|_| OFFLINE)?;
-        if self.closing.load(Ordering::Acquire) {
-            return Err(OFFLINE.into());
+        if self.closing.load(Ordering::Acquire){return Err(OFFLINE.into())}
+        if let Some(e)=epoch {
+            if !self.wechat.authorized(e){return Err("微信授权已撤销".into())}
+            let snap=self.snapshot();
+            if !snap.ready || snap.refreshed.is_none_or(|t|t.elapsed().as_secs()>=90) || !snap.issue.is_empty(){
+                return Err("监控状态待核验，未执行远程操作".into())
+            }
         }
         let all = rooms(&host)?;
         let mut bindings = self.bindings()?;
@@ -600,11 +634,12 @@ impl Recorder {
                 let mut binding = b.ok_or("该房间未开启监控")?;
                 let rows = self.list_rows()?;
                 let Some(row) = matching(&rows, &binding) else {
-                    bindings.remove(room_id);
+                    binding.armed=false;
+                    bindings.insert(room_id.to_owned(),binding);
                     self.write(&bindings)?;
                     self.snapshot().rows = rows;
                     return Ok(
-                        json!({"message":"原录制任务已不存在，已取消本地监控。可重新启用。"}),
+                        json!({"message":"已保存停止要求，原任务暂未返回，将继续核对。"}),
                     );
                 };
                 let id = binding.id;
@@ -664,7 +699,8 @@ impl Recorder {
         }
         self.wechat.restore(self, host.clone());
         let photos = self.clone();
-        let _ = thread::Builder::new().name("douyin-avatars".into())
+        let _ = thread::Builder::new()
+            .name("douyin-avatars".into())
             .spawn(move || avatars::run(photos));
         let owner = self.clone();
         thread::spawn(move || {
@@ -744,10 +780,8 @@ impl Recorder {
                 .iter_mut()
                 .find(|row| row["id"] == b.id && row["url"] == b.url)
             else {
-                b.armed = false;
-                changed = true;
-                issue =
-                    Some("未找到原监控任务，已停止自动恢复。可移除该房间并重新添加。".to_owned());
+                // An incomplete page is not an explicit stop. Never retarget by nickname.
+                issue=Some(format!("{} 的监控任务暂未返回，已保留监控设置并持续复查",room.settings.display_name));
                 continue;
             };
             let status = text(row, "status");
@@ -784,6 +818,11 @@ impl Recorder {
         let login = self.engine.call("/studio/login/state", None)?;
         let mut snap = self.snapshot();
         snap.ready = true;
+        snap.refreshed = Some(std::time::Instant::now());
+        let saved=login["updatedAt"].as_u64().unwrap_or_default();
+        if saved!=snap.saved_at {snap.verdict.clear();snap.checked_at=0;}
+        snap.saved_at=saved;
+        snap.protected=login["protected"]==true;
         snap.logged_in = login["loggedIn"] == true;
         snap.rows = rows;
         if let Some(message) = issue {
@@ -822,7 +861,11 @@ impl Recorder {
             &self.videos,
             host,
             &room.room_id,
-            if anchor.is_empty() { &settings.display_name } else { anchor },
+            if anchor.is_empty() {
+                &settings.display_name
+            } else {
+                anchor
+            },
             transcribe,
             files.as_array().ok_or("录像文件清单无效")?,
         )

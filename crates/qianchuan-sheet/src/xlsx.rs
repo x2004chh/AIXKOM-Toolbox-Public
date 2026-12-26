@@ -125,10 +125,11 @@ fn xml(data: &[u8]) -> Result<Node, String> {
     let mut entities = BTreeMap::<String, String>::new();
     let mut expansion_bytes = 0usize;
     loop {
-        match reader.read_event().map_err(|_| ERROR)? {
+        let event = reader.read_event().map_err(|_| ERROR)?;
+        // A UTF-8 BOM shifts raw byte offsets relative to the XML reader.
+        let empty = matches!(event, Event::Empty(_));
+        match event {
             Event::Start(e) | Event::Empty(e) => {
-                let empty =
-                    data.get(reader.buffer_position().saturating_sub(2) as usize) == Some(&b'/');
                 let mut n = Node {
                     name: local(e.name().as_ref()),
                     attrs: BTreeMap::new(),
@@ -233,6 +234,7 @@ fn expand_entity(
 }
 pub fn read(bytes: &[u8]) -> Result<Book, String> {
     let mut zip = zip::ZipArchive::new(Cursor::new(bytes)).map_err(|_| ERROR)?;
+    if zip.len()>16384 {return Err(ERROR.into())}
     let mut total = 0u64;
     for i in 0..zip.len() {
         total = total.saturating_add(zip.by_index(i).map_err(|_| ERROR)?.size());
@@ -247,6 +249,7 @@ pub fn read(bytes: &[u8]) -> Result<Book, String> {
             .take(256 * 1024 * 1024 + 1)
             .read_to_end(&mut buf)
             .map_err(|_| ERROR)?;
+        if buf.len()>256*1024*1024 {return Err(ERROR.into())}
         xml(&buf)
     };
     let workbook = member("xl/workbook.xml")?;
@@ -254,7 +257,7 @@ pub fn read(bytes: &[u8]) -> Result<Book, String> {
     let mut strings = Vec::new();
     // Optional files must distinguish absence from malformed content.
     let mut formats = Vec::new();
-    let names: Vec<String> = zip.file_names().map(str::to_owned).collect();
+    let names: Vec<String> = zip.file_names().map(|n|n.map(|s|s.into_owned())).collect::<Result<_,_>>().map_err(|_|ERROR)?;
     let mut member = |name: &str| -> Result<Node, String> {
         let mut buf = Vec::new();
         zip.by_name(name)
@@ -262,6 +265,7 @@ pub fn read(bytes: &[u8]) -> Result<Book, String> {
             .take(256 * 1024 * 1024 + 1)
             .read_to_end(&mut buf)
             .map_err(|_| ERROR)?;
+        if buf.len()>256*1024*1024 {return Err(ERROR.into())}
         xml(&buf)
     };
     if names.iter().any(|n| n == "xl/sharedStrings.xml") {
@@ -386,7 +390,7 @@ mod tests {
         use std::io::Write;
         let mut zip = zip::ZipWriter::new(Cursor::new(Vec::new()));
         for (name, data) in entries {
-            zip.start_file(*name, zip::write::FileOptions::default())
+            zip.start_file(*name, zip::write::SimpleFileOptions::default())
                 .unwrap();
             zip.write_all(data.as_bytes()).unwrap();
         }

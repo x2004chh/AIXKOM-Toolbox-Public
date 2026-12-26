@@ -2,6 +2,12 @@
 
 Windows x64 桌面应用，使用 Rust、Tauri 和 React。此版本提供源码、依赖锁文件、构建脚本与离线测试，下载的源码压缩包需要在本机编译。
 
+## v20261226.001605 · 脱敏源码
+
+- 抖音发布工作台支持按账号管理店铺、挂车规则和排期，提供登录状态检查、素材预览、跨天续交与结果核对。
+- 新增通知中心、发布历史与微信通知。请使用自己的独立浏览器配置，首次使用时自行设置粉丝档位、额度、账号授权与模型服务。
+- 这份快照不附带个人数据或可执行安装包。请先在隔离环境中验证，避免使用真实账号测试发布。
+
 ## 主要功能
 
 - 直播监控与录制。按可用清晰度选流，在相同分辨率下优先高帧率，实际画质取决于直播源。
@@ -18,7 +24,6 @@ Windows x64 桌面应用，使用 Rust、Tauri 和 React。此版本提供源码
 git -c core.autocrlf=false clone https://github.com/x2004chh/AIXKOM-Toolbox-Public.git
 Set-Location AIXKOM-Toolbox-Public
 python -B tools/verify_r2.py
-python -B tools/douyin_quality/test_highest.py
 cargo metadata --locked --no-deps --format-version 1
 ```
 
@@ -26,6 +31,8 @@ cargo metadata --locked --no-deps --format-version 1
 
 ```powershell
 cargo fetch --locked
+cargo build --locked -p aixkom-record-policy --target-dir target
+python -B tools/douyin_quality/test_highest.py --standalone target/x86_64-pc-windows-msvc/debug/aixkom_record_policy.dll
 npm --prefix ui ci
 npm --prefix ui run build
 cargo build --locked -p aixkom-toolbox-rustdev

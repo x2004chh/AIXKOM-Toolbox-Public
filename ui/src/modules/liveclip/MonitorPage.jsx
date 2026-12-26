@@ -1,3 +1,4 @@
+import Feedback from '../../Feedback.jsx';
 
 import React, {useCallback, useEffect, useRef, useState} from 'react';
 import {
@@ -259,6 +260,7 @@ export default function MonitorPage(props) {
         <p>{view.data ? states.length + ' 个直播间' : '正在读取直播间…'}{monitoring > 0 && ' · ' + monitoring + ' 个监控中'}{recorded > 0 && ' · ' + recorded + ' 个正在录制'}</p>
       </div>
       <div className="lc-rec-buttons">
+        <button onClick={()=>navigate('exports',{openRecordings:true,taskFocus:null})}><ListChecks/>录制记录</button>
         <div className="lc-rec-tools" onBlur={e => {if(!e.currentTarget.contains(e.relatedTarget)) setToolsOpen(false);}}
           onKeyDown={e => {if (e.key === 'Escape') {setToolsOpen(false); e.currentTarget.firstElementChild.focus();}}}>
           <button onClick={() => setToolsOpen(!toolsOpen)} aria-expanded={toolsOpen}>录制工具<ChevronDown size={14}/></button>
@@ -270,7 +272,7 @@ export default function MonitorPage(props) {
             <button onClick={() => setHelp(true)}><CircleHelp/>录制说明</button>
           </div>}
         </div>
-        {canDouyin && <button onClick={() => setLogin(true)}><ShieldCheck/>{douyin.data?.logged_in ? '抖音已登录' : '抖音登录'}</button>}
+        {canDouyin && <button onClick={() => setLogin(true)}><ShieldCheck/>{douyin.data?.logged_in ? (douyin.data.verdict==='valid'?'上次核验有效':douyin.data.verdict==='expired'?'登录已过期':douyin.data.verdict==='verification'?'需要本人验证':'登录已保存 · 待核验') : '抖音登录'}{douyin.data?.checked_at>0&&<small>{new Date(douyin.data.checked_at*1000).toLocaleString('zh-CN')}</small>}{douyin.data?.logged_in&&!douyin.data?.protected&&<small>登录保护待迁移</small>}</button>}
         <button className="lc-primary" disabled={!canManage || (!canDouyin && !sources.data?.length) || status.busy || !!douyin.busy} onClick={() => openForm(null)}><Plus size={16}/>新增录制</button>
       </div>
     </header>
@@ -281,13 +283,14 @@ export default function MonitorPage(props) {
         {Object.entries(filters).map(([value,name]) => <option key={value} value={value}>{name}</option>)}
       </select>
       {(search || filter !== 'all') && <small>{rooms.length} 个结果</small>}
+      {douyin.data?.background && <small title={"后台进程 "+douyin.data.owner}>独立监控后台已连接</small>}
       {canDouyin && query.enabled && <WechatRemote Dialog={RecorderDialog}/>}
     </div>
     {!canManage && <Restricted features={features} name="room_management"/>}
     <Restricted features={features} name="source">{sources.error && <ViewStatus view={sources}/>}</Restricted>
     {!canDouyin && canManage && canSource && sources.data?.length === 0 && <p role="status">没有可用的录制来源，请在录制工具中刷新列表。</p>}
     {canDouyin && douyin.issue && <p role="alert">{douyin.issue} <button onClick={douyin.refresh}>重新读取</button></p>}
-    {!form && douyin.notice && <p role="status">{douyin.notice}</p>}
+    {!form && douyin.notice && <p role="status"><Feedback dismiss={douyin.dismissNotice}>{douyin.notice}</Feedback></p>}
     {!form && douyin.error && <p role="alert">{douyin.error}</p>}
     {login && <DouyinLogin Dialog={RecorderDialog} loggedIn={douyin.data?.logged_in} refresh={douyin.refresh} onClose={() => setLogin(false)}/>}
     {(!view.data || view.error) && <ViewStatus view={view}/>}
@@ -303,7 +306,7 @@ export default function MonitorPage(props) {
     {help && <RecorderDialog title="录制说明" onClose={() => setHelp(false)}>
       <div className="lc-rec-guide">
         {canDouyin && <><h4>抖音直播</h4>
-          <p>粘贴主播主页、直播间链接或抖音分享内容。启用监控后，工具箱会定时检查开播并自动录制。保持工具箱运行，可切换到其他工具。</p>
+          <p>粘贴主播主页、直播间链接或抖音分享内容。启用监控后，工具箱会定时检查开播并自动录制。关闭工作台时选择保留监控，抖音录制和微信遥控会继续运行。</p>
           <p>若平台提示登录，点击「抖音登录」在专用窗口完成。只录制你有权保存的直播。</p></>}
         <h4>{canDouyin ? 'HLS 直播流' : '录制来源'}</h4>
         <p>{sources.data?.map(source => providerName(source.provider) + (source.requires_authorization ? '（需授权）' : '')).join('、') || '暂时没有可用来源'}</p>

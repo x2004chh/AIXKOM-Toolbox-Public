@@ -4,7 +4,7 @@
 use super::{Job, LOCAL_INPUT, LiveclipInstance, TimeSpan, Value, seconds};
 use crate::quick_cut::{Item, prepare::poll_existing};
 use liveclip_service::LiveclipManagement;
-use std::{collections::BTreeMap, process::Command, time::Duration};
+use std::{process::Command, time::Duration};
 
 fn first_picture(probe: &Value, start: u64) -> Option<u64> {
     fn ms(value: &Value) -> Option<u64> {
@@ -32,29 +32,6 @@ fn first_picture(probe: &Value, start: u64) -> Option<u64> {
         && following > after
         && following - after <= 100)
         .then_some(after)
-}
-
-fn complete_start(
-    cues: &[(u64, u64)],
-    span: &TimeSpan,
-    after: u64,
-    min: u64,
-    sentences: u64,
-) -> Option<u64> {
-    if cues.first()?.0 != span.start_ms
-        || cues.last()?.1 != span.end_ms
-        || cues.iter().any(|&(a, b)| a >= b)
-        || cues.windows(2).any(|p| p[0].1 > p[1].0)
-    {
-        return None;
-    }
-    let i = cues.iter().position(|&(a, _)| a >= after)?;
-    let start = cues[i].0;
-    (start > span.start_ms
-        && start - span.start_ms <= 3000
-        && span.end_ms - start >= min
-        && (cues.len() - i) as u64 >= sentences)
-        .then_some(start)
 }
 
 impl Job<'_> {
@@ -100,31 +77,16 @@ impl Job<'_> {
         {
             return None;
         }
-        let chosen = report.candidates.iter().find(|c| c.time == *span)?;
         let versions = poll_existing(|| host.service().rule_versions(None)).ok()?;
         let rule = versions.iter().find(|r| {
             r.rule_version_id == report.rule_version_id && r.sha256 == report.rule_sha256
         })?;
-        let pref = liveclip_rules::preference_for_content(&rule.sha256, &rule.canonical_rules)?;
-        let min = rule.canonical_rules["min_duration_ms"].as_u64()?;
+        let min = crate::quick_cut::bounds::limits(&rule.canonical_rules).0;
         let tracks = poll_existing(|| host.service().transcripts(media_id)).ok()?;
         let track = tracks
             .iter()
             .find(|t| t.transcript_id == report.transcript_revision_id && t.state == "complete")?;
-        let mut times = BTreeMap::new();
-        for row in track.segments.as_ref()?.as_array()? {
-            let t = &row["time"];
-            times.insert(
-                row["segment_id"].as_str()?,
-                (t["start_ms"].as_u64()?, t["end_ms"].as_u64()?),
-            );
-        }
-        let cues = chosen
-            .evidence_segment_ids
-            .iter()
-            .map(|id| times.get(id.as_str()).copied())
-            .collect::<Option<Vec<_>>>()?;
-        complete_start(&cues, span, after, min, pref.min_sentence_count)
+        crate::quick_cut::bounds::recovered_start(track.segments.as_ref()?, span, after, min)
     }
 }
 
@@ -142,11 +104,6 @@ mod tests {
         };
         let after = first_picture(&probe, span.start_ms).unwrap();
         assert_eq!(after, 277054);
-        let cues = [(276660, 277300), (277300, 278280), (278280, 305860)];
-        assert_eq!(complete_start(&cues, &span, after, 10000, 2), Some(277300));
-        assert_eq!(complete_start(&cues, &span, after, 29000, 2), None);
-        assert_eq!(complete_start(&cues, &span, after, 10000, 3), None);
-        assert_eq!(complete_start(&cues, &span, 280000, 10000, 1), None);
         assert_eq!(first_picture(&probe, 277040), None);
         assert_eq!(first_picture(&probe, 270000), None);
         probe["format"]["start_time"] = json!("1.0");

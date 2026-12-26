@@ -201,6 +201,12 @@ impl Session {
         }
     }
     pub fn catalog(self: &Arc<Self>) -> Result<Value> {
+        self.read_list(None)
+    }
+    pub fn stock_list(self: &Arc<Self>, offline: bool) -> Result<Value> {
+        self.read_list(Some(offline))
+    }
+    fn read_list(self: &Arc<Self>, offline: Option<bool>) -> Result<Value> {
         let _worker = self
             .worker
             .try_lock()
@@ -266,6 +272,7 @@ impl Session {
         }
         let _clear = Clear(host.clone());
         let adapter = Shop {
+            offline,
             session: self.clone(),
             token,
             cache: Mutex::new(Vec::new()),
@@ -291,6 +298,7 @@ fn k_message(state: &State) -> String {
     state.kinds["catalog"].message.clone()
 }
 struct Shop {
+    offline: Option<bool>,
     session: Arc<Session>,
     token: String,
     cache: Mutex<Vec<Value>>,
@@ -327,7 +335,12 @@ impl Shop {
             let result = match self.session.observe(
                 "worker-catalog",
                 include_str!("catalog.js"),
-                json!(action),
+                match self.offline {
+                    None => json!(action),
+                    Some(off) => {
+                        json!(format!("stock:{}:{action}", if off { "off" } else { "on" }))
+                    }
+                },
                 action == "sample",
             ) {
                 Ok(v) => v,
@@ -424,6 +437,11 @@ impl Shop {
                     "",
                 ));
             }
+            if let Some(off) = self.offline
+                && snapshot["shelf"] != if off { "off" } else { "on" }
+            {
+                return Err(Error::new("未确认商品列表所属状态，请重试。", "", ""));
+            }
             let mut current = Vec::new();
             for (index, text) in snapshot["rows"]
                 .as_array()
@@ -435,10 +453,12 @@ impl Shop {
                     .as_array()
                     .cloned()
                     .unwrap_or_default();
-                current.push(
-                    structured_row(text.as_str().unwrap_or_default(), &codes)
-                        .map_err(|e| Error::new(e, "", ""))?,
-                );
+                let mut row = structured_row(text.as_str().unwrap_or_default(), &codes)
+                    .map_err(|e| Error::new(e, "", ""))?;
+                if self.offline.is_some() {
+                    row["sales"] = snapshot["sales"][index].clone();
+                }
+                current.push(row);
             }
             merge_virtual(&mut rows, current).map_err(|e| Error::new(e, "", ""))?;
             if snapshot["bottom"] == true {

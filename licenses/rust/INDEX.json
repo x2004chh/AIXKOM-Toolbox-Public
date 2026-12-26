@@ -1,15 +1,15 @@
 {
   "schema": 1,
   "generated_by": "migration/l11b/collect_rust_licenses.py",
-  "cargo_lock_sha256": "366A9BF3A26C59641F2F2D6FC9D97BDCA4F7F4666CEE9BE91C89F215287DAD46",
+  "cargo_lock_sha256": "CC0450D53051C7B7341C2D2EF29F9775FEAF9B878CDB449DEFCA0A4E03155074",
   "cargo": "cargo 1.100.1 (3acc79c0c 2026-11-05)",
   "target": "x86_64-pc-windows-msvc",
   "artifacts": {
     "aixkom-toolbox-rustdev": {
       "features": "release-bundle",
-      "third_party": 322,
-      "linked": 242,
-      "build_time": 80,
+      "third_party": 327,
+      "linked": 245,
+      "build_time": 82,
       "first_party": [
         "aixkom-assets 0.1.0",
         "aixkom-assets-core 0.1.0",
@@ -650,6 +650,40 @@
       ]
     },
     {
+      "name": "bumpalo",
+      "version": "3.20.4",
+      "license": "MIT OR Apache-2.0",
+      "license_file": null,
+      "source": "registry+https://github.com/rust-lang/crates.io-index",
+      "artifacts": {
+        "aixkom-toolbox-rustdev": "linked"
+      },
+      "directory": "bumpalo-3.20.4",
+      "files": [
+        {
+          "name": "LICENSE-APACHE",
+          "scope": "crate",
+          "bytes": 10847,
+          "sha256": "a60eea817514531668d7e00765731449fe14d059d3249e0bc93b36de45f759f2",
+          "detected": [
+            "Apache-2.0"
+          ]
+        },
+        {
+          "name": "LICENSE-MIT",
+          "scope": "crate",
+          "bytes": 1059,
+          "sha256": "65f94e99ddaf4f5d1782a6dae23f35d4293a9a01444a13135a6887017d353cee",
+          "detected": [
+            "MIT",
+            "MIT-0"
+          ]
+        }
+      ],
+      "native": null,
+      "flags": []
+    },
+    {
       "name": "bytemuck",
       "version": "1.25.2",
       "license": "Zlib OR Apache-2.0 OR MIT",
@@ -699,7 +733,7 @@
       "license_file": null,
       "source": "registry+https://github.com/rust-lang/crates.io-index",
       "artifacts": {
-        "aixkom-toolbox-rustdev": "linked"
+        "aixkom-toolbox-rustdev": "build-time"
       },
       "directory": "byteorder-1.5.1",
       "files": [
@@ -1133,6 +1167,49 @@
           "scope": "crate",
           "bytes": 1082,
           "sha256": "73b9dc2e79c7308998dd30296e073aefaefb944a68fb89aa412c23c0edcabcaa",
+          "detected": [
+            "MIT",
+            "MIT-0"
+          ]
+        }
+      ],
+      "native": null,
+      "flags": []
+    },
+    {
+      "name": "constant_time_eq",
+      "version": "0.6.2",
+      "license": "CC0-1.0 OR MIT-0 OR Apache-2.0",
+      "license_file": null,
+      "source": "registry+https://github.com/rust-lang/crates.io-index",
+      "artifacts": {
+        "aixkom-toolbox-rustdev": "linked"
+      },
+      "directory": "constant_time_eq-0.6.2",
+      "files": [
+        {
+          "name": "LICENSE-APACHE",
+          "scope": "crate",
+          "bytes": 9723,
+          "sha256": "62c7a1e35f56406896d7aa7ca52d0cc0d272ac022b5d2796e7d6905db8a3636a",
+          "detected": [
+            "Apache-2.0"
+          ]
+        },
+        {
+          "name": "LICENSE-CC0",
+          "scope": "crate",
+          "bytes": 7048,
+          "sha256": "a2010f343487d3f7618affe54f789f5487602331c0a8d03f49e9a7c547cf0499",
+          "detected": [
+            "CC0-1.0"
+          ]
+        },
+        {
+          "name": "LICENSE-MIT0",
+          "scope": "crate",
+          "bytes": 858,
+          "sha256": "9a3aeb3f63659c4c6302d315e1d98784d1e8559858a47ff9562e091bb922d28d",
           "detected": [
             "MIT",
             "MIT-0"
@@ -2446,30 +2523,6 @@
     },
     {
       "name": "foldhash",
-      "version": "0.1.5",
-      "license": "Zlib",
-      "license_file": null,
-      "source": "registry+https://github.com/rust-lang/crates.io-index",
-      "artifacts": {
-        "aixkom-toolbox-rustdev": "linked"
-      },
-      "directory": "foldhash-0.1.5",
-      "files": [
-        {
-          "name": "LICENSE",
-          "scope": "crate",
-          "bytes": 856,
-          "sha256": "b1181a40b2a7b25cf66fd01481713bc1005df082c53ef73e851e55071b102744",
-          "detected": [
-            "Zlib"
-          ]
-        }
-      ],
-      "native": null,
-      "flags": []
-    },
-    {
-      "name": "foldhash",
       "version": "0.2.0",
       "license": "Zlib",
       "license_file": null,
@@ -3022,40 +3075,6 @@
     },
     {
       "name": "hashbrown",
-      "version": "0.15.5",
-      "license": "MIT OR Apache-2.0",
-      "license_file": null,
-      "source": "registry+https://github.com/rust-lang/crates.io-index",
-      "artifacts": {
-        "aixkom-toolbox-rustdev": "linked"
-      },
-      "directory": "hashbrown-0.15.5",
-      "files": [
-        {
-          "name": "LICENSE-APACHE",
-          "scope": "crate",
-          "bytes": 10847,
-          "sha256": "a60eea817514531668d7e00765731449fe14d059d3249e0bc93b36de45f759f2",
-          "detected": [
-            "Apache-2.0"
-          ]
-        },
-        {
-          "name": "LICENSE-MIT",
-          "scope": "crate",
-          "bytes": 1060,
-          "sha256": "ff8f68cb076caf8cefe7a6430d4ac086ce6af2ca8ce2c4e5a2004d4552ef52a2",
-          "detected": [
-            "MIT",
-            "MIT-0"
-          ]
-        }
-      ],
-      "native": null,
-      "flags": []
-    },
-    {
-      "name": "hashbrown",
       "version": "0.17.2",
       "license": "MIT OR Apache-2.0",
       "license_file": null,
@@ -3091,14 +3110,14 @@
     },
     {
       "name": "hashlink",
-      "version": "0.10.0",
+      "version": "0.12.3",
       "license": "MIT OR Apache-2.0",
       "license_file": null,
       "source": "registry+https://github.com/rust-lang/crates.io-index",
       "artifacts": {
         "aixkom-toolbox-rustdev": "linked"
       },
-      "directory": "hashlink-0.10.0",
+      "directory": "hashlink-0.12.3",
       "files": [
         {
           "name": "LICENSE-APACHE",
@@ -4268,14 +4287,14 @@
     },
     {
       "name": "libsqlite3-sys",
-      "version": "0.35.0",
+      "version": "0.41.0",
       "license": "MIT",
       "license_file": null,
       "source": "registry+https://github.com/rust-lang/crates.io-index",
       "artifacts": {
         "aixkom-toolbox-rustdev": "linked"
       },
-      "directory": "libsqlite3-sys-0.35.0",
+      "directory": "libsqlite3-sys-0.41.0",
       "files": [
         {
           "name": "LICENSE",
@@ -4292,9 +4311,7 @@
         "links": "sqlite3",
         "source_files": 6,
         "prebuilt": [],
-        "skipped_conditional": [
-          "sqlcipher/LICENSE"
-        ],
+        "skipped_conditional": [],
         "uncompiled_source_files": 0,
         "nested_license_files": []
       },
@@ -5926,14 +5943,14 @@
     },
     {
       "name": "rusqlite",
-      "version": "0.37.0",
+      "version": "0.44.0",
       "license": "MIT",
       "license_file": null,
       "source": "registry+https://github.com/rust-lang/crates.io-index",
       "artifacts": {
         "aixkom-toolbox-rustdev": "linked"
       },
-      "directory": "rusqlite-0.37.0",
+      "directory": "rusqlite-0.44.0",
       "files": [
         {
           "name": "LICENSE",
@@ -6114,6 +6131,40 @@
           "detected": [
             "0BSD",
             "ISC"
+          ]
+        }
+      ],
+      "native": null,
+      "flags": []
+    },
+    {
+      "name": "rustversion",
+      "version": "1.0.23",
+      "license": "MIT OR Apache-2.0",
+      "license_file": null,
+      "source": "registry+https://github.com/rust-lang/crates.io-index",
+      "artifacts": {
+        "aixkom-toolbox-rustdev": "build-time"
+      },
+      "directory": "rustversion-1.0.23",
+      "files": [
+        {
+          "name": "LICENSE-APACHE",
+          "scope": "crate",
+          "bytes": 9723,
+          "sha256": "62c7a1e35f56406896d7aa7ca52d0cc0d272ac022b5d2796e7d6905db8a3636a",
+          "detected": [
+            "Apache-2.0"
+          ]
+        },
+        {
+          "name": "LICENSE-MIT",
+          "scope": "crate",
+          "bytes": 1023,
+          "sha256": "23f18e03dc49df91622fe2a76176497404e46ced8a715d9d2b67a7446571cca3",
+          "detected": [
+            "MIT",
+            "MIT-0"
           ]
         }
       ],
@@ -8510,6 +8561,40 @@
       ]
     },
     {
+      "name": "typed-path",
+      "version": "0.13.0",
+      "license": "MIT OR Apache-2.0",
+      "license_file": null,
+      "source": "registry+https://github.com/rust-lang/crates.io-index",
+      "artifacts": {
+        "aixkom-toolbox-rustdev": "linked"
+      },
+      "directory": "typed-path-0.13.0",
+      "files": [
+        {
+          "name": "LICENSE-APACHE",
+          "scope": "crate",
+          "bytes": 9723,
+          "sha256": "62c7a1e35f56406896d7aa7ca52d0cc0d272ac022b5d2796e7d6905db8a3636a",
+          "detected": [
+            "Apache-2.0"
+          ]
+        },
+        {
+          "name": "LICENSE-MIT",
+          "scope": "crate",
+          "bytes": 1023,
+          "sha256": "23f18e03dc49df91622fe2a76176497404e46ced8a715d9d2b67a7446571cca3",
+          "detected": [
+            "MIT",
+            "MIT-0"
+          ]
+        }
+      ],
+      "native": null,
+      "flags": []
+    },
+    {
       "name": "typeid",
       "version": "1.0.3",
       "license": "MIT OR Apache-2.0",
@@ -10171,7 +10256,7 @@
       "license_file": null,
       "source": "registry+https://github.com/rust-lang/crates.io-index",
       "artifacts": {
-        "aixkom-toolbox-rustdev": "build-time"
+        "aixkom-toolbox-rustdev": "linked"
       },
       "directory": "winreg-0.56.0",
       "files": [
@@ -10400,6 +10485,40 @@
       "flags": []
     },
     {
+      "name": "zeroize_derive",
+      "version": "1.5.0",
+      "license": "Apache-2.0 OR MIT",
+      "license_file": null,
+      "source": "registry+https://github.com/rust-lang/crates.io-index",
+      "artifacts": {
+        "aixkom-toolbox-rustdev": "build-time"
+      },
+      "directory": "zeroize_derive-1.5.0",
+      "files": [
+        {
+          "name": "LICENSE-APACHE",
+          "scope": "crate",
+          "bytes": 11358,
+          "sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30",
+          "detected": [
+            "Apache-2.0"
+          ]
+        },
+        {
+          "name": "LICENSE-MIT",
+          "scope": "crate",
+          "bytes": 1082,
+          "sha256": "b8c6939380a400f53e11923d50fcc4dd2fa1ba8339fd9d04cda38a0251b6c9b0",
+          "detected": [
+            "MIT",
+            "MIT-0"
+          ]
+        }
+      ],
+      "native": null,
+      "flags": []
+    },
+    {
       "name": "zerotrie",
       "version": "0.2.5",
       "license": "Unicode-3.0",
@@ -10482,23 +10601,47 @@
     },
     {
       "name": "zip",
-      "version": "0.6.6",
+      "version": "9.10.1",
       "license": "MIT",
       "license_file": null,
       "source": "registry+https://github.com/rust-lang/crates.io-index",
       "artifacts": {
         "aixkom-toolbox-rustdev": "linked"
       },
-      "directory": "zip-0.6.6",
+      "directory": "zip-9.10.1",
       "files": [
         {
           "name": "LICENSE",
           "scope": "crate",
-          "bytes": 1084,
-          "sha256": "6ac8711fb340c62ce0a4ecd463342d3fa0e8e70de697c863a2e1c0c53006003c",
+          "bytes": 1085,
+          "sha256": "58545fed1565e42d687aecec6897d35c6d37ccb71479a137c0deb2203e125c79",
           "detected": [
             "MIT",
             "MIT-0"
+          ]
+        }
+      ],
+      "native": null,
+      "flags": []
+    },
+    {
+      "name": "zlib-rs",
+      "version": "0.6.9",
+      "license": "Zlib",
+      "license_file": null,
+      "source": "registry+https://github.com/rust-lang/crates.io-index",
+      "artifacts": {
+        "aixkom-toolbox-rustdev": "linked"
+      },
+      "directory": "zlib-rs-0.6.9",
+      "files": [
+        {
+          "name": "LICENSE",
+          "scope": "crate",
+          "bytes": 856,
+          "sha256": "e72111c52b7d96ebe25348dee19f0744f444d3c95ae6b1ecb6ccaecc5bce05ba",
+          "detected": [
+            "Zlib"
           ]
         }
       ],
@@ -10525,6 +10668,30 @@
           "detected": [
             "MIT",
             "MIT-0"
+          ]
+        }
+      ],
+      "native": null,
+      "flags": []
+    },
+    {
+      "name": "zopfli",
+      "version": "0.8.4",
+      "license": "Apache-2.0",
+      "license_file": null,
+      "source": "registry+https://github.com/rust-lang/crates.io-index",
+      "artifacts": {
+        "aixkom-toolbox-rustdev": "linked"
+      },
+      "directory": "zopfli-0.8.4",
+      "files": [
+        {
+          "name": "COPYING",
+          "scope": "crate",
+          "bytes": 11341,
+          "sha256": "018b1cb87efdf7a04c2fcc13d57ed63f62149113fb207b27ea13430d64f13513",
+          "detected": [
+            "Apache-2.0"
           ]
         }
       ],

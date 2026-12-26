@@ -204,6 +204,15 @@ impl Batch {
         {
             return Err("请先筛选出可导出的片段。".into());
         }
+        if self
+            .items
+            .iter()
+            .filter(|i| i.step == Step::Filtered)
+            .flat_map(|i| &i.spans)
+            .any(|s| !bounds::allowed(s))
+        {
+            return Err(bounds::REFILTER.into());
+        }
         let mut edits = BTreeMap::new();
         for Rename { index, from, to } in renames {
             let target = to.trim();
@@ -414,11 +423,11 @@ mod tests {
         b.items[0].spans = vec![
             TimeSpan {
                 start_ms: 0,
-                end_ms: 10,
+                end_ms: 40_000,
             },
             TimeSpan {
-                start_ms: 30,
-                end_ms: 40,
+                start_ms: 50_000,
+                end_ms: 90_000,
             },
         ];
         b.items[0].products = vec!["夹克".into(), "卫衣".into()];

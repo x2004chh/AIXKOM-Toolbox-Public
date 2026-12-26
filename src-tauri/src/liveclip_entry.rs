@@ -455,7 +455,7 @@ use std::{
 pub(crate) struct Runtime {
     pub(crate) douyin: Arc<crate::douyin::Recorder>,
     pub(crate) quick: Arc<crate::quick_cut::Runner>,
-    host: LiveclipHost,
+    pub(crate) host: LiveclipHost,
     preview: Mutex<Option<PreviewSession>>,
     desktop: Mutex<Option<DesktopSession>>,
     scheduler_started: AtomicBool,
@@ -609,7 +609,20 @@ pub(crate) async fn liveclip_douyin(
     tauri::async_runtime::spawn_blocking(move || {
         let state = window.state::<crate::ShellState>();
         let runtime = runtime(&state).ok_or("未加载录制模块")?;
+        if request["action"] == "task_center" {
+            let monitor = crate::douyin::background::status(&state.info.data_root);
+            let publisher = window
+                .state::<crate::douyin_publish::Publisher>()
+                .overview();
+            return Ok(
+                json!({"monitor":monitor,"quick":runtime.quick.overview(),"publish":publisher,
+              "inference":crate::inference_queue::overview()}),
+            );
+        }
         let host = runtime.enter(true).map_err(|_| "录制工作区暂不可用")?;
+        if crate::douyin::background::enabled() {
+            return runtime.douyin.remote(request);
+        }
         runtime.douyin.command(host, request)
     })
     .await

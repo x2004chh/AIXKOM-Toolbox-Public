@@ -1116,21 +1116,15 @@ mod tests {
                 .connect_manual(&json!({"advertiser_id":"100001","token":"synthetic-only"}))
                 .is_ok()
         );
-        save(
-            &engine.service.store,
-            "lookup:100001",
-            "douyin_accounts",
-            &json!([{"id":"demo002"}]),
-        )
-        .unwrap();
         let notices = Mutex::new(Vec::<(String, String)>::new());
         let notify = |title: &str, message: &str| {
             notices.lock().unwrap().push((title.into(), message.into()))
         };
+        engine.service.store.batch_transaction(|tx|tx.replace_preference(Some("lookup:unassigned"),Some("douyin_accounts"),r#"[{"id":"demo030","name":"示例甲"}]"#)).unwrap();
         let result = engine.dispatch(
             "qianchuan",
             "lookup_plans",
-            &json!({"product_ids":["100002"],"account_ids":["demo002"]}),
+            &json!({"product_ids":["100002"],"account_ids":["demo030"]}),
             &notify,
         );
         let value = serde_json::to_value(result).unwrap();

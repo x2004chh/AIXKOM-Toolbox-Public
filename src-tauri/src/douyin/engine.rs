@@ -17,7 +17,7 @@ use std::{
 };
 use uuid::Uuid;
 
-const RECORDER_HASH: &str = "436f2654622755dafb1c1ef82f8975d719a7341281e9789b0b82e981b164302c";
+const RECORDER_HASH: &str = "4286cad59abcfadd822003aeb5a8778ff046be1fd3143e0521ef2a199c6b00d9";
 const FFMPEG_HASH: &str = "3256173f3f8bffd7df12227c68adf68025edb1832273a9530688a7bb1ed8edec";
 const FFPROBE_HASH: &str = "f0d36ecbbdd3bcfac3efa078c96c7271c2e68b3810595552ac3b7f17e9a65c52";
 const LOCAL: &str = "127.0.0.1";

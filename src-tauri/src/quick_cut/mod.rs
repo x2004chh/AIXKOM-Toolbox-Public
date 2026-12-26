@@ -1,4 +1,6 @@
 //! One private, resumable batch per workspace. No review decisions or final exports are created.
+pub(crate) mod journal;
+mod bounds;
 mod media;
 mod prepare;
 pub(crate) mod products;
@@ -16,7 +18,6 @@ use serde_json::{Value, json};
 use std::{
     collections::HashSet,
     fs,
-    io::Write,
     path::{Path, PathBuf},
     sync::{
         Arc, Mutex,
@@ -50,6 +51,7 @@ pub(crate) async fn liveclip_quick_cut(
 #[serde(tag = "action", rename_all = "snake_case", deny_unknown_fields)]
 enum Request {
     List,
+    History { offset: u32 },
     Start {
         sources: Vec<Source>,
         rule_version_id: String,
@@ -150,7 +152,8 @@ impl Item {
             return;
         }
         self.key = new_key();
-        self.prepared = Preparation::default();
+        let pinned=self.prepared.transcript_id.take();
+        self.prepared = Preparation{transcript_id:pinned,..Default::default()};
         self.step = if self.media_id.is_some() {
             Step::Ready
         } else {
@@ -321,17 +324,12 @@ impl Runner {
             .and_then(Path::parent)
             .unwrap_or(root)
             .join("剪辑半成品");
-        let path = root.join("quick-cut/current.json");
-        let (batch, issue) = match fs::read(path) {
-            Err(e) if e.kind() == std::io::ErrorKind::NotFound => (None, None),
-            Ok(data) => match serde_json::from_slice::<Batch>(&data) {
-                Ok(b) if valid_id(&b.id) => (Some(b), None),
-                _ => (
-                    None,
-                    Some("上次进度无法读取。已导出的半成品仍在输出目录。".into()),
-                ),
-            },
-            _ => (None, Some("读取剪辑进度失败，请检查工作区。".into())),
+        let (batch, issue) = match journal::load(&root.join("quick-cut")) {
+            Ok(b) => (b, None),
+            Err(_) => (
+                None,
+                Some("上次进度无法读取，已保留原数据。请先检查剪辑数据库。".into()),
+            ),
         };
         Arc::new(Self {
             root: root.to_owned(),
@@ -354,16 +352,18 @@ impl Runner {
         self.stop.load(Ordering::Acquire) || self.closing.load(Ordering::Acquire)
     }
     fn save(&self, b: &Batch) -> Result<(), String> {
-        let dir = self.root.join("quick-cut");
-        fs::create_dir_all(&dir).map_err(|_| SAVE_ERROR)?;
-        let mut temp = tempfile::NamedTempFile::new_in(&dir).map_err(|_| SAVE_ERROR)?;
-        let data = serde_json::to_vec(b).map_err(|_| SAVE_ERROR)?;
-        temp.write_all(&data)
-            .and_then(|_| temp.as_file().sync_all())
-            .map_err(|_| SAVE_ERROR)?;
-        temp.persist(dir.join("current.json"))
-            .map_err(|_| SAVE_ERROR)?;
-        Ok(())
+        journal::save(&self.root.join("quick-cut"), b).map_err(|_| SAVE_ERROR.into())
+    }
+    pub(crate) fn overview(&self) -> Value {
+        let batch = self.batch.lock().unwrap();
+        let Some(b) = batch.as_ref() else {
+            return json!({"label":"暂无剪辑批次"});
+        };
+        let done = b.items.iter().filter(|i| i.step.finished()).count();
+        let failed = b.items.iter().filter(|i| i.step == Step::Failed).count();
+        json!({"label":b.rule_name,"done":done,"total":b.items.len(),"failed":failed,
+        "running":self.active(),"complete":b.complete(),"pausing":self.paused(),
+        "name":b.items.iter().find(|i|!i.step.finished()).map(|i|&i.name)})
     }
     fn update(&self, b: &Batch) -> Result<(), String> {
         self.save(b)?;
@@ -376,14 +376,18 @@ impl Runner {
         cmd: Request,
     ) -> Result<Value, String> {
         match cmd {
+            Request::History { offset } => journal::page(&self.root.join("quick-cut"), offset)
+                .map_err(|_| "无法读取剪辑历史，已保留原进度".to_string()),
             Request::List => {
                 let imports = media::imports(&host)?;
                 let rules: Vec<_> = prepare::poll_existing(|| host.service().rule_versions(None))
                     .map_err(|_| "读取规则包失败")?.into_iter()
                     .map(|r| json!({"id":r.rule_version_id,"name":r.display_name,"version":r.version,
-                        "min_duration_ms":r.canonical_rules["min_duration_ms"],
-                        "max_duration_ms":r.canonical_rules["max_duration_ms"],
-                        "duration_preference":liveclip_rules::preference_for_content(&r.sha256, &r.canonical_rules)
+                        "min_duration_ms":bounds::limits(&r.canonical_rules).0,
+                        "max_duration_ms":bounds::limits(&r.canonical_rules).1,
+                        "speech_cut":true,
+                        "auto_local":liveclip_rules::preference_for_content(&r.sha256, &r.canonical_rules).is_some(),
+                        "duration_preference":liveclip_rules::DurationPreference::speech()
                     })).collect();
                 let cache = host.directories().import_cache();
                 let free = media_process::PublicationParent::open(cache)
@@ -788,6 +792,17 @@ mod tests {
         assert!(valid_id("20261219-230001-abcdef"));
     }
     #[test]
+    fn failed_screening_keeps_original_track(){
+        let mut i=Item::new(Source::Import{task_id:"sample".into(),ordinal:0},None,"video".into());
+        i.media_id=Some("m".into());
+        i.prepared.transcript_id=Some("original".into());
+        i.prepared.rules_id=Some("failed".into());
+        i.step=Step::Failed;
+        i.retry();
+        assert_eq!(i.prepared.transcript_id.as_deref(),Some("original"));
+        assert!(i.prepared.rules_id.is_none());
+    }
+    #[test]
     fn pending_tracks_exact_file_and_does_not_retry_finished_items() {
         let mut items: Vec<_> = (0..3)
             .map(|ordinal| {
@@ -805,6 +820,7 @@ mod tests {
             .map(|ordinal| media::ImportRow {
                 revision: 1,
                 removed: false,
+                removed_at: 0,
                 can_retry: false,
                 can_retry_minor: false,
                 minor: false,

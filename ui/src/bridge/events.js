@@ -109,7 +109,7 @@ export function subscribeShutdown({listen, command, confirm, onStatus, onError})
     try {
       const accepted = await confirm(payload);
       if (!active) return;
-      const status = await command('shutdown_confirm', {confirmationId, accepted});
+      const status = await command('shutdown_confirm', {confirmationId, accepted: !!accepted, keepMonitor: accepted==='monitor'});
       if (active) onStatus(status);
     } catch (error) {
       if (active) onError(error);

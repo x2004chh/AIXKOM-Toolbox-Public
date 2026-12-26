@@ -1,3 +1,5 @@
+import Feedback from './Feedback.jsx';
+import {useFeedback, ERROR_MS} from './useFeedback.js';
 import {bridgeError} from './QianchuanDiagnostic';
 import React,{useEffect,useState} from 'react';
 import useQianchuanProductCodes from './useQianchuanProductCodes';
@@ -38,12 +40,12 @@ export function usePlanNames(rows,catalog,options) {
 }
 
 export function QianchuanNames({names,rows,planLines}) {
-  const [paste,setPaste]=useState(''),[message,setMessage]=useState('');
+  const [paste,setPaste]=useState(''),[message,setMessage,dismissMessage]=useFeedback('', undefined, '千川乘方');
   const [editing,setEditing]=useState(''),[value,setValue]=useState(''),[saving,setSaving]=useState(false);
   async function save(entries) {
     setSaving(true);setMessage('');
     try{await names.codes.save(entries);setEditing('');setPaste('');setMessage('货号已保存，下次按商品 ID 自动带入。');}
-    catch(err){setMessage(err.message);}
+    catch(err){setMessage(err.message, ERROR_MS);}
     finally{setSaving(false);}
   }
   function apply(){
@@ -52,7 +54,7 @@ export function QianchuanNames({names,rows,planLines}) {
       if(!line.trim())continue;
       const match=line.trim().match(/^([1-9]\d{5,19})[\t ,，]+(.+)$/),code=match?.[2].trim();
       if(!match || !code || !ids.has(match[1]) || (changes.has(match[1]) && changes.get(match[1])!==code)){
-        setMessage('第 '+(i+1)+' 行需要本批商品的完整 ID 及唯一货号。');return;
+        setMessage('第 '+(i+1)+' 行需要本批商品的完整 ID 及唯一货号。',ERROR_MS);return;
       }
       changes.set(match[1],code);
     }
@@ -81,6 +83,6 @@ export function QianchuanNames({names,rows,planLines}) {
     </tbody></table></div>{names.error && <p role="alert" className="qc-alert">{names.error}</p>}
     <details className="qc-simple"><summary>批量校正货号</summary><label>每行粘贴商品 ID 和货号，用制表符、空格或逗号分隔
       <textarea rows={3} value={paste} onChange={e=>{setPaste(e.target.value);setMessage('');}}/></label>
-      <button disabled={!paste.trim() || saving || names.codes.loading} onClick={apply}>保存这批货号</button></details>{message && <p role="status">{message}</p>}
+      <button disabled={!paste.trim() || saving || names.codes.loading} onClick={apply}>保存这批货号</button></details>{message && <p role="status"><Feedback dismiss={dismissMessage}>{message}</Feedback></p>}
   </div>;
 }

@@ -144,7 +144,7 @@ impl MediaRegistry {
                 return Err(error);
             }
         };
-        service.register_media_reference(&RegisteredMediaReference {
+        let entry=RegisteredMediaReference {
             reference: reference.clone(),
             purpose,
             object_key: object_key(&pinned),
@@ -153,7 +153,26 @@ impl MediaRegistry {
             display_name: display_name.to_owned(),
             expires_at_ms: self.clock.now_ms().saturating_add(SELECTION_TTL_MS),
             consumed_task_id: None,
-        })?;
+        };
+        #[cfg(test)]
+        let registration=if display_name=="synthetic-failed-registration.mp4" {Err(unavailable())}else{service.register_media_reference(&entry)};
+        #[cfg(not(test))]
+        let registration=service.register_media_reference(&entry);
+        if let Err(error)=registration {
+            let identity=pinned.identity();
+            drop(pinned);
+            // Only unlink this newly allocated name, never a reused source or a replacement.
+            if let Ok(dir)=PublicationParent::open(&workspace)
+                && let Ok(guard)=dir.directory()
+                && media_process::probe_export_file_removal(&guard,std::ffi::OsStr::new(SOURCE_FILE),identity).is_ok()
+                && let Ok(root)=dir.path() {
+                let removed=fs::remove_file(root.join(SOURCE_FILE)).is_ok();
+                drop(guard);drop(dir);
+                if removed { let _=fs::remove_dir(&workspace); }
+                else {return Err(fault(ErrorCode::StorageBusy,"liveclip_media_snapshot_cleanup_pending",true));}
+            } else {return Err(fault(ErrorCode::StorageBusy,"liveclip_media_snapshot_cleanup_pending",true));}
+            return Err(error)
+        }
         Ok(reference)
     }
 
@@ -591,6 +610,32 @@ mod tests {
 
     #[test]
     fn self_use_storage_keeps_original_tokens_and_reuses_their_file_ids() {
+        verify_self_use_storage("自用版");
+    }
+
+    #[test]
+    fn embedded_publisher_uses_existing_recording_cache() {
+        verify_self_use_storage("自用版-内嵌发布_20261222");
+        verify_self_use_storage("自用版-统一转录_20261222");
+        verify_self_use_storage("自用版-核心整合_20261222");
+        verify_self_use_storage("自用版-后台整合_20261223");
+        verify_self_use_storage("自用版-账号登录_20261223");
+        verify_self_use_storage("自用版-商品模板_20261223");
+        verify_self_use_storage("自用版-商品日检_20261223");
+        verify_self_use_storage("自用版-抖店Ego_20261223");
+        verify_self_use_storage("自用版-全店商品_20261223");
+        verify_self_use_storage("自用版-四店轮巡_20261223");
+        verify_self_use_storage("自用版-挂车预览_20261223");
+        verify_self_use_storage("自用版-历史风格_20261223");
+        verify_self_use_storage("自用版-百条分款_20261223");
+        verify_self_use_storage("自用版-口播复核_20261223");
+        verify_self_use_storage("自用版-作品核对_20261223");
+        verify_self_use_storage("自用版-头像与转录_20261223");
+        verify_self_use_storage("自用版-交接核对_20261224");
+        verify_self_use_storage("自用版-发布预览_20261224");
+    }
+
+    fn verify_self_use_storage(folder: &str) {
         let root = temp();
         let separate = temp();
         let video = separate.path().join("导入.mp4");
@@ -599,7 +644,7 @@ mod tests {
         let first = select(&old, &video);
         let original = publish(&old, &first);
         drop(old);
-        let install = separate.path().join("成品/自用版");
+        let install = separate.path().join("成品").join(folder);
         let cache = separate.path().join("录像库缓存/media");
         fs::create_dir_all(&install).unwrap();
         fs::create_dir_all(&cache).unwrap();
@@ -651,6 +696,17 @@ mod tests {
         assert_eq!(app.store.managed_parent("recordings/x"), base);
     }
 
+    #[test]
+    fn failed_registration_removes_only_private_copy(){
+        let root=temp();let external=temp();let app=host(root.path());
+        let input=external.path().join("test.mp4");
+        fs::write(&input,b"synthetic").unwrap();
+        let result=app.register_local_media_selection(FileGuard::open(&input).unwrap(),"synthetic-failed-registration.mp4");
+        assert!(result.is_err());
+        assert_eq!(fs::read(&input).unwrap(),b"synthetic");
+        let dir=app.store.storage_directory().join("media");
+        assert_eq!(fs::read_dir(dir).unwrap().filter_map(Result::ok).filter(|e|e.path().join(SOURCE_FILE).exists()).count(),0);
+    }
     #[test]
     fn reimport_has_independent_receipts_and_links_only_the_private_snapshot() {
         let root = temp();

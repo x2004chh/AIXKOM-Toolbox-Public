@@ -54,7 +54,11 @@ class RoomWindowTests(unittest.TestCase):
 
     def test_profile_waits_longer_when_recording_is_already_running(self):
         steps = response(profile(), PROFILE_API) + [nav(WEB)] + [{}] * 95 + response(payload(room()))
-        self.assertEqual(self.capture(steps, page=PROFILE).url, PREVIEW)
+        self.assertEqual(self.capture(steps, page=PROFILE).url, MAIN)
+        late = response(profile(), PROFILE_API) + [nav(WEB)] + [{}] * 150 + response(payload(room()))
+        self.assertEqual(self.capture(late, page=PROFILE).url, PREVIEW)
+        self.assertLess(self.socket.now, 6)
+        self.assertEqual(self.capture(late, page=PROFILE, review=True).url, MAIN)
         result = self.capture(steps, page=PROFILE, review=True, saved=True)
         self.assertEqual(self.socket.nav, [PROFILE, WEB])
         self.assertCountEqual(self.options, [PREVIEW, MAIN])
@@ -93,6 +97,7 @@ class RoomWindowTests(unittest.TestCase):
 
     def test_single_origin_label_does_not_end_background_collection(self):
         steps = response(payload(room(PREVIEW))) + [{}] * 60 + response(payload(room()))
+        self.assertEqual(self.capture(steps).url, MAIN)
         result = self.capture(steps, review=True)
         self.assertEqual(result.url, MAIN)
         self.assertCountEqual(self.options, [MAIN, PREVIEW])

@@ -36,6 +36,7 @@ pub(super) fn handles(action: &str) -> bool {
             | "publish"
             | "roi_preview"
             | "roi_apply"
+            | "local_receipts"
             | "pause_retry"
             | "manual_roi_status"
             | "manual_roi_record"

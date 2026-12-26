@@ -34,7 +34,21 @@ impl Adapter<'_> {
 
 // Apply the imported fashion pack's rejection patterns before constructing
 // prompts. Match numeric runs conservatively, also covering spaced phone numbers.
-fn shield(input: &RulesInput, report: &mut RulesReport) {
+pub(super) fn check_remote(batch:&str)->Result<(),String>{
+    let v:serde_json::Value=serde_json::from_str(batch).map_err(|_|"不能核对发送内容，请改用本机模型")?;
+    fn fields(v:&serde_json::Value,joined:&mut String){
+        match v{
+            serde_json::Value::String(s)=>joined.push_str(s),
+            serde_json::Value::Array(a)=>for v in a{fields(v,joined)},
+            serde_json::Value::Object(o)=>for v in o.values(){fields(v,joined)},
+            _=>{}
+        }
+    }
+    let mut joined=String::new();fields(&v,&mut joined);
+    if selection::private(&joined){return Err("仍有疑似联系方式，请检查提示词或使用本机模式".into());}
+    Ok(())
+}
+pub(super) fn shield(input: &RulesInput, report: &mut RulesReport) {
     static SENSITIVE: LazyLock<Regex> = LazyLock::new(|| {
         Regex::new(r"(?:\p{Nd}[\s-]*){11}|(?:上|置顶).{0,4}链接|公屏.{0,4}(?:推荐|看|回复)|点关注")
             .unwrap()
@@ -85,6 +99,16 @@ impl RulesPort for Adapter<'_> {
                     failure = Some(error);
                     return Err("任务已停止".into());
                 }
+                let _slot = if client.is_local() {
+                    match crate::inference_queue::acquire(|| self.check()) {
+                        Ok(slot) => Some(slot),
+                        Err(error) => {
+                            failure = Some(error);
+                            return Err("任务已停止".into());
+                        }
+                    }
+                } else { None };
+                if !client.is_local(){check_remote(batch)?;}
                 client.chat(system, batch).inspect_err(|_| {
                     failure = Some(fault(
                         ErrorCode::CapabilityUnavailable,

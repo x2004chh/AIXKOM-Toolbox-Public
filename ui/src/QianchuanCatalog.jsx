@@ -1,3 +1,5 @@
+import Feedback from './Feedback.jsx';
+import {useFeedback} from './useFeedback.js';
 import React,{useEffect,useMemo,useRef,useState} from 'react';
 import {Search,X} from 'lucide-react';
 import {parseProductIds} from './qianchuanCatalog';
@@ -8,7 +10,7 @@ export default function QianchuanCatalog({products,library,onChange,onClose}) {
   const dialog=useRef(null),saving=useRef(false),selectPage=useRef(null);
   const [tab,setTab]=useState(products.some(p=>!library.excluded.has(p.id))?'included':library.excluded.size?'excluded':'included');
   const [search,setSearch]=useState(''),[page,setPage]=useState(0),[marked,setMarked]=useState(new Set());
-  const [paste,setPaste]=useState(''),[working,setWorking]=useState(false),[feedback,setFeedback]=useState(''),[error,setError]=useState('');
+  const [paste,setPaste]=useState(''),[working,setWorking]=useState(false),[feedback,setFeedback,dismissFeedback]=useFeedback('', undefined, '千川乘方'),[error,setError]=useState('');
   const active=tab==='included';
   const byId=useMemo(()=>new Map(products.map(p=>[p.id,p])),[products]);
   const included=useMemo(()=>products.filter(p=>!library.excluded.has(p.id)),[products,library.excluded]);
@@ -62,7 +64,7 @@ export default function QianchuanCatalog({products,library,onChange,onClose}) {
     <details className="qc-catalog-paste"><summary>粘贴商品 ID 批量排除</summary><form onSubmit={submitIds}>
       <textarea aria-label="要排除的商品 ID" placeholder="多个 ID 可用换行、空格或逗号分隔" rows={2} value={paste} disabled={working} onChange={e=>setPaste(e.target.value)}/>
       <button disabled={working || !paste.trim()}>排除这些 ID</button></form></details>
-    {(feedback || error) && <p className={'qc-catalog-message'+(error?' error':'')} role={error?'alert':'status'}>{error || feedback}</p>}
+    {(feedback || error) && <p className={'qc-catalog-message'+(error?' error':'')} role={error?'alert':'status'}>{error || <Feedback dismiss={dismissFeedback}>{feedback}</Feedback>}</p>}
     <div className="qc-catalog-table"><table><thead><tr>
       <th><input ref={selectPage} type="checkbox" aria-label="勾选本页商品" checked={!!visible.length && markedCount===visible.length} disabled={working || !visible.length} onChange={e=>mark(visible.map(p=>p.id),e.target.checked)}/></th>
       <th>商品名称</th><th>商品 ID</th><th>货号</th><th>操作</th></tr></thead><tbody>

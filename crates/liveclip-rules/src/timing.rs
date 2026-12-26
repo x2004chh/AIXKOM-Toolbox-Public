@@ -14,6 +14,22 @@ pub struct DurationPreference {
 }
 
 impl DurationPreference {
+    /// Personal quick-cut target. This does not rewrite any stored rule revision.
+    pub fn speech() -> Self {
+        Self {
+            target_min_ms: 30_000,
+            target_max_ms: 60_000,
+            optimal_ms: 40_000,
+            ..Self::original()
+        }
+    }
+
+    /// Grace for complete explanations only. Keep the preferred range for ranking.
+    pub fn speech_limits() -> (u64, u64) {
+        let target = Self::speech();
+        (target.target_min_ms - 5_000, target.target_max_ms + 5_000)
+    }
+
     pub(crate) fn original() -> Self {
         Self {
             target_min_ms: 20_000,
@@ -56,7 +72,7 @@ const MIGRATED: [&str; 3] = [
 pub fn preference_for_content(hash: &str, rules: &Value) -> Option<DurationPreference> {
     let mut timing = match rules.get("duration_preference") {
         Some(value) => serde_json::from_value::<DurationPreference>(value.clone()).ok()?,
-        None if MIGRATED.contains(&hash) => DurationPreference::original(),
+        None if MIGRATED.contains(&hash) => DurationPreference::speech(),
         None => return None,
     };
     timing
@@ -83,7 +99,7 @@ mod tests {
         for digest in MIGRATED {
             assert_eq!(
                 preference_for_content(digest, &rules),
-                Some(DurationPreference::original())
+                Some(DurationPreference::speech())
             );
         }
         assert!(preference_for_content("unrelated", &rules).is_none());

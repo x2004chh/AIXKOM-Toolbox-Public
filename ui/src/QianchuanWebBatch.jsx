@@ -1,3 +1,5 @@
+import Feedback from './Feedback.jsx';
+import {useFeedback} from './useFeedback.js';
 import {bridgeError,Diagnostic} from './QianchuanDiagnostic';
 import React,{useCallback,useEffect,useId,useRef,useState} from 'react';
 import {createPortal} from 'react-dom';
@@ -91,7 +93,7 @@ export default function QianchuanWebBatch({visible,active=true,ready,localReady=
     (!taskFocus?.id || record.value.batch_id===taskFocus.id)?record.value:null;
   const sequence=useRef(0),scope=useRef(0),ownerRef=useRef(owner),operation=useRef(null);
   ownerRef.current=owner;
-  const [checked,setChecked]=useState('');
+  const [checked,setChecked,dismissChecked]=useFeedback('', undefined, '千川乘方');
   const receiptBox=useRef(null);
   const progressId=useId();
   const [syncNeeded,setSyncNeeded]=useState(false),[queried,setQueried]=useState(false);
@@ -475,7 +477,7 @@ export default function QianchuanWebBatch({visible,active=true,ready,localReady=
         {!working && canPrioritize && <button type="button" disabled={busy || refreshing || waiting || dirty || !localReady}
           onClick={()=>action('prioritize',batch.batch_id,[pausedRow])}>重新加入队列</button>}
       </BatchIssue>}
-      {checked && <p className="qc-summary" role="status">{checked}</p>}
+      {checked && <p className="qc-summary" role="status"><Feedback dismiss={dismissChecked}>{checked}</Feedback></p>}
       <div className="qc-controls qc-run-controls">
         {(showTargets || showSpend) && <details className="qc-run-options"><summary>调整处理范围</summary><div className="qc-controls">
           {showTargets && <label>处理对象<select value={runTarget?.id || ''} onChange={e=>chooseRun({target:e.target.value,mode:'all',quantity:'',ids:[]})}>

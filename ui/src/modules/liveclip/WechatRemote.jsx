@@ -1,6 +1,6 @@
 import React, {useEffect, useMemo, useRef, useState} from 'react';
 import {invoke} from '@tauri-apps/api/core';
-import {CheckCircle2, MessageCircle, Pause, Play, QrCode, RefreshCw, ShieldCheck, TriangleAlert} from 'lucide-react';
+import {Bell, CheckCircle2, MessageCircle, Pause, Play, QrCode, RefreshCw, ShieldCheck, TriangleAlert} from 'lucide-react';
 import qrcode from '../../vendor/qrcode-generator-2.0.4.mjs';
 import './wechat-remote.css';
 
@@ -14,12 +14,46 @@ const headings = {
 };
 const commands = [
   ['查看状态', '菜单', '查看录制'],
+  ['抖音自动发布', '一键发布 今天', '一键发布 明天 1', '取消发布', '发布进度', '今日排期', '明日排期', '挂车额度', '发布异常'],
+  ['异常提醒', '开启提醒', '关闭提醒', '提醒状态'],
   ['查登录是否过期', '登录状态', '抖音登录状态'],
   ['新增房间', '添加直播 链接'],
   ['按编号控制', '启动 1', '暂停 1'],
   ['全部房间', '启动全部', '暂停全部'],
   ['抖音登录', '登录抖音', '重新登录抖音', '已完成登录', '取消登录'],
 ];
+
+const alertLabels = {off:'已关闭', paused:'已暂停', waiting:'待激活', ready:'已开启', failed:'发送失败', sending:'发送中'};
+const sentTime = new Intl.DateTimeFormat('zh-CN', {month:'numeric', day:'numeric', hour:'2-digit', minute:'2-digit', hour12:false});
+
+function AlertSettings({alerts, enabled, busy, act}) {
+  if (typeof alerts?.enabled !== 'boolean' || !Object.hasOwn(alertLabels, alerts.phase)) return null;
+  const phase = !enabled && alerts.enabled ? 'paused' : alerts.phase;
+  const pending = Number.isSafeInteger(alerts.pending) && alerts.pending > 0;
+  const sent = alerts.last_sent_at > 0 ? new Date(alerts.last_sent_at * 1000) : null;
+  const message = phase === 'waiting' && !alerts.message?.includes('菜单')
+    ? '请在微信私聊给 ClawBot 发「菜单」，激活提醒。' : alerts.message;
+  return <section className="lc-wx-alerts" data-phase={phase} aria-label="提醒设置">
+    <div className="lc-wx-alert-head">
+      <h4><Bell size={16} aria-hidden="true"/>微信异常提醒与发布结果</h4>
+      <button type="button" role="switch" aria-label="微信异常提醒" aria-checked={alerts.enabled}
+        disabled={busy || !enabled} onClick={() => act('wechat_alerts', {enabled:!alerts.enabled})}>
+        <span aria-hidden="true"/>
+      </button>
+    </div>
+    <p>发「一键发布 明天」预览全部账号，末尾加空格和账号编号可指定账号。核对后 2 分钟内回复「确认发布 六位码」。仅提交未来已排期的作品，请保持工具箱运行。「取消发布」只撤回未确认的预览。</p>
+    <p>抖音登录失效、录制中断、录像文件停止增长、画质下降、磁盘空间不足、转录或剪辑失败时提醒你。也会通知定时提交、发布成功、失败和待核对结果。一键发布本轮处理结束后，按账号汇总成功、失败原因、软件定时和跨天续交。</p>
+    <div className="lc-wx-alert-info" role="status" aria-label="提醒状态">
+      <div className="lc-wx-alert-line">
+        <strong>{alertLabels[phase]}</strong>
+        {enabled && alerts.enabled && pending && <span>待确认 {alerts.pending} 条{alerts.oldest ? " · 最早 "+new Date(alerts.oldest*1000).toLocaleString("zh-CN"):""}</span>}
+        {sent && Number.isFinite(sent.getTime()) && <span>上次发送 <time dateTime={sent.toISOString()}>{sentTime.format(sent)}</time></span>}
+      </div>
+      {message && <p>{message}</p>}
+      {alerts.last_event && <p>最近动态 · {alerts.last_event}</p>}
+    </div>
+  </section>;
+}
 
 function CommandGuide() {
   return <details className="lc-wx-guide">
@@ -28,6 +62,7 @@ function CommandGuide() {
       <dt>{name}</dt><dd>{examples.map(text => <code key={text}>{text}</code>)}</dd>
     </div>)}</dl>
     <p>先发「查看录制」获取编号。添加直播时，把「链接」换成抖音直播间或主播主页链接。</p>
+    <p>提醒通过 ClawBot 私聊发送。重复异常会合并，恢复时也会通知。暂停遥控会同时暂停提醒，电脑上的监控继续运行。</p>
     <p>发「登录状态」可在线核验抖音登录。遇到网络异常或安全验证会单独提示，查询不会清除原登录。</p>
     <p>「登录抖音」会在这台电脑打开抖音专窗。已有登录时会提示状态，需要更换时再发「重新登录抖音」。</p>
     <p>请本人在电脑官方窗口扫码并完成安全验证，5 分钟内发「已完成登录」保存，或发「取消登录」退出。期间监控检查可能短暂停顿。</p>
@@ -136,7 +171,8 @@ function RemoteDialog({Dialog, onClose, onStatus}) {
       }
     } catch {
       if (current === generation.current) {
-        setProblem(action === 'wechat_cancel' ? '未能确认取消，请重试。' : '未能完成操作，请检查微信连接并重试。');
+        setProblem(action === 'wechat_alerts' ? '未能确认提醒设置，请核对开关后重试。'
+          : action === 'wechat_cancel' ? '未能确认取消，请重试。' : '未能完成操作，请检查微信连接并重试。');
       }
     } finally {
       lock.current = false;
@@ -172,10 +208,11 @@ function RemoteDialog({Dialog, onClose, onStatus}) {
         </div>
         {phase === 'waiting' && busy !== 'wechat_bind' && <BindingCode content={status.qr_content}/>}
         {phase === 'verify' && <VerifyPin submit={act} busy={working}/>}
-        {phase === 'needsMessage' && <p className="lc-wx-first">在微信中打开与 ClawBot 的私聊，发送 <strong>菜单</strong>。收到回复后，发送「查看录制」获取房间编号。</p>}
-        {phase === 'ready' && <p>在微信私聊发送「菜单」查看指令，或发「查看录制」获取房间编号。</p>}
+        {phase === 'needsMessage' && status?.alerts?.phase !== 'waiting' && <p className="lc-wx-first">在微信中打开与 ClawBot 的私聊，发送 <strong>菜单</strong>。收到回复后，发送「查看录制」获取房间编号。</p>}
+        {phase === 'ready' && status?.alerts?.phase !== 'waiting' && <p>在微信私聊发送「菜单」查看指令，或发「查看录制」获取房间编号。</p>}
         {phase === 'disabled' && !bound && <p>扫码绑定后，给 ClawBot 发「菜单」，就能在微信里查看、添加和启停直播录制。</p>}
-        <div className="lc-wx-note"><ShieldCheck size={16} aria-hidden="true"/>工具箱运行时，只接受绑定微信的私聊指令。</div>
+        {bound && !pairing && <AlertSettings alerts={status.alerts} enabled={enabled} busy={working || failed} act={act}/>}
+        <div className="lc-wx-note"><ShieldCheck size={16} aria-hidden="true"/>工具箱运行时，只在绑定微信的私聊中接收指令和发送提醒。</div>
         <CommandGuide/>
       </>}
       {(problem || failed) && <p role="alert">{problem || '暂时无法读取微信状态，正在重试…'}</p>}

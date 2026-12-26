@@ -626,6 +626,7 @@ pub(super) fn publish(ctx: &Ctx, state: &mut State, p: &Value) -> Result<Value, 
         HashMap::new()
     };
     let mut limit = String::new();
+    let mut log=Progress::start(ctx,"create",rows)?;
     let mut receipts = Vec::new();
     for row in rows {
         let pid = row["id"].as_str().unwrap();
@@ -761,6 +762,9 @@ pub(super) fn publish(ctx: &Ctx, state: &mut State, p: &Value) -> Result<Value, 
                 .filter_map(|k| options.get(k).map(|v| (k.into(), v.clone())))
                 .collect(),
             );
+            receipt["status"]=json!("unknown");
+            receipt["message"]=json!("创建请求待核对，请勿重建");
+            log.save(ctx,receipts.len(),&receipt)?;
             let reply = match ctx.writer().create(
                 &json!(pid),
                 &actors.iter().map(|a| json!(a)).collect::<Vec<_>>(),
@@ -787,6 +791,10 @@ pub(super) fn publish(ctx: &Ctx, state: &mut State, p: &Value) -> Result<Value, 
                     return Ok(());
                 }
             };
+            receipt["plan_id"]=json!(reply);
+            receipt["status"]=json!("partial");
+            receipt["message"]=json!("平台已返回计划 ID，本机待核对，请勿重建");
+            log.save(ctx,receipts.len(),&receipt)?;
             let confirmed = ctx.store.batch_transaction(|tx| {
                 confirm(
                     tx,
@@ -801,13 +809,15 @@ pub(super) fn publish(ctx: &Ctx, state: &mut State, p: &Value) -> Result<Value, 
             if !matches!(confirmed, Ok(true)) {
                 receipt["status"] = json!("unknown");
                 receipt["plan_name"] = json!(name);
-                receipt["message"] = json!("创建回执未能确认，请按商品 ID 和计划名称核对。");
+                receipt["message"] = json!("已取得计划 ID，本机登记待核对，请勿重建。");
                 return Ok(());
             }
             receipt["plan_id"] = json!(reply);
             receipt["status"] = json!("created");
             receipt["message"] = json!("已取得平台计划 ID");
             if row["action"] == "pause" {
+                receipt["message"]=json!("已创建，暂停待核对");
+                log.save(ctx,receipts.len(),&receipt)?;
                 receipt
                     .as_object_mut()
                     .unwrap()
@@ -816,8 +826,16 @@ pub(super) fn publish(ctx: &Ctx, state: &mut State, p: &Value) -> Result<Value, 
             Ok(())
         })();
         if let Err(e) = result {
-            receipt["status"] = json!("failed");
-            receipt["message"] = json!(e.message);
+            if receipt["plan_id"]!="" {
+                receipt["status"]=json!("partial");
+                receipt["message"]=json!("已取得平台计划 ID，本机记录待核对，请勿重建");
+            } else {
+                receipt["status"] = json!("failed");
+                receipt["message"] = json!(e.message);
+            }
+        }
+        if log.save(ctx,receipts.len(),&receipt).is_err() || receipt["status"]=="partial" || receipt["status"]=="unknown" {
+            limit="前项待核对，未开始".into();
         }
         receipts.push(receipt);
     }

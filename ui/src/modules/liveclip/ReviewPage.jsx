@@ -194,7 +194,7 @@ export default function ReviewPage(props) {
     <h2>规则与审片</h2>
     <ActionStatus status={status}/>
     {error && <p role="alert">{error}</p>}
-    <SelectionPanel active={query.enabled} navigate={navigate} transcriptId={transcriptId}
+    <SelectionPanel mediaId={mediaId} ruleId={selectedVersion?.rule_version_id} active={query.enabled} navigate={navigate} transcriptId={transcriptId}
       generating={generating} busy={status.busy} onGenerate={generate}
       disabled={!canRules || !selectedVersion || !transcriptId || !mediaId || !Number.isSafeInteger(selection.transcriptRevision)}>
       {!rulesReadable && <Restricted features={features} name="rules"/>}

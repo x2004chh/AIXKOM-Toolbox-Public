@@ -1,3 +1,6 @@
+import Feedback from '../../Feedback.jsx';
+import {useFeedback, NOTICE_MS} from '../../useFeedback.js';
+import {useRecords,earlier,records} from '../../Records.jsx';
 import React, {useEffect, useRef, useState} from 'react';
 import {invoke} from '@tauri-apps/api/core';
 import {ArrowRight, Captions, Check, ChevronDown, CircleCheck, Folder, FolderOpen, FolderOutput, Pause, Pencil, Play, Scissors, Sparkles} from 'lucide-react';
@@ -8,9 +11,9 @@ import './quickCut.css';
 const labels = {queued:'等待导入', running:'正在检查录像', recovering:'正在恢复', paused:'导入已暂停',
   stopping:'正在停止', succeeded:'可剪辑', failed:'未通过检查', cancelled:'已取消', partial:'待修复'};
 const stages = {waiting:'等待导入', ready:'等待处理', speech:'转录字幕', rules:'筛选片段', render:'导出半成品',
-  empty:'没有符合规则的片段，可换规则再试', failed:'未完成', done:'已导出'};
+  empty:'未找到同时符合规则和时长的完整讲解', failed:'未完成', done:'已导出'};
 const canPick = row => !row.removed && ['queued','running','recovering','succeeded'].includes(row.state);
-const canRemove = row => row.task_id && Number.isInteger(row.revision) && ['failed','cancelled','succeeded'].includes(row.state);
+const canRemove = row => row.nativeRecording ? row.sealed && row.state==='succeeded' : row.task_id && Number.isInteger(row.revision) && ['failed','cancelled','succeeded'].includes(row.state);
 const selectable = row => canPick(row) || canRemove(row) || row.can_retry;
 const keyOf = row => row.task_id ? row.task_id + '/' + row.ordinal : row.media_id;
 const sourceOf = row => row.task_id ? {task_id:row.task_id,ordinal:row.ordinal} : {media_id:row.media_id};
@@ -51,14 +54,17 @@ export function useQuickCut(enabled, selection, media, fresh) {
   useEffect(() => {select(null);changeFilter('all');}, [fresh,selection.recordingId]);
   const imports = data?.imports || [];
   const names = new Map(imports.filter(i => i.media_id).map(i => [i.media_id,i.display_name]));
+  const cfg=useRecords();
   const catalog = media.filter(m => !names.has(m.media_id) && (!selection.recordingId || m.recording_id === selection.recordingId))
-    .map((m,index) => ({...m,state:m.sealed ? 'succeeded' : 'partial',
+    .map((m,index) => ({...m,nativeRecording:true,removed:!!cfg.removed['media:'+m.media_id],removed_at:cfg.removed['media:'+m.media_id],state:m.sealed ? 'succeeded' : 'partial',
       display_name:m.display_name || (m.recording_id ? '直播录像 ' : '本地录像 ') + (index+1)}));
   // The media index also contains the published imports. Resolve names first
   // so an archived recording cannot reappear as an anonymous catalog row.
-  const rows = selection.recordingId ? catalog : [...imports.filter(row=>!row.removed),...catalog];
-  const archived = imports.filter(row=>row.removed);
-  const shown = filter === 'removed' ? archived : rows.filter(row => filter === 'all' || (filter === 'ready' ? row.state === 'succeeded' :
+  const library=selection.recordingId?catalog:[...imports,...catalog];
+  const rows=library.filter(row=>!row.removed);
+  const archived = library.filter(row=>row.removed&&!earlier(cfg,row.removed_at));
+  const older = library.filter(row=>row.removed&&earlier(cfg,row.removed_at));
+  const shown = filter === 'older' ? older : filter === 'removed' ? archived : rows.filter(row => filter === 'all' || (filter === 'ready' ? row.state === 'succeeded' :
     filter === 'waiting' ? canPick(row) && !row.media_id : !canPick(row)));
   // For a live drop use its exact receipts. Older releases kept only per-file timestamps.
   const recent = [];
@@ -76,7 +82,7 @@ export function useQuickCut(enabled, selection, media, fresh) {
   const picked = shown.filter(r => canPick(r) && selected.has(keyOf(r)));
   const checked = picked.map(r => r.media_id).filter(Boolean);
   const filterBy = value => {select([]); changeFilter(value);};
-  return {data,loadError,reload,names,rows,archived,shown,picked,checked,select,filter,filterBy,selected,recentKeys,
+  return {data,loadError,reload,names,rows,archived,older,shown,picked,checked,select,filter,filterBy,selected,recentKeys,
     autoSelection:keys === null,
     loadingBatch: Boolean(fresh && fresh.some(id => !recent.some(row => row.task_id === id)))};
 }
@@ -104,7 +110,8 @@ function Screening({batch,item}) {
       (failed ? ' · '+failed+' 组改用规则' : '')+(unused ? ' · '+unused+' 条录像未调用 AI' : '')
     : batch.ai ? '本机 AI 未调用' : '未启用 AI，仅按规则筛选';
   const rule='规则候选 '+sum('rule_hits')+' 段 · 排除 '+sum('excluded')+' 条字幕';
-  const result='最终选出 '+total+' 段'+(timed && total ? ' · '+min/1000+'～'+max/1000+' 秒占 '+sum('preferred')+' 段' : '');
+  const result='最终选出 '+total+' 段'+(timed && total ? ' · '+min/1000+'～'+max/1000+' 秒占 '+sum('preferred')+' 段' : '')+
+    (timed && min===30000 && max===60000 && total>sum('preferred') ? ' · 放宽 5 秒保留 '+(total-sum('preferred'))+' 段' : '');
   const warn=failed>0 || (batch.ai && unused>0);
   if (item) return <>
     <small className="lc-screening-line">{rule}</small>
@@ -212,6 +219,14 @@ function detail(row,captions) {
 const steps = ['导入录像','转录字幕','选择规则筛选','导出半成品'];
 function DurationHint({rule}) {
   const timing=rule?.duration_preference;
+  if (rule?.speech_cut) {
+    const lo=rule.min_duration_ms/1000, hi=rule.max_duration_ms/1000;
+    if (lo>hi) return <small className="lc-cut-low">该规则与 25～65 秒限制冲突，请换一个规则包。</small>;
+    return <small className="lc-cut-duration" aria-live="polite">
+      <strong>优先 {timing.target_min_ms/1000}～{timing.target_max_ms/1000} 秒</strong>
+      {' · 理想 '+timing.optimal_ms/1000+' 秒 · 讲解完整、有卖点时可保留 '+lo+'～'+hi+' 秒。'}
+    </small>;
+  }
   if (!timing || ![timing.target_min_ms,timing.target_max_ms,timing.optimal_ms,
     rule.min_duration_ms,rule.max_duration_ms].every(Number.isFinite)) return null;
   return <small className="lc-cut-duration" aria-live="polite">
@@ -264,17 +279,20 @@ function CutFlow({quick,busy,act,start,navigate,config,children}) {
   const {rules,running,batch}=data;
   const [rule,chooseRule]=useState('');
   const [ai,setAi]=useState(null);
+  const cfg=useRecords();
   const [newBatch,setNewBatch]=useState(false);
   const [editing,setEditing]=useState(false);
   const [edits,setEdits]=useState({});
   useEffect(()=>{
-    setNewBatch(false);
+    const exported=batch?.complete&&!batch.filter_only&&!batch.subtitles_only&&batch.items?.length&&
+      batch.items.every(r=>r.step==='done'&&r.saved>0);
+    setNewBatch(Boolean(cfg.auto&&exported&&!running));
     setEditing(false);
     setEdits({});
-  },[batch?.id,batch?.filter_only]);
+  },[batch?.id,batch?.filter_only,cfg.auto,batch?.complete,running]);
   const local=config?.local && config?.model && config.config_id;
   const version=rules.find(r=>r.id===rule) || rules.find(r=>r.name=== '男装商品讲解') || rules[0];
-  const autoLocal=version?.name==='男装商品讲解' && !!version?.duration_preference;
+  const autoLocal=version?.name==='男装商品讲解' && (version.auto_local ?? !!version.duration_preference);
   const aiEnabled=Boolean(local && (ai===null ? autoLocal : ai===local));
   const unavailable=busy || running || !!loadError;
   const canStart=!unavailable && !!picked.length && !loadingBatch;
@@ -341,7 +359,7 @@ function CutFlow({quick,busy,act,start,navigate,config,children}) {
       <div className="lc-cut-line lc-cut-main">
         <div>
           <h3>{picked.length ? '已选 '+picked.length+' 条录像' : '选择要转录的录像'}</h3>
-          <small>{loadingBatch ? '正在读取本次导入…' : filter==='removed' ? '在录像库恢复记录后即可转录。' :
+          <small>{loadingBatch ? '正在读取本次导入…' : (filter==='removed'||filter==='older') ? '在录像库恢复记录后即可转录。' :
             filter==='problem' ? '可以重试失败的导入，或移除记录后重新拖入原片。' :
             waiting ? '还有 '+waiting+' 条在导入。现在开始，导入完成后自动转录。' :
             '已有字幕会直接复用。每条录像保存一份 SRT 字幕，完成后再选规则。'}</small>
@@ -409,12 +427,47 @@ function CutFlow({quick,busy,act,start,navigate,config,children}) {
   </>;
 }
 
+function CutHistory({batch,running}){
+  const cfg=useRecords();
+  const [offset,go]=useState(0),[page,show]=useState(null),[group,choose]=useState('history');
+  useEffect(()=>{
+    let alive=true;
+    show(null);
+    request({action:'history',offset}).then(p=>{if(alive)show(p)},e=>{if(alive)show({error:message(e)})});
+    return ()=>{alive=false};
+  },[offset,batch?.id,running]);
+  const state=r=>{
+    if (r.id===batch?.id&&running) return 'history';
+    const stamp=cfg.removed['cut:'+r.id];
+    return !stamp?'history':earlier(cfg,stamp)?'old':'bin';
+  };
+  const list=(page?.items||[]).filter(r=>state(r)===group);
+  const completed=list.filter(r=>r.complete&&!r.failed&&!(r.id===batch?.id&&running));
+  return <div className="lc-card">
+    <div className="lc-cut-line"><select aria-label="剪辑历史范围" value={group} onChange={e=>{choose(e.target.value);go(0)}}>
+      <option value="history">批次记录</option><option value="bin">已移除</option><option value="old">较早移除</option>
+    </select>
+    <button disabled={!offset} onClick={()=>go(offset-20)}>上一页</button> 第 {1+offset/20} 页
+    <button disabled={!page?.more} onClick={()=>go(offset+20)}>下一页</button>
+    {group==='history'&&<button disabled={!completed.length} onClick={()=>records('remove',{keys:completed.map(r=>'cut:'+r.id)})}>移除本页已完成（{completed.length}）</button>}</div>
+    <small>按更新时间倒序，每页 20 批。移除只整理这份列表，保留剪辑进度、字幕和半成品。</small>
+    {(!page||page.error||cfg.error||!list.length)&&<p>{!page?'正在读取…':page.error||cfg.error||'本页暂无匹配记录'}</p>}
+    {list.map(r=><div key={r.id} style={{padding:'10px 0'}}>
+      <div className="lc-cut-line"><strong>{new Date(r.changed).toLocaleString('zh-CN')}　{r.stage}</strong>
+      {r.invalid?'旧批次无法读取，已保留':<><span>{r.rule} · {r.names.length} 条录像 · 已保存 {r.saved} · {r.failed?'失败 '+r.failed:r.complete?'已结束':r.id===batch?.id&&running?'处理中':'未完成'}</span>
+        {r.complete&&!(r.id===batch?.id&&running)&&<button onClick={()=>records(group==='history'?'remove':'restore',{keys:['cut:'+r.id]})}>{group==='history'?'移除':'恢复'}</button>}</>}</div>
+      {!!r.names?.length&&<details><summary>{r.names[0]}{r.names.length>1?' 等 '+r.names.length+' 条':''}</summary>{r.names.slice(1).map((n,i)=><p key={i}>{n}</p>)}</details>}
+    </div>)}
+  </div>
+}
+
 export default function QuickCut({quick,active,navigate,setSelection,recordingId,fresh,client,refresh,onPick,children}) {
   const {data,loadError,reload,picked,filter,filterBy,shown,selected,select,recentKeys} = quick;
   const [problem,setProblem] = useState('');
   const [busy,setBusy] = useState(false);
   const [intent,ask] = useState(null);
-  const [notice,notify] = useState(null);
+  const [notice,notify,dismissNotice] = useFeedback(null, undefined, '录像与项目');
+  const [historyOpen,showHistory]=useState(false);
   const confirmPanel = useRef(null);
   useEffect(()=>{if (intent) confirmPanel.current?.scrollIntoView({block:'nearest'});},[intent]);
   useEffect(()=>{ask(null);notify(null);},[fresh,active]);
@@ -427,9 +480,9 @@ export default function QuickCut({quick,active,navigate,setSelection,recordingId
   const free = data.workspace_free / (1024 ** 3);
   const eligible = shown.filter(selectable);
   const marked = eligible.filter(r=>selected.has(keyOf(r)));
-  const deleted = filter==='removed';
+  const deleted = filter==='removed'||filter==='older';
   const removable = quick.autoSelection ? [] : marked.filter(canRemove);
-  const retries = shown.filter(r=>r.can_retry && r.state==='failed');
+  const retries = deleted ? [] : shown.filter(r=>r.can_retry && r.state==='failed');
   const failed = quick.rows.filter(r => r.state === 'failed').length;
   const pending = imports.filter(r => canPick(r) && !r.media_id).length;
   const needsReplace = !running && batch && !batch.complete;
@@ -481,10 +534,15 @@ export default function QuickCut({quick,active,navigate,setSelection,recordingId
         result={text:'已提交 '+submitted+' 条重新检查，结果以导入状态为准。',errors};
         if(submitted) filterBy('all');
       } else {
-        const targets=rows.map(({task_id,ordinal,revision})=>({task_id,ordinal,revision}));
-        const {changed}=await invoke('liveclip_task_history',{request:{action,targets}});
+        const native=rows.filter(r=>r.nativeRecording);
+        const targets=rows.filter(r=>!r.nativeRecording).map(({task_id,ordinal,revision})=>({task_id,ordinal,revision}));
         const hide=action==='library_remove';
-        result={text:hide?'已移除 '+changed+' 条。可直接拖入原片或修复后的新文件。':'已恢复 '+changed+' 条，请在全部录像中查看。',
+        const reply=targets.length?await invoke('liveclip_task_history',{request:{action,targets}}):{changed:0};
+        if(native.length&&!await records(hide?'remove':'restore',{keys:native.map(r=>'media:'+r.media_id)})){
+          throw new Error('直播录像列表未保存，已处理 '+reply.changed+' 条导入记录，请刷新核对。');
+        }
+        const changed=reply.changed+native.length;
+        result={text:hide?'已移除 '+changed+' 条，可在已移除中恢复。':'已恢复 '+changed+' 条，请在全部录像中查看。',
           pick:hide,errors:[]};
         if (hide) setSelection({mediaId:null});
         if (!hide || (rows.length===shown.length && filter!=='all')) filterBy('all');
@@ -493,7 +551,7 @@ export default function QuickCut({quick,active,navigate,setSelection,recordingId
       refresh();
     } catch(e) {result={errors:[message(e)]};}
     finally {lock.current=false;setBusy(false);reload();}
-    notify(result);
+    notify(result, result.errors.length ? 0 : NOTICE_MS);
   }
   return <div className="lc-quick">
     <div className="lc-card lc-cut-panel">
@@ -505,11 +563,15 @@ export default function QuickCut({quick,active,navigate,setSelection,recordingId
       </small>}
       {(problem || loadError || data.issue) && <p role="alert">{problem || loadError || data.issue} <button onClick={reload}>刷新</button></p>}
     </div>
+    <details style={{margin:'14px 0'}} onToggle={e=>showHistory(e.currentTarget.open)}>
+      <summary style={{cursor:'pointer',fontWeight:600}}>转录与剪辑历史</summary>
+      {historyOpen&&<CutHistory batch={batch} running={running}/>}
+    </details>
     <div className="lc-cut-line lc-cut-tools">
       <strong>录像库</strong>
       <small>可剪辑 {quick.rows.filter(r=>r.state==='succeeded').length} 条{!recordingId && pending > 0 && ' · 正在导入 ' + pending + ' 条'}</small>
       {!recordingId && failed > 0 && <button className="lc-cut-error" aria-pressed={filter==='problem'} onClick={()=>filterBy(filter==='problem'?'all':'problem')}>{failed} 条导入失败</button>}
-      {!recordingId && quick.archived.length > 0 &&
+      {quick.archived.length > 0 &&
         <button aria-pressed={deleted} onClick={()=>filterBy(deleted?'all':'removed')}>已移除（{quick.archived.length}）</button>}
       <div className="lc-cut-right">
         {recordingId ? <button onClick={()=>setSelection({recordingId:null})}>清除场次筛选</button> :
@@ -518,7 +580,7 @@ export default function QuickCut({quick,active,navigate,setSelection,recordingId
         <select aria-label="录像状态" value={filter} onChange={e=>filterBy(e.target.value)}>
           <option value="all">全部录像</option><option value="ready">可剪辑</option>
           <option value="waiting">导入中</option><option value="problem">需要处理</option>
-          {!recordingId && <option value="removed">已移除</option>}
+          {<><option value="removed">已移除（{quick.archived.length}）</option><option value="older">较早移除（{quick.older.length}）</option></>}
         </select>
       </div>
     </div>
@@ -526,10 +588,10 @@ export default function QuickCut({quick,active,navigate,setSelection,recordingId
       <small>{marked.length?'已勾选 '+marked.length+' 条':deleted?'已移除的录像不会参与剪辑。':'失败项可以直接勾选处理。'}</small>
       {retries.length>0 && <button disabled={busy || !!intent} onClick={()=>plan('retry',retries)}>
         批量重试失败项（{retries.length}）</button>}
-      {marked.some(r=>r.can_retry) && <button disabled={busy || !!intent}
+      {!deleted && marked.some(r=>r.can_retry) && <button disabled={busy || !!intent}
         onClick={()=>plan('retry',marked.filter(r=>r.can_retry))}>重试选中</button>}
       {removable.length>0 && <button disabled={busy || !!intent} onClick={()=>plan(deleted?'library_restore':'library_remove',removable)}>
-        {deleted?'恢复选中':'删除选中'}（{removable.length}）</button>}
+        {deleted?'恢复选中':'移除选中'}（{removable.length}）</button>}
       {!deleted && shown.some(r=>canRemove(r) && r.state==='failed') && <button disabled={busy || !!intent}
         onClick={()=>plan('library_remove',shown.filter(r=>canRemove(r) && r.state==='failed'))}>清除失败记录</button>}
     </div>}
@@ -543,7 +605,7 @@ export default function QuickCut({quick,active,navigate,setSelection,recordingId
         <button className="lc-primary" onClick={applyLibrary}>{intent.action==='retry'?
           (intent.rows.some(r=>r.can_retry_minor)?'确认容错重试':'确认重试'):intent.action==='library_remove'?'确认移除':'确认恢复'}</button></div>
     </div>}
-    {notice && <div className="lc-library-note" role="status">{notice.text}
+    {notice && <div className="lc-library-note" role="status"><Feedback dismiss={dismissNotice}>{notice.text||'查看下方处理异常'}</Feedback>
       {notice.pick && <button onClick={onPick}>重新导入</button>}
       {notice.errors.map((e,i)=><p key={i} role="alert">{e}</p>)}</div>}
     <div className="lc-cut-table">
@@ -571,7 +633,7 @@ export default function QuickCut({quick,active,navigate,setSelection,recordingId
             <button onClick={()=>navigate('transcript',{mediaId:row.media_id,recordingId:null,projectId:null,transcriptId:null,transcriptRevision:null,
               speechTaskId:null,rulesTaskId:null,reviewId:null,approvedReviewId:null,approvedRevision:null})}><Captions size={15}/>前往转写</button>
           </>}
-          {row.can_retry && <button disabled={busy || !!intent} onClick={()=>plan('retry',[row])}>{row.can_retry_minor?'容错重试':'重新检查'}</button>}
+          {!deleted && row.can_retry && <button disabled={busy || !!intent} onClick={()=>plan('retry',[row])}>{row.can_retry_minor?'容错重试':'重新检查'}</button>}
           {!deleted && row.error && <button onClick={()=>navigate('exports',{taskFocus:row.task_id})}>查看任务</button>}
           {canRemove(row) && <button disabled={busy || !!intent} onClick={()=>plan(deleted?'library_restore':'library_remove',[row])}>{deleted?'恢复':'移除'}</button>}</div>
           {row.minor && <small className="lc-cut-low">容错导入，个别画面可能有瑕疵。请检查剪出的片段。</small>}

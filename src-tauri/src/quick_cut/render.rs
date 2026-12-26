@@ -44,6 +44,9 @@ pub(super) fn render(
     if spans.is_empty() {
         return Err("没有可导出的片段".into());
     }
+    if spans.iter().any(|s| !super::bounds::allowed(s)) {
+        return Err(super::bounds::REFILTER.into());
+    }
     validate_layout(products, spans.len())?;
     let tools = host
         .resources()
@@ -465,7 +468,19 @@ impl Video {
         })?;
         let ms = |v: &Value| {
             let secs = v.as_str()?.parse::<f64>().ok()?;
-            (secs.is_finite() && secs > 0.).then_some((secs * 1_000.).round() as u64)
+            // Do not round a 24.9999 s or 65.0001 s output into the allowed range.
+            if !secs.is_finite() || secs <= 0. {
+                return None;
+            }
+            let ms = secs * 1_000.;
+            let (lo, hi) = liveclip_rules::DurationPreference::speech_limits();
+            Some(if ms < lo as f64 {
+                ms.floor()
+            } else if ms > hi as f64 {
+                ms.ceil()
+            } else {
+                ms.round()
+            } as u64)
         };
         Some(Video {
             width: video["width"].as_u64().filter(|v| *v > 0)?,
@@ -484,7 +499,10 @@ impl Video {
         // Phone videos may have a display rotation, which FFmpeg bakes into the pixels.
         let dimensions = (self.width, self.height);
         let tolerance = 250.min(length / 4);
-        self.key.as_deref() == Some(key)
+        super::bounds::length_ok(length)
+            && super::bounds::length_ok(self.duration_ms)
+            && self.video_ms.is_some_and(super::bounds::length_ok)
+            && self.key.as_deref() == Some(key)
             && self.h264
             && self.audio == source.audio
             && (dimensions == (source.width, source.height)
@@ -573,26 +591,40 @@ mod tests {
     #[test]
     fn reuse_requires_matching_marker_dimensions_duration_and_audio() {
         let raw = serde_json::json!({
-            "format":{"duration":"4.01", "tags":{"comment":"expected"}},
+            "format":{"duration":"40.01", "tags":{"comment":"expected"}},
             "streams":[
                 {"codec_type":"video","disposition":{"attached_pic":1}},
-                {"codec_type":"video","codec_name":"h264","width":1080,"height":1920,"duration":"4.0"},
+                {"codec_type":"video","codec_name":"h264","width":1080,"height":1920,"duration":"40.0"},
                 {"codec_type":"audio","codec_name":"aac"}
             ]
         });
         let source = Video::parse(&serde_json::to_vec(&raw).unwrap()).unwrap();
-        assert!(source.matches(&source, 4000, "expected"));
-        assert!(!source.matches(&source, 4000, "other"));
-        assert!(!source.matches(&source, 5000, "expected"));
+        assert!(source.matches(&source, 40_000, "expected"));
+        assert!(!source.matches(&source, 40_000, "other"));
+        assert!(!source.matches(&source, 50_000, "expected"));
         let mut draft = Video::parse(&serde_json::to_vec(&raw).unwrap()).unwrap();
+        draft.video_ms = Some(29_990);
+        draft.duration_ms = 30_010;
+        assert!(draft.matches(&source, 30_000, "expected"));
+        draft.video_ms = Some(24_990);
+        draft.duration_ms = 25_010;
+        assert!(!draft.matches(&source, 25_000, "expected"));
+        draft.video_ms = Some(60_000);
+        draft.duration_ms = 60_010;
+        assert!(draft.matches(&source, 60_000, "expected"));
+        draft.video_ms = Some(65_000);
+        draft.duration_ms = 65_010;
+        assert!(!draft.matches(&source, 65_000, "expected"));
+        draft.duration_ms = 40_010;
+        draft.video_ms = Some(40_000);
         draft.audio = false;
-        assert!(!draft.matches(&source, 4000, "expected"));
+        assert!(!draft.matches(&source, 40_000, "expected"));
         draft.audio = true;
         draft.height = 1280;
-        assert!(!draft.matches(&source, 4000, "expected"));
+        assert!(!draft.matches(&source, 40_000, "expected"));
         draft.height = 1920;
         draft.video_ms = Some(80);
-        assert!(!draft.matches(&source, 4000, "expected"));
+        assert!(!draft.matches(&source, 40_000, "expected"));
     }
 
     #[test]

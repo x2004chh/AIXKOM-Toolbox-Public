@@ -60,6 +60,20 @@ const bridge = createBridge({
   },
 });
 
+function ActionFixture({useAction, ActionStatus}) {
+  const {run, status} = useAction();
+  window.trigger = kind => {
+    run(async () => {
+      if (kind === 'busy') await new Promise(resolve => {window.complete = resolve;});
+      if (kind === 'error') throw new Error('临时错误');
+      if (kind === 'retry') throw Object.assign(new Error('稍后重试'), {retryAtMs: Date.now() + 60000});
+    }, '操作完成');
+  };
+  return <form onSubmit={e => {e.preventDefault(); window.submitted = true;}}>
+    <ActionStatus status={status}/>
+  </form>;
+}
+
 function Fixture() {
   const [activeId, setActive] = React.useState('home');
   const [bootstrap, setBootstrap] = React.useState(null);
@@ -75,7 +89,17 @@ function Fixture() {
     <button onClick={() => {available = false; setActive('home');}}>模拟组件缺失</button>
   </>;
 }
-createRoot(document.querySelector('#root')).render(<Fixture/>);
+const root = createRoot(document.querySelector('#root'));
+if (window.notificationsFixture) {
+  Promise.all([import('./notificationStore.js'), import('./NotificationCenter.jsx')]).then(([store, {default: Center}]) => {
+    store.startNotifications();
+    window.notices = store;
+    root.render(<div className="app"><Center/></div>);
+  });
+} else if (window.actionFixture) {
+  Promise.all([import('./modules/liveclip/session.js'), import('./modules/liveclip/Workspace.jsx')])
+    .then(([{useAction}, {ActionStatus}]) => root.render(<ActionFixture useAction={useAction} ActionStatus={ActionStatus}/>));
+} else root.render(<Fixture/>);
 `;
 
 let browser, server, cache, baseUrl;
@@ -141,9 +165,9 @@ test('Vite discovers the liveclip manifest and preserves directory order and sea
   const cards = page.locator('.tool-card');
   await cards.first().waitFor();
   assert.deepEqual(await page.evaluate(() => window.catalog.map(tool => tool.id)),
-    ['liveclip', 'qianchuan', 'color-grade', 'compressor', 'watermark', 'uid']);
+    ['liveclip', 'douyin-publish', 'qianchuan', 'color-grade', 'compressor', 'watermark', 'uid']);
   assert.deepEqual(await cards.locator('h3').allTextContents(), [
-    '直播录制与切片', '商品卡计划工作台', '商品调色', '电商主图压缩', '批量图片水印', '达人 UID 查询',
+    '直播录制与切片', '抖音发布', '商品卡计划工作台', '商品调色', '电商主图压缩', '批量图片水印', '达人 UID 查询',
   ]);
   assert.deepEqual(await page.evaluate(() => window.catalog[0]), {
     id: 'liveclip', label: '录制与切片', icon: 'Video', lazy: true,
@@ -183,3 +207,105 @@ for (const useRust of [false, true]) {
     assert.equal(await launch.count(), 0);
   });
 }
+
+test('action feedback expires per operation, keeps busy and retry, and closes without form submission', async t => {
+  const page = await open(t, {actionFixture: true});
+  await page.waitForFunction(() => !!window.trigger);
+  await page.clock.install();
+  const show = kind => page.evaluate(value => window.trigger(value), kind);
+  const success = page.getByText('操作完成', {exact:true});
+  await show('busy');
+  await page.getByText('正在提交…').waitFor();
+  await page.clock.fastForward(12000);
+  assert.equal(await page.getByText('正在提交…').isVisible(), true);
+  await page.evaluate(() => window.complete());
+  await success.waitFor();
+  await page.clock.fastForward(3000);
+  await show('success');
+  await page.evaluate(() => new Promise(resolve => requestAnimationFrame(() => requestAnimationFrame(() => resolve()))));
+  await page.clock.fastForward(1500);
+  assert.equal(await success.isVisible(), true);
+  await page.clock.fastForward(3000);
+  await success.waitFor({state:'detached'});
+  await show('error');
+  const error = page.getByText('临时错误');
+  await error.waitFor();
+  await page.clock.fastForward(5000);
+  assert.equal(await error.isVisible(), true);
+  await page.clock.fastForward(3500);
+  await error.waitFor({state:'detached'});
+  await show('retry');
+  const retry = page.getByRole('alert');
+  await retry.waitFor();
+  await page.clock.fastForward(10000);
+  assert.equal(await retry.locator('time').count(), 1);
+  await retry.locator('svg').click();
+  await retry.waitFor({state:'detached'});
+  await show('success');
+  await success.click();
+  await success.waitFor({state:'detached'});
+  assert.equal(await page.evaluate(() => !!window.submitted), false);
+});
+
+test('notification center preserves read state on reload, filters, clears only confirmed records and masks secrets', async t=>{
+  const page=await open(t,{notificationsFixture:true});
+  const bell=page.locator('.nc-trigger');
+  const feed=page.locator('.nc-feed article');
+  const button=name=>page.getByRole('button',{name,exact:true});
+  await bell.waitFor();
+  await page.evaluate(()=>{
+    localStorage.setItem('unrelated-task-history','preserved');
+    window.notices.recordNotice('录制与切片',{busy:true});
+    window.notices.recordNotice('录制与切片',{notice:'字幕完成'});
+    window.notices.recordNotice('录制与切片',{notice:'字幕完成'});
+    window.notices.recordNotice('抖音发布',{error:true,text:'异常 https://fixture.invalid/secret'});
+    window.notices.recordNotice('商品调色',{message:'已保存',token:'raw-credential'});
+    window.notices.recordNotice('千川乘方','Authorization: Bearer SECRET');
+  });
+  assert.doesNotMatch(await page.evaluate(()=>JSON.stringify(localStorage)),/raw-credential|fixture.invalid|SECRET/);
+  await bell.click();
+  await page.getByText('× 2').waitFor();
+  assert.equal(await feed.count(),4);
+  await page.locator('.nc-panel nav button').last().click();
+  assert.equal(await feed.count(),1);
+  await button('标为已读').click();
+  await page.keyboard.press('Escape');
+  await page.reload();
+  await page.getByRole('button',{name:'通知中心，3 条未读'}).click();
+  await page.locator('.nc-panel nav button').nth(1).click();
+  assert.equal(await feed.count(),3);
+  await button('全部已读').click();
+  await page.getByText('没有未读通知').waitFor();
+  await page.reload();
+  await page.getByRole('button',{name:'通知中心，0 条未读'}).click();
+  assert.equal(await feed.count(),4);
+  await button('移除').first().click();
+  await button('清空记录').click();
+  await button('取消').click();
+  assert.equal(await feed.count(),3);
+  await button('清空记录').click();
+  await page.evaluate(()=>window.notices.recordNotice('工具箱','新消息'));
+  await button('确认清空').click();
+  await page.getByText('新消息').waitFor();
+  assert.equal(await feed.count(),1);
+  await button('清空记录').click();
+  await button('确认清空').click();
+  await page.reload();
+  await bell.click();
+  await page.getByText('暂无通知').waitFor();
+  assert.equal(await page.evaluate(()=>localStorage.getItem('unrelated-task-history')), 'preserved');
+});
+
+test('notification storage is bounded and keeps working in memory if storage is denied',async t=>{
+  const page=await open(t,{notificationsFixture:true});
+  await page.locator('.nc-trigger').waitFor();
+  const status=await page.evaluate(()=>{
+    Storage.prototype.setItem=()=>{throw Error('no storage');};
+    for(let i=0;i<310;i++) window.notices.recordNotice('工具箱','示例'+i);
+    const {items,volatile}=window.notices.noticeSnapshot();
+    return [items.length,items[0].text,items.at(-1).text,volatile];
+  });
+  assert.deepEqual(status,[300,'示例309','示例10',true]);
+  await page.locator('.nc-trigger').click();
+  await page.getByRole('alert').filter({hasText:/本机存储不可用/}).waitFor();
+});

@@ -15,6 +15,7 @@ fn legacy_golden_dispatch_reviews_and_raw_preferences() {
         let store = Store::open(root.path()).unwrap();
         store
             .batch_transaction(|tx| {
+                tx.replace_preference(Some("lookup:unassigned"),Some("douyin_accounts"),r#"[{"id":"sample002","name":"示例乙"},{"id":"demo030","name":"示例甲"}]"#)?;
                 for r in array(&case["seed"]) {
                     tx.replace_preference(r[0].as_str(), r[1].as_str(), r[2].as_str().unwrap())?;
                 }
@@ -50,7 +51,7 @@ fn legacy_golden_dispatch_reviews_and_raw_preferences() {
             "qc_product_styles",
         ] {
             let mut query = db
-                .prepare(&format!("SELECT * FROM {table} ORDER BY rowid"))
+                .prepare(&format!("SELECT * FROM {table} {} ORDER BY rowid", if table=="qc_preferences"{"WHERE rowid != 1"}else{""}))
                 .unwrap();
             let columns = query.column_count();
             let rows = query

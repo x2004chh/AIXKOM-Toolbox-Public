@@ -1,3 +1,5 @@
+import Feedback from '../../Feedback.jsx';
+import {useFeedback, ERROR_MS} from '../../useFeedback.js';
 import React, {useEffect, useRef, useState} from 'react';
 import {ArrowUpRight, FolderOpen, LoaderCircle, Video} from 'lucide-react';
 import {Button} from '@astryxdesign/core/Button';
@@ -30,7 +32,7 @@ export default function LiveclipPage(props) {
 function LiveClip({active, ready, call}) {
   const [status, setStatus] = useState(null);
   const [busy, setBusy] = useState(false);
-  const [notice, setNotice] = useState(null);
+  const [notice, setNotice, dismissNotice] = useFeedback(null, undefined, '录制与切片');
   const pending = useRef(false);
 
   useEffect(() => {
@@ -39,7 +41,7 @@ function LiveClip({active, ready, call}) {
     call('liveclip_status').then(data => {
       if (current) setStatus(data);
     }).catch(error => {
-      if (current) setNotice({error: error.message, unavailable: error.code === 'not_migrated'});
+      if (current) setNotice({error: error.message, unavailable: error.code === 'not_migrated'},0);
     });
     return () => {current = false;};
   }, [active, ready, call]);
@@ -54,7 +56,7 @@ function LiveClip({active, ready, call}) {
       if (action === 'launch_liveclip') setNotice({text: '已请求打开工作窗口。首次启动可能需要准备转写模型。'});
       setStatus(await call('liveclip_status'));
     } catch (error) {
-      setNotice({error: error.message});
+      setNotice({error: error.message}, ERROR_MS);
     } finally {
       pending.current = false;
       setBusy(false);
@@ -81,7 +83,7 @@ function LiveClip({active, ready, call}) {
           </div>
         </> : !notice?.unavailable && <p className="uid-empty">{status?.message || '正在检查直播组件…'}</p>}
         {notice?.error ? <p className="uid-error" role="alert">{notice.error}</p> :
-          notice?.text && <p className="uid-note" role="status">{notice.text}</p>}
+          notice?.text && <p className="uid-note" role="status"><Feedback dismiss={dismissNotice}>{notice.text}</Feedback></p>}
       </section>
     </div>
   </main>;

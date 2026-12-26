@@ -56,19 +56,19 @@ class RoomWindow:
             self.preview = self._merge(self.preview, info)
             # A profile may lack a usable web_rid initially. Let a subsequent
             # profile response supply it, but never poll indefinitely.
-            self.until = min(self.until, now + (10.0 if self.background else 3.5))
+            self.until = min(self.until, now + (10.0 if self.background else 5.5))
             return
 
         self.main = self._merge(self.main, info)
         self.entered |= urlparse(response_url).path.rstrip("/") == "/webcast/room/web/enter"
         # A low-bandwidth SSR response often precedes the desktop player data.
         # Repeated snapshots must never keep moving the cutoff into the future.
-        self.until = min(self.until, now + (8.0 if self.background else 2.5))
+        self.until = min(self.until, now + (8.0 if self.background else 5.5))
         variants = self.main.aix_candidates
         # A single line marked "origin" may still be a 360p profile clip.
-        # A recheck keeps listening for the full ladder in that case.
+        # Even on first start keep waiting for verified player variants in that case.
         ladder = {c.quality for c in variants if c.quality in highest._RANK}
-        if self.entered and ladder & {"OD", "4K"} and (not self.background or len(ladder) > 1):
+        if self.entered and ladder & {"OD", "4K"} and len(ladder) > 1:
             self.until = min(self.until, now + (0.9 if self.background else 0.25))
 
     @staticmethod

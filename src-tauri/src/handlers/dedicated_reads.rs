@@ -105,7 +105,8 @@ fn verified_name(v: &Value) -> String {
     if name.is_empty() || v["verified_name"] == false {
         return String::new();
     }
-    if v["verified_name"] == true {
+    if v["verified_name"] == true
+    {
         name
     } else {
         String::new()
@@ -645,8 +646,9 @@ fn save_accounts(
 ) -> Result<Value, String> {
     let scope =
         aixkom_qianchuan_library::scope(owner).map_err(|_| "请确认抖音号列表所属的投放户。")?;
-    let defaults = json!([]);
-    let entries = qianchuan_domain::registry::entries(values, array(&defaults))?;
+    let previous=store.read_snapshot(|db|aixkom_qianchuan_library::load_accounts(&db,owner)).map_err(|e|e.to_string())?;
+    let defaults=array(&previous).iter().filter(|a|a["verified_name"]==true).cloned().collect::<Vec<_>>();
+    let entries = qianchuan_domain::registry::entries(values, &defaults)?;
     store
         .batch_transaction(|tx| {
             let selected = {
@@ -1246,7 +1248,12 @@ mod tests {
         let root = tempfile::tempdir().unwrap();
         let store = aixkom_store::Store::open(&root.path().join("qianchuan")).unwrap();
         let owner = json!("100001");
-        save_accounts(&store, &owner, &json!([{"id":"a"},{"id":"b"}])).unwrap();
+        assert_eq!(store.read_snapshot(|db|aixkom_qianchuan_library::load_accounts(&db,&owner)).unwrap(),json!([]));
+        store.batch_transaction(|tx|tx.replace_preference(Some("lookup:100001"),Some("douyin_accounts"),r#"[{"id":"a","verified_name":true,"official_name":"原名"}]"#)).unwrap();
+        save_accounts(&store, &owner, &json!([{"id":"a"},{"id":"b","verified_name":true,"official_name":"未核对"}])).unwrap();
+        let restored=store.read_snapshot(|db|aixkom_qianchuan_library::load_accounts(&db,&owner)).unwrap();
+        assert_eq!(restored[0]["official_name"],"原名");
+        assert_eq!(restored[1]["verified_name"],false);
         store
             .batch_transaction(|tx| {
                 tx.replace_preference(Some("lookup:100001"), Some("authors"), "[\"b\"]")?;
@@ -1287,15 +1294,16 @@ mod tests {
         }
         let root = tempfile::tempdir().unwrap();
         let mut state = super::super::tests::isolated_state(root.path());
-        let store = aixkom_store::Store::open(&state.info.data_root.join("qianchuan")).unwrap();
-        save_accounts(&store, &json!(""), &json!([{"id":"demo002"}])).unwrap();
+        let store=aixkom_store::Store::open(&state.info.data_root.join("qianchuan")).unwrap();
+        save_accounts(&store,&json!(""),&json!([{"id":"demo030"}])).unwrap();
+        drop(store);
         state.registry.dedicated_reads.memory = Some(Arc::new(RejectMemory));
         let context = Context {
             state: &state,
             window: None,
         };
         let payload =
-            json!({"account_ids":["demo002"],"product_ids":["100001"],"expected_account_id":""});
+            json!({"account_ids":["demo030"],"product_ids":["100001"],"expected_account_id":""});
         let dual =
             serde_json::to_value(lookup(&context, &[json!("dual"), payload.clone()])).unwrap();
         assert!(text(&dual["error"]).contains("同步核对前请先确认投放户"));

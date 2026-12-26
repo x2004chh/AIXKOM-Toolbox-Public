@@ -14,6 +14,7 @@ release-bundle = ["aixkom-self-test/release-pins"]
 tauri-build = "2"
 
 [dependencies]
+rusqlite = { version = "=0.44.0", features = ["fallible_uint", "bundled"] }
 live-source = { path = "../crates/live-source" }
 liveclip-capture = { path = "../crates/liveclip-capture" }
 liveclip-export = { path = "../crates/liveclip-export" }
@@ -23,6 +24,7 @@ liveclip-service = { path = "../crates/liveclip-service" }
 media-process = { path = "../crates/media-process" }
 aixkom-dedicated-session = { path = "../crates/dedicated-session" }
 aixkom-upgrade-import = { path = "../crates/upgrade-import" }
+aixkom-qianchuan-sheet = { path = "../crates/qianchuan-sheet" }
 aixkom-qianchuan-library = { path = "../crates/qianchuan-library" }
 aixkom-uid = { path = "../crates/uid" }
 aixkom-doudian = { path = "../crates/doudian" }
@@ -35,7 +37,8 @@ aixkom-watermark-core = { path = "../crates/watermark-core" }
 reqwest = { version = "=0.12.28", default-features = false, features = ["blocking", "rustls-tls"] }
 base64 = "0.22"
 chrono = "0.4"
-image = { version = "0.25.9", default-features = false, features = ["png"] }
+winreg = "=0.56.0"
+image = { version = "0.25.9", default-features = false, features = ["png", "jpeg"] }
 rfd = { version = "0.16", default-features = false }
 sha2 = "0.10"
 tempfile = "3"

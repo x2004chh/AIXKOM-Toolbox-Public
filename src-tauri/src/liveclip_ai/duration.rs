@@ -95,10 +95,17 @@ pub(super) fn finish(
         }
         Ok(id)
     };
+    // Keep a 25–30 s pick intact for the final joint and content checks.
+    // The quick-cut pass can still extend it on matching evidence.
+    let standalone_min = if pref == DurationPreference::speech() {
+        min.max(DurationPreference::speech_limits().0)
+    } else {
+        pref.target_min_ms
+    };
     let mut out = Vec::with_capacity(clips.len());
     let mut clips = clips.into_iter().peekable();
     while let Some(mut c) = clips.next() {
-        if !supplement(&c) || c.time.end_ms - c.time.start_ms >= pref.target_min_ms {
+        if !supplement(&c) || c.time.end_ms - c.time.start_ms >= standalone_min {
             out.push(c);
             continue;
         }

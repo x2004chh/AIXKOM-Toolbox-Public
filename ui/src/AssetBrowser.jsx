@@ -1,3 +1,5 @@
+import Feedback from './Feedback.jsx';
+import {useFeedback, ERROR_MS} from './useFeedback.js';
 import React,{useEffect,useRef,useState} from 'react';
 import {Copy, FolderOpen, ImageOff, LoaderCircle, Images, Maximize2, X} from 'lucide-react';
 import {invoke, isTauri} from '@tauri-apps/api/core';
@@ -36,7 +38,7 @@ function AssetActions({item, onPreview, onStatus}) {
    await invoke('plugin:aixkom-assets|' + command, {id: String(item.id)});
    onStatus({id: item.id, message});
   } catch (reason) {
-   onStatus({id: item.id, message: commandError(reason).message});
+   onStatus({id: item.id, message: commandError(reason).message}, ERROR_MS);
   }
  };
  return <div aria-label={item.name + ' 素材操作'} style={{display:'flex',alignItems:'center',gap:2}}>
@@ -55,7 +57,7 @@ export default function AssetBrowser({items,activeId,checked,onToggle,onOpen,loa
  const host=useRef(null),loader=useRef(load),pending=useRef(new Set()),cache=useRef({}),queue=useRef(new Set()),timer=useRef(null),alive=useRef(true);
  const [thumbs,setThumbs]=useState({});
  const [preview,setPreview]=useState(null);
- const [assetStatus,setAssetStatus]=useState(null);
+ const [assetStatus,setAssetStatus,dismissAsset]=useFeedback(null, undefined, '素材库');
  const native = isTauri();
  const visiblePreview = preview && items.some(item => item.id === preview.id);
  const closePreview = () => setPreview(null);
@@ -82,6 +84,6 @@ export default function AssetBrowser({items,activeId,checked,onToggle,onOpen,loa
   <input type="checkbox" aria-label={'选择 '+item.name} checked={checked.has(id)} onChange={()=>onToggle(id)}/>
   <button className="asset-open" onClick={()=>onOpen(id,t?.url)} title={item.path}><span className="actual-thumbnail">{t?.url?<img src={t.url} alt={item.name+' 缩略图'} loading="lazy"/>:t?.error||item.error?<span title={t?.error||item.error}><ImageOff size={23}/><small>读取失败</small></span>:<LoaderCircle className="spin" size={20}/>}</span><span className="asset-details"><strong>{item.name}</strong>{item.editor_copy&&<small>{item.grade_copy?'调色版':'修图版'}</small>}<small>{item.width||'—'} × {item.height||'—'} · {fmt(item.size_kb)}</small><em className={item.category?'category-tag':''}>{item.category||'未分类'}</em>{(item.import_folder||item.relative_dir)&&<small className="asset-origin" title={item.import_root||item.relative_dir}>{[item.import_folder,item.relative_dir].filter(Boolean).join(' / ')}</small>}</span></button>
   {native && <AssetActions item={item} onPreview={setPreview} onStatus={setAssetStatus}/>}
-  {assetStatus?.id === item.id && <span role="status" className="asset-origin">{assetStatus.message}</span>}
+  {assetStatus?.id === item.id && <span role="status" className="asset-origin"><Feedback dismiss={dismissAsset}>{assetStatus.message}</Feedback></span>}
  </div>})}{visiblePreview && <AssetPreview key={preview.id} item={preview} onClose={closePreview}/>}</div>
 }

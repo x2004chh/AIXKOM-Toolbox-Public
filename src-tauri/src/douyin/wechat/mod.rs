@@ -1,9 +1,13 @@
 //! Opt-in, owner-only WeChat remote. No inbound port, shell, arbitrary IPC,
 //! generic HTTP proxy or cross-account session reuse.
+mod alerts;
 mod commands;
+mod dispatch;
 mod incoming;
+mod jobs;
 mod login;
 mod transport;
+mod watch;
 
 use super::{LiveclipInstance, Recorder, Reply, text};
 use chrono::Utc;
@@ -36,6 +40,8 @@ struct Binding {
     expired: bool,
     contacted: bool,
     seen: VecDeque<String>,
+    #[serde(default)]
+    alerts: alerts::Alerts,
 }
 
 impl Binding {
@@ -84,6 +90,10 @@ struct State {
     phase: &'static str,
     message: &'static str,
     locked: bool,
+    sending_alert: bool,
+    alert_epoch: u64,
+    unconfirmed: bool,
+    last_command: Option<dispatch::Receipt>,
 }
 impl State {
     fn phase(&mut self, phase: &'static str, message: &'static str) {
@@ -94,6 +104,16 @@ impl State {
         let mut public = json!({"phase":self.phase,"message":self.message,
             "enabled":!self.locked && self.binding.as_ref().is_some_and(|b|b.enabled && !b.expired),
             "bound":self.binding.is_some() || self.locked});
+        if let Some(b) = self.binding.as_ref() {
+            public["alerts"] = b
+                .alerts
+                .summary(b.enabled && !b.expired && !self.locked, self.sending_alert);
+        }
+        if matches!(self.phase, "ready" | "reconnecting")
+            && let Some(receipt) = &self.last_command
+        {
+            public["message"] = json!(format!("{} {}", self.message, receipt.description()));
+        }
         if let Some(pair) = self.qr.as_ref()
             && matches!(self.phase, "waiting" | "scanned")
         {
@@ -102,6 +122,10 @@ impl State {
         public
     }
     fn invalidate(&mut self) {
+        self.sending_alert = false;
+        self.unconfirmed = false;
+        self.last_command = None;
+        self.alert_epoch = self.alert_epoch.wrapping_add(1);
         self.epoch = self.epoch.wrapping_add(1);
         self.since = Utc::now().timestamp_millis();
         self.qr = None;
@@ -114,6 +138,11 @@ impl State {
                 self.phase("expired", EXPIRED)
             } else if !b.enabled {
                 self.phase("disabled", "微信遥控已暂停，原有监控继续运行。")
+            } else if self.unconfirmed {
+                self.phase(
+                    "reconnecting",
+                    "上次回复未获微信确认。请发「查看录制」核对，避免重复操作。",
+                )
             } else if b.contacted {
                 self.phase("ready", "已绑定，只接收扫码微信本人的私聊指令。")
             } else {
@@ -133,7 +162,7 @@ pub(super) struct Remote {
     state: Mutex<State>,
     window: Mutex<Option<login::Window>>,
     // Serializes local disable/unbind with command dispatch. Never held during a long poll.
-    control: Mutex<()>,
+    pub(super) control: Mutex<()>,
 }
 impl Remote {
     pub(super) fn new(dir: &Path) -> Self {
@@ -146,6 +175,10 @@ impl Remote {
             phase: "disabled",
             message: "未绑定微信",
             locked: false,
+            sending_alert: false,
+            alert_epoch: 0,
+            unconfirmed: false,
+            last_command: None,
         };
         if file.is_file() {
             match Binding::load(&file) {
@@ -160,6 +193,10 @@ impl Remote {
             window: Mutex::new(None),
             control: Mutex::new(()),
         }
+    }
+    pub(super) fn authorized(&self,epoch:u64)->bool{
+        let s=self.state();
+        s.epoch==epoch && !s.locked && s.binding.as_ref().is_some_and(|b| b.enabled && !b.expired)
     }
     pub(super) fn configured(&self) -> bool {
         self.file.is_file()
@@ -189,6 +226,12 @@ impl Remote {
             return Err(STORE_ERR.into());
         }
         match action {
+            "wechat_alerts" => {
+                let enabled = request["enabled"]
+                    .as_bool()
+                    .ok_or("请选择开启或关闭提醒。")?;
+                self.set_alerts(&mut s, enabled)?;
+            }
             "wechat_bind" => {
                 if s.binding.as_ref().is_some_and(|b| !b.expired) {
                     return Err("本机已有绑定。更换微信请先解除绑定。".into());
@@ -354,6 +397,10 @@ fn pair(
                     {
                         return Err("扫码微信与原绑定不同。请先在电脑解除原绑定。");
                     }
+                    let mut binding = binding;
+                    if let Some(previous) = s.binding.as_ref() {
+                        binding.alerts.enabled = previous.alerts.enabled;
+                    }
                     binding.store(&owner.wechat.file).map_err(|_| STORE_ERR)?;
                     s.binding = Some(binding);
                     s.since = Utc::now().timestamp_millis();
@@ -396,151 +443,8 @@ fn pair(
 }
 
 fn start_listener(owner: Arc<Recorder>, host: Arc<LiveclipInstance>, epoch: u64) {
-    thread::spawn(move || {
-        let mut conversation = commands::Conversation::default();
-        let mut delay = 1;
-        while alive(&owner, epoch) {
-            let (binding, since) = {
-                let s = owner.wechat.state();
-                if epoch != s.epoch {
-                    return;
-                }
-                let Some(b) = s.binding.as_ref().filter(|b| b.enabled && !b.expired) else {
-                    return;
-                };
-                (b.clone(), s.since)
-            };
-            let updates = match transport::updates(&binding.origin, &binding.token, &binding.cursor)
-            {
-                Ok(reply) => reply,
-                Err(Failure::Timeout) => json!({}),
-                Err(Failure::Expired) => {
-                    expire(&owner, epoch);
-                    return;
-                }
-                Err(_) => {
-                    {
-                        let mut s = owner.wechat.state();
-                        if epoch != s.epoch {
-                            return;
-                        }
-                        s.phase(
-                            "reconnecting",
-                            "微信连接中断，正在重试。电脑上的直播监控不受影响。",
-                        );
-                    }
-                    thread::sleep(Duration::from_secs(delay));
-                    delay = (delay * 2).min(30);
-                    continue;
-                }
-            };
-            delay = 1;
-            if !alive(&owner, epoch) {
-                return;
-            }
-            let messages = updates["msgs"]
-                .as_array()
-                .map(Vec::as_slice)
-                .unwrap_or_default();
-            let mut delivery_failed = false;
-            let mut answered = false;
-            for raw in messages {
-                let Some(msg) =
-                    incoming::accept(&binding, raw, since, Utc::now().timestamp_millis())
-                else {
-                    continue;
-                };
-                let reply = {
-                    let Ok(_guard) = owner.wechat.control.lock() else {
-                        return;
-                    };
-                    if !alive(&owner, epoch) {
-                        return;
-                    }
-                    // Commit the message ID *before* a mutation; in particular, an
-                    // interrupted long poll must not start or pause a second time.
-                    let mut s = owner.wechat.state();
-                    let Some(b) = s.binding.as_mut() else { return };
-                    if b.seen.contains(&msg.id) {
-                        continue;
-                    }
-                    b.seen.push_back(msg.id);
-                    if b.seen.len() > 2048 {
-                        b.seen.pop_front();
-                    }
-                    b.contacted = true;
-                    if b.store(&owner.wechat.file).is_err() {
-                        s.locked = true;
-                        s.phase("error", STORE_ERR);
-                        return;
-                    }
-                    s.connection();
-                    drop(s);
-                    // A queued message in this same batch cannot have seen a
-                    // newly issued room list, confirmation or login prompt.
-                    if answered && needs_prior_prompt(msg.body) {
-                        "请先核对刚收到的回复，再单独发送这条指令。本次未操作。".into()
-                    } else if let Some(answer) = owner.wechat.login_command(&owner, msg.body) {
-                        conversation.cancel_pending();
-                        answer
-                    } else {
-                        conversation.reply(&owner, &host, msg.body)
-                    }
-                };
-                if !alive(&owner, epoch) {
-                    return;
-                }
-                if reply.is_empty() {
-                    continue;
-                }
-                let id = format!("aix-{}", uuid::Uuid::new_v4().simple());
-                let result = transport::send(
-                    &binding.origin,
-                    &binding.token,
-                    &binding.owner,
-                    msg.context,
-                    &reply,
-                    &id,
-                );
-                if result == Err(Failure::Expired) {
-                    expire(&owner, epoch);
-                    return;
-                }
-                if result.is_err() {
-                    conversation = commands::Conversation::default();
-                    delivery_failed = true;
-                }
-                answered = true;
-            }
-            {
-                let mut s = owner.wechat.state();
-                if s.epoch != epoch || owner.closing.load(Ordering::Acquire) {
-                    return;
-                }
-                let Some(b) = s.binding.as_mut() else { return };
-                let cursor = text(&updates, "get_updates_buf");
-                if !cursor.is_empty() && cursor.len() <= 256 * 1024 && b.cursor != cursor {
-                    b.cursor = cursor.into();
-                    if b.store(&owner.wechat.file).is_err() {
-                        s.locked = true;
-                        s.phase("error", STORE_ERR);
-                        return;
-                    }
-                }
-                if delivery_failed {
-                    s.phase(
-                        "reconnecting",
-                        "微信未确认收到上条回复。请发「查看录制」核对实际状态。",
-                    );
-                } else if s.phase == "reconnecting" || !messages.is_empty() {
-                    s.connection()
-                }
-            }
-            if messages.is_empty() {
-                thread::sleep(Duration::from_millis(350))
-            }
-        }
-    });
+    alerts::start(owner.clone(), host.clone(), epoch);
+    thread::spawn(move || dispatch::listen(owner, host, epoch));
 }
 
 fn needs_prior_prompt(body: &str) -> bool {

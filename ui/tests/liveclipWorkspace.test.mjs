@@ -302,8 +302,8 @@ test('guided editing stops after transcription and selection, then exports only 
       task_id:'task'+i,state:'succeeded',media_id:'media'+i,created_at_ms:10000}));
     const items=imports.map(r=>({name:r.display_name,media_id:r.media_id,step:'done',saved:1}));
     const rules=[{name:'常规',version:2,id:'default',duration_preference:null},
-      {name:'冬装',version:1,id:'selected',min_duration_ms:10000,max_duration_ms:90000,
-        duration_preference:{target_min_ms:20000,target_max_ms:55000,optimal_ms:35000,
+      {name:'冬装',version:1,id:'selected',speech_cut:true,min_duration_ms:25000,max_duration_ms:65000,
+        duration_preference:{target_min_ms:30000,target_max_ms:60000,optimal_ms:40000,
           min_sentence_count:2,prefer_complete_product_explanation:true}}];
     let batch=null;
     window.__TAURI_INTERNALS__={async invoke(method,{request}) {
@@ -333,7 +333,7 @@ test('guided editing stops after transcription and selection, then exports only 
   assert.equal(await page.locator('.lc-cut-duration').count(),0);
   await page.getByLabel('剪辑规则包').selectOption('selected');
   assert.equal(await page.locator('.lc-cut-duration').innerText(),
-    '优先 20～55 秒 · 理想 35 秒 · 允许 10～90 秒，以商品讲解完整为先。');
+    '优先 30～60 秒 · 理想 40 秒 · 讲解完整、有卖点时可保留 25～65 秒。');
   await button(page,'开始筛选').click();
   await button(page,'导出半成品').waitFor();
   const summary=await page.getByRole('region',{name:'筛选结果'}).innerText();
@@ -353,6 +353,7 @@ test('guided editing stops after transcription and selection, then exports only 
   assert.equal(await button(page,'导出半成品').count(),0);
   await button(page,'返回上批进度').click();
   await button(page,'导出半成品').click();
+  await button(page,'返回上批进度').click();
   await heading(page,'曾导出 3 段半成品').waitFor();
   await button(page,'复用这批字幕').waitFor();
   assert.deepEqual((await page.evaluate(()=>window.guided)).slice(2),[
@@ -378,6 +379,7 @@ test('screening receipts distinguish AI responses, rule fallback, unused AI and 
     }};
   });
   await button(page,'录像与项目').click();
+  await button(page,'返回上批进度').click();
   await heading(page,'曾导出 10 段半成品').waitFor();
   const summary=await page.getByRole('region',{name:'筛选结果'}).innerText();
   assert.match(summary,/已统计 4\/5 条录像/);
@@ -558,7 +560,7 @@ test('task history separates operation receipts, preserves active jobs and clear
   await list.getByLabel('任务状态').selectOption('');
   await page.getByLabel('选择 导入录像 2025年01月02日09时30分示例主播甲.mp4').check();
   await page.getByLabel('选择 导入录像 冬季男装直播第4场.mp4').check();
-  await button(page,'删除选中（2）').click();
+  await button(page,'移除选中（2）').click();
   await button(page,'确认移除').click();
   await list.getByText('已移除 2 条记录。').waitFor();
   await list.getByLabel('记录范围').selectOption('removed');
@@ -632,7 +634,7 @@ test('library keeps cleared failures out of 17 ready recordings and restores or 
   assert.equal(await rows.count(),19);
   await button(library,'2 条导入失败').click();
   await library.getByLabel('全选录像').check();
-  await button(library,'删除选中（2）').click();
+  await button(library,'移除选中（2）').click();
   await button(library,'确认移除').click();
   await button(library,'已移除（10）').waitFor();
   assert.equal(await rows.count(),17);
@@ -645,8 +647,13 @@ test('library keeps cleared failures out of 17 ready recordings and restores or 
   await button(library,'确认恢复').click();
   await library.getByText('可剪辑 17 条',{exact:true}).waitFor();
   await button(library,'已移除（10）').click();
-  await button(rows.filter({hasText:'试播第17场.mp4'}),'容错重试').click();
-  assert.equal((await calls()).length,4);
+  const retryRow = rows.filter({hasText:'试播第17场.mp4'});
+  assert.equal(await button(retryRow,'容错重试').count(),0);
+  await button(retryRow,'恢复').click();
+  await button(library,'确认恢复').click();
+  await button(library,'已移除（9）').waitFor();
+  await button(retryRow,'容错重试').click();
+  assert.equal((await calls()).length,5);
   await button(library,'确认容错重试').click();
   await button(library,'已移除（9）').waitFor();
   await rows.filter({hasText:'试播第17场.mp4'}).getByText('等待导入').waitFor();
@@ -657,6 +664,7 @@ test('library keeps cleared failures out of 17 ready recordings and restores or 
     {action:'library_remove',targets:[target(17),target(18)]},
     {action:'library_remove',targets:[target(0)]},
     {action:'library_restore',targets:[target(0)]},
+    {action:'library_restore',targets:[target(17)]},
     {action:'retry_minor',task_id:'import-17',revision:19},
   ]);
 });
@@ -1011,6 +1019,106 @@ async function refreshDouyin(page, patch) {
   await button(page,'刷新列表').click();
 }
 
+async function wechatDialog(t, patch = {}) {
+  const page = await douyinWorkspace(t);
+  await page.evaluate(patch => {
+    const bridge = window.__TAURI_INTERNALS__;
+    const original = bridge.invoke;
+    const status = window.wxStatus = {phase:'ready', bound:true, enabled:true, message:'微信已绑定。',
+      alerts:{enabled:false, phase:'off', pending:0, last_sent_at:0, last_event:'', message:''}, ...patch};
+    window.wxActions = [];
+    bridge.invoke = async (method, payload) => {
+      const request = payload.request;
+      if (method !== 'liveclip_douyin' || !request.action.startsWith('wechat_')) return original(method, payload);
+      if (request.action === 'wechat_status') return structuredClone(status);
+      window.wxActions.push(request);
+      if (request.action === 'wechat_alerts') {
+        if (window.wxFail) throw new Error('DO_NOT_SHOW_RAW_ERROR');
+        if (window.wxHold) await new Promise(resolve => {window.wxRelease = resolve;});
+        Object.assign(status.alerts, {enabled:request.enabled, phase:request.enabled ? 'ready' : 'off'});
+      } else if (request.action === 'wechat_disable' || request.action === 'wechat_enable') {
+        status.enabled = request.action === 'wechat_enable';
+        status.phase = status.enabled ? 'ready' : 'disabled';
+        status.alerts.phase = status.enabled ? 'ready' : 'paused';
+      } else throw new Error('Unexpected command');
+      return structuredClone(status);
+    };
+  }, patch);
+  const dialog = page.getByRole('dialog', {name:'微信遥控 · ClawBot'});
+  const show = async () => {
+    await page.locator('.lc-wx-entry').click();
+    await dialog.getByText('微信已绑定。', {exact:true}).waitFor();
+  };
+  await show();
+  return {page, dialog, show, toggle:dialog.getByRole('switch', {name:'微信异常提醒'})};
+}
+
+test('Douyin WeChat alert controls only appear for a bound account and supported host', async t => {
+  const {page, dialog, show, toggle} = await wechatDialog(t, {phase:'disabled', bound:false, enabled:false});
+  assert.equal(await toggle.count(), 0);
+  await button(dialog, '微信扫码绑定').waitFor();
+  await dialog.press('Escape');
+  await page.evaluate(() => Object.assign(window.wxStatus, {bound:true, enabled:true, phase:'ready', alerts:null}));
+  await show();
+  assert.equal(await toggle.count(), 0);
+  assert.deepEqual(await page.evaluate(() => window.wxActions), []);
+});
+
+test('Douyin WeChat alerts change only after acknowledgement and follow pause and resume', async t => {
+  const {page, dialog, toggle} = await wechatDialog(t);
+  assert.equal(await toggle.getAttribute('aria-checked'), 'false');
+  await page.evaluate(() => {window.wxHold = true;});
+  await toggle.click();
+  await page.waitForFunction(() => window.wxRelease);
+  assert.equal(await toggle.isDisabled(), true);
+  assert.equal(await toggle.getAttribute('aria-checked'), 'false');
+  await page.evaluate(() => {window.wxHold = false; window.wxRelease();});
+  await dialog.getByText('已开启', {exact:true}).waitFor();
+  assert.equal(await toggle.getAttribute('aria-checked'), 'true');
+  await button(dialog, '暂停遥控').click();
+  await dialog.getByText('已暂停', {exact:true}).waitFor();
+  assert.equal(await toggle.isDisabled(), true);
+  assert.equal(await toggle.getAttribute('aria-checked'), 'true');
+  await button(dialog, '恢复遥控').click();
+  await toggle.focus();
+  await toggle.press('Space');
+  await dialog.getByText('已关闭', {exact:true}).waitFor();
+  assert.deepEqual(await page.evaluate(() => window.wxActions), [
+    {action:'wechat_alerts', enabled:true}, {action:'wechat_disable'},
+    {action:'wechat_enable'}, {action:'wechat_alerts', enabled:false},
+  ]);
+  await dialog.locator('summary').click();
+  for (const command of ['提醒状态', '开启提醒', '关闭提醒']) await dialog.getByText(command, {exact:true}).waitFor();
+  await page.evaluate(() => {window.wxFail = true;});
+  await toggle.click();
+  await dialog.getByText(/未能确认提醒设置/).waitFor();
+  assert.equal(await toggle.getAttribute('aria-checked'), 'false');
+  assert.doesNotMatch(await dialog.innerText(), /DO_NOT_SHOW_RAW_ERROR/);
+});
+
+test('Douyin WeChat alerts explain activation, show pending and delivery results without clipping', async t => {
+  const {page, dialog} = await wechatDialog(t, {phase:'needsMessage',
+    alerts:{phase:'waiting', enabled:true, message:'请在微信给 ClawBot 发「菜单」。', pending:2,
+      last_event:'测试直播间 · 画质下降', last_sent_at:1764451900, context_token:'DO_NOT_SHOW_TOKEN'}});
+  const info = dialog.getByRole('status', {name:'提醒状态'});
+  await info.getByText(/菜单/).waitFor();
+  assert.match(await info.innerText(), /待确认 2 条/);
+  assert.match(await info.innerText(), /测试直播间 · 画质下降/);
+  assert.equal(await info.locator('time').getAttribute('datetime'), new Date(1764451900000).toISOString());
+  assert.doesNotMatch(await dialog.innerText(), /DO_NOT_SHOW_TOKEN/);
+  await page.setViewportSize({width:360, height:440});
+  await dialog.locator('summary').click();
+  await dialog.locator('footer').scrollIntoViewIfNeeded();
+  assert.ok(await dialog.evaluate(el => el.scrollWidth <= el.clientWidth && el.scrollHeight > el.clientHeight));
+  await page.evaluate(() => {
+    window.wxStatus.phase = 'ready';
+    Object.assign(window.wxStatus.alerts, {phase:'failed', message:'微信未确认送达，请发「菜单」重试。'});
+  });
+  await info.getByText('发送失败', {exact:true}).waitFor();
+  assert.match(await info.innerText(), /微信未确认送达/);
+  assert.deepEqual(await page.evaluate(() => window.wxActions), []);
+});
+
 test('Douyin displays the reported nickname, optional searchable note and local avatar only', async t => {
   const page = await douyinWorkspace(t);
   const room = page.locator('.lc-dy-room');
@@ -1153,7 +1261,7 @@ test('Douyin creation accepts share text, retains HLS as an option and saves log
   await button(page,'抖音登录').click();
   await button(page,'打开登录窗口').click();
   await button(page,'我已登录，保存状态').click();
-  await button(page,'抖音已登录').waitFor();
+  await page.getByRole('button',{name:/登录已保存 · 待核验/}).waitFor();
   const calls = await page.evaluate(() => window.dyCalls.filter(item => item.action !== 'login_status'));
   assert.deepEqual(calls.slice(1), [
     {action:'add', url, interval:60, quality:'原画', name:'', start:true, transcribe:true},
@@ -1171,6 +1279,7 @@ async function aiWorkspace(t, {fail = false} = {}) {
     window.__TAURI_INTERNALS__ = {async invoke(method, {request}) {
       if (method !== 'liveclip_ai') throw new Error('Unexpected command');
       window.aiActions.push([request.action, request.model, !!request.api_key]);
+      if (request.action === 'preview') return {messages:[{system:'测试',data:'脱敏样本'}]};
       if (request.action === 'probe') return {...config, models: ['fixture-model']};
       if (request.action === 'save') config = {...config, local: false, config_id: 'remote-id',
         base_url: request.base_url, model: request.model, has_key: !!request.api_key, prompt: request.prompt};
@@ -1254,12 +1363,18 @@ test('AI settings refresh across pages, remote highlight needs fresh consent and
   const submit = button(page,'生成候选');
   const consent = page.getByRole('checkbox',{name:/允许本次任务发送.*fixture.invalid/});
   assert.ok(await submit.isDisabled());
+  assert.ok(await consent.isDisabled());
+  await button(page,'预览脱敏后将发送的内容').click();
+  await page.getByText('共 1 组 · 仅本地预览').waitFor();
   await consent.check();
   await button(page,'规则 + AI 复核').click();
   assert.ok(await submit.isDisabled());
   await button(page,'AI 高光选段').click();
   assert.ok(await submit.isDisabled());
   assert.deepEqual(await submittedRules(page), []);
+  assert.equal(await consent.isChecked(), false);
+  await button(page,'预览脱敏后将发送的内容').click();
+  await page.getByText('共 1 组 · 仅本地预览').waitFor();
   await consent.check();
   await submit.click();
   await page.getByText('AI 选段任务已入队。').waitFor();
@@ -1273,7 +1388,8 @@ test('AI settings refresh across pages, remote highlight needs fresh consent and
     calls: window.aiActions.filter(([action]) => action !== 'get'),
     shared: JSON.stringify([window.fixture.calls, localStorage, sessionStorage]),
   }));
-  assert.deepEqual(audit.calls, [['probe','',true], ['probe','remote-model',true], ['save','remote-model',true]]);
+  assert.deepEqual(audit.calls, [['probe','',true], ['probe','remote-model',true], ['save','remote-model',true],
+    ['preview',undefined,false], ['preview',undefined,false]]);
   assert.ok(!audit.shared.includes(fakeKey));
 });
 

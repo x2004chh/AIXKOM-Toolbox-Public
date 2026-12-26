@@ -575,20 +575,11 @@ mod tests {
     fn scoped_import_save_failure_and_multi_owner_are_distinct() {
         let root = tempfile::tempdir().unwrap();
         let store = Store::open(&root.path().join("db")).unwrap();
-        store
-            .batch_transaction(|tx| {
-                tx.replace_preference(
-                    Some("lookup:unassigned"),
-                    Some("douyin_accounts"),
-                    r#"[{"id":"demo002"}]"#,
-                )?;
-                Ok(())
-            })
-            .unwrap();
+        store.batch_transaction(|tx|tx.replace_preference(Some("lookup:unassigned"),Some("douyin_accounts"),r#"[{"id":"demo030","name":"示例甲"}]"#)).unwrap();
         let path = root.path().join("plan.csv");
         std::fs::write(
             &path,
-            "商品ID,计划ID,抖音号,广告账户ID\n100001,900001,demo002,100001\n",
+            "商品ID,计划ID,抖音号,广告账户ID\n100001,900001,demo030,100001\n",
         )
         .unwrap();
         let payload =
@@ -618,7 +609,7 @@ mod tests {
             true
         );
         assert!(scope_export(read_export(path).unwrap(), "999999").is_err());
-        std::fs::write(path,"商品ID,计划ID,抖音号,广告账户ID\n100001,900001,demo002,100001\n100001,900002,demo002,100002\n").unwrap();
+        std::fs::write(path,"商品ID,计划ID,抖音号,广告账户ID\n100001,900001,demo030,100001\n100001,900002,demo030,100002\n").unwrap();
         assert_eq!(
             review(
                 &store,

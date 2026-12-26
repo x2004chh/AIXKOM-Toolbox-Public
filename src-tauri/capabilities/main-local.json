@@ -15,6 +15,8 @@
     "allow-liveclip-quick-cut",
     "allow-liveclip-task-history",
     "allow-liveclip-ai",
+    "allow-douyin-publish",
+    "allow-record-center",
     "allow-liveclip-force-exit",
     "core:event:allow-listen",
     "core:event:allow-unlisten",

@@ -1,6 +1,8 @@
 mod coverage;
 mod gpu;
 mod process;
+pub(crate) mod resident;
+pub(crate) use process::transcribe_publish;
 mod pts;
 mod recheck;
 

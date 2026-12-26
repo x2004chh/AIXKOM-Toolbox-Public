@@ -1,3 +1,4 @@
+import Feedback from '../../Feedback.jsx';
 
 import React, {lazy, Suspense, useEffect, useMemo, useState} from 'react';
 import {available, capabilityMessage, createLiveclipClient, subscribeWake as subscribeHostWake} from './client.js';
@@ -42,12 +43,12 @@ export function ViewStatus({view, empty}) {
 export function ActionStatus({status}) {
   if (status.error) return <p role="alert">
     {status.error.code === 'revision_conflict' ? '数据已更新，请核对最新版本后重新提交。 ' : ''}
-    {status.error.message}
-    {Number.isFinite(status.error.retryAtMs) &&
-      <> 下次可重试时间 <time>{new Date(status.error.retryAtMs).toLocaleString()}</time></>}
-    {typeof status.error.retryAtMs === 'number' && ' 可重试时间 ' + new Date(status.error.retryAtMs).toLocaleString()}
+    <Feedback dismiss={status.dismiss}>{status.error.message}
+      {Number.isFinite(status.error.retryAtMs) &&
+        <> 下次可重试时间 <time>{new Date(status.error.retryAtMs).toLocaleString()}</time></>}
+    </Feedback>
   </p>;
-  if (status.busy || status.notice) return <p role="status">{status.busy ? '正在提交…' : status.notice}</p>;
+  if (status.busy || status.notice) return <p role="status">{status.busy ? '正在提交…' : <Feedback dismiss={status.dismiss}>{status.notice}</Feedback>}</p>;
   return null;
 }
 

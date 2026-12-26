@@ -266,3 +266,20 @@ fn manual_records_only_after_the_original_hour_boundary() {
         13600.
     );
 }
+
+#[test]
+fn offline_progress_reopens_partial_batch_without_dispatch() {
+    let dir=tempfile::tempdir().unwrap();
+    let open=|id|Ctx::new(crate::http::Reader::loopback(id,Arc::new(Token),1,std::time::Duration::from_secs(1)).unwrap(),
+        Arc::new(Store::open(dir.path()).unwrap()),"a".repeat(64),Arc::default(),vec![]).unwrap();
+    {
+        let ctx=open("100001");
+        let mut journal=Progress::start(&ctx,"create",&[json!({"id":"1"}),json!({"id":"2"})]).unwrap();
+        journal.save(&ctx,0,&json!({"status":"partial","plan_id":"123456"})).unwrap();
+    }
+    let req=json!({"kind":"build"});
+    let proof=open("100001").action("local_receipts",&req).unwrap();
+    assert_eq!(proof["rows"][0]["plan_id"],"123456");
+    assert_eq!(proof["rows"][1]["status"],"skipped");
+    assert_eq!(open("100002").action("local_receipts",&req).unwrap()["rows"],json!([]));
+}

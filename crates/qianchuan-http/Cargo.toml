@@ -19,7 +19,7 @@ aixkom-doudian = { path = "../doudian" }
 chrono = "0.4"
 httpdate = "1"
 regex = "1"
-rusqlite = { version = "=0.37.0", features = ["bundled"] }
+rusqlite = { version = "=0.44.0", features = ["fallible_uint", "bundled"] }
 uuid = { version = "=1.29.3", features = ["v4"] }
 
 [target.'cfg(windows)'.dependencies]

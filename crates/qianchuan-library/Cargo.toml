@@ -10,7 +10,7 @@ qianchuan-domain = { path = "../qianchuan-domain" }
 aixkom-qianchuan-sheet = { path = "../qianchuan-sheet" }
 regex = "1"
 serde_json.workspace = true
-rusqlite = { version = "0.37", features = ["bundled"] }
+rusqlite = { version = "=0.44.0", features = ["fallible_uint", "bundled"] }
 
 [dev-dependencies]
 tempfile = "3"

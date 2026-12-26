@@ -1000,7 +1000,7 @@ fn export_pair(context: &Context<'_>, pair: &WatermarkPair, output: &Path) -> Va
 
 fn write_history(root: &Path, status: &Value) -> io::Result<()> {
     let path = root.join(HISTORY);
-    let mut history = read_json::<Vec<Value>>(&path).unwrap_or_default();
+
     let mut row = json!({});
     for key in [
         "id",
@@ -1022,9 +1022,64 @@ fn write_history(root: &Path, status: &Value) -> io::Result<()> {
             .filter(|r| { r["compliant"] == false && !truthy(&r["error"]) })
             .count()
     );
-    history.insert(0, row);
-    history.truncate(100);
-    atomic_json(&path, &history)
+    // Keep an independent recovery copy until both the immutable pages and head are durable.
+    let pending=root.join("history.pending.json");
+    let mut queue=read_history(&pending)?;
+    queue.insert(0,row);
+    let Ok(mut history)=read_history(&path) else{
+        return atomic_json(&pending,&queue)
+    };
+    let mut known=std::collections::HashSet::new();
+    queue.retain(|r|known.insert(history_key(r)));
+    history.retain(|r|!known.contains(&history_key(r)));
+    atomic_json(&pending,&queue)?;
+    queue.append(&mut history);
+    // Old pages are content-addressed. A failed head replacement can safely retry.
+    if queue.len()>1000{
+        let mut pages=read_history(&root.join("history.pages.json"))?;
+        let mut new_pages=Vec::new();
+        for chunk in queue[500..].chunks(500) {
+            use sha2::{Digest,Sha256};
+            let key=format!("{:x}",Sha256::digest(serde_json::to_vec(chunk)?));
+            let file=root.join(format!("history-{key}.json"));
+            if !file.try_exists()? {atomic_json(&file,&chunk)?;}
+            if read_history(&file)?!=chunk {return Err(io::ErrorKind::InvalidData.into())}
+            new_pages.push(json!(key));
+        }
+        pages.retain(|p|!new_pages.contains(p));
+        new_pages.extend(pages);
+        atomic_json(&root.join("history.pages.json"),&new_pages)?;
+        queue.truncate(500);
+    }
+    atomic_json(&path,&queue)?;
+    fs::remove_file(pending)
+}
+fn history_key(row:&Value)->String{
+    if row["id"].is_null(){row.to_string()}else{row["id"].to_string()}
+}
+fn read_history(path:&Path)->io::Result<Vec<Value>> {
+    match regular_file(path){
+        Err(e) if e.kind()==io::ErrorKind::NotFound=>Ok(vec![]),
+        Err(e)=>Err(e),
+        Ok(())=>read_json(path).ok_or_else(||io::ErrorKind::InvalidData.into())
+    }
+}
+pub(crate) fn history_issue(root:&Path)->bool{
+    root.join("history.pending.json").exists()||read_history(&root.join(HISTORY)).is_err()
+}
+pub(crate) fn older_images(root:&Path,page:u64)->Result<Value,String>{
+    let error="历史分页损坏，已保留原文件";
+    let pages=read_history(&root.join("history.pages.json")).map_err(|_|error)?;
+    let mut rows=Vec::new();
+    if let Some(key)=pages.get(page as usize){
+        let key=key.as_str().filter(|s|s.len()==64&&s.bytes().all(|c|c.is_ascii_hexdigit())).ok_or(error)?;
+        let path=root.join(format!("history-{key}.json"));
+        regular_file(&path).map_err(|_|error)?;
+        rows=read_history(&path).map_err(|_|error)?;
+        use sha2::{Digest,Sha256};
+        if format!("{:x}",Sha256::digest(serde_json::to_vec(&rows).map_err(|_|error)?))!=key{return Err(error.into())}
+    }
+    Ok(json!({"rows":rows,"pages":pages.len()}))
 }
 
 #[cfg(test)]

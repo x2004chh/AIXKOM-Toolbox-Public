@@ -44,7 +44,7 @@ static ROW: LazyLock<Regex> = LazyLock::new(|| {
 static LABEL: LazyLock<Regex> =
     LazyLock::new(|| Regex::new(r"(?:^|\s)(?:商品)?(?:货号|款号)\s*[:：]\s*").unwrap());
 static END: LazyLock<Regex> = LazyLock::new(|| {
-    Regex::new(r"\s+(?:复制(?:商品)?(?:货号|款号)|现货预售混合|现货|预售|预览|复制链接)(?:\s|$)")
+    Regex::new(r"\s+(?:复制(?:商品)?(?:货号|款号)|现货预售混合|现货模式|预售模式|奖品商品|现货|预售|预览|复制链接)(?:\s|$)")
         .unwrap()
 });
 

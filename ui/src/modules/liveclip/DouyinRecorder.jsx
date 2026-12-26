@@ -1,3 +1,4 @@
+import {useFeedback} from '../../useFeedback.js';
 import React, {useCallback, useEffect, useRef, useState} from 'react';
 import {invoke} from '@tauri-apps/api/core';
 import {Captions, ChevronDown, ChevronUp, FolderOpen, LockKeyhole, Pause, Pencil, Play, Square, Trash2, TriangleAlert} from 'lucide-react';
@@ -24,7 +25,7 @@ export function useDouyinRecorder(enabled, onChange) {
   const [data, setData] = useState(null);
   const [problem, setProblem] = useState('');
   const [busy, setBusy] = useState(null);
-  const [notice, setNotice] = useState('');
+  const [notice, setNotice, dismissNotice] = useFeedback('', undefined, '直播监控');
   const [error, setError] = useState('');
   const lock = useRef(false);
   const read = useRef(null);
@@ -77,7 +78,7 @@ export function useDouyinRecorder(enabled, onChange) {
     } finally {lock.current = false; setBusy(null);}
   }
 
-  return {data, busy, error, notice, issue:problem || data?.issue, clear, act, refresh,
+  return {data, busy, error, notice, dismissNotice, issue:problem || data?.issue, clear, act, refresh,
     rooms:new Map((data?.rooms || []).map(room => [room.room_id, room]))};
 }
 

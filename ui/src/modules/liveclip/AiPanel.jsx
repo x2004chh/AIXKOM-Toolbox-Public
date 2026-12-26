@@ -1,3 +1,5 @@
+import Feedback from '../../Feedback.jsx';
+import {useFeedback, ERROR_MS} from '../../useFeedback.js';
 import React, {useEffect, useRef, useState} from 'react';
 import {invoke} from '@tauri-apps/api/core';
 import {
@@ -69,7 +71,8 @@ function ConnectionForm({saved, navigate}) {
   const [config, setConfig] = useState(saved);
   const [models, setModels] = useState([]);
   const [clearKey, setClearKey] = useState(false);
-  const [status, setStatus] = useState({});
+  const [flash, setStatus, dismissStatus] = useFeedback(null, undefined, 'AI 选段');
+  const status = flash || {};
   const {busy, error, notice} = status;
   const sameUrl = baseUrl.trim() === config.base_url;
   const local = isLocal(baseUrl.trim());
@@ -92,7 +95,7 @@ function ConnectionForm({saved, navigate}) {
       clear_key: clearKey, prompt,
     };
     if (key.current.value.trim() && !clearKey) request.api_key = key.current.value.trim();
-    setStatus({busy: operation});
+    setStatus({busy: operation}, 0);
     try {
       const result = await requestAi(request);
       if (operation === 'list') {
@@ -112,7 +115,7 @@ function ConnectionForm({saved, navigate}) {
         setStatus({notice: '连接成功，模型已回复测试消息。'});
       }
     } catch (problem) {
-      setStatus({error: problem.message});
+      setStatus({error: problem.message}, ERROR_MS);
     } finally {
       delete request.api_key;
     }
@@ -145,9 +148,9 @@ function ConnectionForm({saved, navigate}) {
     <p className="lc-ai-hint">{local ? '本机接口' : '远程接口需使用 HTTPS'} · 测试只发送一条测试消息。切换接口地址后，请重新填写密钥。</p>
     <Instructions label="默认选段提示词" value={prompt} restore={saved.legacy_prompt} disabled={!!busy}
       onChange={value => {setPrompt(value); setStatus({});}}/>
-    {error && <p role="alert">{error}</p>}
+    {error && <p role="alert"><Feedback dismiss={dismissStatus}>{error}</Feedback></p>}
     <div className="lc-ai-line lc-ai-footer">
-      {notice ? <span role="status"><CircleCheck/>{notice}</span> : <small>保存后在「规则与审片」选择 AI 选段方式。</small>}
+      {notice ? <span role="status"><CircleCheck/><Feedback dismiss={dismissStatus}>{notice}</Feedback></span> : <small>保存后在「规则与审片」选择 AI 选段方式。</small>}
       <button type="button" disabled={!!busy} onClick={() => navigate('review')}>前往选段<ArrowRight/></button>
       <button className="lc-primary" type="button" disabled={!!busy || !baseUrl.trim() || !model.trim()}
         onClick={() => submit('save')}>{busy === 'save' && <LoaderCircle className="lc-ai-spin"/>}保存设置</button>
@@ -177,7 +180,7 @@ export function AiSettings({active, navigate}) {
   </div>;
 }
 
-export function SelectionPanel({active, navigate, children, transcriptId, busy, disabled, generating, onGenerate}) {
+export function SelectionPanel({mediaId,ruleId,active, navigate, children, transcriptId, busy, disabled, generating, onGenerate}) {
   const [mode, setMode] = useState('local');
   const [custom, setCustom] = useState(null);
   const [approved, setApproved] = useState(null);
@@ -185,8 +188,18 @@ export function SelectionPanel({active, navigate, children, transcriptId, busy, 
   const ai = mode !== 'local';
   const ready = Boolean(config?.config_id && config.model && config.base_url);
   const remote = ready && !config.local;
-  const consentKey = JSON.stringify([config?.config_id, transcriptId, mode]);
+  const [preview,setPreview]=useState(null);
   const prompt = config && custom && custom.id === config.config_id && custom.source === config.prompt ? custom.value : config?.prompt || '';
+  const consentKey = JSON.stringify([config?.config_id, transcriptId, mode,mediaId,ruleId,prompt]);
+  const visible=preview?.key===consentKey?preview:null;
+  async function previewData(){
+    setApproved(null);
+    setPreview({key:consentKey,loading:true});
+    try{
+      const result=await requestAi({action:'preview',media_id:mediaId,transcript_id:transcriptId,rule_version_id:ruleId,ai_mode:mode,ai_config_id:config.config_id,ai_instructions:prompt.trim()});
+      setPreview({key:consentKey,rows:result.messages});
+    }catch(e){setPreview({key:consentKey,error:e.message});}
+  }
   const blocked = ai && (!ready || (remote && approved !== consentKey) || prompt.length > 4000);
   useEffect(() => {setApproved(null);}, [active, consentKey]);
 
@@ -221,7 +234,12 @@ export function SelectionPanel({active, navigate, children, transcriptId, busy, 
           <Instructions label="本次选段提示词" value={prompt} restore={config.legacy_prompt}
             disabled={busy} onChange={value => setCustom({id: config.config_id, source: config.prompt, value})}/>
           <p className="lc-ai-hint">模型按批次读取字幕、选段要求和规则信息，原始音视频留在本机。{mode === 'highlight' && '高光无需命中商品词，仍沿用排除规则和时长范围。'}</p>
-          {remote && <label className="lc-ai-consent"><input type="checkbox" checked={approved === consentKey}
+          {remote && <div>
+            <button disabled={busy||!ruleId||!transcriptId||visible?.loading} onClick={previewData}>预览脱敏后将发送的内容</button>
+            {visible?.error && <p role="alert">{visible.error}</p>}
+            {visible?.rows && <details open><summary>共 {visible.rows.length} 组 · 仅本地预览</summary><pre style={{maxHeight:260,overflow:'auto',whiteSpace:'pre-wrap'}}>{visible.rows.map(r=>r.system+'\n'+r.data).join('\n\n')}</pre></details>}
+          </div>}
+          {remote && <label className="lc-ai-consent"><input type="checkbox" disabled={!visible?.rows?.length} checked={approved === consentKey}
             onChange={event => setApproved(event.target.checked ? consentKey : null)}/>
             <span>允许本次任务发送字幕、选段要求和规则信息至 {config.base_url}</span></label>}
         </>}

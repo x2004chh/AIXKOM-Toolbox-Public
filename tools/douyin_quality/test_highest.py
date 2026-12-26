@@ -1,7 +1,5 @@
 """Offline fixtures. No browser, cookies, real media or network are used."""
-import importlib.util
 import json
-from pathlib import Path
 import subprocess
 import sys
 import threading
@@ -10,10 +8,30 @@ import unittest
 from unittest.mock import patch
 
 
-spec = importlib.util.spec_from_file_location("_fixture.highest", Path(__file__).with_name("highest.py"))
-q = importlib.util.module_from_spec(spec)
-with patch.dict(sys.modules, {spec.name: q, "_fixture.base": SimpleNamespace(check_recording_cancelled=lambda: None)}):
-    spec.loader.exec_module(q)
+if __name__ == "__main__" and "--standalone" in sys.argv:
+    # Recreate the recorder layout in a temporary directory for a source checkout.
+    import os
+    import shutil
+    import tempfile
+    from pathlib import Path
+    dll = Path(sys.argv.pop(sys.argv.index("--standalone") + 1)).resolve(strict=True)
+    sys.argv.remove("--standalone")
+    with tempfile.TemporaryDirectory() as tmp:
+        root = Path(tmp)
+        (root / "native").mkdir()
+        shutil.copyfile(dll, root / "native/aixkom_record_policy.dll")
+        backend = root / "vendor/fixture/backend"
+        folder = backend / "app/adapters"
+        folder.mkdir(parents=True)
+        for name in ("highest.py", "policy.py"):
+            shutil.copyfile(Path(__file__).with_name(name), folder / name)
+        (folder / "base.py").write_text("def check_recording_cancelled(): pass\n", encoding="utf8")
+        for package in (folder, folder.parent):
+            (package / "__init__.py").touch()
+        env = dict(os.environ, PYTHONPATH=str(backend))
+        sys.exit(subprocess.call([sys.executable, "-B", str(Path(__file__).resolve())], env=env))
+
+from app.adapters import highest as q
 
 FLV = "https://pull.douyincdn.com/live/test.flv?sig=one"
 HLS = "https://pull.douyinliving.com/live/test.m3u8"
@@ -165,7 +183,7 @@ class HighestTests(unittest.TestCase):
         class Buffered(FakeProcess):
             def communicate(self, timeout):
                 clock[0] += timeout
-                if clock[0] < 2:
+                if clock[0] < 3.6:
                     raise subprocess.TimeoutExpired("fixture", timeout)
                 self.returncode = 0
                 return report(video(1080, 1920)), None
@@ -176,7 +194,7 @@ class HighestTests(unittest.TestCase):
                  self._sources(FakeProcess(report(video(720,1280))), slow):
                 result = q.choose(info(), [q.Candidate(HLS, "hls", quality)], "ffprobe")
             self.assertFalse(slow.killed)
-            self.assertLess(clock[0], q._TOTAL)
+            self.assertLess(clock[0], q._STARTUP_TOTAL)
             self.assertEqual(note(result)["width"], 1080)
 
     def test_no_silent_alternative_when_a_complete_stream_exists_and_prefer_label_on_tie(self):
@@ -227,7 +245,7 @@ class HighestTests(unittest.TestCase):
             def stop():
                 if cancel and running:
                     raise InterruptedError()
-            with patch.object(q, "_start", side_effect=launch), patch.object(q, "_TOTAL", 0.02), \
+            with patch.object(q, "_start", side_effect=launch), patch.object(q, "_STARTUP_TOTAL", 0.02), \
                  patch.object(q, "check_recording_cancelled", side_effect=stop):
                 if cancel:
                     with self.assertRaises(InterruptedError):

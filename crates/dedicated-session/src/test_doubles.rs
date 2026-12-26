@@ -188,7 +188,10 @@ impl Host for Fake {
                         "",
                     ));
                 }
-                match action.as_str().unwrap_or_default() {
+                let op = action.as_str().unwrap_or_default();
+                let off = op.starts_with("stock:off:");
+                let action = op.rsplit(':').next().unwrap_or_default();
+                match action {
                     "select" | "reset" | "query" => {
                         if action == "reset" {
                             *self.page.lock().unwrap() = 0;
@@ -211,9 +214,10 @@ impl Host for Fake {
                     _ => {
                         let page = *self.page.lock().unwrap();
                         let scroll = *self.scroll.lock().unwrap();
-                        let mut snapshot = self.fixture["pages"][page][scroll].clone();
+                        let pages = if off { "offline_pages" } else { "pages" };
+                        let mut snapshot = self.fixture[pages][page][scroll].clone();
                         if snapshot.is_null() {
-                            snapshot = self.fixture["pages"][page].clone();
+                            snapshot = self.fixture[pages][page].clone();
                         }
                         Ok(snapshot)
                     }

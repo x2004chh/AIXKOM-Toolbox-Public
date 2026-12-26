@@ -32,6 +32,10 @@ def build(src, stage):
         shutil.copyfile(origin, target)
         lines.append(hashlib.sha256(target.read_bytes()).hexdigest()+'  '+file.as_posix())
     (stage/'upstream.sha256').write_text('\n'.join(lines)+'\n', encoding='utf-8')
+    spec = stage/'native/Aix.Recorder.spec'
+    spec.write_text(replace_once(spec, spec.read_text("utf8"), "binaries = []",
+        'import os\nbinaries = [(os.path.join(SPECPATH, "aixkom_record_policy.dll"), ".")]'), encoding="utf8")
+    shutil.copyfile(local/'policy.py', module/'adapters/policy.py')
     shutil.copyfile(local/'highest.py', module/'adapters/highest.py')
     shutil.copyfile(local/'login_check.py', module/'adapters/login_check.py')
     runner = module.parent/'studio_runner.py'
@@ -196,6 +200,25 @@ def verify_saved_login():
     f.write_text(data, encoding='utf-8')
     for patch in ('enhance_room.py', 'install_guard.py', 'sync_profile.py'):
         runpy.run_path(str(local / patch))['install'](module)
+    recorder = module/'services/recorder.py'
+    code = recorder.read_text('utf-8')
+    for old, new in [
+        ('from ..adapters import resolve\n','from ..adapters import resolve, policy\n'),
+        ('if time.time() - last_change > limit:', 'if policy.stalled(time.monotonic() - last_change, seen_growth, settings.startup_timeout, settings.stall_seconds):'),
+        ('if self.fast_failures >= settings.max_fast_failures:', 'delay = policy.backoff(self.restarts, settings.backoff_max, self.fast_failures, settings.max_fast_failures)\n                if delay < 0:'),
+        ('wait = min(settings.backoff_max, 2 ** min(self.restarts, 6))', 'wait = delay'),
+        ('if task and task.segment > 0 and time.time() - spawned > settings.rotate_hours * 3600:', 'free = shutil.disk_usage(self.out_dir).free if self.out_dir else 1 << 40\n            action = policy.boundary(free, settings.min_free_bytes, time.monotonic()-spawned, settings.rotate_hours*3600, bool(task and task.segment > 0))\n            if action == 1:'),
+        ('free = shutil.disk_usage(self.out_dir).free if self.out_dir else 1 << 40\n            if free < settings.min_free_bytes:', 'if action == 2:'),
+    ]:
+        code = replace_once(recorder, code, old, new)
+    i, j = code.index('    def _watch_quality('), code.index('    def _stop_proc(')
+    code = code[:i]+code[i:j].replace('time.time()', 'time.monotonic()')+code[j:]
+    recorder.write_text(code, encoding='utf-8')
+    # A restarted supervisor must wait for the previous adapter to finish closing.
+    runner = stage/rec/'studio_runner.py'
+    code = runner.read_text("utf-8")
+    runner.write_text(replace_once(runner,code,'server: uvicorn.Server | None = None',
+        'import msvcrt\nsettings.prepare()\n_writer = open(settings.data_dir / "record-owner.lock", "a+b")\n_writer.seek(0)\nmsvcrt.locking(_writer.fileno(), msvcrt.LK_NBLCK, 1)\nserver: uvicorn.Server | None = None'),encoding='utf-8')
     for path in module.rglob('*.py'):
         compile(path.read_text(encoding='utf-8-sig'), str(path), 'exec')
 

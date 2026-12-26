@@ -29,6 +29,7 @@ static OPT_IN: LazyLock<Mutex<HashSet<Permission>>> = LazyLock::new(|| Mutex::ne
 #[serde(default)]
 pub(crate) struct History {
     removed: HashMap<String, u64>,
+    when: HashMap<String, u64>,
     minor: HashMap<String, String>,
     // Published media live independently of the queue. Pending records are
     // revision-bound so that retrying never leaves the new attempt hidden.
@@ -61,6 +62,10 @@ pub(crate) fn library_state(host: &LiveclipInstance) -> Result<History, String> 
 impl History {
     pub(crate) fn minor(&self, id: &str) -> bool {
         self.minor.contains_key(id)
+    }
+    pub(crate) fn removed_at(&self, row:&LocalMediaImportRow)->u64 {
+        self.when.get(&format!("file:{}:{}",row.task_id,row.ordinal))
+            .or_else(||self.when.get(&row.task_id)).copied().unwrap_or_default()
     }
     pub(crate) fn hidden(&self, row: &LocalMediaImportRow) -> bool {
         if !can_remove(row) {
@@ -205,8 +210,10 @@ fn update(
             continue;
         }
         if hide {
+            h.when.insert(t.task_id.clone(),crate::records::now());
             h.removed.insert(t.task_id.clone(), t.revision);
         } else {
+            h.when.remove(&t.task_id);
             h.removed.remove(&t.task_id);
             if let Some(entries) = h.library.get_mut(&t.task_id) {
                 entries.retain(|_, revision| revision.is_none());
@@ -248,6 +255,8 @@ fn update_library(
         }
         let id = &row.task_id;
         let unpublished = row.media_id.is_none();
+        let stamp=format!("file:{id}:{}",row.ordinal);
+        if hide { h.when.insert(stamp,crate::records::now()); } else { h.when.remove(&stamp); }
         let entries = h.library.entry(id.clone()).or_default();
         if hide {
             entries.insert(row.ordinal, unpublished.then_some(row.revision));
@@ -258,10 +267,12 @@ fn update_library(
                     r.media_id.is_none() && entries.get(&r.ordinal) == Some(&Some(row.revision))
                 })
             {
+                h.when.insert(id.clone(),crate::records::now());
                 h.removed.insert(id.clone(), row.revision);
             }
         } else {
             if unpublished && h.removed.get(id) == Some(&row.revision) {
+                h.when.remove(id);
                 h.removed.remove(id);
                 for other in rows
                     .iter()
@@ -340,6 +351,7 @@ fn command(host: &LiveclipInstance, req: Request) -> Result<Value, String> {
                 let t = &entry.task;
                 let mut item = serde_json::to_value(&entry).map_err(|_| READ)?;
                 item["removed"] = json!(removed(&h, t));
+                item["removed_at"] = json!(h.when.get(&t.task_id));
                 item["minor"] =
                     json!(flagged.contains(t.task_id.as_str()) && t.state == TaskState::Succeeded);
                 item["can_retry_minor"] = json!(can_retry_minor(t));

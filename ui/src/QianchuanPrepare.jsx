@@ -1,3 +1,5 @@
+import Feedback from './Feedback.jsx';
+import {useFeedback, ERROR_MS} from './useFeedback.js';
 import {bridgeError,Diagnostic} from './QianchuanDiagnostic';
 import React,{useEffect,useMemo,useRef,useState} from 'react';
 import {checkedReply,staleReply} from './qianchuanReply';
@@ -254,7 +256,7 @@ export default function QianchuanPrepare({onRestoreProducts,goScan,login,session
     !publishable?'当前没有可准备的计划，请展开选号或命名明细查看原因。':
     '可准备 '+publishable+' 条计划'+(lines.length>publishable?'，另有 '+(lines.length-publishable)+' 条暂缓':'')+'。下一步只核对，不会发布。';
   const [purpose,setPurpose]=useState('batch_create');
-  const [draftStatus,setDraftStatus]=useState(null),[draftBusy,setDraftBusy]=useState(false);
+  const [draftStatus,setDraftStatus,dismissDraft]=useFeedback(null, undefined, '千川乘方'),[draftBusy,setDraftBusy]=useState(false);
   const draftRequest=useRef(0);
   React.useLayoutEffect(()=>{
     setDraftBusy(false);setDraftStatus(null);
@@ -278,7 +280,7 @@ export default function QianchuanPrepare({onRestoreProducts,goScan,login,session
       }
       setDraftStatus({message:save?'草稿已保存。':'已恢复草稿，请核对表单。'});
     }catch(error){
-      if(revision===draftRequest.current)setDraftStatus({error:true,message:error.message});
+      if(revision===draftRequest.current)setDraftStatus({error:true,message:error.message},ERROR_MS);
     }finally{
       if(revision===draftRequest.current)setDraftBusy(false);
     }
@@ -290,7 +292,7 @@ export default function QianchuanPrepare({onRestoreProducts,goScan,login,session
         <option value="batch_create">批量建计划</option><option value="gap_fill">查漏补建</option></select></label>
       <button type="button" disabled={!hasWeb || busy || draftBusy || !rows.length} onClick={()=>handleDraft(true)}>保存草稿</button>
       <button type="button" disabled={!hasWeb || busy || draftBusy} onClick={()=>handleDraft(false)}>恢复草稿</button>
-      {draftStatus && <span role={draftStatus.error?'alert':'status'}>{draftStatus.message}</span>}
+      {draftStatus && <span role={draftStatus.error?'alert':'status'}><Feedback dismiss={dismissDraft}>{draftStatus.message}</Feedback></span>}
     </div>
     {showSource && !rows.length && <QianchuanPlanGrouping accounts={source?.authors} independentIds={independentIds} onChange={onIndependent} disabled={busy || reading}/>}
     {showSource && (rows.length?<details className="qc-batch-fold qc-prepare-source"><summary>商品来源与查漏结果</summary>

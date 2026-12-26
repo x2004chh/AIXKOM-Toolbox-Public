@@ -72,6 +72,12 @@ class GuardTest(unittest.TestCase):
                 self.assertEqual(self.task.url, PROFILE)
                 self.assertIs(self.guard.result[1], proposed if match else low)
 
+    def test_preview_starts_early_recheck(self):
+        with patch.object(g.time, "monotonic", return_value=0):
+            self.assertEqual(g.Guard(self.owner).next_check, 3)
+            self.owner.info = candidate(1080)
+            self.assertEqual(g.Guard(self.owner).next_check, g.INITIAL_DELAY)
+
     def test_backoff(self):
         self.assertLess(g._interval(None, True, 0), g._interval(None, True, 5))
         self.assertEqual(g._interval(None, True, 5), g._interval(None, True, 99))

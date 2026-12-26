@@ -13,6 +13,13 @@ $builder = $python
 & $builder -IB "$PSScriptRoot\portable_recorder.py" $Stage
 if ($LASTEXITCODE) {throw 'Portable recorder preparation failed'}
 $python = Join-Path $Stage 'private-env\Scripts\python.exe'
+$policyBuild = Join-Path $Stage 'policy-build'
+$manifest = Join-Path $PSScriptRoot '../../crates/record-policy/Cargo.toml'
+foreach ($action in @('test','build')) {
+    & cargo $action --manifest-path $manifest --target-dir $policyBuild --locked --offline --release --target x86_64-pc-windows-msvc
+    if ($LASTEXITCODE) {throw 'Rust recording policy failed'}
+}
+Copy-Item "$policyBuild/x86_64-pc-windows-msvc/release/aixkom_record_policy.dll" "$Stage/native/"
 $env:PYTHONPATH = Join-Path $Stage 'vendor\rlive-func\backend'
 $env:PYINSTALLER_CONFIG_DIR = Join-Path $Stage 'cache'
 $env:TEMP = Join-Path $Stage 'tmp'

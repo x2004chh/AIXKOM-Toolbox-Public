@@ -1,3 +1,4 @@
+import Feedback from './Feedback.jsx';
 import React,{useEffect,useMemo,useRef,useState} from 'react';
 import {ArrowLeft,ArrowRight} from 'lucide-react';
 import {selectedCoverage} from './qianchuanCoverage';
@@ -79,7 +80,7 @@ export default function QianchuanLookupResults({resultRef,findings,authors,draft
       </div><div className="qc-controls">{onExclude && !!findings.length && <button type="button" disabled={busy} onClick={toggleExcludeMode}>批量排除</button>}
         <button type="button" className="qc-primary" disabled={busy || !selected.length}
           onClick={()=>{if(!busy && selected.length)onPrepare({...draft,rows:selected});}}>下一步：设置计划（{selected.length}款）<ArrowRight size={15}/></button></div></div>}
-    {exclusion?.message && <p className="qc-help" role="status">{exclusion.message}</p>}
+    {exclusion?.message && <p className="qc-help" role="status"><Feedback dismiss={exclusion.dismiss}>{exclusion.message}</Feedback></p>}
     {exclusion?.error && <p className="qc-alert error" role="alert">{exclusion.error}</p>}
     {!excludeMode && (counts.pending>0 && onRetry || repairCount>0 && onReadRepairs) && <div className="qc-finding-recheck">
       {counts.pending>0 && onRetry && <button type="button" disabled={busy} onClick={onRetry}>只复查待核对商品（{counts.pending}款）</button>}

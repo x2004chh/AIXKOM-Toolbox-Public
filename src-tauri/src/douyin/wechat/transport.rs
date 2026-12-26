@@ -8,8 +8,10 @@ use reqwest::{
 };
 use serde_json::{Value, json};
 use std::{
+    cell::Cell,
     io::{self, Read},
-    time::Duration,
+    sync::OnceLock,
+    time::{Duration, Instant},
 };
 use uuid::Uuid;
 
@@ -17,9 +19,17 @@ const HOME: &str = "https://ilinkai.weixin.qq.com";
 const MAX_BODY: usize = 4 * 1024 * 1024;
 const LONG_POLL: u64 = 37;
 const SHORT: u64 = 15;
+const SEND_TIMEOUT: u64 = 9;
+
+thread_local! {
+    // Each listener has its own thread. Never share a server hint across bindings.
+    static POLL_TIMEOUT: Cell<Duration> = const { Cell::new(Duration::from_secs(LONG_POLL)) };
+}
 
 #[derive(Debug, PartialEq, Eq, Clone, Copy)]
 pub(super) enum Failure {
+    /// The connection could not be established on either attempt. No POST was written.
+    NotConnected,
     Timeout,
     Expired,
     Other,
@@ -177,24 +187,68 @@ fn decode(status: StatusCode, reader: impl Read) -> Result<Value, Failure> {
     Ok(data)
 }
 
-fn call(req: Request) -> Result<Value, Failure> {
+fn client() -> Result<&'static Client, Failure> {
+    // Pool sockets and the blocking runtime only. Authorization and context
+    // are set on each individual request. This client stores no cookies.
+    static POOL: OnceLock<Client> = OnceLock::new();
+    if let Some(client) = POOL.get() {
+        return Ok(client);
+    }
     let client = Client::builder()
         .https_only(true)
         .no_proxy()
         .referer(false)
         .redirect(reqwest::redirect::Policy::none())
         .retry(reqwest::retry::never())
-        .connect_timeout(Duration::from_secs(8))
+        .pool_max_idle_per_host(4)
+        .pool_idle_timeout(Duration::from_secs(60))
+        .tcp_keepalive(Duration::from_secs(20))
+        .connect_timeout(Duration::from_secs(3))
         .build()
         .map_err(|_| Failure::Other)?;
-    let response = client.execute(req).map_err(|e| {
-        if e.is_timeout() {
-            Failure::Timeout
-        } else {
-            Failure::Other
+    // A startup failure is transient. Let the next poll initialize the pool.
+    Ok(POOL.get_or_init(|| client))
+}
+
+// The same client_id must survive a failed dial. A read timeout, lost
+// response, server error, or invalid body may follow a *delivered* message.
+// Never replay one of those, even when the response contained no receipt.
+fn retry_connect(
+    req: Request,
+    mut execute: impl FnMut(Request) -> Result<Value, Failure>,
+) -> Result<Value, Failure> {
+    let mut retry = req.try_clone().ok_or(Failure::Other)?;
+    let started = Instant::now();
+    match execute(req) {
+        Err(Failure::NotConnected) => {
+            std::thread::sleep(Duration::from_millis(150));
+            if let Some(limit) = retry.timeout().copied() {
+                let remaining = limit.saturating_sub(started.elapsed());
+                if remaining.is_zero() {
+                    return Err(Failure::Timeout);
+                }
+                *retry.timeout_mut() = Some(remaining);
+            }
+            execute(retry)
         }
-    })?;
-    decode(response.status(), response)
+        result => result,
+    }
+}
+
+fn call(req: Request) -> Result<Value, Failure> {
+    let client = client()?;
+    retry_connect(req, |req| {
+        let response = client.execute(req).map_err(|e| {
+            if e.is_connect() {
+                Failure::NotConnected
+            } else if e.is_timeout() {
+                Failure::Timeout
+            } else {
+                Failure::Other
+            }
+        })?;
+        decode(response.status(), response)
+    })
 }
 
 fn qr_request() -> Result<Request, Failure> {
@@ -238,25 +292,47 @@ pub(super) fn poll_qr(handle: &str, origin: &str, pin: &str) -> Result<Value, Fa
 }
 
 fn updates_request(origin: &str, token: &str, cursor: &str) -> Result<Request, Failure> {
-    post(
+    let mut req = post(
         origin,
         "/ilink/bot/getupdates",
         LONG_POLL,
         json!({"get_updates_buf":cursor,"base_info":base_info()}),
         Some(token),
-    )
+    )?;
+    *req.timeout_mut() = Some(POLL_TIMEOUT.get());
+    Ok(req)
+}
+
+fn poll_timeout(reply: &Value) -> Duration {
+    // iLink supplies milliseconds, normally 35 s. Leave room for transit,
+    // but bound the wait on a dead socket and reject zero/malformed hints.
+    match reply["longpolling_timeout_ms"].as_u64() {
+        Some(ms) if ms > 0 => Duration::from_millis(ms.clamp(10_000, 60_000) + 2_000),
+        _ => Duration::from_secs(LONG_POLL),
+    }
 }
 
 pub(super) fn updates(origin: &str, token: &str, cursor: &str) -> Result<Value, Failure> {
-    call(updates_request(origin, token, cursor)?)
+    let result = call(updates_request(origin, token, cursor)?);
+    POLL_TIMEOUT.set(match &result {
+        Ok(reply) => poll_timeout(reply),
+        Err(_) => Duration::from_secs(LONG_POLL),
+    });
+    result
 }
 
 fn acknowledged(data: &Value) -> bool {
-    matches!(code(data, "ret"), Ok(Some(0)))
-        || data["message_id"]
-            .as_str()
-            .is_some_and(|s| !s.trim().is_empty())
-        || data["message_id"].as_u64().is_some_and(|id| id != 0)
+    if !matches!(code(data, "errcode"), Ok(None | Some(0))) {
+        return false;
+    }
+    match code(data, "ret") {
+        Ok(Some(0)) => true,
+        Ok(None) => data["message_id"]
+            .as_u64()
+            .or_else(|| data["message_id"].as_str()?.parse::<u64>().ok())
+            .is_some_and(|id| id > 0),
+        _ => false,
+    }
 }
 
 fn send_request(
@@ -279,7 +355,13 @@ fn send_request(
             "item_list":[{"type":1,"text_item":{"text":text}}]},
         "base_info":base_info()
     });
-    post(origin, "/ilink/bot/sendmessage", SHORT, body, Some(token))
+    post(
+        origin,
+        "/ilink/bot/sendmessage",
+        SEND_TIMEOUT,
+        body,
+        Some(token),
+    )
 }
 
 pub(super) fn send(
@@ -313,6 +395,107 @@ mod tests {
 
     fn body(r: &Request) -> Value {
         serde_json::from_slice(r.body().unwrap().as_bytes().unwrap()).unwrap()
+    }
+
+    #[test]
+    fn shared_client_keeps_polling_and_reply_credentials_request_local() {
+        // No requests leave this test.
+        assert!(std::ptr::eq(client().unwrap(), client().unwrap()));
+        let poll = updates_request(HOME, "first", "first-cursor").unwrap();
+        let reply = send_request(HOME, "second", "owner", "context", "text", "cid").unwrap();
+        assert_eq!(poll.headers()[AUTHORIZATION], "Bearer first");
+        assert_eq!(reply.headers()[AUTHORIZATION], "Bearer second");
+        assert!(qr_request().unwrap().headers().get(AUTHORIZATION).is_none());
+        assert_eq!(reply.timeout(), Some(&Duration::from_secs(SEND_TIMEOUT)));
+    }
+
+    #[test]
+    fn retries_only_a_failed_dial_preserving_payload_and_remaining_budget() {
+        for next_result in [
+            Ok(json!({"ret":0})),
+            Err(Failure::NotConnected),
+            Err(Failure::Timeout),
+        ] {
+            let req = send_request(HOME, "demo", "owner", "ctx", "text", "stable").unwrap();
+            let expected = body(&req);
+            let mut attempts = 0;
+            let result = retry_connect(req, |attempt| {
+                attempts += 1;
+                assert_eq!(body(&attempt), expected);
+                assert_eq!(attempt.headers()[AUTHORIZATION], "Bearer demo");
+                if attempts == 1 {
+                    return Err(Failure::NotConnected);
+                }
+                assert!(attempt.timeout().copied().unwrap() < Duration::from_secs(SEND_TIMEOUT));
+                next_result.clone()
+            });
+            assert_eq!(attempts, 2);
+            assert_eq!(result, next_result);
+        }
+    }
+
+    #[test]
+    fn unknown_delivery_and_expired_or_failed_requests_are_never_replayed() {
+        for reply in [
+            Err(Failure::Timeout),
+            Err(Failure::Expired),
+            Err(Failure::Other),
+            Ok(json!({})),
+            Ok(json!({"ret":0})),
+        ] {
+            let req = send_request(HOME, "demo", "owner", "ctx", "text", "id").unwrap();
+            let mut attempts = 0;
+            let result = retry_connect(req, |_| {
+                attempts += 1;
+                reply.clone()
+            });
+            assert_eq!(attempts, 1);
+            assert_eq!(result, reply);
+        }
+    }
+
+    #[test]
+    fn bounded_server_timeout_affects_only_the_current_listener() {
+        let normal = Duration::from_secs(LONG_POLL);
+        for hint in [
+            json!({}),
+            json!({"longpolling_timeout_ms": -1}),
+            json!({"longpolling_timeout_ms": 0}),
+        ] {
+            assert_eq!(poll_timeout(&hint), normal);
+        }
+        assert_eq!(
+            poll_timeout(&json!({"longpolling_timeout_ms": u64::MAX})),
+            Duration::from_secs(62)
+        );
+        let fast = poll_timeout(&json!({"longpolling_timeout_ms": 10000}));
+        assert_eq!(fast, Duration::from_secs(12));
+        POLL_TIMEOUT.set(fast);
+        let req = updates_request(HOME, "demo", "cached-cursor").unwrap();
+        POLL_TIMEOUT.set(normal);
+        assert_eq!(req.timeout().copied(), Some(fast));
+        assert_eq!(body(&req)["get_updates_buf"], "cached-cursor");
+        assert_eq!(
+            poll_request("handle", HOME, "").unwrap().timeout().copied(),
+            Some(normal)
+        );
+    }
+
+    #[test]
+    fn explicit_failures_override_receipts_and_ambiguous_responses_do_not_count() {
+        for bad in [
+            json!({"errcode":0}),
+            json!({"ret":"unknown","message_id":"123"}),
+            json!({"ret":0,"errcode":"-14"}),
+            json!({"ret":-2,"message_id":123}),
+            json!({"message_id":"0"}),
+            json!({"message_id":" "}),
+            json!({"message_id":false}),
+        ] {
+            assert!(!acknowledged(&bad));
+        }
+        assert!(acknowledged(&json!({"message_id":u64::MAX})));
+        assert!(acknowledged(&json!({"ret":"0","errcode":0})));
     }
 
     #[test]

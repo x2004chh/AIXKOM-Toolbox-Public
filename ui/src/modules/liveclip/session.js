@@ -1,3 +1,4 @@
+import {useFeedback, ERROR_MS} from '../../useFeedback.js';
 
 import {useCallback, useEffect, useRef, useState} from 'react';
 
@@ -159,7 +160,8 @@ export function useMedia(client, mediaId, query) {
 }
 
 export function useAction(refresh) {
-  const [status, setStatus] = useState({busy: false});
+  const [feedback, setStatus, dismiss] = useFeedback(null, undefined, '录制与切片');
+  const status = feedback ? {...feedback, dismiss} : {busy:false};
   const outstanding = useRef(false);
   const retryIntent = useRef(new Map());
 
@@ -173,7 +175,7 @@ export function useAction(refresh) {
       expected_revision: revision,
     };
     retryIntent.current.delete(intent);
-    setStatus({busy: true});
+    setStatus({busy: true}, 0);
     try {
       const data = await operation(command);
       setStatus({busy: false, notice: typeof success === 'function' ? success(data) : success});
@@ -183,7 +185,7 @@ export function useAction(refresh) {
       if (command && (!error.code || error.retryable)) {
         retryIntent.current.set(intent, command.request_id);
       }
-      setStatus({busy: false, error});
+      setStatus({busy: false, error}, error.retryAtMs != null || ['revision_conflict','request_conflict'].includes(error.code) ? 0 : ERROR_MS);
       if (error.code === 'revision_conflict' || error.code === 'request_conflict') refresh?.();
     } finally {
       outstanding.current = false;

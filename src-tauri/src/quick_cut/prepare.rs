@@ -240,7 +240,7 @@ fn select_track<'a>(
             tracks
                 .iter()
                 .find(|t| t.transcript_id == id)
-                .ok_or(MISMATCH)?,
+                .ok_or("原字幕版本不可用，请重新选择字幕并创建新批次")?,
         )
     } else {
         tracks
@@ -393,7 +393,20 @@ pub(super) fn advance(
                     .iter()
                     .any(|&(a, b)| c.time.start_ms < b && c.time.end_ms > a)
         });
+        let tracks = poll_existing(|| service.transcripts(media_id))?;
+        let track = select_track(&tracks, Some(&report.transcript_revision_id))?.ok_or(MISMATCH)?;
+        let versions = poll_existing(|| service.rule_versions(None))?;
+        let rules = versions
+            .iter()
+            .find(|v| v.rule_version_id == report.rule_version_id && v.sha256 == report.rule_sha256)
+            .ok_or(MISMATCH)?;
+        let raw_hits = report.candidates.len();
+        let segments = track.segments.as_ref().ok_or(MISMATCH)?;
+        super::bounds::fit(&mut report, segments, &rules.canonical_rules, &state.gaps)?;
         if let Some(mut stats) = report.screening.take() {
+            let target = liveclip_rules::DurationPreference::speech();
+            stats.target_min_ms = Some(target.target_min_ms);
+            stats.target_max_ms = Some(target.target_max_ms);
             state.rules_only |= stats.ai_failed > 0;
             stats.excluded = report
                 .diagnostics
@@ -408,7 +421,7 @@ pub(super) fn advance(
                 .map(|c| (c.time.start_ms, c.time.end_ms))
                 .collect::<std::collections::BTreeSet<_>>();
             if ai.is_none() {
-                stats.rule_hits = times.len();
+                stats.rule_hits = raw_hits;
             }
             stats.preferred = stats
                 .target_min_ms
@@ -474,6 +487,7 @@ pub(super) fn advance(
         };
     }
     if let Some(track) = track {
+        state.transcript_id = Some(track.transcript_id.clone());
         if track.source == "asr" {
             let (backend, gaps) =
                 poll_existing(|| host.speech().window_status(&track.transcript_id))?;

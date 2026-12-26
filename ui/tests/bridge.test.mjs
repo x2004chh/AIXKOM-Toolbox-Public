@@ -208,22 +208,23 @@ test('shutdown maps confirmation IDs, sends both decisions, suppresses duplicate
     confirm: async ({active_tasks, confirmation_id}) => {
       assert.equal(active_tasks, 2);
       dialogs++;
-      return confirmation_id === 2;
+      return confirmation_id === 3 ? 'monitor' : confirmation_id === 2;
     },
     onStatus: ({state}) => statuses.push(state),
     onError: assert.fail,
   });
   await listener.ready;
-  for (const confirmation_id of [1, 1, 2]) {
+  for (const confirmation_id of [1, 1, 2, 3]) {
     await receive({payload: {state: 'confirm_required', confirmation_id, active_tasks: 2}});
   }
   await receive({payload: {state: 'timed_out', active_tasks: 2}});
-  assert.equal(dialogs, 2);
+  assert.equal(dialogs, 3);
   assert.deepEqual(commands, [
-    {name: 'shutdown_confirm', confirmationId: 1, accepted: false},
-    {name: 'shutdown_confirm', confirmationId: 2, accepted: true},
+    {name: 'shutdown_confirm', confirmationId: 1, accepted: false, keepMonitor: false},
+    {name: 'shutdown_confirm', confirmationId: 2, accepted: true, keepMonitor: false},
+    {name: 'shutdown_confirm', confirmationId: 3, accepted: true, keepMonitor: true},
   ]);
-  assert.deepEqual(statuses, ['open', 'stopping', 'timed_out']);
+  assert.deepEqual(statuses, ['open', 'stopping', 'stopping', 'timed_out']);
   listener.close();
   assert.equal(removed, true);
 });

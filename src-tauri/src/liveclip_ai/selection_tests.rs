@@ -306,3 +306,37 @@ fn temporary_outage_does_not_disable_the_rest_of_a_long_recording() {
     let s = r.screening.unwrap();
     assert_eq!((s.ai_ok, s.ai_failed, calls), (1, 5, 3));
 }
+
+#[test]
+fn crossing_and_private(){
+    for start in [110,126,129] {
+        let (mut input,mut report)=data();
+        input.segments=(0..240).map(|i|{
+            let mut s=input.segments[0].clone();
+            s.segment_id=format!("cue{i}");s.time=TimeSpan{start_ms:i*1000,end_ms:i*1000+1000};s
+        }).collect();
+        let c=&mut report.candidates[0];
+        c.evidence_segment_ids=(start..start+40).map(|i|format!("cue{i}")).collect();
+        c.time=TimeSpan{start_ms:start*1000,end_ms:(start+40)*1000};
+        let result=select_resilient(&input,report,"supplement","",true,|_,_|Err("offline".into())).unwrap();
+        assert_eq!(result.candidates.len(),1);
+    }
+    let (mut input,report)=data();
+    for (s,t) in input.segments.iter_mut().zip(["180 00","000000","hello@","example.org"]){s.text=t.into();}
+    let blocked=exclusions(&input.segments.iter().collect::<Vec<_>>(),&report);
+    assert_eq!(blocked[0].end_ms,37000);
+}
+
+#[test]
+fn speech_prompt_and_supplement_keep_a_single_complete_26s_cue(){
+    let (mut input,report)=timed();
+    input.rules.canonical_rules["duration_preference"]=json!(liveclip_rules::DurationPreference::speech());
+    input.segments.truncate(1);
+    input.segments[0].text="西装上身很好看。".into();
+    input.segments[0].time.end_ms=26_000;
+    let result=select(&input,report,"supplement","",|system,_|{
+        assert!(system.contains("25000 至 65000") && system.contains("优先选30～60秒"));
+        Ok(json!({"clips":[{"start":1,"end":1,"reason":"西装版型"}]}).to_string())
+    }).unwrap();
+    assert_eq!(result.candidates[0].time.end_ms,26000);
+}

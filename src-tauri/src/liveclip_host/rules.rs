@@ -30,20 +30,7 @@ struct FrozenRuleRequest {
 }
 
 impl LiveclipInstance {
-    /// Consumes the reserved short-task slot. IDs name immutable store revisions.
-    pub(crate) fn run_rules(&self, work: ClaimedWork) -> TaskResult<RulesReport> {
-        let ClaimedWork { task, slot: _slot } = work;
-        if task.request.kind != TaskKind::Rules {
-            return Err(invalid("liveclip_rules_claim_invalid"));
-        }
-        let owner = task.lease.identity;
-        let result = (|| {
-            if task.request.input_version != 1 {
-                return Err(invalid("liveclip_rules_input_version_invalid"));
-            }
-            let frozen: FrozenRuleRequest = serde_json::from_value(task.request.input)
-                .map_err(|_| invalid("liveclip_rules_frozen_ids_required"))?;
-            self.service.heartbeat(&owner, WORK_LEASE)?;
+    fn rule_input(&self,frozen:&FrozenRuleRequest)->TaskResult<RulesInput>{
             let media = self.speech.verified_media(&frozen.media_id)?;
             let track = self
                 .store
@@ -78,6 +65,40 @@ impl LiveclipInstance {
                     canonical_rules: rule.canonical_rules,
                 },
             };
+        Ok(input)
+    }
+    pub(crate) fn preview_ai(&self,request:serde_json::Value)->Result<serde_json::Value,String>{
+        use liveclip_service::RulesPort;
+        let req:FrozenRuleRequest=serde_json::from_value(request).map_err(|_|"请选择字幕和规则")?;
+        let input=self.rule_input(&req).map_err(|_|"字幕或规则不可用")?;
+        let mut report=RulesPort::report(&RuleEngine,&input).map_err(|_|"无法核对规则")?;
+        ai::shield(&input,&mut report);
+        let mut messages=Vec::new();
+        let mut total=0;
+        crate::liveclip_ai::selection::select_resilient(&input,report,&req.ai_mode,&req.ai_instructions,false,|system,body|{
+            ai::check_remote(body)?;
+            total+=body.len()+system.len();
+            if total>8*1024*1024{return Err("预览超过 8 MB，请改用本机模型".into());}
+            messages.push(serde_json::json!({"system":system,"data":body}));
+            Ok(r#"{"clips":[]}"#.into())
+        })?;
+        Ok(serde_json::json!({"messages":messages}))
+    }
+    /// Consumes the reserved short-task slot. IDs name immutable store revisions.
+    pub(crate) fn run_rules(&self, work: ClaimedWork) -> TaskResult<RulesReport> {
+        let ClaimedWork { task, slot: _slot } = work;
+        if task.request.kind != TaskKind::Rules {
+            return Err(invalid("liveclip_rules_claim_invalid"));
+        }
+        let owner = task.lease.identity;
+        let result = (|| {
+            if task.request.input_version != 1 {
+                return Err(invalid("liveclip_rules_input_version_invalid"));
+            }
+            let frozen: FrozenRuleRequest = serde_json::from_value(task.request.input)
+                .map_err(|_| invalid("liveclip_rules_frozen_ids_required"))?;
+            self.service.heartbeat(&owner, WORK_LEASE)?;
+            let input=self.rule_input(&frozen)?;
             if frozen.ai_mode.is_empty() {
                 self.service.run_rules_report(&owner, &input, &RuleEngine)
             } else {

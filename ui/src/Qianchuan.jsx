@@ -1,3 +1,5 @@
+import Feedback from './Feedback.jsx';
+import {useFeedback, NOTICE_MS} from './useFeedback.js';
 import {NOT_MIGRATED} from './bridge/runtime.js';
 import {checkedReply, scanResult, staleReply} from './qianchuanReply';
 import React, {useCallback, useEffect, useMemo, useRef, useState} from 'react';
@@ -83,7 +85,7 @@ function Receipt({rows, names}) {
     <Table columns={['商品 / 计划', '结果', '说明']} empty={!rows.length && '平台未返回逐项结果。'}>
       {rows.map((row, index) => <tr key={index}><td>{row.plan_name || row.name || names.get(row.id) || row.id}
         {row.accounts?.length>0 && <small>{row.accounts.join('、')}</small>}<small>{row.plan_id || row.id}</small></td>
-        <td>{statusNames[row.status] || row.status || '待核对'}</td><td>{row.message || '—'}</td></tr>)}
+        <td>{statusNames[row.status] || row.status || '待核对'}</td><td>{row.message || '—'}{row.journal_error && <small>进度未保存，请保留当前结果</small>}</td></tr>)}
     </Table></section>;
 }
 
@@ -105,7 +107,7 @@ export default function Qianchuan({active, ready, call}) {
   const [accountName,setAccountName]=useState(''),[changing,setChanging]=useState(false),changingRef=useRef(false);
   const busy=task || (changing?'正在核对开放平台授权与投放账户…':'');
   const accountGuard=useCallback(value=>{changingRef.current=value;setChanging(value);},[]);
-  const [error, setError] = useState(''), [notice, setNotice] = useState('');
+  const [error, setError] = useState(''), [notice, setNotice, dismissNotice] = useFeedback('', undefined, '千川乘方');
   const [tab, setTab] = useState('scan'), [filter, setFilter] = useState('all');
   const entryChosen=useRef(false);
   const [taskHost,setTaskHost]=useState(null),[queueWorking,setQueueWorking]=useState(false),[taskLocked,setTaskLocked]=useState(false);
@@ -203,7 +205,7 @@ export default function Qianchuan({active, ready, call}) {
   useEffect(()=>{
     if(!resolvedSessionFault(authFault,session.session,session.confirmations))return;
     setError('');setDiagnostic(null);setAuthFault(null);
-    setNotice(sessionName(authFault.key)+'会话已就绪。'+(recovery?.retry?'可重新执行刚才的读取。':''));
+    setNotice(sessionName(authFault.key)+'会话已就绪。'+(recovery?.retry?'可重新执行刚才的读取。':''),recovery?.retry ? 0 : NOTICE_MS);
   },[authFault,session.session,session.confirmations,recovery]);
   const [savedTemplate, setSavedTemplate] = useState(null);
   const apiPreferences=library.campaignPreferences;
@@ -219,7 +221,7 @@ export default function Qianchuan({active, ready, call}) {
   const loadedAccount = useRef(null),accountRevision=useRef(0);
   const [now, setNow] = useState(Date.now);
   const request = async (act, payload = {}) => {
-    const scoped=['scan','accounts','preview','publish','roi_preview','roi_apply','pause_retry','save_template','lookup_plans'].includes(act);
+    const scoped=['scan','accounts','preview','publish','roi_preview','roi_apply','local_receipts','pause_retry','save_template','lookup_plans'].includes(act);
     const stamp=accountRevision.current;
     if(scoped && (channelRef.current!=='api' || !account || libraryOwner!==account))throw Error('当前未选择已连接的 API 投放户，请在顶部选择开放平台 API 并连接账户。');
     try{
@@ -521,12 +523,18 @@ export default function Qianchuan({active, ready, call}) {
     <div hidden={tab!=='build' || channel==='api'} className="qc-batch-progress-host" ref={setBatchProgressHost}/>
     {!ready && <p className="qc-alert">请从桌面工具箱打开以连接本机服务。</p>}
     {(error || busy || reading || notice) && <div ref={errorBox} className={'qc-alert'+(error?' error':'')} role={error?'alert':'status'}
-      data-batch-message={(!error && Object.values(batchTasks).some(label=>task===label+'…')) || undefined}>{error || busy || reading || notice}
+      data-batch-message={(!error && Object.values(batchTasks).some(label=>task===label+'…')) || undefined}>{error || busy || reading || (recovery?.retry ? notice : <Feedback dismiss={dismissNotice}>{notice}</Feedback>)}
       {error && <Diagnostic info={diagnostic}/>}
       {recovery && (error || notice) && <div className="qc-controls">{error && recovery.kind && session.control(recovery.kind,!!busy,false,true)}
         {recovery.retry && <button disabled={!!busy || !!reading || !!session.working || (authFault && !!session.session?.login_open)} onClick={recovery.retry}>{recovery.label}</button>}</div>}</div>}
     {scan?.warnings?.map((warning, i) => <p className="qc-alert" key={i}>{String(warning)}</p>)}
     {typeof scan?.scope === 'string' && scan.scope && <p className="qc-help">{scan.scope}</p>}
+    {channel==='api' && account && ['build','roi'].includes(tab) && <button disabled={!!busy||!!reading} onClick={()=>run('读取本机回执…',async()=>{
+      const data=await request('local_receipts',{kind:tab});
+      if(!data?.rows?.length)throw Error('当前账户暂无此类本机回执。');
+      setReceipt({type:tab,rows:data.rows,names:new Map(),historical:true});
+    })}>查看最近一次本机回执</button>}
+    {receipt?.historical&&receipt.type===tab&&<p>历史快照仅供核对，未重新请求平台。部分成功或待核对的记录请勿重复提交。</p>}
     {receipt && receipt.type === tab && !(viewingSavedBatch && tab==='build') && <Receipt rows={receipt.rows} names={receipt.names}/>}
     {library.error && <p className="qc-alert error" role="alert">{library.error} <button onClick={library.reload}>重读本机设置</button></p>}
     {catalogOpen && active && library.loaded && <QianchuanCatalog products={catalogRows} library={library} onChange={changeExclusions} onClose={()=>setCatalogOpen(false)}/>}

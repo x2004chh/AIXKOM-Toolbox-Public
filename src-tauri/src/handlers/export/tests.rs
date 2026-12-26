@@ -469,7 +469,7 @@ fn validates_output_path_before_creation() {
 }
 
 #[test]
-fn history_is_atomic_bounded_and_newest_first() {
+fn history_is_atomic_retained_and_newest_first() {
     let dir = tempfile::tempdir().unwrap();
     let path = dir.path().join(HISTORY);
     let before: Vec<_> = (0..102).map(|id| json!({"id":id})).collect();
@@ -479,7 +479,8 @@ fn history_is_atomic_bounded_and_newest_first() {
         "results":[{"compliant":false,"error":"a"},{"compliant":false},{"compliant":true}]});
     write_history(dir.path(), &status).unwrap();
     let rows = read_json::<Vec<Value>>(&path).unwrap();
-    assert_eq!(rows.len(), 100);
+    assert_eq!(rows.len(), 103);
+    assert_eq!(rows[102]["id"],101);
     assert_eq!(rows[0]["id"], "latest");
     assert_eq!(rows[0]["failed"], 1);
     assert_eq!(rows[0]["needs_review"], 1);
@@ -507,7 +508,12 @@ fn bad_state_files_fall_back_and_interrupted_state_is_recovered() {
     assert_eq!(recovered["interrupted"], true);
     assert_eq!(recovered["cancelled"], true);
     write_history(dir.path(), recovered).unwrap();
-    assert_eq!(read_json::<Vec<Value>>(&history).unwrap().len(), 1);
+    assert_eq!(fs::read(&history).unwrap(),b"{bad");
+    assert!(history_issue(dir.path()));
+    atomic_json(&history,&vec![json!({"id":"old"})]).unwrap();
+    write_history(dir.path(),recovered).unwrap();
+    assert!(!history_issue(dir.path()));
+    assert_eq!(read_json::<Vec<Value>>(&history).unwrap().len(), 2);
 }
 
 #[test]
@@ -540,4 +546,16 @@ fn compressor_config_validates_original_error_messages() {
     ] {
         assert_eq!(message(&compressor(&ctx, &config).err().unwrap()), expected);
     }
+}
+
+#[test]
+fn history_large_pages_are_recoverable() {
+ let dir=tempfile::tempdir().unwrap();let root=dir.path();
+ let before:Vec<_>=(0..10000).map(|id|json!({"id":id})).collect();
+ atomic_json(&root.join(HISTORY),&before).unwrap();
+ write_history(root,&json!({"id":"new"})).unwrap();
+ let mut rows=read_history(&root.join(HISTORY)).unwrap();
+ assert_eq!(rows.len(),500);
+ for i in 0..20{rows.extend(older_images(root,i).unwrap()["rows"].as_array().unwrap().clone());}
+ assert_eq!(&rows[1..],before);
 }

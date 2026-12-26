@@ -1,4 +1,5 @@
 
+import {useRecords} from '../../Records.jsx';
 import React, {useCallback, useState} from 'react';
 import {available} from './client.js';
 import {useView} from './session.js';
@@ -41,7 +42,8 @@ export default function LibraryPage(props) {
   const canCut = available(features, 'quick_cut');
   const quick = useQuickCut(canCut && query.enabled, selection, media, fresh);
   const checked = canCut ? quick.checked : manual;
-  const active = quick.data?.imports.some(row=>row.removed && row.media_id && row.media_id===selection.mediaId) ? null :
+  const records=useRecords();
+  const active = records.removed["media:"+selection.mediaId] || quick.data?.imports.some(row=>row.removed && row.media_id && row.media_id===selection.mediaId) ? null :
     media.find(row => row.media_id === selection.mediaId && row.sealed) ||
     quick.data?.imports.find(row => row.media_id && row.media_id === selection.mediaId);
   const canImport = available(features, 'local_import') && available(features, 'choose_local_media');

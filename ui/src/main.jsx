@@ -1,5 +1,10 @@
+import {useFeedback, ERROR_MS, NOTICE_MS} from './useFeedback.js';
 import React, {useEffect, useMemo, useRef, useState} from 'react';
+import NotificationCenter from './NotificationCenter.jsx';
+import {startNotifications} from './notificationStore.js';
+import TaskCenter from './TaskCenter.jsx';
 import {createRoot} from 'react-dom/client';
+import {DataSettings, ImageHistory, useRecords, records, recentImages, imageKey} from './Records.jsx';
 import {bridge, call, listenForShutdown} from './bridge/index.js';
 import {listen} from '@tauri-apps/api/event';
 import {invoke} from '@tauri-apps/api/core';
@@ -41,11 +46,28 @@ function NumberField({label,value,onChange,min=0,max=16000,suffix,disabled=false
 function Section({title,hint,action,children}){return <section className="form-section"><div className="section-label"><h3>{title}</h3>{action||hint&&<small>{hint}</small>}</div>{children}</section>}
 function ChoiceGroup({label,value,onChange,options}){return <div role="group" aria-label={label} className="choice-group">{options.map(o=>{const [v,t]=typeof o==='string'?[o,o]:o;return <button key={v} className={value===v?'active':''} onClick={()=>onChange(v)} aria-pressed={value===v}>{t}</button>})}</div>}
 
+function useEdition(){
+ const [info,setInfo]=useState(null);
+ useEffect(()=>{
+  if(!bridge.tauri)return;
+  let active=true;
+  invoke('app_info').then(v=>{if(active)setInfo(v)}).catch(()=>{});
+  return ()=>{active=false};
+ },[]);
+ const e=info?.edition;
+ const current=e?.current || (info?.version?'v'+info.version:'');
+ const status=e?.newer?'有新版':e?.latest?'本机最新':'';
+ const detail=e?[e.current,e.newer?'本机新版 '+e.latest:status||'未比对本机版本','Git '+e.commit].join(' · '):current;
+ return {current,status,detail,newer:e?.newer};
+}
 function App(){
+ const edition=useEdition();
+ const recordPrefs=useRecords();
  const [grade,setGrade]=useState({edits:{},presets:[]});
  const [ready,setReady]=useState(bridge.isReady),[booted,setBooted]=useState(false);
  const [bridgeFeatures,setBridgeFeatures]=useState(null);
  const [moduleCapabilities,setModuleCapabilities]=useState(null);
+ const [center,setCenter]=useState(false);
  const [liveclipDrain,setLiveclipDrain]=useState(false);
  const [closeRequest,setCloseRequest]=useState(null);
  const confirmClose=useRef(null);
@@ -62,13 +84,13 @@ function App(){
  const estimateRevision=useRef(0);
  const [prefs,setPrefs]=useState({theme:'light',reduce_motion:false}),[history,setHistory]=useState([]),[drawer,setDrawer]=useState(null);
  const [progress,setProgress]=useState(INITIAL_PROGRESS),[preview,setPreview]=useState(null),[previewBusy,setPreviewBusy]=useState(false),[previewError,setPreviewError]=useState(''),[original,setOriginal]=useState(false);
- const [toast,setToast]=useState(null),[actionBusy,setActionBusy]=useState(''),[search,setSearch]=useState(''),[showResults,setShowResults]=useState(false),[editRule,setEditRule]=useState(null),[ruleSaving,setRuleSaving]=useState(false);
+ const [toast,setToast,dismissToast]=useFeedback(null),[actionBusy,setActionBusy]=useState(''),[search,setSearch]=useState(''),[showResults,setShowResults]=useState(false),[editRule,setEditRule]=useState(null),[ruleSaving,setRuleSaving]=useState(false);
  const request=useRef(0),oldRunning=useRef(false),progressBusy=useRef(false),sessionLoaded=useRef(false),selectedBeforeAdd=useRef(new Set());
  const currentTool=toolById.get(tool);
  const imageWorkspace=currentTool?.workspace==='images';
  const acceptsImageDrops=tool==='home'||imageWorkspace||tool==='color-grade';
  const isDark=prefs.theme==='dark';
- const notify=(text,type='info')=>setToast({text,type});
+ const notify=(text,type='info')=>setToast({text,type,source:currentTool?.label || '工具箱'},type==='error'?ERROR_MS:NOTICE_MS);
  const run=async(name,...args)=>{try{return await call(name,...args)}catch(e){notify(e.message||String(e),'error');return null}};
  const changeComp=(key,value)=>setCompressor(s=>({...s,[key]:value}));
  const changeWm=(key,value)=>setWatermark(s=>({...s,[key]:value}));
@@ -108,9 +130,11 @@ function App(){
      },
      onError:error=>notify(error.message,'error'),
    });
+   const publishHold=bridge.tauri ? listen("publish-hold",e=>notify(e.payload,"error")) : null;
    const activation=bridge.tauri ? listen('liveclip-activate',()=>setTool('liveclip')) : null;
    const unsubscribe=bridge.onReady(()=>setReady(true),error=>notify('启动失败：'+error.message,'error'));
    return ()=>{
+     publishHold?.then(dispose=>dispose()).catch(()=>{});
      unsubscribe();
      activation?.then(dispose=>dispose()).catch(()=>{});
      shutdown?.close?.();
@@ -125,7 +149,6 @@ function App(){
  };
  useEffect(()=>{if(!ready)return;let live=true;(async()=>{try{const r=await call('bootstrap');if(!live)return;if(bridge.tauri)setBridgeFeatures(r.bridge_features);setModuleCapabilities(r.module_capabilities??null);const list=r.items||[];setItems(list);setChecked(new Set(list.map(itemID)));setActiveId(list[0]?itemID(list[0]):null);setOutput(r.output||'');setRules(r.rules||[]);setWatermarks(r.watermarks||[]);setPresets(r.presets||[]);setHistory(r.history||[]);setPrefs(p=>({...p,...r.preferences}));const s=r.session||{};if(s.watermark_text?.kind==='文字水印')textWatermarkRef.current=visualWatermark(s.watermark_text);if(s.grade&&typeof s.grade.edits==='object'&&Array.isArray(s.grade.presets))setGrade(s.grade);setWatermarkBatch(normalizeWatermarkBatch(s.watermark_batch));if(Array.isArray(s.compressor?.rule_keys))setCompressor(v=>({...v,...s.compressor,watermark_mode:s.compressor.watermark_mode||'with'}));else{const d=(r.rules||[]).filter(q=>/抖|douyin|doudian/i.test(String(q.platform)+' '+String(q.key)));setCompressor(v=>({...v,...s.compressor,watermark_mode:s.compressor?.watermark_mode||'with',rule_keys:(d.length?d:(r.rules||[]).slice(0,1)).map(q=>q.key)}))}if(s.watermark)setWatermark(v=>({...v,...visualWatermark(s.watermark),watermark_id:s.watermark.watermark_id||(s.watermark.image_path&&s.watermark.image_path!=='__builtin__'?'':'builtin')}));if(['large','compact'].includes(s.thumb_size))setThumbSize(s.thumb_size);if(s.tool==='home'||toolById.has(s.tool))setTool(s.tool);sessionLoaded.current=true;setBooted(true);if(bridge.tauri&&r.bridge_features?.progress===false)return;const p=await call('progress');if(live&&p){setProgress({...INITIAL_PROGRESS,...p});oldRunning.current=!!p.running;}}catch(e){notify('启动失败：'+e.message,'error')}})();return()=>{live=false}},[ready]);
  useEffect(()=>{document.documentElement.dataset.reduceMotion=String(!!prefs.reduce_motion);},[prefs.reduce_motion]);
- useEffect(()=>{if(!toast)return;const timer=setTimeout(()=>setToast(current=>current===toast?null:current),3000);return()=>clearTimeout(timer)},[toast]);
  useEffect(()=>{if(!booted||!sessionLoaded.current||bridgeFeatures?.save_session===false)return;const timer=setTimeout(()=>{run('save_session',{schema_version:2,tool,compressor,watermark,watermark_text:textWatermarkRef.current,watermark_batch:rememberWatermark(watermarkBatch,watermark),thumb_size:thumbSize,grade})},500);return()=>clearTimeout(timer)},[tool,compressor,watermark,watermarkBatch,thumbSize,grade,booted,bridgeFeatures]);
  useEffect(()=>{if(!ready||!activeId||!imageWorkspace||dragActive){setPreviewBusy(false);return;}let seq=++request.current;setPreviewBusy(true);setPreviewError('');const timer=setTimeout(async()=>{try{const r=await call('preview',activeId,visualTool,{...visualConfig,original});if(seq!==request.current)return;if(visualTool==='watermark'){const key=watermarkSourceKey(visualConfig);setPreview(previous=>({...r,sourceKey:key,source_aspect:r.source_aspect||r.mark?.source_aspect||(previous?.sourceKey===key?previous.source_aspect:null)}))}else setPreview(r);setPreviewError(r.error||'')}catch(e){if(seq===request.current){setPreview(null);setPreviewError(e.message)}}finally{if(seq===request.current)setPreviewBusy(false)}},200);return()=>{clearTimeout(timer);request.current++}},[ready,activeId,tool,visualTool,visualConfig,original,rules,dragActive]);
  useEffect(()=>{
@@ -222,6 +245,8 @@ function App(){
  const saveTemplate=async()=>{const inGrade=tool==='color-grade';const r=await run('save_template',inGrade?'watermark':tool,inGrade?editorWatermarkConfig:currentConfig);if(r?.path)notify('模板已保存。','success')};
  const loadTemplate=async()=>{const r=await run('load_template');if(r?.config){if(tool==='color-grade'&&r.tool!=='watermark'){notify('请选择批量水印模板。','error');return}if(r.tool==='compressor'){setCompressor(s=>({...s,...r.config}));if(r.config.watermark)setWatermark({...DEFAULT_WM,...visualWatermark(r.config.watermark),watermark_id:r.config.watermark.watermark_id||(r.config.watermark.image_path&&r.config.watermark.image_path!=='__builtin__'?'':'builtin')});setTool('compressor')}else{const batch=selectionFromTemplate(r.config,rememberWatermark(watermarkBatchRef.current,watermarkRef.current));const currentId=r.config.watermark_id||(r.config.image_path&&r.config.image_path!=='__builtin__'?'':'builtin');const config=r.config.watermark_configs?.find(c=>c.watermark_id===currentId)||r.config;const mark=watermarks.find(m=>m.id===currentId);const next={...DEFAULT_WM,...visualWatermark(config),watermark_id:currentId,...(mark&&config.kind!=='文字水印'?{watermark_name:mark.name,image_path:mark.image_path}:{})};setWatermark(next);setWatermarkBatch(rememberWatermark(batch,next));if(tool!=='color-grade')setTool('watermark')}notify('模板已载入。','success')}};
  const updatePrefs=async patch=>{const next={...prefs,...patch};setPrefs(next);await run('update_preferences',next)};
+ useEffect(()=>{if(ready&&bridge.tauri)records('read')},[ready]);
+ const recent=recentImages(history,recordPrefs);
  const openDrawer=async name=>{setDrawer(name);if(name==='history'){const r=await run('history');if(Array.isArray(r))setHistory(r)}};
  const nav=next=>{dragDepth.current=0;setDragOver(false);setTool(next);setSettingsTab('compression');setOriginal(false);setShowResults(false)};
  useEffect(()=>{
@@ -258,12 +283,13 @@ function App(){
  }
 
  return <Theme theme={neutralTheme} mode={prefs.theme}><div className={'app '+(isDark?'dark':'light')}>
-  <header className="topbar"><button className="brand" onClick={()=>nav('home')} aria-label="返回工作台"><span className="brand-symbol">A<span>·</span></span><span><strong>AIXKOM</strong><small>电商工具箱</small></span></button>
+  <header className="topbar"><button className="brand" onClick={()=>nav('home')} aria-label="返回工作台"><span className="brand-symbol">A<span>·</span></span><span className="brandMeta" title={edition.detail}><span><strong>AIXKOM</strong><small>电商工具箱</small></span>
+   {edition.current&&<span className="buildLabel">{edition.current}{edition.status&&<b className={edition.newer?'newer':''}>{edition.status}</b>}</span>}</span></button>
    <nav className="main-nav" aria-label="主要导航">
     <button className={tool==='home'?'active':''} aria-current={tool==='home'?'page':undefined} onClick={()=>nav('home')}><Layers3 size={15}/><span>工作台</span></button>
     {tools.map(({id,label,icon:ToolIcon})=><button key={id} className={tool===id?'active':''} aria-current={tool===id?'page':undefined} onClick={()=>nav(id)}><ToolIcon size={16} strokeWidth={1.7}/><span>{label}</span></button>)}
    </nav>
-   <div className="top-actions"><button className={'task-top '+(progress.running?'has-running':'')} onClick={()=>openDrawer('history')} title="任务记录"><Clock3 size={16}/><span>{progress.running?'处理中':'任务记录'}</span>{progress.running&&<i/>}</button><button className="icon-button" aria-label={isDark?'切换浅色':'切换深色'} onClick={()=>updatePrefs({theme:isDark?'light':'dark'})}>{isDark?<Sun size={17}/>:<Moon size={17}/>}</button><button className="icon-button" aria-label="设置" onClick={()=>setDrawer('settings')}><Settings2 size={18}/></button></div>
+   <div className="top-actions"><NotificationCenter closing={!!closeRequest}/>{bridge.tauri&&<button className="task-top" onClick={()=>setCenter(true)}>任务中心</button>}<button className={'task-top '+(progress.running?'has-running':'')} onClick={()=>openDrawer('history')} title="任务记录"><Clock3 size={16}/><span>{progress.running?'处理中':'任务记录'}</span>{progress.running&&<i/>}</button><button className="icon-button" aria-label={isDark?'切换浅色':'切换深色'} onClick={()=>updatePrefs({theme:isDark?'light':'dark'})}>{isDark?<Sun size={17}/>:<Moon size={17}/>}</button><button className="icon-button" aria-label="设置" onClick={()=>setDrawer('settings')}><Settings2 size={18}/></button></div>
   </header>
 
   {!ready&&<div className="connection-note"><LoaderCircle size={14}/> 正在连接桌面服务，请从工具箱程序打开。</div>}
@@ -271,9 +297,9 @@ function App(){
   {tool==='home'?<main className="home-page page-in">
     <section className="home-hero"><h1>抖音电商工作台</h1></section>
     <ToolDirectory onOpen={nav} onHover={cardHover}/>
-    <section className="home-recent"><div className="home-section-heading"><h2>最近任务</h2><button className="text-button" onClick={()=>openDrawer('history')}>查看全部 <ArrowRight size={13}/></button></div>
+    <section className="home-recent"><div className="home-section-heading"><h2>最近任务</h2>{!!recent.length&&<button className="text-button" title="历史记录仍保留" onClick={()=>records('archive',{keys:history.map(imageKey)})}>清空最近</button>}<button className="text-button" onClick={()=>openDrawer('history')}>查看全部 <ArrowRight size={13}/></button></div>
       {progress.running&&<div className="recent-row live"><LoaderCircle className="spin" size={16}/><div><strong>图片正在处理中</strong><small>{progress.done} / {progress.total} 项</small></div><button onClick={()=>setDrawer('history')}>查看进度</button></div>}
-      {!history.length&&!progress.running?<div className="history-empty"><Clock3 size={18}/><span>还没有处理记录。完成第一批图片后，会显示在这里。</span></div>:history.slice(0,3).map((h,i)=><HistoryRow key={h.id||i} item={h}/>)}
+      {!recent.length&&!progress.running?<div className="history-empty"><Clock3 size={18}/><span>暂无最近任务。可在「查看全部」查找历史。</span></div>:recent.map((h,i)=><HistoryRow key={h.id||i} item={h}/>)}
     </section>
    </main>:imageWorkspace?<>
     <div className="workspace-title"><div><span className="eyebrow">{tool==='compressor'?'IMAGE OPTIMIZER':'BATCH WATERMARK'}</span><h1>{currentTool.label}<span>{tool==='compressor'?'图片规格与体积，一次整理':'让每张主图，都带上品牌标记'}</span></h1></div><div className="template-actions"><Button label="加载模板" size="sm" variant="ghost" icon={<Folder size={14}/>} onClick={loadTemplate} isDisabled={!ready}/><Button label="保存模板" size="sm" variant="secondary" icon={<Save size={14}/>} onClick={saveTemplate} isDisabled={!ready}/></div></div>
@@ -323,18 +349,19 @@ function App(){
   {nameDialog&&<div className="modal-backdrop" onClick={()=>!nameBusy&&setNameDialog(null)}><form className="result-dialog name-dialog" role="dialog" aria-modal="true" aria-label={nameDialog.title} onClick={e=>e.stopPropagation()} onSubmit={e=>{e.preventDefault();submitName()}}><div className="dialog-heading"><h2>{nameDialog.title}</h2><button type="button" className="icon-button" aria-label="关闭命名窗口" disabled={nameBusy} onClick={()=>setNameDialog(null)}><X size={18}/></button></div>{nameDialog.kind==='preset-delete'?<p>删除“{nameDialog.value}”预设？已生成的图片和水印素材会保留。</p>:<label className="name-field"><span>{nameDialog.kind==='watermark'?'水印备注名称':'预设备注名称'}</span><input autoFocus aria-label="名称" value={nameDialog.value} onChange={e=>setNameDialog(s=>({...s,value:e.target.value}))} placeholder={nameDialog.kind==='watermark'?'例如：AIXKOM 白色品牌标':'例如：黑衣右下角 30%'} maxLength={80}/></label>}<p className="helper">{nameDialog.kind==='watermark'?'导出时以水印名称建立文件夹。':'预设保存在本机，重新打开工具箱后仍可选择。'}</p><div className="dialog-actions"><button className="dialog-cancel" type="button" disabled={nameBusy} onClick={()=>setNameDialog(null)}>取消</button><button type="submit" className="dialog-submit" disabled={nameBusy||!nameDialog.value.trim()}>{nameBusy?'保存中':nameDialog.kind==='preset-delete'?'确认删除':'保存'}</button></div></form></div>}
   {editRule&&<div className="modal-backdrop" onClick={()=>setEditRule(null)}><section className="rule-dialog result-dialog" role="dialog" aria-modal="true" aria-label="编辑输出规格" onClick={e=>e.stopPropagation()}><div className="dialog-heading"><div><span className="eyebrow">OUTPUT RULE</span><h2>{editRule.name}</h2></div><button className="icon-button" aria-label="关闭规格编辑" onClick={()=>setEditRule(null)}><X size={18}/></button></div><div className="number-pair"><NumberField label="宽度" value={editRule.width} min={1} suffix="px" onChange={v=>setEditRule(s=>({...s,width:v}))}/><NumberField label="高度" value={editRule.height} min={1} suffix="px" onChange={v=>setEditRule(s=>({...s,height:v}))}/></div><NumberField label="体积上限" value={editRule.max_kb} min={20} max={51200} suffix="KB" onChange={v=>setEditRule(s=>({...s,max_kb:v}))}/><p className="helper">修改保存到工具箱的独立规格配置，供后续任务使用。</p><div className="dialog-actions"><Button label={ruleSaving?'保存中':'保存规格'} size="sm" variant="primary" onClick={applyRule} isDisabled={ruleSaving}/></div></section></div>}
   {showResults&&<div className="modal-backdrop" onClick={()=>setShowResults(false)}><section className="result-dialog" role="dialog" aria-modal="true" aria-label="处理结果" onClick={e=>e.stopPropagation()}><div className="dialog-heading"><div><span className="eyebrow">BATCH RESULTS</span><h2>{progress.cancelled?'已停止处理':'本批处理结果'}</h2></div><button className="icon-button" aria-label="关闭结果" onClick={()=>setShowResults(false)}><X size={18}/></button></div><div className="result-counts"><span>已保存 <strong>{progress.success}</strong></span><span>失败 <strong>{failedCount}</strong></span><span>已处理 <strong>{progress.done} / {progress.total}</strong></span></div><p className="helper">保存成功不等于规格达标；请查看每项的实际结果。</p><Results results={progress.results||[]} failures={progress.failures||[]}/><div className="dialog-actions">{failedCount>0&&<Button label="重试失败项" size="sm" variant="secondary" onClick={retry} isDisabled={progress.running}/>}<Button label="打开输出文件夹" size="sm" variant="primary" onClick={()=>run('open_output')}/></div></section></div>}
-  {drawer&&<div className="drawer-backdrop" onClick={()=>setDrawer(null)}><aside className="drawer" role="dialog" aria-label={drawer==='history'?'任务记录':'设置'} aria-modal="true" onClick={e=>e.stopPropagation()}><div className="dialog-heading"><div><span className="eyebrow">{drawer==='history'?'TASK HISTORY':'PREFERENCES'}</span><h2>{drawer==='history'?'任务记录':'工作台设置'}</h2></div><button className="icon-button" aria-label="关闭面板" onClick={()=>setDrawer(null)}><X size={18}/></button></div>{drawer==='settings'?<><Section title="界面外观"><ChoiceGroup label="界面主题" value={prefs.theme} onChange={v=>updatePrefs({theme:v})} options={[["light","浅色"],["dark","深色"]]}/><p className="helper">深色首页有轻微光影反馈，预览图片保持原色。</p></Section><Section title="动画与性能"><CheckboxInput label="减少动效" value={!!prefs.reduce_motion} onChange={v=>updatePrefs({reduce_motion:v})}/><p className="helper">关闭页面过渡和装饰动画，操作反馈正常显示。</p></Section><Section title="文件输出"><div className="settings-path">{output||'尚未设置输出位置'}</div><Button label="选择输出文件夹" variant="secondary" size="sm" onClick={chooseOutput}/><p className="helper">导出生成新文件，重名自动编号。水印素材库会保存独立副本，添加后可反复使用。</p></Section>{bridge.tauri&&<Section title="1.11 数据导入"><Button label="从 1.11 导入数据" variant="secondary" size="sm" onClick={()=>window.dispatchEvent(new Event('aixkom-upgrade-import'))}/><p className="helper">查看 1.11 可导入的数据，勾选确认后才会生效。</p></Section>}<div className="about-block"><strong>AIXKOM 电商工具箱</strong><span>{tools.map(t=>t.label).join(' · ')}</span></div></>:<><div className="current-job"><h3>当前任务</h3>{progress.running?<><div className="job-top"><LoaderCircle className="spin" size={17}/><span>{progress.done} / {progress.total} 项</span><button onClick={()=>run('stop_export')}>停止</button></div><progress value={progress.done} max={Math.max(1,progress.total)}/><p>已保存 {progress.success} 项，失败 {failedCount} 项。</p></>:completed?<><p>{progress.cancelled?'已停止':'处理结束'} · 已保存 {progress.success} 项</p><button className="inline-link" onClick={()=>{setDrawer(null);setShowResults(true)}}>查看本批结果 <ArrowRight size={13}/></button></>:<p>没有正在执行的任务</p>}</div><div className="history-list"><h3>历史记录</h3>{history.length?history.map((h,i)=><HistoryRow key={h.id||i} item={h}/>):<p className="helper">完成第一批图片后会显示记录。</p>}</div></>}</aside></div>}
+  {drawer&&<div className="drawer-backdrop" onClick={()=>setDrawer(null)}><aside className="drawer" role="dialog" aria-label={drawer==='history'?'任务记录':'设置'} aria-modal="true" onClick={e=>e.stopPropagation()}><div className="dialog-heading"><div><span className="eyebrow">{drawer==='history'?'TASK HISTORY':'PREFERENCES'}</span><h2>{drawer==='history'?'任务记录':'工作台设置'}</h2></div><button className="icon-button" aria-label="关闭面板" onClick={()=>setDrawer(null)}><X size={18}/></button></div>{drawer==='settings'?<><Section title="数据管理"><DataSettings/></Section><Section title="界面外观"><ChoiceGroup label="界面主题" value={prefs.theme} onChange={v=>updatePrefs({theme:v})} options={[["light","浅色"],["dark","深色"]]}/><p className="helper">深色首页有轻微光影反馈，预览图片保持原色。</p></Section><Section title="动画与性能"><CheckboxInput label="减少动效" value={!!prefs.reduce_motion} onChange={v=>updatePrefs({reduce_motion:v})}/><p className="helper">关闭页面过渡和装饰动画，操作反馈正常显示。</p></Section><Section title="文件输出"><div className="settings-path">{output||'尚未设置输出位置'}</div><Button label="选择输出文件夹" variant="secondary" size="sm" onClick={chooseOutput}/><p className="helper">导出生成新文件，重名自动编号。水印素材库会保存独立副本，添加后可反复使用。</p></Section>{bridge.tauri&&<Section title="1.11 数据导入"><Button label="从 1.11 导入数据" variant="secondary" size="sm" onClick={()=>window.dispatchEvent(new Event('aixkom-upgrade-import'))}/><p className="helper">查看 1.11 可导入的数据，勾选确认后才会生效。</p></Section>}<div className="about-block"><strong>AIXKOM 电商工具箱</strong>{edition.detail&&<span>{edition.detail}</span>}<span>{tools.map(t=>t.label).join(' · ')}</span></div></>:<><div className="current-job"><h3>当前任务</h3>{progress.running?<><div className="job-top"><LoaderCircle className="spin" size={17}/><span>{progress.done} / {progress.total} 项</span><button onClick={()=>run('stop_export')}>停止</button></div><progress value={progress.done} max={Math.max(1,progress.total)}/><p>已保存 {progress.success} 项，失败 {failedCount} 项。</p></>:completed?<><p>{progress.cancelled?'已停止':'处理结束'} · 已保存 {progress.success} 项</p><button className="inline-link" onClick={()=>{setDrawer(null);setShowResults(true)}}>查看本批结果 <ArrowRight size={13}/></button></>:<p>没有正在执行的任务</p>}</div><ImageHistory history={history} Row={HistoryRow}/></>}</aside></div>}
   <UpgradeImport call={call} ready={bridge.tauri && ready && booted} onApplied={async()=>{const r=await call('bootstrap');setOutput(r.output||'');setRules(r.rules||[]);setWatermarks(r.watermarks||[]);setPresets(r.presets||[]);setPrefs(p=>({...p,...r.preferences}));}}/>
+  {center&&!closeRequest&&<TaskCenter close={()=>setCenter(false)} nav={nav} history={()=>openDrawer("history")} progress={progress}/>}
   {closeRequest&&<div className="modal-backdrop"><section className="result-dialog" role="alertdialog" aria-modal="true" aria-labelledby="shutdown-title" aria-describedby="shutdown-details" onKeyDown={e=>{if(e.key==='Escape')answerClose(false)}}>
-    <h2 id="shutdown-title">停止任务并退出？</h2>
-    <p id="shutdown-details">还有 {closeRequest.activeTasks} 项任务正在运行。</p>
-    <div className="dialog-actions"><button className="dialog-cancel" autoFocus onClick={()=>answerClose(false)}>继续运行</button><button className="dialog-submit" onClick={()=>answerClose(true)}>停止任务并退出</button></div>
+    <h2 id="shutdown-title">关闭工作台？</h2>
+    <p id="shutdown-details">关闭工作台会停止前台任务。选择保留监控，抖音录制和微信遥控会继续运行。</p>
+    <div className="dialog-actions"><button className="dialog-cancel" autoFocus onClick={()=>answerClose(false)}>取消</button><button className="dialog-cancel" onClick={()=>answerClose(true)}>全部停止并退出</button><button className="dialog-submit" onClick={()=>answerClose('monitor')}>关闭工作台，保留监控</button></div>
   </section></div>}
   {liveclipDrain&&<div className="modal-backdrop"><section className="result-dialog" role="alertdialog" aria-label="直播工作台正在保存并退出">
     <p>直播工作台正在保存并退出。</p>
     <button onClick={async()=>{if(window.confirm('强制退出会保留未完成记录，供下次启动恢复。现在退出？')){try{await invoke('liveclip_force_exit')}catch(error){notify(String(error),'error')}}}}>强制退出</button>
   </section></div>}
-  {toast&&<div className={'toast '+toast.type} role="status">{toast.type==='success'?<Check size={17}/>:<CircleHelp size={17}/>}<span>{toast.text}</span><button onClick={()=>setToast(null)} aria-label="关闭提示"><X size={14}/></button></div>}
+  {toast&&<div role={toast.type==='error'?'alert':'status'}><button type="button" className={'toast '+toast.type} title="点击关闭提示" onClick={dismissToast}>{toast.type==='success'?<Check size={17}/>:<CircleHelp size={17}/>}<span>{toast.text}</span><X size={14} aria-label="关闭提示"/></button></div>}
  </div></Theme>
 }
 
@@ -342,4 +369,5 @@ function HistoryRow({item}){const entry=toolById.get(item.tool);const name=entry
 function Results({results,failures}){const saved=results.filter(r=>!r.error&&(r.path||r.output));return <div className="results-scroll">{saved.length>0&&<table><thead><tr><th>输出文件</th><th>水印</th><th>尺寸</th><th>体积</th><th>规格核验</th></tr></thead><tbody>{saved.map((r,i)=><tr key={r.path||r.output||i}><td title={r.path||r.output}>{r.name||basename(r.path||r.output)||`结果 ${i+1}`}{r.source&&<small className="result-source">来源：{basename(r.source)}</small>}{r.warnings?.length>0&&<small className="result-warning">{r.warnings.join('；')}</small>}</td><td className="result-watermark-name">{r.watermark_name|| (r.watermark_variant==='without'?'无水印':r.watermark_variant==='with'?'有水印':'—')}{r.watermark_name&&r.watermark_variant&&<small>{r.watermark_variant==='without'?'无水印版本':'有水印版本'}</small>}</td><td>{r.width&&r.height?`${r.width} × ${r.height}`:r.dimensions||'—'}</td><td>{fmtSize(r.size_kb)}</td><td><span className={'status-label '+(r.compliant===true?'success':r.compliant===false?'warning':'')}>{r.compliant===true?'达标':r.compliant===false?'未达标':'不适用 / 未核验'}</span></td></tr>)}</tbody></table>}{!saved.length&&!failures.length&&<p className="helper">服务未返回逐项结果，请打开输出文件夹核查。</p>}{failures.map((f,i)=><div className="failure-row" key={i}><strong>{basename(f.path||f.source||f.name)||'处理失败'}</strong>{f.watermark_name&&<span className="failure-watermark-name">水印：{f.watermark_name}</span>}<p>{f.error||f.reason||String(f)}</p></div>)}</div>}
 
 class ErrorBoundary extends React.Component{constructor(props){super(props);this.state={error:null}}static getDerivedStateFromError(error){return{error}}render(){if(this.state.error)return <div className="fatal"><h1>界面暂时无法加载</h1><p>{this.state.error.message}</p><button onClick={()=>location.reload()}>重新加载</button></div>;return this.props.children}}
+startNotifications();
 createRoot(document.getElementById('root')).render(<ErrorBoundary><App/></ErrorBoundary>);

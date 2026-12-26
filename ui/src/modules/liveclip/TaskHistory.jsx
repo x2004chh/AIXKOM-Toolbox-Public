@@ -1,3 +1,4 @@
+import {useRecords,earlier} from '../../Records.jsx';
 import React, {useCallback, useEffect, useRef, useState} from 'react';
 import {invoke} from '@tauri-apps/api/core';
 import {ArchiveRestore, ChevronLeft, ChevronRight, ListChecks, Search, Trash2, X} from 'lucide-react';
@@ -55,11 +56,17 @@ export default function TaskHistory({client,features,query,selection,setSelectio
   const items = history.data?.items || [];
   const canControl = available(features,'task_control');
   const visible = items.filter(item=>!item.removed && !item.operation);
-  const removed = items.filter(item=>item.removed);
+  const cfg=useRecords();
+  const archived=row=>ended(row.task)&&(row.task.state!=='failed'||row.completed_later||cfg.failed);
+  const done=visible.filter(archived);
+  const pending=visible.filter(r=>!archived(r));
+  const removed=items.filter(r=>r.removed&&!earlier(cfg,r.removed_at));
+  const old=items.filter(r=>r.removed&&earlier(cfg,r.removed_at));
+  const recordings=items.filter(r=>!r.removed&&['monitor','recording'].includes(r.task.kind));
   const active = visible.filter(row=>!ended(row.task));
   const completed = visible.filter(row=>ended(row.task));
   const operations = items.filter(item=>item.operation && !item.removed);
-  const pool = scope==='removed' ? removed : scope==='operations' ? operations : visible;
+  const pool = ({old,removed,operations,recordings,history:done,all:visible,main:cfg.auto?pending:visible})[scope];
   const text = search.trim().toLowerCase();
   const filtered = pool.filter(row=> (!focus || row.task.task_id===focus) &&
     (!filter || (row.completed_later ? 'resolved' : row.task.state)===filter) && (!text || [row.title,...row.names].some(name=>name.toLowerCase().includes(text))))
@@ -71,17 +78,24 @@ export default function TaskHistory({client,features,query,selection,setSelectio
   const picked = filtered.filter(selected);
   const clearable = filtered.filter(row=>ended(row.task));
   const narrowed = !!(focus || text || filter);
+  const toClear=scope==='main'&&!narrowed?completed:clearable;
   const eligible = rows.filter(r=>ended(r.task));
   const all = eligible.length>0 && eligible.every(selected);
-  const restoring = scope==='removed';
+  const restoring = scope==='removed'||scope==='old';
   const busy = status.busy || !!confirm;
 
+  useEffect(()=>{
+    if(query.enabled&&selection.openRecordings){
+      switchTo('recordings');
+      setSelection({openRecordings:false});
+    }
+  },[query.enabled,selection.openRecordings]);
   function reset() {setPage(0);choose({});ask(null);focusOn(null);}
   function switchTo(value) {reset();setScope(value);setFilter('');searchFor('');}
   useEffect(()=>{
     if (!query.enabled || !selection.taskFocus || !history.data || history.loading) return;
     const row = items.find(item=>item.task.task_id===selection.taskFocus);
-    switchTo(row?.removed ? 'removed' : 'main');
+    switchTo(row?.removed ? (earlier(cfg,row.removed_at)?'old':'removed') : row?.operation?'operations':row&&archived(row)?'history':'main');
     if (row) focusOn(row.task.task_id);
     setSelection({taskFocus:null});
     root.current?.scrollIntoView({block:'start'});
@@ -119,9 +133,9 @@ export default function TaskHistory({client,features,query,selection,setSelectio
       <small>{active.length} 条未结束 · {completed.length} 条已结束</small>
       <div className="lc-job-actions">
         <button disabled={busy || !picked.length} onClick={()=>remove(picked)}>
-          {restoring ? <ArchiveRestore size={15}/> : <Trash2 size={15}/>}{restoring?'恢复选中':'删除选中'}{picked.length>0 && '（'+picked.length+'）'}</button>
-        {!restoring && <button disabled={busy || !clearable.length}
-          onClick={()=>remove(clearable,true)}>{narrowed?'清除筛选中已结束的记录':'一键清除已结束'}</button>}
+          {restoring ? <ArchiveRestore size={15}/> : <Trash2 size={15}/>}{restoring?'恢复选中':'移除选中'}{picked.length>0 && '（'+picked.length+'）'}</button>
+        {!restoring && <button disabled={busy || !toClear.length}
+          onClick={()=>remove(toClear,true)}>{narrowed?'清除筛选中已结束的记录':'一键清除已结束'}</button>}
       </div>
     </div>
     <div className="lc-job-tools">
@@ -134,12 +148,17 @@ export default function TaskHistory({client,features,query,selection,setSelectio
         <option value="resolved">后续已完成</option>
       </select>
       <select value={scope} aria-label="记录范围" disabled={busy} onChange={e=>switchTo(e.target.value)}>
-        <option value="main">任务记录（{visible.length}）</option>
+        <option value="main">{cfg.auto?'当前与待处理（'+pending.length+'）':'当前任务（'+visible.length+'）'}</option>
+        <option value="history">已归档任务（{done.length}）</option>
+        <option value="recordings">录制与监控记录（{recordings.length}）</option>
+        <option value="all">全部任务（{visible.length}）</option>
+        <option value="old">较早移除（{old.length}）</option>
         <option value="operations">操作回执（{operations.length}）</option>
         <option value="removed">已移除（{removed.length}）</option>
       </select>
-      {focus && <button disabled={busy} onClick={()=>switchTo('main')}><X size={14}/>查看全部任务</button>}
+      {focus && <button disabled={busy} onClick={()=>switchTo('all')}><X size={14}/>查看全部任务</button>}
     </div>
+    {scope==='main'&&cfg.auto&&done.length>0&&<button disabled={busy} onClick={()=>switchTo('history')}>查看已归档任务（{done.length}）</button>}
     <ActionStatus status={status}/>
     <ViewStatus view={history}/>
     {confirm && <div className="lc-job-confirm" role="group" aria-label="确认操作">
@@ -147,7 +166,7 @@ export default function TaskHistory({client,features,query,selection,setSelectio
         <strong>容错重试 · {confirm.row.names[0]}</strong>
         <p>复用已导入的文件副本。只有能完整解码、仅有少量局部画面报错时才允许通过，并标记需检查。原片不会被改写。</p>
       </div> : <div>
-        <strong>{restoring?'恢复':confirm.clear?(narrowed?'清除筛选中已结束的':'清除所有页已结束的'):'移除选中的'} {confirm.targets.length} 条记录？</strong>
+        <strong>{restoring?'恢复':confirm.clear?(narrowed?'清除筛选中已结束的':'移除所有页已结束的（含失败和已归档）'):'移除选中的'} {confirm.targets.length} 条记录？</strong>
         <p>{restoring?'恢复后可在原列表中查看。':'只移除记录，可在「已移除」中恢复。不会中断任务，也不会删除录像、字幕、剪辑结果或缓存。'}</p>
       </div>}
       <div className="lc-job-actions">

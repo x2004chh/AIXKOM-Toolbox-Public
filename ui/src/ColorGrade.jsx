@@ -1,3 +1,5 @@
+import Feedback from './Feedback.jsx';
+import {useFeedback, ERROR_MS} from './useFeedback.js';
 import React, {memo, useCallback, useEffect, useLayoutEffect, useMemo, useRef, useState} from 'react';
 import {Button} from '@astryxdesign/core/Button';
 import {ArrowRight, Check, FolderOpen, ImagePlus, Images, LoaderCircle, RotateCcw, Save, SlidersHorizontal, Stamp, X} from 'lucide-react';
@@ -20,6 +22,7 @@ export default function ColorGrade({active, ready, call, items, activeItem, chec
   const available = useMemo(()=>sources.filter(item=>!item.error),[sources]);
   const [currentId, setCurrentId] = useState(activeItem?.id);
   const selected = available.find(item=>item.id===currentId) || available[0];
+  const [compact,compactTo]=useState(false);
   const [chosen, setChosen] = useState(()=>new Set(checked));
   const known = useRef(new Set(items.map(gid)));
   useEffect(()=>{
@@ -48,8 +51,8 @@ export default function ColorGrade({active, ready, call, items, activeItem, chec
   const [includeLocal, setIncludeLocal] = useState(false);
   const [presetId, setPresetId] = useState('');
   const [presetName, setPresetName] = useState(null);
-  const [notice, setNotice] = useState('');
-  const [error, setError] = useState('');
+  const [notice, setNotice, dismissNotice] = useFeedback('', undefined, '商品调色');
+  const [error, setError, dismissError] = useFeedback('', ERROR_MS, '商品调色');
   const [transfer, setTransfer] = useState(null);
   const sending = useRef(false);
   const stop = useRef(false);
@@ -66,11 +69,6 @@ export default function ColorGrade({active, ready, call, items, activeItem, chec
     return ()=>observer.disconnect();
   },[active]);
   useEffect(()=>{setSpotMode(false);setMaskIndex(0);setOriginal(false)},[selected?.id]);
-  useEffect(()=>{
-    if(!notice)return;
-    const timer=setTimeout(()=>setNotice(''),3000);
-    return ()=>clearTimeout(timer);
-  },[notice]);
   const settings = draft?.id && draft.id===selected?.id ? draft.settings : grade.edits?.[selected?.id] || empty;
   const aspect = (selected?.width || 1)/(selected?.height || 1);
   const fitWidth = Math.min(size.width, size.height*aspect);
@@ -229,18 +227,18 @@ export default function ColorGrade({active, ready, call, items, activeItem, chec
   }
   return <main className="grade-page">
     <header className="grade-heading"><div><h1>商品调色</h1><span>LightCraft</span></div>
-      <div aria-live="polite">{notice&&<span className="grade-notice"><Check size={14}/>{notice}</span>}</div>
+      <div aria-live="polite">{notice&&<span className="grade-notice"><Check size={14}/><Feedback dismiss={dismissNotice}>{notice}</Feedback></span>}</div>
     </header>
-    {error&&<p className="grade-error" role="alert">{error}<button aria-label="关闭错误" onClick={()=>setError('')}><X size={14}/></button></p>}
+    {error&&<p className="grade-error" role="alert"><Feedback dismiss={dismissError}>{error}</Feedback></p>}
     <div className="grade-workspace">
       <aside className="grade-panel grade-sources">
         <div className="grade-panel-head"><h2>商品素材</h2><span>{sources.length} 张</span></div>
         <div className="grade-import"><Button label="添加图片" size="sm" variant="secondary" icon={<ImagePlus size={15}/>} isDisabled={busy} onClick={()=>onImport(false)}/>
           <Button label="文件夹" size="sm" variant="secondary" icon={<FolderOpen size={15}/>} isDisabled={busy} onClick={()=>onImport(true)}/></div>
         <input className="grade-search" type="search" aria-label="筛选调色素材" placeholder="搜索文件名、货号或备注" value={query} onChange={e=>setQuery(e.target.value)}/>
-        <div className="grade-sel"><span>已选 {selectedItems.length} 张</span><button disabled={busy||!available.length} onClick={()=>setChosen(
+        <div className="grade-sel"><button disabled={!compact&&!chosen.size} onClick={()=>compactTo(!compact)}>{compact?'显示全部':'仅看已选'}</button><span>已选 {selectedItems.length} 张</span><button disabled={busy||!available.length} onClick={()=>setChosen(
           selectedItems.length===available.length?new Set():new Set(available.map(gid)))}>{selectedItems.length===available.length && available.length?'取消全选':'全选'}</button></div>
-        <AssetList items={filtered} activeId={selected?.id} checked={chosen} onToggle={toggle} onOpen={openItem}
+        <AssetList items={compact?filtered.filter(i=>chosen.has(gid(i))):filtered} activeId={selected?.id} checked={chosen} onToggle={toggle} onOpen={openItem}
           load={loadThumbnails} size="large"/>
       </aside>
       <section className="grade-panel grade-view">

@@ -18,6 +18,7 @@ pub(super) struct ImportRow {
     pub file_bytes: u64,
     pub minor: bool,
     pub removed: bool,
+    pub removed_at: u64,
     pub revision: u64,
     pub can_retry: bool,
     pub can_retry_minor: bool,
@@ -30,7 +31,9 @@ pub(super) fn imports(host: &LiveclipInstance) -> Result<Vec<ImportRow>, String>
             rows.into_iter()
                 .map(|row| {
                     let removed = history.hidden(&row);
+                    let stamp=history.removed_at(&row);
                     let mut item = ImportRow::from(row);
+                    item.removed_at=stamp;
                     item.removed = removed;
                     item.minor = item.media_id.as_ref().is_some_and(|id| history.minor(id));
                     item
@@ -45,6 +48,7 @@ impl From<LocalMediaImportRow> for ImportRow {
         Self {
             minor: false,
             removed: false,
+            removed_at: 0,
             revision: row.revision,
             can_retry: matches!(row.state, TaskState::Failed | TaskState::Paused)
                 && !row.waiting_for_previous,

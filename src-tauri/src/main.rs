@@ -3,21 +3,25 @@
 #![cfg_attr(all(windows, not(debug_assertions)), windows_subsystem = "windows")]
 
 mod console;
+mod edition;
 mod data_root;
-mod handlers;
 mod douyin;
+mod douyin_publish;
+mod handlers;
+mod inference_queue;
 mod liveclip_ai;
 mod liveclip_api;
 mod liveclip_desktop;
 mod liveclip_drop;
-mod quick_cut;
-mod task_history;
 mod liveclip_entry;
 mod liveclip_host;
 mod liveclip_publication;
 mod modules;
 mod notice;
+mod quick_cut;
 mod self_test;
+mod task_history;
+mod records;
 
 use aixkom_contracts::{
     BridgeErrorCode, BridgeReply, BridgeRequest, EventCursor, EventSnapshot, EventSource,
@@ -71,6 +75,8 @@ const SHUTDOWN_TIMEOUT: Duration = Duration::from_secs(10);
 
 #[derive(Default)]
 struct Options {
+    monitor: bool,
+    resume_publish: bool,
     root: Option<PathBuf>,
     self_test: bool,
     #[cfg(feature = "test-doubles")]
@@ -83,6 +89,8 @@ impl Options {
         let mut args = args.into_iter();
         while let Some(arg) = args.next() {
             match arg.to_str() {
+                Some("--resume-publish") if !options.resume_publish => options.resume_publish=true,
+                Some("--monitor-service") if !options.monitor => options.monitor = true,
                 Some("--self-test") => options.self_test = true,
                 #[cfg(feature = "test-doubles")]
                 Some("--r05-background") if !options.background => options.background = true,
@@ -114,6 +122,7 @@ impl Options {
 
 #[derive(Clone, Serialize)]
 struct AppInfo {
+    edition: Option<edition::Edition>,
     version: &'static str,
     data_root: PathBuf,
     migrated_method_count: usize,
@@ -130,6 +139,7 @@ impl AppInfo {
         };
         Self {
             version: VERSION,
+            edition: edition::running(),
             data_root,
             migrated_method_count: count(MigrationStatus::Migrated),
             transitional_method_count: count(MigrationStatus::Transitional),
@@ -196,6 +206,7 @@ fn shutdown_confirm(
     state: State<'_, ShellState>,
     confirmation_id: u64,
     accepted: bool,
+    keep_monitor: Option<bool>,
 ) -> Result<ShutdownStatus, BridgeReply> {
     let now = Instant::now();
     let mut shutdown = state
@@ -217,7 +228,20 @@ fn shutdown_confirm(
         if let Some(runtime) = liveclip_entry::runtime(&state) {
             let _ = runtime.begin_shutdown();
         }
-        thread::spawn(move || wait_for_shutdown(window));
+        thread::spawn(move || {
+            if douyin::background::enabled() && !keep_monitor.unwrap_or(false) {
+                let state = window.state::<ShellState>();
+                if !douyin::background::stop(&state.info.data_root) {
+                    let _ = window.emit_to(
+                        "main",
+                        "publish-hold",
+                        "后台停止结果未确认，请重新打开监控列表核对",
+                    );
+                    thread::sleep(Duration::from_secs(3));
+                }
+            }
+            wait_for_shutdown(window)
+        });
     }
     Ok(status)
 }
@@ -293,6 +317,7 @@ fn run_window(state: ShellState, profile: PathBuf) -> tauri::Result<()> {
         .manage(exports)
         .manage(handlers::watermark::ChosenMarks::default())
         .manage(liveclip_drop::Drops::default())
+        .manage(douyin_publish::Publisher::default())
         .manage(state)
         .invoke_handler({
             let fallback: fn(tauri::ipc::Invoke<tauri::Wry>) -> bool = tauri::generate_handler![
@@ -303,6 +328,8 @@ fn run_window(state: ShellState, profile: PathBuf) -> tauri::Result<()> {
                 shutdown_confirm,
                 liveclip_force_exit,
                 liveclip_ai::liveclip_ai,
+                douyin_publish::douyin_publish,
+                records::record_center,
                 liveclip_drop::liveclip_drop_media,
                 quick_cut::liveclip_quick_cut,
                 task_history::liveclip_task_history,
@@ -318,8 +345,13 @@ fn run_window(state: ShellState, profile: PathBuf) -> tauri::Result<()> {
         .setup(move |app| {
             fs::create_dir_all(&profile)?;
             let host = app.state::<ShellState>();
-            let media_src =
+            let mut media_src =
                 liveclip_entry::runtime(&host).and_then(liveclip_entry::Runtime::prepare_preview);
+            if let Some(origin) = app.state::<douyin_publish::Publisher>().prepare_player() {
+                let policy = media_src.get_or_insert_with(|| "media-src 'self'".to_owned());
+                policy.push(' ');
+                policy.push_str(&origin);
+            }
             let window =
                 WebviewWindowBuilder::new(app, "main", WebviewUrl::App("index.html".into()))
                     .title(PRODUCT_NAME)
@@ -365,6 +397,7 @@ fn run_window(state: ShellState, profile: PathBuf) -> tauri::Result<()> {
                 .focusable(false)
                 .position(-32000.0, -32000.0);
             window.build()?;
+            douyin_publish::stock::start(&host.info.data_root,Some(&app.state::<douyin_publish::Publisher>()));
             if liveclip_entry::runtime(&host).is_some_and(|runtime| runtime.douyin.initialized()) {
                 let handle = app.handle().clone();
                 thread::spawn(move || {
@@ -372,7 +405,11 @@ fn run_window(state: ShellState, profile: PathBuf) -> tauri::Result<()> {
                     if let Some(runtime) = liveclip_entry::runtime(&state)
                         && let Ok(instance) = runtime.enter(true)
                     {
-                        runtime.douyin.launch(instance);
+                        if douyin::background::enabled() {
+                            let _ = runtime.douyin.remote(json!({"action":"list"}));
+                        } else {
+                            runtime.douyin.launch(instance);
+                        }
                     }
                 });
             }
@@ -380,6 +417,25 @@ fn run_window(state: ShellState, profile: PathBuf) -> tauri::Result<()> {
         })
         .on_window_event(|window, event| {
             if let WindowEvent::CloseRequested { api, .. } = event {
+                if window.state::<douyin_publish::Publisher>().syncing_shops() {
+                    api.prevent_close();
+                    let _ = window.emit_to("main", "publish-hold", "商品库正在同步，请等切回原店后再关闭。");
+                    return;
+                }
+                if window.state::<douyin_publish::Publisher>().waiting_to_publish() {
+                    api.prevent_close();
+                    let _=window.emit_to("main","publish-hold","正在保存自动提交任务，请稍后再关闭。");
+                    return;
+                }
+                if window.state::<douyin_publish::Publisher>().submitting() {
+                    api.prevent_close();
+                    let _ = window.emit_to(
+                        "main",
+                        "publish-hold",
+                        "发布正在交接，请等待本条核对完成。",
+                    );
+                    return;
+                }
                 let state = window.state::<ShellState>();
                 let Ok(mut shutdown) = state.shutdown.lock() else {
                     api.prevent_close();
@@ -432,6 +488,14 @@ fn run(args: Vec<OsString>) -> Result<bool, Box<dyn Error>> {
         .clone()
         .or_else(|| env::var_os("AIXKOM_RUST_DATA_ROOT").map(PathBuf::from));
     let root = guard.resolve(root_override.as_deref())?;
+    if options.resume_publish && (cfg!(feature="test-doubles") || !douyin_publish::resume_pending(&root)){return Ok(true)}
+    if options.monitor {
+        if !douyin::background::enabled() {
+            return Err("测试版本禁止启动实际监控".into());
+        }
+        douyin::background::run(&root)?;
+        return Ok(true);
+    }
     aixkom_upgrade_import::cleanup_staging(&root)?;
     let profile = guard.resolve(Some(&root.join("rust-dev-webview")))?;
     #[cfg(feature = "test-doubles")]

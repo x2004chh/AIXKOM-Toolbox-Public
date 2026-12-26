@@ -4,10 +4,10 @@ use super::{Recorder, Remote, Reply, text};
 use serde_json::{Value, json};
 use std::time::{Duration, Instant};
 
-fn status_query(input: &str) -> bool {
+pub(super) fn status_query(input: &str) -> bool {
     matches!(
         input.trim().trim_end_matches(['？', '?']).trim_end(),
-        "登录状态"
+        "5" | "登录状态"
             | "抖音登录状态"
             | "查看登录状态"
             | "查看抖音登录状态"
@@ -22,7 +22,7 @@ fn status_query(input: &str) -> bool {
 }
 
 // No exception text, identity or other recorder fields may reach chat.
-fn verification_reply(result: Option<&Value>) -> String {
+pub(super) fn verification_reply(result: Option<&Value>) -> String {
     let status = result.and_then(|v| v["status"].as_str()).unwrap_or("");
     let summary = match status {
         "valid" => "抖音登录有效，已在线核验。无需重新登录。",
@@ -134,7 +134,11 @@ impl Remote {
         self.expire_login(owner);
     }
 
-    pub(super) fn login_command(&self, owner: &Recorder, input: &str) -> Option<String> {
+    #[cfg(test)]
+    pub(super) fn login_command(&self, owner:&Recorder,input:&str)->Option<String>{
+        self.login_if_current(owner,input,None)
+    }
+    pub(super) fn login_if_current(&self, owner: &Recorder, input: &str, epoch:Option<u64>) -> Option<String> {
         let cmd = match input {
             s if status_query(s) => "status",
             "登录抖音" | "抖音登录" => "open",
@@ -143,14 +147,16 @@ impl Remote {
             "取消登录" => "cancel",
             _ => return None,
         };
-        Some(self.run_login(owner, cmd).unwrap_or_else(|_| {
+        Some(self.run_login(owner, cmd,epoch).unwrap_or_else(|_| {
             "暂时无法操作电脑上的抖音登录窗口。请检查工具箱是否正在运行，稍后再发「登录状态」。"
                 .into()
         }))
     }
 
-    fn run_login(&self, owner: &Recorder, cmd: &str) -> Result<String, String> {
+    fn run_login(&self, owner: &Recorder, cmd: &str,epoch:Option<u64>) -> Result<String, String> {
+        let valid=||if epoch.is_none_or(|e|self.authorized(e)&&super::alive(owner,e)){Ok(())}else{Err("授权已撤销".to_owned())};
         let mut guard = self.window.lock().map_err(|_| "登录窗口正忙")?;
+        valid()?;
         let active = still_waiting(owner, &mut guard)?;
         if active && guard.as_ref().is_some_and(|w| !w.remote()) {
             return Ok(
@@ -163,6 +169,7 @@ impl Remote {
                     "没有由微信打开的待确认窗口。发送「登录状态」可查看工具箱的保存状态。".into(),
                 );
             };
+            valid()?;
             let cancel = cmd == "cancel" || Instant::now() >= *expires;
             let result = owner.login(
                 if cancel {
@@ -188,13 +195,14 @@ impl Remote {
         }
         if cmd == "status" {
             drop(guard);
-            let result = owner.engine.verify_douyin_login().ok();
+            let result = owner.verify_login();
             return Ok(verification_reply(result.as_ref()));
         }
         let saved = owner.engine.call("/studio/login/state", None)?["loggedIn"] == true;
         if cmd == "open" && saved {
             return Ok("已保存抖音登录。发「登录状态」在线检查是否过期，需要重新登录时发「重新登录抖音」。".into());
         }
+        valid()?;
         let result = owner.login("login_open", &json!({}))?;
         let id = text(&result, "session_id");
         if id.len() != 32

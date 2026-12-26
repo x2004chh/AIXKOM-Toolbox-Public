@@ -20,11 +20,7 @@ _log_lock = threading.Lock()
 
 
 def _interval(current, partial, attempt):
-    if not current or not current.has_audio or min(current.width, current.height) < 720:
-        return (25, 45, 75, 120)[min(3, attempt)]
-    if partial or min(current.width, current.height) < 1080 or current.fps_class() < 30:
-        return (45, 90, 150)[min(2, attempt)]
-    return 300
+    return highest.policy.interval(highest.policy.track(current), bool(partial), attempt)
 
 
 def _same_broadcast(old, new):
@@ -99,7 +95,9 @@ class Guard:
 
     def __init__(self, owner):
         self.owner = owner
-        self.next_check = time.monotonic() + INITIAL_DELAY
+        m = getattr(getattr(owner, "info", None), "aix_measurement", None)
+        urgent = not m or not m.has_audio or min(m.width, m.height) < 720
+        self.next_check = time.monotonic() + (min(3, INITIAL_DELAY) if urgent else INITIAL_DELAY)
         self.worker = self.trial = self.result = None
         self.cancel = threading.Event()
         self.current = None
@@ -161,6 +159,9 @@ class Guard:
              tested=getattr(info, "aix_probe_count", 0),
              candidates=getattr(info, "aix_candidate_count", 0), partial=partial)
         self._schedule(partial)
+        if event == "login_required":
+            # Never spin on a challenge. Keep the existing stream and login session.
+            self.next_check = max(self.next_check, time.monotonic() + 45)
         self._update(partial)
         if (not measured or not highest.is_upgrade(measured, proposed) or
                 not _safe(info.url) or info.kind not in ("flv", "hls")):

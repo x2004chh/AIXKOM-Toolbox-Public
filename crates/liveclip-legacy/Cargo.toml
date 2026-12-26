@@ -6,7 +6,7 @@ rust-version.workspace = true
 
 [dependencies]
 liveclip-service = { path = "../liveclip-service" }
-rusqlite = { version = "=0.37.0", features = ["bundled", "limits"] }
+rusqlite = { version = "=0.44.0", features = ["fallible_uint", "bundled", "limits"] }
 serde.workspace = true
 serde_json.workspace = true
 sha2 = "=0.10.9"

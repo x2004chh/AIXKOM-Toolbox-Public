@@ -7,7 +7,7 @@ use std::{
     time::{Duration, Instant},
 };
 
-const MENU: &str = "直播遥控\n1 查看录制（含编号和实测画质）\n2 添加直播 链接或抖音分享文案\n3 暂停 1 或 暂停全部\n4 启动 1 或 启动全部\n5 登录状态（在线检查抖音登录是否过期）\n登录抖音 · 重新登录抖音 · 取消登录\n本人在电脑的抖音专窗验证后发「已完成登录」。";
+pub(super) const MENU: &str = "工具箱遥控 · 直播\n1 查看录制（含编号和实测画质）\n2 添加直播 链接或抖音分享文案\n3 暂停 1 或 暂停全部\n4 启动 1 或 启动全部\n5 登录状态（在线检查抖音登录是否过期）\n6 提醒状态 · 开启提醒 · 关闭提醒\n7 剪辑进度\n登录抖音 · 重新登录抖音 · 取消登录\n本人在电脑的抖音专窗验证后发「已完成登录」。\n\n抖音自动发布\n8 发布进度\n9 今日排期 · 明日排期\n10 挂车额度\n11 发布异常\n12 一键发布 今天（默认全部账号）\n一键发布 明天 1（仅账号 1）\n核对清单后回复「确认发布 六位码」，2 分钟有效。取消发布仅撤回本次预览。请保持工作台运行。\n开启提醒可接收逐条结果和整批汇总，按账号列出成功、失败原因和跨天续交。";
 const REFRESH: &str = "请先发送「查看录制」核对最新编号，再操作。";
 const CONFIRM: &str = "请在 2 分钟内回复「确认」，或回复「取消」。";
 const PAGE: usize = 12;
@@ -42,7 +42,7 @@ pub(super) struct Conversation {
 }
 
 // Names may come from pasted text, old imports or the auto-generated URL suffix.
-fn label(raw: &str) -> String {
+pub(super) fn label(raw: &str) -> String {
     let raw = raw.trim();
     if raw.starts_with("抖音直播 · ")
         || raw.contains(['/', '\\', ':', '@', '?', '='])
@@ -121,7 +121,7 @@ fn read_list(owner: &Arc<Recorder>, host: &Arc<LiveclipInstance>) -> Option<List
         keys,
         rows,
         logged: data["logged_in"] == true,
-        stale: !owner.snapshot().ready || !text(&data, "issue").is_empty(),
+        stale: {let s=owner.snapshot(); !s.ready || s.refreshed.is_none_or(|t|t.elapsed().as_secs()>=90)} || !text(&data, "issue").is_empty(),
     })
 }
 
@@ -154,11 +154,12 @@ impl Conversation {
         owner: &Arc<Recorder>,
         host: &Arc<LiveclipInstance>,
         input: &str,
+        epoch:u64,
     ) -> String {
         self.handle(
             input.trim(),
             || read_list(owner, host),
-            |job| owner.command(host.clone(), job),
+            |job| owner.authorized_command(host.clone(), job,Some(epoch)),
         )
     }
 
